@@ -55,7 +55,9 @@ PY_TESTS := \
 	tests.test_refresh_official_registries \
 	tests.test_validate_plant_headings \
 	tests.test_render_plant_blocks \
-	tests.test_bs_date
+	tests.test_bs_date \
+	tests.test_storage_pipeline_datasets \
+	tests.test_build_storage_comparison
 
 test:
 	$(PYTHON) -m unittest $(PY_TESTS)
