@@ -186,6 +186,7 @@ PRIORITY_PROJECT_GROUP_STYLES = {
 
 DELIVERY_STATUS_COLORS = {
     "operating": "#0f766e",
+    "out-of-service": "#991b1b",
     "under-construction": "#14532d",
     "pre-construction": "#9a3412",
     "survey": "#9a3412",

@@ -67,7 +67,7 @@ def derive_status(tags: list[str], specs_row: dict | None, solar_row: dict | Non
         return norm_status(solar_row["status"]) or solar_row["status"].strip().lower()
     for t in tags:
         n = status_normalized(t)
-        if n in {"operating", "under-construction", "licensed", "survey", "pre-construction",
+        if n in {"operating", "out-of-service", "under-construction", "licensed", "survey", "pre-construction",
                  "stalled", "cancelled", "conceptual"} and t.lower().strip() == n:
             return n
     return ""
@@ -95,7 +95,7 @@ def derive_plant_class(
     if not status:
         return ""
     storage = _is_storage(specs_row, tagset)
-    if status == "operating":
+    if status in {"operating", "out-of-service"}:
         return "storage-operating" if storage else "hydro-operating"
     if status == "cancelled":
         return ""

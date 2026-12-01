@@ -55,12 +55,13 @@ page_quality: brief
 
 ## Status & Provenance
 
-**Status:** Operating · **Plant class:** Hydro · operating
+**Status:** Out of service · **Plant class:** Hydro · operating
 
 **Provenance**
 
-- Project specs: Chilime Hydropower Company annual reports; Sprint 2 (2026-11-25): salient features (run of river with peaking pondage; 2 x 11.05 MW horizontal Pelton; 351.5 m gross head; 7.5 m3/s turbine discharge; 2,826.5 m HRT; 635.5 m penstock; 243 m tailrace tunnel) from Chilime Hydropower Company 'Chilime Hydropower Plant' page (chilime.com.np/en/plant); as of 2026-11-25
-- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
+- Out of service since 2026-08-26 (BS 2083-05-10) (severe, confirmed_official): NEA spokesperson: project buried. Company executive director: tunnel filled with mud and impossible to enter; tunnel and powerhouse damaged; rescue attempting rock-climbing team access. Latest source dated 2026-08-30 (BS 2083-05-14); no restoration reported in the sources cited. Sources: [[kathmandupost-bhotekoshi-flood-hydropower-damage-2026]], [[kathmandupost-bhotekoshi-flood-tunnel-rescues-2026]]
+- Project specs: Chilime Hydropower Company annual reports; Sprint 2 (2026-11-25): salient features (run of river with peaking pondage; 2 x 11.05 MW horizontal Pelton; 351.5 m gross head; 7.5 m3/s turbine discharge; 2,826.5 m HRT; 635.5 m penstock; 243 m tailrace tunnel) from Chilime Hydropower Company 'Chilime Hydropower Plant' page (chilime.com.np/en/plant); status out-of-service: buried by the 26 Aug 2026 Bhote Koshi flood; tunnel mud-filled and impossible to enter, tunnel and powerhouse damaged (NEA spokesperson and company executive director, Kathmandu Post 2026-08-30; data/flood_2026_08_impact_register.csv); no restoration reported in cited sources; as of 2026-12-02
+- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence). The two sources differ on status; the curated project-specs value is shown above
 
 <!-- generated:status:end -->
 
@@ -71,7 +72,7 @@ page_quality: brief
 | Parameter | Value |
 |-----------|-------|
 | Capacity | 22 MW |
-| Status | Operating |
+| Status | Out of service |
 | Registry licence | Operation |
 | River | Chilime |
 | District | Rasuwa |
@@ -126,6 +127,8 @@ _Connection points last checked 2026-12-02. Only connections stated in a cited s
 <!-- generated:grid:end -->
 
 ## August 2026 Flood Damage
+
+The plant is classed as **out of service** in the wiki's project specs from 26 August 2026. The sources describe it as buried, with a mud-filled tunnel and a damaged powerhouse; none reports generation or restoration since, and none states outright that generation stopped, so the classification is an inference from the reported physical damage.
 
 On 26 August 2026, the Bhote Koshi avalanche flood on the adjacent Trishuli corridor buried the plant. NEA's spokesperson reported the project "buried"; the company's executive director described a tunnel filled with mud — impossible to enter — and damage to the tunnel and powerhouse, with eight people including employees out of contact (six believed inside the tunnel) and a rock-climbing rescue team being mobilised. Chilime shares fell 10.12 percent on NEPSE on 26 August. See [[kathmandupost-bhotekoshi-flood-hydropower-damage-2026]], [[kathmandupost-bhotekoshi-flood-tunnel-rescues-2026]] and [[bhotekoshi-trishuli-flood-2026]].
 

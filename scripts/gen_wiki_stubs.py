@@ -280,6 +280,7 @@ def status_human(status: str | None) -> str:
     """Normalized CSV status to human-readable display label."""
     m = {
         "operating": "Operating",
+        "out-of-service": "Out of service",
         "under-construction": "Under construction",
         "licensed": "Generation licence",
         "survey": "Survey / study",
@@ -298,6 +299,8 @@ def status_normalized(raw: str | None) -> str | None:
     s = raw.lower().strip()
     if s in {"operating", "operational", "operation", "commissioned", "generating"}:
         return "operating"
+    if s in {"out-of-service", "out of service", "destroyed"}:
+        return "out-of-service"
     if s in {"under-construction", "under construction", "construction"}:
         return "under-construction"
     if s in {"generation", "generation licence", "generation license", "licensed"}:

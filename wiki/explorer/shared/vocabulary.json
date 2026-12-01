@@ -13,6 +13,7 @@
   },
   "status": {
     "operating": "Commissioned and generating",
+    "out-of-service": "Built and commissioned but not generating (destroyed, or inoperable after damage); reason and date come from the cited source",
     "under-construction": "Active construction underway",
     "pre-construction": "Licensed, pre-construction activities (access roads, camps, detailed design)",
     "survey": "Survey licence — feasibility studies only, no construction licence yet",

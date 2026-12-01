@@ -20,16 +20,17 @@ page_quality: analysis
 
 ## Status & Provenance
 
-**Status:** Operating · **Plant class:** Hydro · operating
+**Status:** Out of service · **Plant class:** Hydro · operating
 
 **Provenance**
 
-- Project specs: NEA Annual Report FY 2025/26 (Rasuwagadhi section, PDF p.130); DoED register (flood-damaged Aug 2026); project_type: NEA Annual Report FY 2025/26 p.119 key features: "Project Type: Run-of-River (ROR)"; design_discharge_m3s=80 (design flow Q40): nea-annual-report-fy2025-26 PDF p.130 key features; as of 2026-12-02
-- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
+- Out of service since 2026-08-26 (BS 2083-05-10) (destroyed, confirmed_official): NEA spokesperson: project completely washed away. KOEN (Korea South-East Power) reported 90% of its facilities destroyed; NEA preliminary loss estimate runs to hundreds of billions of rupees for the sector. Latest source dated 2026-08-30 (BS 2083-05-14); no restoration reported in the sources cited. Sources: [[kathmandupost-bhotekoshi-flood-hydropower-damage-2026]], [[kathmandupost-bhotekoshi-flood-tunnel-rescues-2026]]
+- Project specs: NEA Annual Report FY 2025/26 (Rasuwagadhi section, PDF p.130); DoED register (flood-damaged Aug 2026); project_type: NEA Annual Report FY 2025/26 p.119 key features: "Project Type: Run-of-River (ROR)"; design_discharge_m3s=80 (design flow Q40): nea-annual-report-fy2025-26 PDF p.130 key features; status out-of-service: reported completely washed away by the 26 Aug 2026 Bhote Koshi flood (NEA spokesperson, Kathmandu Post 2026-08-30; data/flood_2026_08_impact_register.csv); no rebuild decision recorded; as of 2026-12-02
+- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence). The two sources differ on status; the curated project-specs value is shown above
 
 <!-- generated:status:end -->
 
-> [!warning] **Status label lags events.** The generated status above reads "Operating" because it follows the registry and the NEA FY 2025/26 annual report, which was published on 18 August 2026, eight days before the plant was reported destroyed. The flood register classes the plant as destroyed as of 30 August 2026. No post-flood engineering assessment is in the wiki, so "destroyed" rests on NEA and company statements reported in the press ([[kathmandupost-bhotekoshi-flood-hydropower-damage-2026]]).
+> [!warning] **Status rests on press statements.** The status above reads "Out of service" because NEA's spokesperson said the plant was completely washed away on 26 August 2026 ([[kathmandupost-bhotekoshi-flood-hydropower-damage-2026]]). The NEA FY 2025/26 annual report, published on 18 August 2026, still describes all three units as running; both are correct for their dates. No post-flood engineering assessment is in the wiki.
 
 ### Ownership and structure
 
@@ -50,7 +51,7 @@ The PPA date (2068-07-28 BS, about November 2011) and the 3% escalation cap come
 | Parameter | Value |
 |-----------|-------|
 | Capacity | 111 MW |
-| Status | Destroyed 26 August 2026 flood; partial generation Dec 2025–Aug 2026 after July 2025 flood damage |
+| Status | Out of service |
 | Registry licence | Generation |
 | River | Bhote koshi (Rasuwa/Lende, upper [[trishuli-cascade|Trishuli]] tributary, [[gandaki-basin]]) |
 | District | Rasuwa |

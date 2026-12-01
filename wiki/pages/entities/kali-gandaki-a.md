@@ -211,6 +211,7 @@ The plant is a daily peaker, not a storage plant. Its pondage covers about six h
 
 - [[kali-gandaki-a-adb-evaluation|Kali Gandaki A — ADB Performance Evaluation & Wikipedia]]
 - [[nea-annual-report-fy2024-25|NEA Annual Report FY 2024/25]]
+- [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
 - [[nea-transmission-annual-book-2077|NEA Transmission Annual Book 2077]]
 
 <!-- generated:sources:end -->

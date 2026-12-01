@@ -394,7 +394,7 @@ MONITORING_SCHEMA_PATH = ROOT / "wiki" / "monitoring-schema.json"
 MONITORING_DATA_DIR = ROOT / "data"
 
 STATUS_ENUM = [
-    "operating", "under-construction", "survey", "pre-construction",
+    "operating", "out-of-service", "under-construction", "survey", "pre-construction",
     "stalled", "cancelled", "conceptual",
 ]
 
@@ -418,6 +418,7 @@ PLANT_HEADING_SYNONYMS = {
 
 STATUS_TABLE_RE = re.compile(r"\|\s*Status\s*\|\s*(.+?)\s*\|")
 STATUS_TO_ENUM: dict[str, str] = {
+    "out of service": "out-of-service", "out-of-service": "out-of-service", "destroyed": "out-of-service",
     "operating": "operating", "operational": "operating", "commissioned": "operating",
     "generating": "operating",
     "under construction": "under-construction",

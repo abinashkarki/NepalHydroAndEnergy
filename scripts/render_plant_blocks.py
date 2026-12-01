@@ -476,6 +476,32 @@ DOED_TO_STATUS = {
 }
 
 
+def out_of_service_line(ctx: Context) -> str:
+    """Reason, onset date and sources for an out-of-service plant.
+
+    Reads the 2026 flood register row for the page (tier destroyed or severe);
+    the onset date is the register-linked hazard event's date, else the row's
+    as-of date. Falls back to the specs source note when no register row exists.
+    """
+    d = ctx.data
+    rows = [r for r in d.flood.get(ctx.slug, []) if r.get("status_tier") in {"destroyed", "severe"}]
+    if not rows:
+        note = ctx.specs.get("source_note", "")
+        return "- Out of service: reason and date not recorded in a structured source" + (f" ({note})" if note else "")
+    r = rows[0]
+    onset = ""
+    for evs in d.hazard_events.values():
+        for e in evs:
+            if "flood_2026_08_impact_register" in e.get("affected_asset_name", "") and e.get("event_date"):
+                onset = e["event_date"]
+    when = fmt_date(onset) if onset else fmt_date(r.get("as_of"))
+    src = ", ".join(link_source(x, d) for x in split_list(r.get("sources")))
+    line = (f"- Out of service since {when} ({cell(r.get('status_tier'))}, {cell(r.get('confidence'))}): "
+            f"{cell(r.get('impact_summary'))} Latest source dated {fmt_date(r.get('as_of'))}; "
+            "no restoration reported in the sources cited")
+    return line + (f". Sources: {src}" if src else "")
+
+
 def render_status(ctx: Context) -> str | None:
     if not ctx.status and not ctx.plant_class:
         return None
@@ -520,6 +546,8 @@ def render_status(ctx: Context) -> str | None:
         if mapped and ctx.status and mapped != ctx.status:
             line += ". The two sources differ on status; the curated project-specs value is shown above"
         prov.append(line)
+    if ctx.status == "out-of-service":
+        prov.insert(0, out_of_service_line(ctx))
     if not prov and ctx.status:
         prov.append("- Classified from the page's own description; no structured project record or registry match yet.")
     head = data_h3(ctx, "status") or heading(ctx, "Status & Provenance", "Status and provenance", group={"status provenance", "current status"})

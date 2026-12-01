@@ -51,7 +51,7 @@ page_quality: record
 
 Other plants owned by this company:
 
-- [[chilime]] — 22 MW, operating
+- [[chilime]] — 22 MW, out of service
 
 <!-- generated:owner:end -->
 

@@ -20,7 +20,7 @@
     },
     "status": {
       "type": "string",
-      "enum": ["operating", "under-construction", "survey", "pre-construction", "stalled", "cancelled", "conceptual"],
+      "enum": ["operating", "out-of-service", "under-construction", "survey", "pre-construction", "stalled", "cancelled", "conceptual"],
       "description": "Human-readable project status, may differ from registry license_type."
     },
     "source_note": {

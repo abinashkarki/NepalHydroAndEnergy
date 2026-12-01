@@ -90,7 +90,7 @@ def _safe_float(value, default=None):
 
 def status_norm(raw: str) -> str:
     text = str(raw or "").lower().strip()
-    if text in {"operating", "under-construction", "partially-operational", "licensed", "survey", "pre-construction", "stalled", "cancelled", "conceptual", "planned", "unknown"}:
+    if text in {"operating", "out-of-service", "under-construction", "partially-operational", "licensed", "survey", "pre-construction", "stalled", "cancelled", "conceptual", "planned", "unknown"}:
         return text
     if any(term in text for term in ["pre-construction", "pre construction"]):
         return "pre-construction"
@@ -115,6 +115,7 @@ def status_norm(raw: str) -> str:
 def status_display(value: str) -> str:
     labels = {
         "operating": "Operating",
+        "out-of-service": "Out of service",
         "under-construction": "Under construction",
         "licensed": "Generation licence",
         "partially-operational": "Partially operational",
