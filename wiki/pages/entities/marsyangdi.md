@@ -3,7 +3,7 @@ title: Marsyangdi
 type: entity
 created: 2026-04-20
 updated: 2026-12-02
-sources: [nea-transmission-annual-book-2077, nea-annual-report-fy2024-25, jica-ipsdp-main-report-vol2, doed-hydropower-registry, nea-annual-report-fy2025-26]
+sources: [nea-transmission-annual-book-2077, nea-annual-report-fy2024-25, jica-ipsdp-main-report-vol2, doed-hydropower-registry, nea-annual-report-fy2025-26, nea-annual-report-fy2019-20, nea-annual-report-fy2020-21, nea-annual-report-fy2023-24]
 tags: [project, operating, gandaki, gorkha]
 images:
   - src: marsyangdi/nea2077-p072-img02.png
@@ -12,7 +12,7 @@ images:
     license: gov-permissive
     source_url: "../../../data/raw/corridor_tracing/nea/nea_transmission_annual_book_2077.pdf"
 generator: specs-refresh
-page_quality: brief
+page_quality: analysis
 ---
 
 # Marsyangdi
@@ -59,7 +59,7 @@ page_quality: brief
 
 ## Summary
 
-69 MW · operating · on the Marsyangdi · in Gorkha district.
+**Marsyangdi is NEA's 69 MW peaking run-of-river plant on the Marsyangdi river, in service since 1989, and it has delivered between 86.3% and 102.7% of its 462.5 GWh design energy in nine fiscal years, reaching 466.86 GWh (100.9%) in FY 2025/26.** Only one year, FY 2020/21 at 86.3%, was far below design, and that year was also the weakest for Middle Marsyangdi and Kali Gandaki A. It is the oldest of NEA's four daily-peaking plants and shows that an old plant can still meet its design energy. Its main risk is age: NEA lists it among plants with frequent tripping from obsolete relay logic and manual gate control, and its maintenance now includes sediment clearing and spillway-gate lining.
 
 <!-- generated:status:start -->
 
@@ -133,12 +133,11 @@ _Connection points last checked 2026-12-02. Only connections stated in a cited s
 
 <!-- generated:grid:end -->
 
-## Specifications (NEA FY 2081/82)
+### Specifications (NEA FY 2081/82)
 
 Marsyangdi is a **peaking run-of-river** plant — 4 hours of daily peaking
 capacity from 69 MW of installed generation across three Francis units.
-Commissioned in **1989**, it has now operated for **36 years** and
-accumulated over **15,000 GWh** of lifetime generation.
+Commissioned in **1989**, it has accumulated 15,513.79 GWh of lifetime generation by the end of FY 2082/83 ([[nea-annual-report-fy2025-26]]).
 
 | Parameter | Value |
 |-----------|-------|
@@ -147,7 +146,7 @@ accumulated over **15,000 GWh** of lifetime generation.
 | Commissioning | 1989 |
 | Design generation | 462.5 GWh/yr |
 | FY 2081/82 generation | 451.8 GWh |
-| FY 2081/82 vs design | 97% |
+| FY 2081/82 vs design | 97% (NEA text; 97.7% from the table below) |
 | FY 2081/82 vs target | 97% |
 | Year-over-year change | +1.28% |
 | Cumulative lifetime generation | 15,046.929 GWh |
@@ -160,55 +159,10 @@ accumulated over **15,000 GWh** of lifetime generation.
 > the registry. The narrative here
 > follows the NEA source.
 
-This fiscal year, Marsyangdi completed overhaul of Unit No. 2 and
+In FY 2081/82 Marsyangdi completed overhaul of Unit No. 2 and
 maintained key infrastructure including radial gates, desander basin
 floating boom, and gantry crane wire rope. Repairs were also performed
 on the hook block, shaft seal, and sliding ring of Unit No. 3.
-
-## Why Marsyangdi Matters — The Aging Fleet Benchmark
-
-Marsyangdi is one of only a handful of NEA operating plants that **actually
-hits its design numbers**. At 97% of design generation (451.8 GWh against
-462.5 GWh), it dramatically outperforms the median private IPP — where,
-as documented in [[q-design-discharge]], zero of 100+ projects in a recent
-Urja Khabar audit exceeded 80% of contracted energy.
-
-This makes Marsyangdi a critical reference point. If a 36-year-old NEA
-plant with 1980s turbine technology can achieve 97% of its design energy,
-the design-energy gap at newer private IPPs cannot be explained by hydrology
-alone. Something else — Q-design optimism, build-quality shortcuts,
-commissioning-phase derating, or the PPA structure itself — is driving
-the performance divergence. See [[q-design-discharge]] and
-[[claim-mw-not-equal-value]].
-
-The seasonal generation charts visible in the NEA FY 2024/25 report
-images above confirm the pattern: even a plant that achieves 97%
-annually still undergoes the classic RoR seasonal collapse — monsoon
-surplus tapering to a fraction of nameplate in January–February. Marsyangdi
-cannot escape [[seasonal-mismatch]], regardless of its design-performance
-discipline.
-
-## Rehabilitation on the Horizon
-
-At 36 years old, Marsyangdi is the **second-oldest large NEA plant**
-still in regular service (after Trishuli, commissioned 1967). The Unit
-2 overhaul completed this fiscal year is routine — but the plant
-approaches an age where major rehabilitation becomes a binary question:
-invest in full electromechanical replacement or accept progressive
-derating.
-
-The parallel is [[kali-gandaki-a]] (144 MW, commissioned 2002), where
-NEA floated a rehabilitation tender in 2024 to replace all three turbine
-runners after 22 years. Marsyangdi, at nearly double that age on the
-turbines, faces a larger decision. Every rehab of a fleet anchor plant
-introduces outage risk during dry season — precisely when the
-[[storage-deficit]] exposure peaks.
-
-The overhaul data from FY 2081/82 is an early signal: the maintenance
-scope is expanding. Radial gates, desander basin components, gantry
-crane wire rope, shaft seals — these are not routine wear items. They
-are the visible surface of an aging electromechanical fleet that NEA's
-capital budget will eventually need to confront at scale.
 
 <!-- generated:performance:start -->
 
@@ -233,23 +187,51 @@ capital budget will eventually need to confront at scale.
 
 <!-- generated:performance:end -->
 
+### Reading the record
+
+**Close to design, with one bad year.** The nine delivered-to-design ratios are 96.8%, 102.7%, 96.0%, 86.3%, 99.3%, 93.0%, 95.4%, 97.7% and 100.9%, an average of about 96.5% (our arithmetic). Four years fall between 93% and 97%, so the plant normally sits a few points under design and occasionally above it. This is a different picture from [[madhya-marsyangdi]], which runs about 11% above its design every year; the two plants use similar rivers, so the gap suggests Marsyangdi's design figure is closer to what the river and the machines can deliver.
+
+**FY 2020/21.** The 86.3% year (398.92 GWh) coincides with the weakest year for Middle Marsyangdi (398.85 GWh) and for [[kali-gandaki-a]]. Two of the three gave almost identical output. The sources do not say whether low water, outages or a system-wide limit explains it; the common cause is likely but not shown.
+
+**FY 2025/26.** Output rose 3.34% to 466.86 GWh, 100.94% of design and 104.38% of NEA's target (implied target about 447 GWh, our arithmetic). NEA's monthly table shows Falgun (mid-February to mid-March 2026) at only 4.35 GWh, against 26.9 GWh in Magh and 29.1 GWh in Chaitra, which points to an outage of most of a month. The cause is not given. The plant still met its annual design energy, which means other months ran well above the typical pattern. NEA's reported major works that year were upstream right-bank protection, removal of the under-sluice stoplog and clearing of heavy sediment from the compensating pondage, overhaul of Unit 3, replacement of the LT tie breaker and steel lining of five diversion-weir radial gates ([[nea-annual-report-fy2025-26]]). Whether the February outage relates to this work is not stated.
+
+**Seasonal shape.** Monthly output in FY 2025/26 runs from 50.85 GWh in Ashar to the 4.35 GWh Falgun figure; excluding that month, the dry-season months of Poush and Magh (35.6 and 26.9 GWh) are about 55% to 75% of the wet months (46-51 GWh). Four hours of daily peaking shifts energy within a day, not across seasons ([[seasonal-mismatch]]).
+
+**Hydrology versus private plants.** The earlier comparison with a 2020 Urja Khabar audit, in which no private plant exceeded 80% of contracted energy except Chilime, mixes different yardsticks. The audit concerned contracted energy of private IPPs in mid-2020 ([[urja-khabar-generation-audit]]); Marsyangdi's ratio is against NEA's own design energy. It shows that an NEA plant can meet its design; it does not isolate the cause of IPP shortfalls ([[q-design-discharge]]).
+
+## Blockers & Risks
+
+| Risk | Evidence |
+|---|---|
+| Ageing control equipment | NEA's FY 2024/25 report names Marsyangdi among plants (with Kulekhani I and II and Kali Gandaki A) with frequent tripping, maintenance difficulties and delayed emergency responses from outdated relay logic and manual gate control; the Hydropower Plant Automation Project began in FY 2079/80 ([[nea-annual-report-fy2024-25]]) |
+| Sediment and gates | FY 2025/26 work cleared heavy sediment from the pondage and lined five radial gates with steel; FY 2024/25 work repaired radial gates, the desander floating boom and Unit 3 seals ([[sediment-as-design-constraint]]) |
+| Outage risk in dry season | Overhauls of units take capacity out of service in the months when the system is tightest ([[storage-deficit]]); the Falgun 2082 dip is a recent example of an unexplained outage |
+| Rehabilitation decision | The wiki has no rehabilitation scope, cost or schedule for Marsyangdi, unlike the tender recorded for Kali Gandaki A |
+
+## Significance
+
+Marsyangdi shows what a state plant in service since 1989 can deliver: near-design energy for nine years with only one weak year. Its hydrology is glacier-and-snow fed, and its design study dates from the 1980s, so the match with design is not a general guide to newer private plants. It also shows the ageing question: the plant has moved from routine overhaul to sediment, gate and control-system work. Kali Gandaki A (2002) faces the same transition, and the wiki records a tender for rehabilitation consultants there but nothing comparable for Marsyangdi ([[kali-gandaki-a]]).
+
+It also illustrates the seasonal limit: even a plant delivering its design energy produces half or less of its monsoon output in the dry months. See [[seasonal-mismatch]] and [[claim-mw-not-equal-value]].
+
 ## Limitations & Controversies
 
-**Aging fleet anchor.** At 36 years, Marsyangdi is the second-oldest large NEA plant still in regular service. The Unit 2 overhaul completed in FY 2081/82 is routine, but the plant approaches an age where full electromechanical replacement becomes a binary decision. Every rehab introduces outage risk during dry season — precisely when [[storage-deficit]] exposure peaks.
-
-**Registry data error.** The Ministry of Energy registry lists the district as Gorkha; the NEA FY 2024/25 report places Marsyangdi in Tanahun. The map data currently reflects the registry; this remains a reconciliation item. This kind of slug-location mismatch is a recurring data-quality issue across NEA's multi-source reporting.
-
-**Non-replicable performance context.** Marsyangdi's 97% of design energy is exceptional against the private IPP baseline, but it was built as an NEA plant in the 1980s with conservative Q-design, pre-climate-shift hydrology, and sovereign financing. The conditions that produced this performance are not replicable for modern private IPPs operating under the current PPA regime.
-
-**Cannot escape seasonal mismatch.** Even at 97% annual performance, Marsyangdi undergoes the classic RoR seasonal collapse — monsoon surplus tapering to a fraction of nameplate in January–February. The plant is a benchmark for design discipline, not a solution to [[seasonal-mismatch]].
+- **District conflict.** The registry lists Gorkha; NEA's FY 2024/25 report places the plant in Tanahun. The map data reflects the registry.
+- **Design energy is NEA's own estimate.** It is not a contract quantity. NEA has used 462.5 and 467.45 GWh in different years.
+- **"Second-oldest" claim removed.** The earlier text called Marsyangdi the second-oldest large NEA plant after Trishuli. Kulekhani I is also an older NEA plant in service, so that ranking is not supported here.
+- **Kali Gandaki A comparison corrected.** The earlier text said NEA floated a tender to replace all three turbine runners at Kali Gandaki A. The wiki's source describes a tender for design and supervision consultants for rehabilitation; no source states runner replacement.
+- **Falgun 2082 dip unexplained.** NEA's monthly table is the only evidence.
+- **Not replicable for private plants.** Built with sovereign financing and 1980s-era hydrology.
 
 ## Related
 
-- [[kali-gandaki-a]] — the next aging fleet anchor, now entering rehab
-- [[q-design-discharge]] — why Marsyangdi's 97% is striking against the IPP baseline
-- [[seasonal-mismatch]] — the structural problem even a well-run RoR cannot solve
-- [[claim-mw-not-equal-value]] — nameplate vs delivered energy
-- [[gandaki-basin]] — basin context; the Marsyangdi cascade feeds the Narayani
+- [[madhya-marsyangdi]] — the 70 MW plant upstream that runs above its design
+- [[upper-marsyangdi-a]] — further upstream
+- [[kali-gandaki-a]] — the next ageing fleet anchor
+- [[q-design-discharge]] — design energy versus delivered energy
+- [[seasonal-mismatch]] — the structural problem even a well-run run-of-river plant cannot solve
+- [[claim-mw-not-equal-value]] — nameplate versus delivered energy
+- [[gandaki-basin]] — basin context; the Marsyangdi feeds the Narayani
 - [[run-of-river-hydropower]]
 
 <!-- generated:sources:start -->

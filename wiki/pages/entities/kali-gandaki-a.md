@@ -4,8 +4,8 @@ type: entity
 created: 2026-04-20
 updated: 2026-12-02
 generator: specs-refresh
-page_quality: brief
-sources: [kali-gandaki-a-adb-evaluation, nea-annual-report-fy2024-25, nea-transmission-annual-book-2077]
+page_quality: analysis
+sources: [kali-gandaki-a-adb-evaluation, nea-annual-report-fy2024-25, nea-annual-report-fy2025-26, nea-transmission-annual-book-2077]
 tags: [project, watchlist, operating, gandaki, palpa, syangja, ror, nea-owned]
 images:
   - src: kali-gandaki-a/water-reservoir-of-kaligandaki-a-hydroelectric-power-station-in-syangja-district.jpg
@@ -39,12 +39,7 @@ images:
 
 ## Summary
 
-Nepal's **largest operating power plant of any kind** (144 MW), the
-Kali Gandaki A run-of-river scheme at Mirmi has anchored the national
-grid since 2002. It is Nepali-owned (NEA), ADB/JBIC-financed, and a
-useful foil to the newer India-developed export projects: it shows
-what a multilaterally-funded, domestically-dispatched fleet backbone
-looks like — and also what two decades of wear do to one.
+**Kali Gandaki A is a 144 MW peaking run-of-river plant at Mirmi that has stayed within 3% of its design energy in every fiscal year from FY 2017/18 to FY 2025/26 and exceeded it in six of the nine, reaching 870.02 GWh in FY 2025/26.** Owned and operated by [[nea]] since 2002 and financed by ADB and JBIC, it is the oldest large plant on the grid and, with Marsyangdi and Middle Marsyangdi, one of the three NEA plants that run as daily peakers. The wiki's earlier claim that it averages about 30% below design (~592 GWh) does not survive comparison with NEA's own generation tables, which show roughly 100% of design. Its current risk is ageing equipment, not water: NEA reports frequent tripping at the plant and has contracted replacement of all three generators' stator bars.
 
 <!-- generated:status:start -->
 
@@ -80,7 +75,7 @@ Three Toshiba Francis units in an above-ground powerhouse fed by a diversion dam
 | Owner / Operator | [[nea]] |
 
 ### Output
-The project was designed for ~860 GWh/yr but has averaged closer to 592 GWh — a ~30% shortfall that the ADB's own performance evaluation attributes to sedimentation, variable hydrology, and aging electromechanical equipment. This design-energy gap is a real-world demonstration of the principle in [[claim-mw-not-equal-value]].
+NEA's plant salient table gives a design energy of 842.6 GWh/yr; the ADB-derived figure in the specifications table below is ~860 GWh. Either way, NEA's generation tables show the plant delivering about 100% of design in recent years (see the performance table below). The ~592 GWh "average actual output" row in the table comes from a compilation that includes Wikipedia ([[kali-gandaki-a-adb-evaluation]]) and conflicts with NEA's figures; see Limitations & Controversies.
 
 | Parameter | Value |
 |-----------|-------|
@@ -162,55 +157,53 @@ _Connection points last checked 2026-12-02. Only connections stated in a cited s
 
 <!-- generated:performance:end -->
 
+### Reading the record
+
+Kali Gandaki A is a steady performer. Across nine years the delivered-to-design ratio ranges from 97.1% (FY 2020/21) to 115.7% (FY 2021/22); the other seven years sit between 98.8% and 103.6%. That is a narrow band for a plant on a snow-and-monsoon river, and it means the plant's output is set mostly by hydrology and by how NEA schedules outages, not by a structural shortfall.
+
+Two years stand out. FY 2021/22 (974.83 GWh) is the best on record and equals the "max generation" column in NEA's power-station table. FY 2020/21 (817.71 GWh) is the weakest; the sources in the wiki do not give a cause, so it should be read as a low-water or outage year without a documented reason.
+
+NEA's own targets are tougher than design energy. In FY 2081/82 (2024/25) the plant delivered 863.48 GWh, 2.48% above its design energy but 97.62% of NEA's generation target ([[nea-annual-report-fy2024-25]]). In FY 2082/83 (2025/26) it delivered 870.02 GWh, 103.33% of design and 96.08% of target ([[nea-annual-report-fy2025-26]]). The generation block's FY 2024/25 row shows 100.4% because it divides by the 860 GWh specs figure; against NEA's 842.6 GWh design the ratio is about 102.5%.
+
+**Seasonal shape.** NEA's monthly table for FY 2082/83 shows the plant's output swinging from 101.07 GWh in Ashar (mid-June to mid-July) to 44.33 GWh in Magh (mid-January to mid-February), a ratio of about 2.3 to 1. In the dry months from Poush to Chaitra the plant produces between 44 and 58 GWh a month, roughly half of its monsoon output. The six-hour daily peaking operation NEA describes moves energy into the evening within a day; it does not reduce this seasonal swing ([[seasonal-mismatch]], [[claim-pror-not-storage]]).
+
+**Maintenance record.** In FY 2081/82 NEA overhauled Unit 1 (runner, wicket gates, head cover), replaced dam gate seals and sill beams, and replaced Unit 2's generator coils and bars after a stator earth fault. In FY 2082/83 it overhauled Units 2 and 3 and awarded Andritz Hydro (India) a contract to replace the stator bars of all three generators ([[nea-annual-report-fy2024-25]], [[nea-annual-report-fy2025-26]]).
+
+## Blockers & Risks
+
+| Risk | Evidence | What it threatens |
+|---|---|---|
+| Ageing electromechanical equipment | NEA's FY 2024/25 report lists Kali Gandaki A among plants with frequent tripping, maintenance difficulties and delayed emergency responses, attributed to outdated relay logic and manual gate control; the Hydropower Plant Automation Project started in FY 2079/80 ([[nea-annual-report-fy2024-25]]) | Reliability of a plant that supplies roughly a third of NEA's own generation |
+| Stator-bar replacement outage | Unit 2 suffered a stator earth fault in FY 2081/82; a contract to replace all three generators' stator bars was awarded in FY 2082/83 ([[nea-annual-report-fy2025-26]]) | Unit-by-unit outages during the work; schedule not published |
+| Sediment wear | Monsoon sediment loads erode runners, guide vanes and labyrinth seals ([[sediment-as-design-constraint]]); the IEC 60041 efficiency test discussed there was done at this plant | Efficiency between overhauls; recurring overhaul cost |
+| Evacuation | Power leaves on two 132 kV double-circuit lines to Butwal and Lekhnath (grid block above). The 22.45 km Kaligandaki-Ridi 132 kV line, with a 132 kV GIS bay at the plant now complete, is scheduled for commissioning in FY 2026/27 ([[nea-annual-report-fy2025-26]]) | A third outlet toward Palpa and Gulmi; the line was started in FY 2075/76 at an estimated NPR 1,450 million |
+
 ## Significance
 
-Kali Gandaki A still matters out of proportion to its size. At
-144 MW it is only about 4% of Nepal's 2025 installed fleet, but it
-was for two decades the single largest plant on the grid — and in
-most years it produced more firm, dispatchable energy than any other
-asset NEA operates. It remains the reference point when discussing
-what a Nepali-utility-run, multilaterally-financed project can look
-like on the buildability spectrum.
+Kali Gandaki A was for about two decades the single largest plant on the grid. In FY 2082/83 it generated 870.02 GWh, which is about 36% of what NEA's seven large plants produced (2,395.98 GWh) and about 31% of everything NEA's own plants produced (2,395.98 plus 367.75 GWh) in that year ([[nea-annual-report-fy2025-26]]). Those shares are computed from NEA's department totals, not quoted from NEA.
 
-Compare [[kali-gandaki-a]] to two neighbours. [[upper-tamakoshi]]
-(456 MW, 2021) is larger, newer and also Nepali-developed, but pure
-RoR without pondage. [[arun-3]] (900 MW, under construction) will be
-nameplate-bigger but peaking-design and India-dispatched.
-Kali Gandaki A sits between them in era and design philosophy —
-shared ADB lineage with Tanahu, NEA ownership like Upper Tamakoshi,
-and RoR-with-pondage shape that smooths evening load.
+It also shows what a utility-owned, multilaterally financed hydro plant looks like after two decades: delivery close to design, no tariff or debt crisis, and a maintenance bill that grows with age. The contrast with [[upper-tamakoshi]] (456 MW, 2021, domestic financing, rated D in FY 2081/82) is on the financing side, not the engineering side. Both plants deliver most of what they were designed for; only one has a balance sheet that depends on a negotiated tariff.
+
+The plant is a daily peaker, not a storage plant. Its pondage covers about six hours of peak operation. Dry-season output falls with river flow, and Nepal's structural answer to that sits in storage projects such as [[dudhkoshi-storage]], [[tanahu-hydropower]] and [[budhigandaki]], not here ([[firm-power]], [[storage-deficit]]).
 
 ## Limitations & Controversies
 
-**The design-energy gap.** The project was designed for roughly
-860 GWh/year but has averaged closer to 592 GWh — ~30% below design.
-The ADB's own performance evaluation flagged sedimentation, variable
-hydrology and aging electromechanical equipment as factors. That gap
-is a real-world reminder that Nepal's nameplate capacity is not the
-same as its delivered energy, a distinction central to
-[[firm-power]] and [[seasonal-mismatch]] analysis.
+**The 592 GWh claim is not supported.** [[kali-gandaki-a-adb-evaluation]] and the earlier version of this page described average output of about 592 GWh against 860 GWh design, a ~30% gap attributed to sedimentation, hydrology and ageing equipment. That source is a compilation of an ADB evaluation, Wikipedia and trade press, and it does not say which years the 592 GWh average covers. NEA's generation tables for FY 2017/18 to FY 2025/26 show 817.71 to 974.83 GWh a year, never below 97% of design. The two cannot both describe the same recent years. A lifetime average since 2002 could include a weak early period, but the compilation does not say so. The specifications table above still carries the 592 GWh row; treat it as unreconciled.
 
-**Rehabilitation overhang.** In 2024 NEA floated a tender for design
-and supervision consultants to rehabilitate all three units. Any
-rehab of a fleet anchor plant introduces real derating risk during
-outage windows — exactly when the dry-season [[storage-deficit]] bites
-hardest. Timing the rehab around Nepal's import / export contracts
-with India is a non-trivial coordination problem.
+**Two design-energy figures.** The specifications table uses ~860 GWh (ADB lineage); NEA's tables use 842 to 842.6 GWh. The difference is about 2% and changes whether FY 2024/25 reads as 100.4% or 102.5% of design.
 
-**Pondage vs storage.** Kali Gandaki A is not a reservoir project.
-The pondage it does have smooths daily load, not seasonal, so when
-monsoon flows fall off in January–May, Kali Gandaki A's contribution
-falls with them. Nepal's structural answer to that problem still sits
-in pages like [[dudhkoshi-storage]], [[tanahu-hydropower]] and
-[[budhigandaki]] — not here.
+**Rehabilitation scope is thin.** The ADB source mentions a 2024 tender for rehabilitation consultants for all three units. The NEA annual reports document stator-bar replacement and overhauls, but no source in the wiki gives a full rehabilitation scope, cost or outage schedule. Any outage of a plant this size matters most in the dry season ([[storage-deficit]]).
+
+**Evidence strength.** Generation figures are high-confidence NEA tables. The sedimentation, ageing and tripping claims come from NEA narrative text and a single efficiency study, not from outage logs.
 
 ## Related
 
-- [[gandaki-basin]]
-- [[upper-tamakoshi]]
-- [[run-of-river-hydropower]]
-- [[firm-power]]
-- [[nea]]
+- [[gandaki-basin]] — the river basin
+- [[nea]] — owner and operator
+- [[dana-kushma-butwal-corridor]] — the Butwal-side evacuation corridor
+- [[upper-tamakoshi]] — the larger, domestically financed plant for contrast
+- [[madhya-marsyangdi]] and [[marsyangdi]] — the other NEA peaking run-of-river plants
+- [[run-of-river-hydropower]], [[firm-power]], [[sediment-as-design-constraint]]
 
 <!-- generated:sources:start -->
 
