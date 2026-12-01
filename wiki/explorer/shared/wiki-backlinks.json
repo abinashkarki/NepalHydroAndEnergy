@@ -1,7 +1,7 @@
 {
   "generated": "auto",
-  "total_targets": 394,
-  "total_refs": 3146,
+  "total_targets": 400,
+  "total_refs": 3310,
   "backlinks": {
     "buildability": [
       {
@@ -1192,6 +1192,13 @@
         "target_exists": true
       },
       {
+        "slug": "chameliya-hydropower",
+        "title": "Chameliya Hydropower",
+        "category": "entities",
+        "context": "| FY 2024/25 | 184.2† | 142.39 | 77.3% | 54.2% | nea-annual-report-fy2024-25 |",
+        "target_exists": true
+      },
+      {
         "slug": "chilime",
         "title": "Chilime",
         "category": "entities",
@@ -1223,7 +1230,7 @@
         "slug": "kali-gandaki-a",
         "title": "Kali Gandaki A",
         "category": "entities",
-        "context": "NEA Annual Report FY 2024/25",
+        "context": "| FY 2024/25 | 860† | 863.48 | 100.4% | 68.5% | nea-annual-report-fy2024-25 |",
         "target_exists": true
       },
       {
@@ -1251,28 +1258,28 @@
         "slug": "kulekhani-i",
         "title": "Kulekhani I",
         "category": "entities",
-        "context": "NEA Annual Report FY 2024/25",
+        "context": "| FY 2024/25 | 211† | 170.56 | 80.8% | 32.5% | nea-annual-report-fy2024-25 |",
         "target_exists": true
       },
       {
         "slug": "kulekhani-ii",
         "title": "Kulekhani II",
         "category": "entities",
-        "context": "NEA Annual Report FY 2024/25",
+        "context": "| FY 2024/25 | 104.6† | 74.95 | 71.7% | 26.7% | nea-annual-report-fy2024-25 |",
         "target_exists": true
       },
       {
         "slug": "kulekhani-iii",
         "title": "Kulekhani III",
         "category": "entities",
-        "context": "nea-annual-report-fy2024-25",
+        "context": "| FY 2024/25 | 40.85† | 34.28 | 83.9% | 27.9% | nea-annual-report-fy2024-25 |",
         "target_exists": true
       },
       {
         "slug": "madhya-marsyangdi",
         "title": "Madhya Marsyangdi",
         "category": "entities",
-        "context": "nea-annual-report-fy2024-25",
+        "context": "| FY 2024/25 | 397.6† | 427.91 | 107.6% | 69.8% | nea-annual-report-fy2024-25 |",
         "target_exists": true
       },
       {
@@ -1286,7 +1293,7 @@
         "slug": "marsyangdi",
         "title": "Marsyangdi",
         "category": "entities",
-        "context": "NEA Annual Report FY 2024/25",
+        "context": "| FY 2024/25 | 462.5† | 451.79 | 97.7% | 74.7% | nea-annual-report-fy2024-25 |",
         "target_exists": true
       },
       {
@@ -1342,7 +1349,7 @@
         "slug": "trishuli",
         "title": "Trishuli",
         "category": "entities",
-        "context": "NEA Annual Report FY 2024/25",
+        "context": "| FY 2024/25 | 163.8† | 97.7 | 59.6% | 46.5% | nea-annual-report-fy2024-25 |",
         "target_exists": true
       },
       {
@@ -1391,7 +1398,7 @@
         "slug": "upper-trishuli-3a",
         "title": "Upper Trishuli 3A",
         "category": "entities",
-        "context": "NEA Annual Report FY 2024/25",
+        "context": "| FY 2024/25 | 489.8† | 355.97 | 72.7% | 67.7% | nea-annual-report-fy2024-25 |",
         "target_exists": true
       },
       {
@@ -3323,6 +3330,20 @@
         "target_exists": true
       },
       {
+        "slug": "chameliya-hydropower",
+        "title": "Chameliya Hydropower",
+        "category": "entities",
+        "context": "…t, 262 km — chameliya-attariya-132 | Stated in source | nea-annual-report-fy2025-26 (Appendix, Existing High Voltage Transmission Lines, 132 kV…",
+        "target_exists": true
+      },
+      {
+        "slug": "chilime",
+        "title": "Chilime",
+        "category": "entities",
+        "context": "…/S-Trishuli P/S, single circuit, 39 km | Stated in source | nea-annual-report-fy2025-26 (Appendix, Existing High Voltage Transmission Lines, 66 kV…",
+        "target_exists": true
+      },
+      {
         "slug": "dordi-khola",
         "title": "Dordi Khola",
         "category": "entities",
@@ -3379,6 +3400,13 @@
         "target_exists": true
       },
       {
+        "slug": "kali-gandaki-a",
+        "title": "Kali Gandaki A",
+        "category": "entities",
+        "context": "…Butwal-KGA P/S, double circuit, 116 km | Stated in source | nea-annual-report-fy2025-26 (Appendix, Existing High Voltage Transmission Lines, 132 kV…",
+        "target_exists": true
+      },
+      {
         "slug": "karuwa-seti",
         "title": "Karuwa Seti",
         "category": "entities",
@@ -3397,6 +3425,27 @@
         "title": "Khimti II",
         "category": "entities",
         "context": "NEA Annual Report FY 2025/26",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-i",
+        "title": "Kulekhani I",
+        "category": "entities",
+        "context": "…uchatar-KL1 P/S, double circuit, 72 km | Stated in source | nea-annual-report-fy2025-26 (Appendix, Existing High Voltage Transmission Lines, 66 kV…",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-ii",
+        "title": "Kulekhani II",
+        "category": "entities",
+        "context": "…KL2 P/S-Hetauda, double circuit, 80 km | Stated in source | nea-annual-report-fy2025-26 (Appendix, Existing High Voltage Transmission Lines, 132 kV…",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-iii",
+        "title": "Kulekhani III",
+        "category": "entities",
+        "context": "| FY 2025/26 | 40.85 | 12.92 | 31.6% | 10.5% | nea-annual-report-fy2025-26 |",
         "target_exists": true
       },
       {
@@ -3456,6 +3505,20 @@
         "target_exists": true
       },
       {
+        "slug": "madhya-bhotekoshi",
+        "title": "Madhya Bhotekoshi",
+        "category": "entities",
+        "context": "…Khimti transmission corridor (220 kV) | Stated in source | nea-annual-report-fy2025-26 (Middle Bhotekoshi Hydroelectric Project profile, printed p…",
+        "target_exists": true
+      },
+      {
+        "slug": "madhya-marsyangdi",
+        "title": "Madhya Marsyangdi",
+        "category": "entities",
+        "context": "…Marsyangdi P/S, single circuit, 22 km | Stated in source | nea-annual-report-fy2025-26 (Appendix, Existing High Voltage Transmission Lines, 132 kV…",
+        "target_exists": true
+      },
+      {
         "slug": "madme-khola",
         "title": "Madme Khola",
         "category": "entities",
@@ -3473,7 +3536,7 @@
         "slug": "marsyangdi",
         "title": "Marsyangdi",
         "category": "entities",
-        "context": "NEA Annual Report FY 2025/26",
+        "context": "…Marsyangdi P/S, single circuit, 25 km | Stated in source | nea-annual-report-fy2025-26 (Appendix, Existing High Voltage Transmission Lines, 132 kV…",
         "target_exists": true
       },
       {
@@ -3568,6 +3631,13 @@
         "target_exists": true
       },
       {
+        "slug": "sanjen",
+        "title": "Sanjen",
+        "category": "entities",
+        "context": "…ime-trishuli-220kv-transmission-line]] | Stated in source | nea-annual-report-fy2025-26 (Sanjen Jalavidhyut Company Limited profile, printed p.109)…",
+        "target_exists": true
+      },
+      {
         "slug": "seti-khola-kaski",
         "title": "Seti Khola HPP (Kaski, 25 MW)",
         "category": "entities",
@@ -3613,7 +3683,7 @@
         "slug": "trishuli",
         "title": "Trishuli",
         "category": "entities",
-        "context": "NEA Annual Report FY 2025/26",
+        "context": "…suli P/S-Balaju, double circuit, 58 km | Stated in source | nea-annual-report-fy2025-26 (Appendix, Existing High Voltage Transmission Lines, 66 kV…",
         "target_exists": true
       },
       {
@@ -3669,14 +3739,21 @@
         "slug": "upper-tamakoshi",
         "title": "Upper Tamakoshi",
         "category": "entities",
-        "context": "…2022/23 (2079/80 BS) | 2,281 | 1,945.83 | 85.3% | 48.7%* | nea-annual-report-fy2025-26 |",
+        "context": "…ngar-New Khimti, double circuit, 47 km | Stated in source | nea-annual-report-fy2025-26 (Upper Tamakoshi Hydropower Limited profile, printed p.101)…",
         "target_exists": true
       },
       {
         "slug": "upper-trishuli-3a",
         "title": "Upper Trishuli 3A",
         "category": "entities",
-        "context": "NEA Annual Report FY 2025/26",
+        "context": "…Trishuli 3B Hub, double circuit, 6 km | Stated in source | nea-annual-report-fy2025-26 (Appendix, Existing High Voltage Transmission Lines, 132 kV…",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-trishuli-3b",
+        "title": "Upper Trishuli 3B",
+        "category": "entities",
+        "context": "…lt by NEA (project under construction) | Stated in source | nea-annual-report-fy2025-26 (Business Development Directorate, Upper Trishuli 3B projec…",
         "target_exists": true
       },
       {
@@ -4715,7 +4792,7 @@
         "slug": "data-open-data-catalog",
         "title": "Open Data Catalog",
         "category": "data",
-        "context": "| ICIMOD dangerous glacial lakes | 21 | 21 | 2026-11-25 | glof-risk | — | [glof_dangerous_lakes.csv](../../../data/glof_dangero…",
+        "context": "| ICIMOD dangerous glacial lakes | 21 | 23 | 2026-11-25 | glof-risk | — | [glof_dangerous_lakes.csv](../../../data/glof_dangero…",
         "target_exists": true
       },
       {
@@ -8630,6 +8707,13 @@
         "target_exists": true
       },
       {
+        "slug": "chameliya-hydropower",
+        "title": "Chameliya Hydropower",
+        "category": "entities",
+        "context": "Owner / developer: Nepal Electricity Authority",
+        "target_exists": true
+      },
+      {
         "slug": "chilime-trishuli-220kv-transmission-line",
         "title": "Chilime-Trishuli 220 kV Transmission Line",
         "category": "entities",
@@ -8721,6 +8805,41 @@
         "target_exists": true
       },
       {
+        "slug": "kulekhani-cascade",
+        "title": "Kulekhani Cascade",
+        "category": "entities",
+        "context": "Owner / developer: Nepal Electricity Authority",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-i",
+        "title": "Kulekhani I",
+        "category": "entities",
+        "context": "Owner / developer: Nepal Electricity Authority",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-ii",
+        "title": "Kulekhani II",
+        "category": "entities",
+        "context": "Owner / developer: Nepal Electricity Authority",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-iii",
+        "title": "Kulekhani III",
+        "category": "entities",
+        "context": "Owner / developer: Nepal Electricity Authority",
+        "target_exists": true
+      },
+      {
+        "slug": "madhya-marsyangdi",
+        "title": "Madhya Marsyangdi",
+        "category": "entities",
+        "context": "Owner / developer: Nepal Electricity Authority",
+        "target_exists": true
+      },
+      {
         "slug": "main-load-dispatch-centre",
         "title": "Main Load Dispatch Centre",
         "category": "entities",
@@ -8732,6 +8851,13 @@
         "title": "Markichowk 220/132 kV Substation",
         "category": "entities",
         "context": "nea",
+        "target_exists": true
+      },
+      {
+        "slug": "marsyangdi",
+        "title": "Marsyangdi",
+        "category": "entities",
+        "context": "Owner / developer: Nepal Electricity Authority",
         "target_exists": true
       },
       {
@@ -8798,10 +8924,24 @@
         "target_exists": true
       },
       {
+        "slug": "tamor-storage",
+        "title": "Tamor Storage",
+        "category": "entities",
+        "context": "Owner / developer: Nepal Electricity Authority",
+        "target_exists": true
+      },
+      {
         "slug": "tanahu-hydropower",
         "title": "Tanahu Hydropower Project",
         "category": "entities",
         "context": "| Owner | nea |",
+        "target_exists": true
+      },
+      {
+        "slug": "trishuli",
+        "title": "Trishuli",
+        "category": "entities",
+        "context": "Owner / developer: Nepal Electricity Authority",
         "target_exists": true
       },
       {
@@ -8816,6 +8956,13 @@
         "title": "Upper Karnali",
         "category": "entities",
         "context": "…ut a turbine.** The 2008 licence award predates the current nea grid code in some dimensions; deadlines have been extended…",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-trishuli-3a",
+        "title": "Upper Trishuli 3A",
+        "category": "entities",
+        "context": "Owner / developer: Nepal Electricity Authority",
         "target_exists": true
       },
       {
@@ -9152,6 +9299,13 @@
         "target_exists": true
       },
       {
+        "slug": "chameliya-hydropower",
+        "title": "Chameliya Hydropower",
+        "category": "entities",
+        "context": "kali-gandaki-a — 144 MW, operating",
+        "target_exists": true
+      },
+      {
         "slug": "dana-kushma-butwal-corridor",
         "title": "Dana–Kushma–New Butwal 220 kV Corridor",
         "category": "entities",
@@ -9162,7 +9316,28 @@
         "slug": "kulekhani-cascade",
         "title": "Kulekhani Cascade",
         "category": "entities",
-        "context": "…model was never replicated. Every subsequent NEA project — kali-gandaki-a (144 MW, 2002), upper-tamakoshi (456 MW, 2021) — chose…",
+        "context": "kali-gandaki-a — 144 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-i",
+        "title": "Kulekhani I",
+        "category": "entities",
+        "context": "kali-gandaki-a — 144 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-ii",
+        "title": "Kulekhani II",
+        "category": "entities",
+        "context": "kali-gandaki-a — 144 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-iii",
+        "title": "Kulekhani III",
+        "category": "entities",
+        "context": "kali-gandaki-a — 144 MW, operating",
         "target_exists": true
       },
       {
@@ -9176,21 +9351,35 @@
         "slug": "madhya-marsyangdi",
         "title": "Madhya Marsyangdi",
         "category": "entities",
-        "context": "plants like kali-gandaki-a are now facing at greater cost and",
+        "context": "kali-gandaki-a — 144 MW, operating",
         "target_exists": true
       },
       {
         "slug": "marsyangdi",
         "title": "Marsyangdi",
         "category": "entities",
-        "context": "The parallel is kali-gandaki-a (144 MW, commissioned 2002), where",
+        "context": "kali-gandaki-a — 144 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "tamor-storage",
+        "title": "Tamor Storage",
+        "category": "entities",
+        "context": "kali-gandaki-a — 144 MW, operating",
         "target_exists": true
       },
       {
         "slug": "trishuli",
         "title": "Trishuli",
         "category": "entities",
-        "context": "generation, roughly a third of kali-gandaki-a's lifetime output from",
+        "context": "kali-gandaki-a — 144 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-trishuli-3a",
+        "title": "Upper Trishuli 3A",
+        "category": "entities",
+        "context": "kali-gandaki-a — 144 MW, operating",
         "target_exists": true
       },
       {
@@ -10198,10 +10387,59 @@
         "target_exists": true
       },
       {
+        "slug": "kulekhani-cascade",
+        "title": "Kulekhani Cascade",
+        "category": "entities",
+        "context": "chameliya-hydropower — 30 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-i",
+        "title": "Kulekhani I",
+        "category": "entities",
+        "context": "chameliya-hydropower — 30 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-ii",
+        "title": "Kulekhani II",
+        "category": "entities",
+        "context": "chameliya-hydropower — 30 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-iii",
+        "title": "Kulekhani III",
+        "category": "entities",
+        "context": "chameliya-hydropower — 30 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "madhya-marsyangdi",
+        "title": "Madhya Marsyangdi",
+        "category": "entities",
+        "context": "chameliya-hydropower — 30 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "marsyangdi",
+        "title": "Marsyangdi",
+        "category": "entities",
+        "context": "chameliya-hydropower — 30 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "tamor-storage",
+        "title": "Tamor Storage",
+        "category": "entities",
+        "context": "chameliya-hydropower — 30 MW, operating",
+        "target_exists": true
+      },
+      {
         "slug": "trishuli",
         "title": "Trishuli",
         "category": "entities",
-        "context": "The parallel is chameliya-hydropower: a plant built at extreme cost",
+        "context": "chameliya-hydropower — 30 MW, operating",
         "target_exists": true
       },
       {
@@ -10209,6 +10447,13 @@
         "title": "Upper Tamakoshi",
         "category": "entities",
         "context": "…he plant that broke Nepal's load-shedding era. Compare with chameliya-hydropower — a 30 MW project that took 11 years — for a case study in…",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-trishuli-3a",
+        "title": "Upper Trishuli 3A",
+        "category": "entities",
+        "context": "chameliya-hydropower — 30 MW, operating",
         "target_exists": true
       },
       {
@@ -10373,7 +10618,7 @@
         "slug": "data-open-data-catalog",
         "title": "Open Data Catalog",
         "category": "data",
-        "context": "…August 2026 flood impact register | 18 | 13 | 2026-08-30 | bhotekoshi-trishuli-flood-2026 | — | [flood_2026_08_impact_register.csv](../../../data/flo…",
+        "context": "…August 2026 flood impact register | 18 | 14 | 2026-08-30 | bhotekoshi-trishuli-flood-2026 | — | [flood_2026_08_impact_register.csv](../../../data/flo…",
         "target_exists": true
       }
     ],
@@ -10481,6 +10726,13 @@
         "target_exists": true
       },
       {
+        "slug": "rasuwa-bhotekoshi",
+        "title": "Rasuwa Bhotekoshi",
+        "category": "entities",
+        "context": "…projects (120 MW private development). | confirmed_media | kathmandupost-bhotekoshi-flood-hydropower-damage-2026 |",
+        "target_exists": true
+      },
+      {
         "slug": "rasuwagadhi",
         "title": "Rasuwagadhi",
         "category": "entities",
@@ -10488,10 +10740,24 @@
         "target_exists": true
       },
       {
+        "slug": "sanjen",
+        "title": "Sanjen",
+        "category": "entities",
+        "context": "…the flood-affected Rasuwa corridor. | watch_market_signal | kathmandupost-bhotekoshi-flood-hydropower-damage-2026 |",
+        "target_exists": true
+      },
+      {
+        "slug": "sanjen-khola",
+        "title": "Sanjen Khola",
+        "category": "entities",
+        "context": "…ridge above the Bhote Koshi valley. | watch_market_signal | kathmandupost-bhotekoshi-flood-hydropower-damage-2026 |",
+        "target_exists": true
+      },
+      {
         "slug": "trishuli",
         "title": "Trishuli",
         "category": "entities",
-        "context": "Kathmandu Post — Flood damage to Nepal's hydropower sector could run into billions (2026)",
+        "context": "…ric NEA plant on the Trishuli mainstem. | confirmed_media | kathmandupost-bhotekoshi-flood-hydropower-damage-2026 |",
         "target_exists": true
       },
       {
@@ -10502,10 +10768,24 @@
         "target_exists": true
       },
       {
+        "slug": "trishuli-galchhi",
+        "title": "Trishuli Galchhi",
+        "category": "entities",
+        "context": "…downstream of the worst-hit reach. | watch_market_signal | kathmandupost-bhotekoshi-flood-hydropower-damage-2026 |",
+        "target_exists": true
+      },
+      {
         "slug": "upper-trishuli-3a",
         "title": "Upper Trishuli 3A",
         "category": "entities",
         "context": "Kathmandu Post — Flood damage to Nepal's hydropower sector could run into billions (2026)",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-trishuli-1",
+        "title": "Upper Trishuli-1",
+        "category": "entities",
+        "context": "…e 430MW knocked out along the corridor. | confirmed_media | kathmandupost-bhotekoshi-flood-hydropower-damage-2026, kathmandupost-bhotekoshi-flood-tunnel-rescues-2026 |",
         "target_exists": true
       },
       {
@@ -10803,6 +11083,13 @@
         "target_exists": true
       },
       {
+        "slug": "kimathanka-arun",
+        "title": "Kimathanka Arun HEP",
+        "category": "entities",
+        "context": "mugu-karnali-storage — 1902 MW, pre-construction",
+        "target_exists": true
+      },
+      {
         "slug": "nalsyau-gad",
         "title": "Nalsyau Gad",
         "category": "entities",
@@ -10813,7 +11100,7 @@
         "slug": "phukot-karnali",
         "title": "Phukot Karnali",
         "category": "entities",
-        "context": "…s a medium-large Karnali project, not a mega-reservoir like mugu-karnali-storage. That makes it strategically different: it is big enough to…",
+        "context": "mugu-karnali-storage — 1902 MW, pre-construction",
         "target_exists": true
       },
       {
@@ -12943,6 +13230,13 @@
         "target_exists": true
       },
       {
+        "slug": "budhi-gandaki-prok-khola",
+        "title": "Budhi Gandaki Prok Khola HEP",
+        "category": "entities",
+        "context": "chilime — 22 MW, operating",
+        "target_exists": true
+      },
+      {
         "slug": "chameliya-hydropower",
         "title": "Chameliya Hydropower",
         "category": "entities",
@@ -14883,127 +15177,6 @@
         "target_exists": true
       }
     ],
-    "nea-transmission-annual-book-2077": [
-      {
-        "slug": "andhi-khola",
-        "title": "Andhi Khola",
-        "category": "entities",
-        "context": "NEA Transmission Annual Book 2077",
-        "target_exists": true
-      },
-      {
-        "slug": "chainpur-seti",
-        "title": "Chainpur Seti",
-        "category": "entities",
-        "context": "NEA Transmission Annual Book 2077",
-        "target_exists": true
-      },
-      {
-        "slug": "chilime",
-        "title": "Chilime",
-        "category": "entities",
-        "context": "NEA Transmission Annual Book 2077",
-        "target_exists": true
-      },
-      {
-        "slug": "dudhkoshi-storage",
-        "title": "Dudhkoshi Storage Hydroelectric Project",
-        "category": "entities",
-        "context": "NEA Transmission Annual Book 2077",
-        "target_exists": true
-      },
-      {
-        "slug": "hetauda-dhalkebar-inaruwa-backbone",
-        "title": "Hetauda–Dhalkebar–Inaruwa 400 kV Backbone",
-        "category": "entities",
-        "context": "NEA Transmission Annual Book 2077",
-        "target_exists": true
-      },
-      {
-        "slug": "kali-gandaki-a",
-        "title": "Kali Gandaki A",
-        "category": "entities",
-        "context": "NEA Transmission Annual Book 2077",
-        "target_exists": true
-      },
-      {
-        "slug": "marsyangdi",
-        "title": "Marsyangdi",
-        "category": "entities",
-        "context": "NEA Transmission Annual Book 2077",
-        "target_exists": true
-      },
-      {
-        "slug": "phukot-karnali",
-        "title": "Phukot Karnali",
-        "category": "entities",
-        "context": "NEA Transmission Annual Book 2077",
-        "target_exists": true
-      },
-      {
-        "slug": "solu-tingla-mirchaiya-132",
-        "title": "Solu Corridor Tingla-Mirchaiya 132 kV",
-        "category": "entities",
-        "context": "nea-transmission-annual-book-2077",
-        "target_exists": true
-      },
-      {
-        "slug": "tanahu-hydropower",
-        "title": "Tanahu Hydropower Project",
-        "category": "entities",
-        "context": "NEA Transmission Annual Book 2077",
-        "target_exists": true
-      },
-      {
-        "slug": "trishuli",
-        "title": "Trishuli",
-        "category": "entities",
-        "context": "NEA Transmission Annual Book 2077",
-        "target_exists": true
-      },
-      {
-        "slug": "upper-arun",
-        "title": "Upper Arun Hydroelectric Project",
-        "category": "entities",
-        "context": "nea-transmission-annual-book-2077",
-        "target_exists": true
-      },
-      {
-        "slug": "upper-tamakoshi",
-        "title": "Upper Tamakoshi",
-        "category": "entities",
-        "context": "NEA Transmission Annual Book 2077",
-        "target_exists": true
-      },
-      {
-        "slug": "upper-trishuli-3a",
-        "title": "Upper Trishuli 3A",
-        "category": "entities",
-        "context": "NEA Transmission Annual Book 2077",
-        "target_exists": true
-      },
-      {
-        "slug": "uttarganga-storage",
-        "title": "Uttarganga Storage Hydropower Project",
-        "category": "entities",
-        "context": "The official annual-book record described in nea-transmission-annual-book-2077 includes project-site and proposed-reservoir visuals. Those…",
-        "target_exists": true
-      },
-      {
-        "slug": "data-substation-inventory",
-        "title": "Grid Substation Inventory",
-        "category": "data",
-        "context": "nea-transmission-annual-book-2077 — Tingla commissioning date and Purbi Chitwan location",
-        "target_exists": true
-      },
-      {
-        "slug": "data-nea-grid-infrastructure-fy2025-26",
-        "title": "NEA Grid Infrastructure FY 2025/26",
-        "category": "data",
-        "context": "nea-transmission-annual-book-2077",
-        "target_exists": true
-      }
-    ],
     "firm-power": [
       {
         "slug": "andhi-khola",
@@ -15448,6 +15621,148 @@
         "title": "Map Layer Labels",
         "category": "data",
         "context": "…e, basin leverage, financing, or transmission dependence. | data-layer-priority-watchlist |",
+        "target_exists": true
+      }
+    ],
+    "nea-transmission-annual-book-2077": [
+      {
+        "slug": "andhi-khola",
+        "title": "Andhi Khola",
+        "category": "entities",
+        "context": "NEA Transmission Annual Book 2077",
+        "target_exists": true
+      },
+      {
+        "slug": "chainpur-seti",
+        "title": "Chainpur Seti",
+        "category": "entities",
+        "context": "NEA Transmission Annual Book 2077",
+        "target_exists": true
+      },
+      {
+        "slug": "chilime",
+        "title": "Chilime",
+        "category": "entities",
+        "context": "NEA Transmission Annual Book 2077",
+        "target_exists": true
+      },
+      {
+        "slug": "dudhkoshi-storage",
+        "title": "Dudhkoshi Storage Hydroelectric Project",
+        "category": "entities",
+        "context": "NEA Transmission Annual Book 2077",
+        "target_exists": true
+      },
+      {
+        "slug": "hetauda-dhalkebar-inaruwa-backbone",
+        "title": "Hetauda–Dhalkebar–Inaruwa 400 kV Backbone",
+        "category": "entities",
+        "context": "NEA Transmission Annual Book 2077",
+        "target_exists": true
+      },
+      {
+        "slug": "kali-gandaki-a",
+        "title": "Kali Gandaki A",
+        "category": "entities",
+        "context": "NEA Transmission Annual Book 2077",
+        "target_exists": true
+      },
+      {
+        "slug": "khimti-i",
+        "title": "Khimti -I",
+        "category": "entities",
+        "context": "…angu-Khimti P/S, single circuit, 46 km | Stated in source | nea-transmission-annual-book-2077 (Appendix, Existing High Voltage Transmission Lines, 132 kV…",
+        "target_exists": true
+      },
+      {
+        "slug": "mai",
+        "title": "Mai",
+        "category": "entities",
+        "context": "…ed 2072 — damak-godak-phidim-132kv | Stated in source | nea-transmission-annual-book-2077 (Transmission Directorate, Damak-Godak section note, printe…",
+        "target_exists": true
+      },
+      {
+        "slug": "marsyangdi",
+        "title": "Marsyangdi",
+        "category": "entities",
+        "context": "NEA Transmission Annual Book 2077",
+        "target_exists": true
+      },
+      {
+        "slug": "phukot-karnali",
+        "title": "Phukot Karnali",
+        "category": "entities",
+        "context": "NEA Transmission Annual Book 2077",
+        "target_exists": true
+      },
+      {
+        "slug": "solu-tingla-mirchaiya-132",
+        "title": "Solu Corridor Tingla-Mirchaiya 132 kV",
+        "category": "entities",
+        "context": "nea-transmission-annual-book-2077",
+        "target_exists": true
+      },
+      {
+        "slug": "solu",
+        "title": "Solu Hydropower Project",
+        "category": "entities",
+        "context": "…o Tingla (132/33 kV) since Falgun 2076 | Stated in source | nea-transmission-annual-book-2077 (Transmission Directorate, Tingla 132/33 kV Substation note…",
+        "target_exists": true
+      },
+      {
+        "slug": "tanahu-hydropower",
+        "title": "Tanahu Hydropower Project",
+        "category": "entities",
+        "context": "NEA Transmission Annual Book 2077",
+        "target_exists": true
+      },
+      {
+        "slug": "trishuli",
+        "title": "Trishuli",
+        "category": "entities",
+        "context": "NEA Transmission Annual Book 2077",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-arun",
+        "title": "Upper Arun Hydroelectric Project",
+        "category": "entities",
+        "context": "nea-transmission-annual-book-2077",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-tamakoshi",
+        "title": "Upper Tamakoshi",
+        "category": "entities",
+        "context": "NEA Transmission Annual Book 2077",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-trishuli-3a",
+        "title": "Upper Trishuli 3A",
+        "category": "entities",
+        "context": "NEA Transmission Annual Book 2077",
+        "target_exists": true
+      },
+      {
+        "slug": "uttarganga-storage",
+        "title": "Uttarganga Storage Hydropower Project",
+        "category": "entities",
+        "context": "The official annual-book record described in nea-transmission-annual-book-2077 includes project-site and proposed-reservoir visuals. Those…",
+        "target_exists": true
+      },
+      {
+        "slug": "data-substation-inventory",
+        "title": "Grid Substation Inventory",
+        "category": "data",
+        "context": "nea-transmission-annual-book-2077 — Tingla commissioning date and Purbi Chitwan location",
+        "target_exists": true
+      },
+      {
+        "slug": "data-nea-grid-infrastructure-fy2025-26",
+        "title": "NEA Grid Infrastructure FY 2025/26",
+        "category": "data",
+        "context": "nea-transmission-annual-book-2077",
         "target_exists": true
       }
     ],
@@ -16439,6 +16754,13 @@
         "target_exists": true
       },
       {
+        "slug": "chameliya-hydropower",
+        "title": "Chameliya Hydropower",
+        "category": "entities",
+        "context": "trishuli — 24 MW, operating",
+        "target_exists": true
+      },
+      {
         "slug": "chilime-trishuli-220kv-transmission-line",
         "title": "Chilime-Trishuli 220 kV Transmission Line",
         "category": "entities",
@@ -16446,10 +16768,66 @@
         "target_exists": true
       },
       {
+        "slug": "kali-gandaki-a",
+        "title": "Kali Gandaki A",
+        "category": "entities",
+        "context": "trishuli — 24 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-cascade",
+        "title": "Kulekhani Cascade",
+        "category": "entities",
+        "context": "trishuli — 24 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-i",
+        "title": "Kulekhani I",
+        "category": "entities",
+        "context": "trishuli — 24 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-ii",
+        "title": "Kulekhani II",
+        "category": "entities",
+        "context": "trishuli — 24 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-iii",
+        "title": "Kulekhani III",
+        "category": "entities",
+        "context": "trishuli — 24 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "madhya-marsyangdi",
+        "title": "Madhya Marsyangdi",
+        "category": "entities",
+        "context": "trishuli — 24 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "marsyangdi",
+        "title": "Marsyangdi",
+        "category": "entities",
+        "context": "trishuli — 24 MW, operating",
+        "target_exists": true
+      },
+      {
         "slug": "super-trishuli",
         "title": "Super Trishuli",
         "category": "entities",
         "context": "…upper-trishuli-3b]] (37 MW), upper-trishuli-1 (216 MW), trishuli (Devighat), and Super Trishuli (100 MW). Each is a separate…",
+        "target_exists": true
+      },
+      {
+        "slug": "tamor-storage",
+        "title": "Tamor Storage",
+        "category": "entities",
+        "context": "trishuli — 24 MW, operating",
         "target_exists": true
       },
       {
@@ -16464,6 +16842,13 @@
         "title": "Trishuli Galchhi",
         "category": "entities",
         "context": "original 24 MW Trishuli plant (1967) to the 216 MW",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-trishuli-3a",
+        "title": "Upper Trishuli 3A",
+        "category": "entities",
+        "context": "trishuli — 24 MW, operating",
         "target_exists": true
       },
       {
@@ -16721,6 +17106,938 @@
         "target_exists": true
       }
     ],
+    "tamor-storage": [
+      {
+        "slug": "chameliya-hydropower",
+        "title": "Chameliya Hydropower",
+        "category": "entities",
+        "context": "tamor-storage — 200 MW, survey / study",
+        "target_exists": true
+      },
+      {
+        "slug": "kali-gandaki-a",
+        "title": "Kali Gandaki A",
+        "category": "entities",
+        "context": "tamor-storage — 200 MW, survey / study",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-cascade",
+        "title": "Kulekhani Cascade",
+        "category": "entities",
+        "context": "tamor-storage — 200 MW, survey / study",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-i",
+        "title": "Kulekhani I",
+        "category": "entities",
+        "context": "tamor-storage — 200 MW, survey / study",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-ii",
+        "title": "Kulekhani II",
+        "category": "entities",
+        "context": "tamor-storage — 200 MW, survey / study",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-iii",
+        "title": "Kulekhani III",
+        "category": "entities",
+        "context": "tamor-storage — 200 MW, survey / study",
+        "target_exists": true
+      },
+      {
+        "slug": "madhya-marsyangdi",
+        "title": "Madhya Marsyangdi",
+        "category": "entities",
+        "context": "tamor-storage — 200 MW, survey / study",
+        "target_exists": true
+      },
+      {
+        "slug": "marsyangdi",
+        "title": "Marsyangdi",
+        "category": "entities",
+        "context": "tamor-storage — 200 MW, survey / study",
+        "target_exists": true
+      },
+      {
+        "slug": "super-tamor",
+        "title": "Super Tamor",
+        "category": "entities",
+        "context": "…middle-tamor (73 MW) is in the DoED operating register. tamor-storage (200 MW) is a separate storage proposal. See also the broad…",
+        "target_exists": true
+      },
+      {
+        "slug": "trishuli",
+        "title": "Trishuli",
+        "category": "entities",
+        "context": "tamor-storage — 200 MW, survey / study",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-trishuli-3a",
+        "title": "Upper Trishuli 3A",
+        "category": "entities",
+        "context": "tamor-storage — 200 MW, survey / study",
+        "target_exists": true
+      },
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| tamor-storage | 200 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a…",
+        "target_exists": true
+      }
+    ],
+    "madhya-marsyangdi": [
+      {
+        "slug": "chameliya-hydropower",
+        "title": "Chameliya Hydropower",
+        "category": "entities",
+        "context": "madhya-marsyangdi — 70 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "kali-gandaki-a",
+        "title": "Kali Gandaki A",
+        "category": "entities",
+        "context": "madhya-marsyangdi — 70 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-cascade",
+        "title": "Kulekhani Cascade",
+        "category": "entities",
+        "context": "madhya-marsyangdi — 70 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-i",
+        "title": "Kulekhani I",
+        "category": "entities",
+        "context": "madhya-marsyangdi — 70 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-ii",
+        "title": "Kulekhani II",
+        "category": "entities",
+        "context": "madhya-marsyangdi — 70 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-iii",
+        "title": "Kulekhani III",
+        "category": "entities",
+        "context": "madhya-marsyangdi — 70 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "marsyangdi",
+        "title": "Marsyangdi",
+        "category": "entities",
+        "context": "madhya-marsyangdi — 70 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "tamor-storage",
+        "title": "Tamor Storage",
+        "category": "entities",
+        "context": "madhya-marsyangdi — 70 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "trishuli",
+        "title": "Trishuli",
+        "category": "entities",
+        "context": "madhya-marsyangdi — 70 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-marsyangdi-a",
+        "title": "Upper Marsyangdi A",
+        "category": "entities",
+        "context": "| Cascade position | Upstream of madhya-marsyangdi (70 MW) and Marsyangdi Besi (50 MW, under construction) |",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-trishuli-3a",
+        "title": "Upper Trishuli 3A",
+        "category": "entities",
+        "context": "madhya-marsyangdi — 70 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "hybrid-siting-logic",
+        "title": "Hybrid Siting Logic",
+        "category": "concepts",
+        "context": "marsyangdi / madhya-marsyangdi — cascade co-location, 20–40 MWp combined.",
+        "target_exists": true
+      },
+      {
+        "slug": "q-design-discharge",
+        "title": "Q-Design Discharge",
+        "category": "concepts",
+        "context": "other conservative-design, glacier-fed plants. Madhya Marsyangdi (70 MW, Tilicho-fed) achieves **107.6% of design** — the",
+        "target_exists": true
+      },
+      {
+        "slug": "seasonal-mismatch",
+        "title": "Seasonal Mismatch",
+        "category": "concepts",
+        "context": "…to-dry collapse even in a year at 97% of design generation; Madhya Marsyangdi (70 MW) and Upper Tamakoshi (456 MW) sh…",
+        "target_exists": true
+      },
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
+        "category": "data",
+        "context": "| Middle Marsyangdi | madhya-marsyangdi | nea | 70 | 427.91 | 451.58 | 398 | 73.6 |",
+        "target_exists": true
+      }
+    ],
+    "marsyangdi": [
+      {
+        "slug": "chameliya-hydropower",
+        "title": "Chameliya Hydropower",
+        "category": "entities",
+        "context": "marsyangdi — 69 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "kali-gandaki-a",
+        "title": "Kali Gandaki A",
+        "category": "entities",
+        "context": "marsyangdi — 69 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-cascade",
+        "title": "Kulekhani Cascade",
+        "category": "entities",
+        "context": "marsyangdi — 69 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-i",
+        "title": "Kulekhani I",
+        "category": "entities",
+        "context": "marsyangdi — 69 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-ii",
+        "title": "Kulekhani II",
+        "category": "entities",
+        "context": "marsyangdi — 69 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-iii",
+        "title": "Kulekhani III",
+        "category": "entities",
+        "context": "marsyangdi — 69 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "madhya-marsyangdi",
+        "title": "Madhya Marsyangdi",
+        "category": "entities",
+        "context": "marsyangdi — 69 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "marsyangdi-upper-220",
+        "title": "Marsyangdi Corridor Manang-Khudi-Udipur 220 kV",
+        "category": "entities",
+        "context": "marsyangdi",
+        "target_exists": true
+      },
+      {
+        "slug": "tamor-storage",
+        "title": "Tamor Storage",
+        "category": "entities",
+        "context": "marsyangdi — 69 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "trishuli",
+        "title": "Trishuli",
+        "category": "entities",
+        "context": "marsyangdi — 69 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-trishuli-3a",
+        "title": "Upper Trishuli 3A",
+        "category": "entities",
+        "context": "marsyangdi — 69 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "buildability",
+        "title": "Buildability",
+        "category": "concepts",
+        "context": "…the decades-long path to operation. At the opposite scale, Marsyangdi (69 MW, 36 years old) demonstrates that aging units approac…",
+        "target_exists": true
+      },
+      {
+        "slug": "hybrid-siting-logic",
+        "title": "Hybrid Siting Logic",
+        "category": "concepts",
+        "context": "marsyangdi / madhya-marsyangdi — cascade co-location, 20–40 MWp co…",
+        "target_exists": true
+      },
+      {
+        "slug": "seasonal-mismatch",
+        "title": "Seasonal Mismatch",
+        "category": "concepts",
+        "context": "The pattern is visible plant by plant. Marsyangdi (69 MW) shows the monsoon-to-dry collapse even in a year at…",
+        "target_exists": true
+      },
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
+        "category": "data",
+        "context": "| Marsyangdi | marsyangdi | nea | 69 | 451.79 | 466.86 | 462.5 | 77.2 |",
+        "target_exists": true
+      }
+    ],
+    "kulekhani-i": [
+      {
+        "slug": "chameliya-hydropower",
+        "title": "Chameliya Hydropower",
+        "category": "entities",
+        "context": "kulekhani-i — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "kali-gandaki-a",
+        "title": "Kali Gandaki A",
+        "category": "entities",
+        "context": "kulekhani-i — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-cascade",
+        "title": "Kulekhani Cascade",
+        "category": "entities",
+        "context": "| Kulekhani I | 60 | Reservoir | kulekhani-i |",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-ii",
+        "title": "Kulekhani II",
+        "category": "entities",
+        "context": "…system. It operates as a cascade plant using discharge from kulekhani-i (60 MW, reservoir). See kulekhani-cascade for the full…",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-iii",
+        "title": "Kulekhani III",
+        "category": "entities",
+        "context": "kulekhani-i — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "madhya-marsyangdi",
+        "title": "Madhya Marsyangdi",
+        "category": "entities",
+        "context": "kulekhani-i — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "marsyangdi",
+        "title": "Marsyangdi",
+        "category": "entities",
+        "context": "kulekhani-i — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "tamor-storage",
+        "title": "Tamor Storage",
+        "category": "entities",
+        "context": "kulekhani-i — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "trishuli",
+        "title": "Trishuli",
+        "category": "entities",
+        "context": "kulekhani-i — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-trishuli-3a",
+        "title": "Upper Trishuli 3A",
+        "category": "entities",
+        "context": "kulekhani-i — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "firm-power",
+        "title": "Firm Power",
+        "category": "concepts",
+        "context": "Kulekhani I (60 MW reservoir storage) can release stored water in dry w…",
+        "target_exists": true
+      },
+      {
+        "slug": "storage-deficit",
+        "title": "Storage Deficit",
+        "category": "concepts",
+        "context": "…kulekhani-cascade** — three plants totaling **106 MW** (Kulekhani I 60 MW reservoir, II 32 MW cascade, [[kulek…",
+        "target_exists": true
+      },
+      {
+        "slug": "master-thesis",
+        "title": "Master Thesis",
+        "category": "syntheses",
+        "context": "…sediment since commissioning in 1982 (storage-deficit, kulekhani-i).",
+        "target_exists": true
+      },
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| kulekhani-i | 60 | 211 | n/a | n/a | 73.3 | 1.22 | n/a | n/a | n/a | n/…",
+        "target_exists": true
+      },
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
+        "category": "data",
+        "context": "| Kulekhani I | kulekhani-i | nea | 60 | 170.56 | 53.05 | 211 | 10.1 |",
+        "target_exists": true
+      }
+    ],
+    "upper-trishuli-3a": [
+      {
+        "slug": "chameliya-hydropower",
+        "title": "Chameliya Hydropower",
+        "category": "entities",
+        "context": "upper-trishuli-3a — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "kali-gandaki-a",
+        "title": "Kali Gandaki A",
+        "category": "entities",
+        "context": "upper-trishuli-3a — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-cascade",
+        "title": "Kulekhani Cascade",
+        "category": "entities",
+        "context": "upper-trishuli-3a — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-i",
+        "title": "Kulekhani I",
+        "category": "entities",
+        "context": "upper-trishuli-3a — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-ii",
+        "title": "Kulekhani II",
+        "category": "entities",
+        "context": "upper-trishuli-3a — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-iii",
+        "title": "Kulekhani III",
+        "category": "entities",
+        "context": "upper-trishuli-3a — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "madhya-marsyangdi",
+        "title": "Madhya Marsyangdi",
+        "category": "entities",
+        "context": "upper-trishuli-3a — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "marsyangdi",
+        "title": "Marsyangdi",
+        "category": "entities",
+        "context": "upper-trishuli-3a — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "super-trishuli",
+        "title": "Super Trishuli",
+        "category": "entities",
+        "context": "…\"Upper\". The Trishuli corridor hosts multiple named tiers: upper-trishuli-3a (60 MW), upper-trishuli-3b (37 MW), [[upper-trishuli-1]…",
+        "target_exists": true
+      },
+      {
+        "slug": "tamor-storage",
+        "title": "Tamor Storage",
+        "category": "entities",
+        "context": "upper-trishuli-3a — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "trishuli",
+        "title": "Trishuli",
+        "category": "entities",
+        "context": "upper-trishuli-3a — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "trishuli-cascade",
+        "title": "Trishuli Cascade",
+        "category": "entities",
+        "context": "| upper-trishuli-3a | 60 | Under construction | NEA |",
+        "target_exists": true
+      },
+      {
+        "slug": "trishuli-galchhi",
+        "title": "Trishuli Galchhi",
+        "category": "entities",
+        "context": "projects — including upper-trishuli-3a (60 MW), upper-trishuli-3b (37 MW),",
+        "target_exists": true
+      },
+      {
+        "slug": "buildability",
+        "title": "Buildability",
+        "category": "concepts",
+        "context": "…a]] (11-year build, $7.5M/MW, headrace tunnel collapse) and Upper Trishuli 3A (2024 flood destroyed gates and control room, 88-day outage…",
+        "target_exists": true
+      },
+      {
+        "slug": "q-design-discharge",
+        "title": "Q-Design Discharge",
+        "category": "concepts",
+        "context": "the NEA fleet as well as private IPPs. Upper Trishuli 3A (60 MW, 72.7% of design) and Trishuli (24 MW,…",
+        "target_exists": true
+      },
+      {
+        "slug": "bhotekoshi-trishuli-flood-2026",
+        "title": "Bhotekoshi–Trishuli Flood 2026",
+        "category": "syntheses",
+        "context": "upper-trishuli-3a — the underground-powerhouse rescue case",
+        "target_exists": true
+      },
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
+        "category": "data",
+        "context": "| Upper Trishuli 3A | upper-trishuli-3a | nea | 60 | 355.97 | 391.90 | 489.76 | 74.6 |",
+        "target_exists": true
+      }
+    ],
+    "kulekhani-ii": [
+      {
+        "slug": "chameliya-hydropower",
+        "title": "Chameliya Hydropower",
+        "category": "entities",
+        "context": "kulekhani-ii — 32 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "kali-gandaki-a",
+        "title": "Kali Gandaki A",
+        "category": "entities",
+        "context": "kulekhani-ii — 32 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-cascade",
+        "title": "Kulekhani Cascade",
+        "category": "entities",
+        "context": "| Kulekhani II | 32 | Cascade | kulekhani-ii |",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-i",
+        "title": "Kulekhani I",
+        "category": "entities",
+        "context": "…ascade]] for the full three-plant system overview including kulekhani-ii (32 MW) and kulekhani-iii (14 MW). Combined generation…",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-iii",
+        "title": "Kulekhani III",
+        "category": "entities",
+        "context": "kulekhani-ii — 32 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "madhya-marsyangdi",
+        "title": "Madhya Marsyangdi",
+        "category": "entities",
+        "context": "kulekhani-ii — 32 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "marsyangdi",
+        "title": "Marsyangdi",
+        "category": "entities",
+        "context": "kulekhani-ii — 32 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "tamor-storage",
+        "title": "Tamor Storage",
+        "category": "entities",
+        "context": "kulekhani-ii — 32 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "trishuli",
+        "title": "Trishuli",
+        "category": "entities",
+        "context": "kulekhani-ii — 32 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-trishuli-3a",
+        "title": "Upper Trishuli 3A",
+        "category": "entities",
+        "context": "kulekhani-ii — 32 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "storage-deficit",
+        "title": "Storage Deficit",
+        "category": "concepts",
+        "context": "…ng **106 MW** (Kulekhani I 60 MW reservoir, II 32 MW cascade, III 14 MW tail-end) with o…",
+        "target_exists": true
+      },
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
+        "category": "data",
+        "context": "| Kulekhani II | kulekhani-ii | nea | 32 | 74.95 | 26.39 | 104.6 | 9.4 |",
+        "target_exists": true
+      }
+    ],
+    "kulekhani-iii": [
+      {
+        "slug": "chameliya-hydropower",
+        "title": "Chameliya Hydropower",
+        "category": "entities",
+        "context": "kulekhani-iii — 14 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "kali-gandaki-a",
+        "title": "Kali Gandaki A",
+        "category": "entities",
+        "context": "kulekhani-iii — 14 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-cascade",
+        "title": "Kulekhani Cascade",
+        "category": "entities",
+        "context": "| Kulekhani III | 14 | Cascade | kulekhani-iii |",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-i",
+        "title": "Kulekhani I",
+        "category": "entities",
+        "context": "…lant system overview including kulekhani-ii (32 MW) and kulekhani-iii (14 MW). Combined generation in FY 2081/82: 279.8 GWh acros…",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-ii",
+        "title": "Kulekhani II",
+        "category": "entities",
+        "context": "…ascade]] for the full three-plant system overview including kulekhani-iii (14 MW). Combined generation in FY 2081/82: 279.8 GWh.",
+        "target_exists": true
+      },
+      {
+        "slug": "madhya-marsyangdi",
+        "title": "Madhya Marsyangdi",
+        "category": "entities",
+        "context": "kulekhani-iii — 14 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "marsyangdi",
+        "title": "Marsyangdi",
+        "category": "entities",
+        "context": "kulekhani-iii — 14 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "tamor-storage",
+        "title": "Tamor Storage",
+        "category": "entities",
+        "context": "kulekhani-iii — 14 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "trishuli",
+        "title": "Trishuli",
+        "category": "entities",
+        "context": "kulekhani-iii — 14 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-trishuli-3a",
+        "title": "Upper Trishuli 3A",
+        "category": "entities",
+        "context": "kulekhani-iii — 14 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "storage-deficit",
+        "title": "Storage Deficit",
+        "category": "concepts",
+        "context": "…ani I]] 60 MW reservoir, II 32 MW cascade, III 14 MW tail-end) with original storage volume of **85.3 MCM*…",
+        "target_exists": true
+      },
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
+        "category": "data",
+        "context": "| Kulekhani III | kulekhani-iii | nea | 14 | 34.28 | 12.92 | 40.85 | 10.5 |",
+        "target_exists": true
+      }
+    ],
+    "chameliya-attariya-132": [
+      {
+        "slug": "chameliya-hydropower",
+        "title": "Chameliya Hydropower",
+        "category": "entities",
+        "context": "…| 132 | Chameliya-Syaule-Attaria, double circuit, 262 km — chameliya-attariya-132 | Stated in source | nea-annual-report-fy2025-26 (Appen…",
+        "target_exists": true
+      },
+      {
+        "slug": "western-132-backbone",
+        "title": "Western Nepal 132 kV Backbone",
+        "category": "entities",
+        "context": "chameliya-attariya-132",
+        "target_exists": true
+      },
+      {
+        "slug": "data-layer-transmission-connected-traced-network",
+        "title": "Layer: Major Transmission Network",
+        "category": "data",
+        "context": "chameliya-attariya-132",
+        "target_exists": true
+      }
+    ],
+    "nea-annual-report-fy2019-20": [
+      {
+        "slug": "chameliya-hydropower",
+        "title": "Chameliya Hydropower",
+        "category": "entities",
+        "context": "| FY 2017/18 | 184.2 | 52.46 | 28.5% | 20.0% | nea-annual-report-fy2019-20 |",
+        "target_exists": true
+      },
+      {
+        "slug": "kali-gandaki-a",
+        "title": "Kali Gandaki A",
+        "category": "entities",
+        "context": "| FY 2017/18 | 842 | 865.08 | 102.7% | 68.6% | nea-annual-report-fy2019-20 |",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-i",
+        "title": "Kulekhani I",
+        "category": "entities",
+        "context": "| FY 2017/18 | 211 | 62.13 | 29.4% | 11.8% | nea-annual-report-fy2019-20 |",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-ii",
+        "title": "Kulekhani II",
+        "category": "entities",
+        "context": "| FY 2017/18 | 104.6 | 31.75 | 30.4% | 11.3% | nea-annual-report-fy2019-20 |",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-iii",
+        "title": "Kulekhani III",
+        "category": "entities",
+        "context": "| FY 2017/18 | 40.85 | 0 | 0.0% | 0.0% | nea-annual-report-fy2019-20 |",
+        "target_exists": true
+      },
+      {
+        "slug": "madhya-marsyangdi",
+        "title": "Madhya Marsyangdi",
+        "category": "entities",
+        "context": "| FY 2017/18 | 398 | 437.29 | 109.9% | 71.3% | nea-annual-report-fy2019-20 |",
+        "target_exists": true
+      },
+      {
+        "slug": "marsyangdi",
+        "title": "Marsyangdi",
+        "category": "entities",
+        "context": "| FY 2017/18 | 462.5 | 447.49 | 96.8% | 74.0% | nea-annual-report-fy2019-20 |",
+        "target_exists": true
+      },
+      {
+        "slug": "trishuli",
+        "title": "Trishuli",
+        "category": "entities",
+        "context": "| FY 2017/18 | 163 | 121.32 | 74.4% | 57.7% | nea-annual-report-fy2019-20 |",
+        "target_exists": true
+      },
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
+        "category": "data",
+        "context": "…history.** The Generation Directorate statistics tables in nea-annual-report-fy2019-20 (PDF p.43), nea-annual-report-fy2020-21 (PDF p.44) and…",
+        "target_exists": true
+      }
+    ],
+    "nea-annual-report-fy2020-21": [
+      {
+        "slug": "chameliya-hydropower",
+        "title": "Chameliya Hydropower",
+        "category": "entities",
+        "context": "| FY 2018/19 | 184.2 | 161.4 | 87.6% | 61.4% | nea-annual-report-fy2020-21 |",
+        "target_exists": true
+      },
+      {
+        "slug": "kali-gandaki-a",
+        "title": "Kali Gandaki A",
+        "category": "entities",
+        "context": "| FY 2018/19 | 842 | 871.91 | 103.6% | 69.1% | nea-annual-report-fy2020-21 |",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-i",
+        "title": "Kulekhani I",
+        "category": "entities",
+        "context": "| FY 2018/19 | 211 | 91.18 | 43.2% | 17.3% | nea-annual-report-fy2020-21 |",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-ii",
+        "title": "Kulekhani II",
+        "category": "entities",
+        "context": "| FY 2018/19 | 104.6 | 44.68 | 42.7% | 15.9% | nea-annual-report-fy2020-21 |",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-iii",
+        "title": "Kulekhani III",
+        "category": "entities",
+        "context": "| FY 2018/19 | 40.85 | 0 | 0.0% | 0.0% | nea-annual-report-fy2020-21 |",
+        "target_exists": true
+      },
+      {
+        "slug": "madhya-marsyangdi",
+        "title": "Madhya Marsyangdi",
+        "category": "entities",
+        "context": "| FY 2018/19 | 398 | 471.32 | 118.4% | 76.9% | nea-annual-report-fy2020-21 |",
+        "target_exists": true
+      },
+      {
+        "slug": "marsyangdi",
+        "title": "Marsyangdi",
+        "category": "entities",
+        "context": "| FY 2018/19 | 462.5 | 475.18 | 102.7% | 78.6% | nea-annual-report-fy2020-21 |",
+        "target_exists": true
+      },
+      {
+        "slug": "trishuli",
+        "title": "Trishuli",
+        "category": "entities",
+        "context": "| FY 2018/19 | 163 | 123.74 | 75.9% | 58.9% | nea-annual-report-fy2020-21 |",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-trishuli-3a",
+        "title": "Upper Trishuli 3A",
+        "category": "entities",
+        "context": "| FY 2018/19 | 489.76 | 16.19 | 3.3% | 3.1% | nea-annual-report-fy2020-21 |",
+        "target_exists": true
+      },
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
+        "category": "data",
+        "context": "…stics tables in nea-annual-report-fy2019-20 (PDF p.43), nea-annual-report-fy2020-21 (PDF p.44) and nea-annual-report-fy2023-24 (PDF p.200)…",
+        "target_exists": true
+      }
+    ],
+    "nea-annual-report-fy2023-24": [
+      {
+        "slug": "chameliya-hydropower",
+        "title": "Chameliya Hydropower",
+        "category": "entities",
+        "context": "| FY 2021/22 | 184.2 | 153.98 | 83.6% | 58.6% | nea-annual-report-fy2023-24 |",
+        "target_exists": true
+      },
+      {
+        "slug": "kali-gandaki-a",
+        "title": "Kali Gandaki A",
+        "category": "entities",
+        "context": "| FY 2021/22 | 842.57 | 974.83 | 115.7% | 77.3% | nea-annual-report-fy2023-24 |",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-i",
+        "title": "Kulekhani I",
+        "category": "entities",
+        "context": "| FY 2021/22 | 211 | 82.69 | 39.2% | 15.7% | nea-annual-report-fy2023-24 |",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-ii",
+        "title": "Kulekhani II",
+        "category": "entities",
+        "context": "| FY 2022/23 | 104.6 | 60.09 | 57.4% | 21.4% | nea-annual-report-fy2023-24 |",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-iii",
+        "title": "Kulekhani III",
+        "category": "entities",
+        "context": "| FY 2021/22 | 40.85 | 36.24 | 88.7% | 29.6% | nea-annual-report-fy2023-24 |",
+        "target_exists": true
+      },
+      {
+        "slug": "madhya-marsyangdi",
+        "title": "Madhya Marsyangdi",
+        "category": "entities",
+        "context": "| FY 2021/22 | 397.59 | 468.27 | 117.8% | 76.4% | nea-annual-report-fy2023-24 |",
+        "target_exists": true
+      },
+      {
+        "slug": "marsyangdi",
+        "title": "Marsyangdi",
+        "category": "entities",
+        "context": "| FY 2021/22 | 467.45 | 464.27 | 99.3% | 76.8% | nea-annual-report-fy2023-24 |",
+        "target_exists": true
+      },
+      {
+        "slug": "trishuli",
+        "title": "Trishuli",
+        "category": "entities",
+        "context": "| FY 2021/22 | 163.8 | 137.11 | 83.7% | 65.2% | nea-annual-report-fy2023-24 |",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-trishuli-3a",
+        "title": "Upper Trishuli 3A",
+        "category": "entities",
+        "context": "| FY 2021/22 | 489.76 | 172.75 | 35.3% | 32.9% | nea-annual-report-fy2023-24 |",
+        "target_exists": true
+      },
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
+        "category": "data",
+        "context": "…(PDF p.43), nea-annual-report-fy2020-21 (PDF p.44) and nea-annual-report-fy2023-24 (PDF p.200) print three years of actual generation per NEA…",
+        "target_exists": true
+      }
+    ],
     "nea-generation-directorate-2081": [
       {
         "slug": "chameliya-hydropower",
@@ -16820,6 +18137,15 @@
         "target_exists": true
       }
     ],
+    "budhi-gandaki-prok-khola": [
+      {
+        "slug": "chilime",
+        "title": "Chilime",
+        "category": "entities",
+        "context": "budhi-gandaki-prok-khola — 420 MW, pre-construction",
+        "target_exists": true
+      }
+    ],
     "kathmandupost-bhotekoshi-flood-tunnel-rescues-2026": [
       {
         "slug": "chilime",
@@ -16839,7 +18165,21 @@
         "slug": "upper-trishuli-3a",
         "title": "Upper Trishuli 3A",
         "category": "entities",
-        "context": "Kathmandu Post — Hundreds feared trapped in hydropower tunnels after Bhotekoshi flood (2026)",
+        "context": "teams. See kathmandupost-bhotekoshi-flood-tunnel-rescues-2026 and",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-trishuli-3b",
+        "title": "Upper Trishuli 3B",
+        "category": "entities",
+        "context": "…equipment needed but no road access. | confirmed_official | kathmandupost-bhotekoshi-flood-tunnel-rescues-2026 |",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-trishuli-1",
+        "title": "Upper Trishuli-1",
+        "category": "entities",
+        "context": "…kathmandupost-bhotekoshi-flood-hydropower-damage-2026, kathmandupost-bhotekoshi-flood-tunnel-rescues-2026 |",
         "target_exists": true
       },
       {
@@ -16847,6 +18187,52 @@
         "title": "Bhotekoshi–Trishuli Flood 2026",
         "category": "syntheses",
         "context": "kathmandupost-bhotekoshi-flood-tunnel-rescues-2026",
+        "target_exists": true
+      }
+    ],
+    "chilime-annual-report-fy2078-79": [
+      {
+        "slug": "chilime",
+        "title": "Chilime",
+        "category": "entities",
+        "context": "| FY 2018/19 | 132.9 | 153.7 | 115.7% | 79.8% | chilime-annual-report-fy2078-79 |",
+        "target_exists": true
+      },
+      {
+        "slug": "ipo-hydropower-bailout",
+        "title": "IPO Hydropower Bailout",
+        "category": "concepts",
+        "context": "chilime-annual-report-fy2078-79",
+        "target_exists": true
+      },
+      {
+        "slug": "figure-index",
+        "title": "Figure Index",
+        "category": "data",
+        "context": "…ed_energy_performance.svg) | SVG | q-design-discharge | chilime-annual-report-fy2078-79, care-ratings-sanima-mai, ukhl-annual-report | A sm…",
+        "target_exists": true
+      },
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
+        "category": "data",
+        "context": "…6]] PDF p.111; Chilime FY 2018/19, 2019/20 and 2021/22 from chilime-annual-report-fy2078-79; and Chameliya FY 2023/24 (133.968 GWh) from [[nea-generati…",
+        "target_exists": true
+      }
+    ],
+    "nea-annual-report-fy2022-23": [
+      {
+        "slug": "chilime",
+        "title": "Chilime",
+        "category": "entities",
+        "context": "| FY 2022/23 | 155.7 | 152.28 | 97.8% | 78.7% | nea-annual-report-fy2022-23 |",
+        "target_exists": true
+      },
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
+        "category": "data",
+        "context": "…report's tables are scanned images and were not extracted (nea-annual-report-fy2022-23).",
         "target_exists": true
       }
     ],
@@ -17484,7 +18870,14 @@
         "slug": "likhu-1",
         "title": "Likhu -1",
         "category": "entities",
-        "context": "khimti-dhalkebar-corridor — the 220 kV backbone the cascade depends on",
+        "context": "…w Khimti substation into the Khimti-Dhalkebar 220 kV line — khimti-dhalkebar-corridor | Stated in source | likhu-cascade-research-compilation…",
+        "target_exists": true
+      },
+      {
+        "slug": "likhu-2",
+        "title": "Likhu -2",
+        "category": "entities",
+        "context": "…w Khimti substation into the Khimti-Dhalkebar 220 kV line — khimti-dhalkebar-corridor | Stated in source | likhu-cascade-research-compilation…",
         "target_exists": true
       },
       {
@@ -17498,14 +18891,14 @@
         "slug": "likhu-khola-a",
         "title": "Likhu Khola 'A",
         "category": "entities",
-        "context": "khimti-dhalkebar-corridor — the 220 kV backbone",
+        "context": "…w Khimti substation into the Khimti-Dhalkebar 220 kV line — khimti-dhalkebar-corridor | Stated in source | likhu-cascade-research-compilation…",
         "target_exists": true
       },
       {
         "slug": "likhu-4",
         "title": "Likhu-4",
         "category": "entities",
-        "context": "khimti-dhalkebar-corridor — the 220 kV backbone the cascade depends on",
+        "context": "…w Khimti substation into the Khimti-Dhalkebar 220 kV line — khimti-dhalkebar-corridor | Stated in source | likhu-cascade-research-compilation…",
         "target_exists": true
       },
       {
@@ -17550,6 +18943,24 @@
         "title": "Nepal Energy Institutions Registry",
         "category": "data",
         "context": "state-promoted companies: rpgcl, hidcl, VUCL",
+        "target_exists": true
+      }
+    ],
+    "humla-karnali-2": [
+      {
+        "slug": "humla-karnali-1",
+        "title": "Humla Karnali 1 HPP",
+        "category": "entities",
+        "context": "humla-karnali-2 — 335 MW, survey / study",
+        "target_exists": true
+      }
+    ],
+    "humla-karnali-1": [
+      {
+        "slug": "humla-karnali-2",
+        "title": "Humla Karnali 2 HPP",
+        "category": "entities",
+        "context": "humla-karnali-1 — 235 MW, survey / study",
         "target_exists": true
       }
     ],
@@ -17802,22 +19213,6 @@
         "target_exists": true
       }
     ],
-    "icra-nepal-surveillance-a996-b119": [
-      {
-        "slug": "khimti-ii",
-        "title": "Khimti II",
-        "category": "entities",
-        "context": "ICRA Nepal — Surveillance Rating A996/B119",
-        "target_exists": true
-      },
-      {
-        "slug": "sahas-urja",
-        "title": "Sahas Urja — Solu Khola (Dudh Koshi) Hydroelectric Project",
-        "category": "entities",
-        "context": "\"ICRA Nepal — Surveillance Rating A996/B119\"",
-        "target_exists": true
-      }
-    ],
     "likhu-1": [
       {
         "slug": "khimti-ii",
@@ -17959,6 +19354,22 @@
         "target_exists": true
       }
     ],
+    "icra-nepal-surveillance-a996-b119": [
+      {
+        "slug": "khimti-ii",
+        "title": "Khimti II",
+        "category": "entities",
+        "context": "ICRA Nepal — Surveillance Rating A996/B119",
+        "target_exists": true
+      },
+      {
+        "slug": "sahas-urja",
+        "title": "Sahas Urja — Solu Khola (Dudh Koshi) Hydroelectric Project",
+        "category": "entities",
+        "context": "\"ICRA Nepal — Surveillance Rating A996/B119\"",
+        "target_exists": true
+      }
+    ],
     "nea-solar-loi-2024": [
       {
         "slug": "khungri-solar-hybrid-50mw",
@@ -18024,193 +19435,26 @@
         "target_exists": true
       }
     ],
-    "kulekhani-i": [
+    "phukot-karnali": [
       {
-        "slug": "kulekhani-cascade",
-        "title": "Kulekhani Cascade",
+        "slug": "kimathanka-arun",
+        "title": "Kimathanka Arun HEP",
         "category": "entities",
-        "context": "| Kulekhani I | 60 | Reservoir | kulekhani-i |",
+        "context": "phukot-karnali — 426 MW, survey / study",
         "target_exists": true
       },
       {
-        "slug": "kulekhani-ii",
-        "title": "Kulekhani II",
+        "slug": "mugu-karnali-storage",
+        "title": "Mugu Karnali Storage HEP",
         "category": "entities",
-        "context": "…system. It operates as a cascade plant using discharge from kulekhani-i (60 MW, reservoir). See kulekhani-cascade for the full…",
+        "context": "phukot-karnali — 426 MW, survey / study",
         "target_exists": true
       },
       {
-        "slug": "kulekhani-iii",
-        "title": "Kulekhani III",
+        "slug": "nalsyau-gad",
+        "title": "Nalsyau Gad",
         "category": "entities",
-        "context": "kulekhani-ii (32 MW), which sits below kulekhani-i (60 MW) and",
-        "target_exists": true
-      },
-      {
-        "slug": "firm-power",
-        "title": "Firm Power",
-        "category": "concepts",
-        "context": "Kulekhani I (60 MW reservoir storage) can release stored water in dry w…",
-        "target_exists": true
-      },
-      {
-        "slug": "storage-deficit",
-        "title": "Storage Deficit",
-        "category": "concepts",
-        "context": "…kulekhani-cascade** — three plants totaling **106 MW** (Kulekhani I 60 MW reservoir, II 32 MW cascade, [[kulek…",
-        "target_exists": true
-      },
-      {
-        "slug": "master-thesis",
-        "title": "Master Thesis",
-        "category": "syntheses",
-        "context": "…sediment since commissioning in 1982 (storage-deficit, kulekhani-i).",
-        "target_exists": true
-      },
-      {
-        "slug": "storage-shortlist-compared",
-        "title": "Storage Shortlist Compared",
-        "category": "syntheses",
-        "context": "| kulekhani-i | 60 | 211 | n/a | n/a | 73.3 | 1.22 | n/a | n/a | n/a | n/…",
-        "target_exists": true
-      },
-      {
-        "slug": "data-plant-annual-generation",
-        "title": "Plant Annual Generation FY 2017/18–2025/26",
-        "category": "data",
-        "context": "| Kulekhani I | kulekhani-i | nea | 60 | 170.56 | 53.05 | 211 | 10.1 |",
-        "target_exists": true
-      }
-    ],
-    "kulekhani-ii": [
-      {
-        "slug": "kulekhani-cascade",
-        "title": "Kulekhani Cascade",
-        "category": "entities",
-        "context": "| Kulekhani II | 32 | Cascade | kulekhani-ii |",
-        "target_exists": true
-      },
-      {
-        "slug": "kulekhani-i",
-        "title": "Kulekhani I",
-        "category": "entities",
-        "context": "…ascade]] for the full three-plant system overview including kulekhani-ii (32 MW) and kulekhani-iii (14 MW). Combined generation…",
-        "target_exists": true
-      },
-      {
-        "slug": "kulekhani-iii",
-        "title": "Kulekhani III",
-        "category": "entities",
-        "context": "kulekhani-ii (32 MW), which sits below kulekhani-i (60 MW) and",
-        "target_exists": true
-      },
-      {
-        "slug": "storage-deficit",
-        "title": "Storage Deficit",
-        "category": "concepts",
-        "context": "…ng **106 MW** (Kulekhani I 60 MW reservoir, II 32 MW cascade, III 14 MW tail-end) with o…",
-        "target_exists": true
-      },
-      {
-        "slug": "data-plant-annual-generation",
-        "title": "Plant Annual Generation FY 2017/18–2025/26",
-        "category": "data",
-        "context": "| Kulekhani II | kulekhani-ii | nea | 32 | 74.95 | 26.39 | 104.6 | 9.4 |",
-        "target_exists": true
-      }
-    ],
-    "kulekhani-iii": [
-      {
-        "slug": "kulekhani-cascade",
-        "title": "Kulekhani Cascade",
-        "category": "entities",
-        "context": "| Kulekhani III | 14 | Cascade | kulekhani-iii |",
-        "target_exists": true
-      },
-      {
-        "slug": "kulekhani-i",
-        "title": "Kulekhani I",
-        "category": "entities",
-        "context": "…lant system overview including kulekhani-ii (32 MW) and kulekhani-iii (14 MW). Combined generation in FY 2081/82: 279.8 GWh acros…",
-        "target_exists": true
-      },
-      {
-        "slug": "kulekhani-ii",
-        "title": "Kulekhani II",
-        "category": "entities",
-        "context": "…ascade]] for the full three-plant system overview including kulekhani-iii (14 MW). Combined generation in FY 2081/82: 279.8 GWh.",
-        "target_exists": true
-      },
-      {
-        "slug": "storage-deficit",
-        "title": "Storage Deficit",
-        "category": "concepts",
-        "context": "…ani I]] 60 MW reservoir, II 32 MW cascade, III 14 MW tail-end) with original storage volume of **85.3 MCM*…",
-        "target_exists": true
-      },
-      {
-        "slug": "data-plant-annual-generation",
-        "title": "Plant Annual Generation FY 2017/18–2025/26",
-        "category": "data",
-        "context": "| Kulekhani III | kulekhani-iii | nea | 14 | 34.28 | 12.92 | 40.85 | 10.5 |",
-        "target_exists": true
-      }
-    ],
-    "marsyangdi": [
-      {
-        "slug": "kulekhani-iii",
-        "title": "Kulekhani III",
-        "category": "entities",
-        "context": "marsyangdi (69 MW, pure RoR), which generates in a similar GWh range",
-        "target_exists": true
-      },
-      {
-        "slug": "madhya-marsyangdi",
-        "title": "Madhya Marsyangdi",
-        "category": "entities",
-        "context": "marsyangdi — downstream PROR plant (69 MW, commissioned 1989)",
-        "target_exists": true
-      },
-      {
-        "slug": "marsyangdi-upper-220",
-        "title": "Marsyangdi Corridor Manang-Khudi-Udipur 220 kV",
-        "category": "entities",
-        "context": "marsyangdi",
-        "target_exists": true
-      },
-      {
-        "slug": "trishuli",
-        "title": "Trishuli",
-        "category": "entities",
-        "context": "applied to kali-gandaki-a (22 years old) and marsyangdi (36 years old)",
-        "target_exists": true
-      },
-      {
-        "slug": "buildability",
-        "title": "Buildability",
-        "category": "concepts",
-        "context": "…the decades-long path to operation. At the opposite scale, Marsyangdi (69 MW, 36 years old) demonstrates that aging units approac…",
-        "target_exists": true
-      },
-      {
-        "slug": "hybrid-siting-logic",
-        "title": "Hybrid Siting Logic",
-        "category": "concepts",
-        "context": "marsyangdi / madhya-marsyangdi — cascade co-location, 20–40 MWp co…",
-        "target_exists": true
-      },
-      {
-        "slug": "seasonal-mismatch",
-        "title": "Seasonal Mismatch",
-        "category": "concepts",
-        "context": "The pattern is visible plant by plant. Marsyangdi (69 MW) shows the monsoon-to-dry collapse even in a year at…",
-        "target_exists": true
-      },
-      {
-        "slug": "data-plant-annual-generation",
-        "title": "Plant Annual Generation FY 2017/18–2025/26",
-        "category": "data",
-        "context": "| Marsyangdi | marsyangdi | nea | 69 | 451.79 | 466.86 | 462.5 | 77.2 |",
+        "context": "…andate for Karnali-basin storage (mugu-karnali-storage, phukot-karnali)",
         "target_exists": true
       }
     ],
@@ -18228,14 +19472,14 @@
         "slug": "likhu-1",
         "title": "Likhu -1",
         "category": "entities",
-        "context": "Likhu Cascade Research Compilation",
+        "context": "…V line — khimti-dhalkebar-corridor | Stated in source | likhu-cascade-research-compilation (Key data extracted, Cascade bullet (all four plants share…",
         "target_exists": true
       },
       {
         "slug": "likhu-2",
         "title": "Likhu -2",
         "category": "entities",
-        "context": "Likhu Cascade Research Compilation",
+        "context": "…V line — khimti-dhalkebar-corridor | Stated in source | likhu-cascade-research-compilation (Key data extracted, Cascade bullet (all four plants share…",
         "target_exists": true
       },
       {
@@ -18249,14 +19493,14 @@
         "slug": "likhu-khola-a",
         "title": "Likhu Khola 'A",
         "category": "entities",
-        "context": "Likhu Cascade Research Compilation",
+        "context": "…V line — khimti-dhalkebar-corridor | Stated in source | likhu-cascade-research-compilation (Key data extracted, Cascade bullet (all four plants share…",
         "target_exists": true
       },
       {
         "slug": "likhu-4",
         "title": "Likhu-4",
         "category": "entities",
-        "context": "Likhu Cascade Research Compilation",
+        "context": "…V line — khimti-dhalkebar-corridor | Stated in source | likhu-cascade-research-compilation (Key data extracted, Cascade bullet (all four plants share…",
         "target_exists": true
       }
     ],
@@ -18301,6 +19545,15 @@
         "target_exists": true
       }
     ],
+    "damak-godak-phidim-132kv": [
+      {
+        "slug": "mai",
+        "title": "Mai",
+        "category": "entities",
+        "context": "…132 | Damak-Godak 132 kV, first section commissioned 2072 — damak-godak-phidim-132kv | Stated in source | nea-transmission-annual-book-2077…",
+        "target_exists": true
+      }
+    ],
     "care-ratings-sanima-mai": [
       {
         "slug": "mai",
@@ -18333,15 +19586,6 @@
         "target_exists": true
       }
     ],
-    "urja-khabar-generation-audit": [
-      {
-        "slug": "middle-tamor",
-        "title": "Middle Tamor",
-        "category": "entities",
-        "context": "Urja Khabar Generation Audit — IPP Generation vs Contracted",
-        "target_exists": true
-      }
-    ],
     "mai": [
       {
         "slug": "middle-tamor",
@@ -18369,6 +19613,15 @@
         "title": "Listed Hydropower Performance (Starter)",
         "category": "data",
         "context": "| Sanima Mai, mai | 2082/83 | — | 512.74 | 293.45 | 7.85 | unaudited-quarterl…",
+        "target_exists": true
+      }
+    ],
+    "urja-khabar-generation-audit": [
+      {
+        "slug": "middle-tamor",
+        "title": "Middle Tamor",
+        "category": "entities",
+        "context": "Urja Khabar Generation Audit — IPP Generation vs Contracted",
         "target_exists": true
       }
     ],
@@ -18436,19 +19689,84 @@
         "target_exists": true
       }
     ],
-    "phukot-karnali": [
+    "kimathanka-arun": [
       {
         "slug": "mugu-karnali-storage",
         "title": "Mugu Karnali Storage HEP",
         "category": "entities",
-        "context": "…ransmission bandwidth: upper-karnali (900 MW, stalled), phukot-karnali (426 MW, survey), nalsyau-gad (410 MW, survey), [[karna…",
+        "context": "kimathanka-arun — 450 MW, survey / study",
         "target_exists": true
       },
       {
-        "slug": "nalsyau-gad",
-        "title": "Nalsyau Gad",
+        "slug": "phukot-karnali",
+        "title": "Phukot Karnali",
         "category": "entities",
-        "context": "…andate for Karnali-basin storage (mugu-karnali-storage, phukot-karnali)",
+        "context": "kimathanka-arun — 450 MW, survey / study",
+        "target_exists": true
+      }
+    ],
+    "icimod-glacial-lake-inventory-2020": [
+      {
+        "slug": "mugu-karnali-storage",
+        "title": "Mugu Karnali Storage HEP",
+        "category": "entities",
+        "context": "…iver-network proximity, not a flood-routing result | high | icimod-glacial-lake-inventory-2020 |",
+        "target_exists": true
+      },
+      {
+        "slug": "super-tamor",
+        "title": "Super Tamor",
+        "category": "entities",
+        "context": "…iver-network proximity, not a flood-routing result | high | icimod-glacial-lake-inventory-2020 |",
+        "target_exists": true
+      },
+      {
+        "slug": "trishuli",
+        "title": "Trishuli",
+        "category": "entities",
+        "context": "…iver-network proximity, not a flood-routing result | high | icimod-glacial-lake-inventory-2020 |",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-marsyangdi-a",
+        "title": "Upper Marsyangdi A",
+        "category": "entities",
+        "context": "…iver-network proximity, not a flood-routing result | high | icimod-glacial-lake-inventory-2020 |",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-tamakoshi",
+        "title": "Upper Tamakoshi",
+        "category": "entities",
+        "context": "…iver-network proximity, not a flood-routing result | high | icimod-glacial-lake-inventory-2020 |",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-tamor",
+        "title": "Upper Tamor",
+        "category": "entities",
+        "context": "…iver-network proximity, not a flood-routing result | high | icimod-glacial-lake-inventory-2020 |",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-trishuli-3a",
+        "title": "Upper Trishuli 3A",
+        "category": "entities",
+        "context": "…iver-network proximity, not a flood-routing result | high | icimod-glacial-lake-inventory-2020 |",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-trishuli-3b",
+        "title": "Upper Trishuli 3B",
+        "category": "entities",
+        "context": "…iver-network proximity, not a flood-routing result | high | icimod-glacial-lake-inventory-2020 |",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-trishuli-1",
+        "title": "Upper Trishuli-1",
+        "category": "entities",
+        "context": "…iver-network proximity, not a flood-routing result | high | icimod-glacial-lake-inventory-2020 |",
         "target_exists": true
       }
     ],
@@ -18968,12 +20286,51 @@
         "target_exists": true
       }
     ],
+    "chilime-trishuli-220kv-transmission-line": [
+      {
+        "slug": "sanjen",
+        "title": "Sanjen",
+        "category": "entities",
+        "context": "…132 kV line to Chilime Hub, then Chilime-Trishuli 220 kV — chilime-trishuli-220kv-transmission-line | Stated in source | nea-annual-report-fy2025-26 (Sanje…",
+        "target_exists": true
+      },
+      {
+        "slug": "trishuli-cascade",
+        "title": "Trishuli Cascade",
+        "category": "entities",
+        "context": "…sponsorship patterns with several Trishuli projects via the chilime-trishuli-220kv-transmission-line.",
+        "target_exists": true
+      }
+    ],
     "dhalkebar-solar-1mw": [
       {
         "slug": "simara-solar",
         "title": "Solar Power Project, Simara 11 kV S/S",
         "category": "entities",
         "context": "dhalkebar-solar-1mw — 1 MW, operating",
+        "target_exists": true
+      }
+    ],
+    "tingla-132-33kv-substation": [
+      {
+        "slug": "solu",
+        "title": "Solu Hydropower Project",
+        "category": "entities",
+        "context": "| tingla-132-33kv-substation (Tingla) | 33 | 33 kV sub-transmission contingency arrangem…",
+        "target_exists": true
+      },
+      {
+        "slug": "data-substation-inventory",
+        "title": "Grid Substation Inventory",
+        "category": "data",
+        "context": "…place-anchors]] · data-layer-solar-plants-nea-awards · tingla-132-33kv-substation · markichowk-220-132kv-substation",
+        "target_exists": true
+      },
+      {
+        "slug": "data-nea-substation-capacity-fy2076-77",
+        "title": "NEA Substation Capacity FY 2076/77",
+        "category": "data",
+        "context": "tingla-132-33kv-substation, dhungesangu-basantapur-220-132kv, and",
         "target_exists": true
       }
     ],
@@ -19046,73 +20403,6 @@
         "title": "Super Tamor",
         "category": "entities",
         "context": "…pear in NEA's FY 2025/26 under-construction appendix, while middle-tamor (73 MW) is in the DoED operating register. [[tamor-storage]…",
-        "target_exists": true
-      }
-    ],
-    "tamor-storage": [
-      {
-        "slug": "super-tamor",
-        "title": "Super Tamor",
-        "category": "entities",
-        "context": "…middle-tamor (73 MW) is in the DoED operating register. tamor-storage (200 MW) is a separate storage proposal. See also the broad…",
-        "target_exists": true
-      },
-      {
-        "slug": "storage-shortlist-compared",
-        "title": "Storage Shortlist Compared",
-        "category": "syntheses",
-        "context": "| tamor-storage | 200 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a…",
-        "target_exists": true
-      }
-    ],
-    "upper-trishuli-3a": [
-      {
-        "slug": "super-trishuli",
-        "title": "Super Trishuli",
-        "category": "entities",
-        "context": "…\"Upper\". The Trishuli corridor hosts multiple named tiers: upper-trishuli-3a (60 MW), upper-trishuli-3b (37 MW), [[upper-trishuli-1]…",
-        "target_exists": true
-      },
-      {
-        "slug": "trishuli-cascade",
-        "title": "Trishuli Cascade",
-        "category": "entities",
-        "context": "| upper-trishuli-3a | 60 | Under construction | NEA |",
-        "target_exists": true
-      },
-      {
-        "slug": "trishuli-galchhi",
-        "title": "Trishuli Galchhi",
-        "category": "entities",
-        "context": "projects — including upper-trishuli-3a (60 MW), upper-trishuli-3b (37 MW),",
-        "target_exists": true
-      },
-      {
-        "slug": "buildability",
-        "title": "Buildability",
-        "category": "concepts",
-        "context": "…a]] (11-year build, $7.5M/MW, headrace tunnel collapse) and Upper Trishuli 3A (2024 flood destroyed gates and control room, 88-day outage…",
-        "target_exists": true
-      },
-      {
-        "slug": "q-design-discharge",
-        "title": "Q-Design Discharge",
-        "category": "concepts",
-        "context": "the NEA fleet as well as private IPPs. Upper Trishuli 3A (60 MW, 72.7% of design) and Trishuli (24 MW,…",
-        "target_exists": true
-      },
-      {
-        "slug": "bhotekoshi-trishuli-flood-2026",
-        "title": "Bhotekoshi–Trishuli Flood 2026",
-        "category": "syntheses",
-        "context": "upper-trishuli-3a — the underground-powerhouse rescue case",
-        "target_exists": true
-      },
-      {
-        "slug": "data-plant-annual-generation",
-        "title": "Plant Annual Generation FY 2017/18–2025/26",
-        "category": "data",
-        "context": "| Upper Trishuli 3A | upper-trishuli-3a | nea | 60 | 355.97 | 391.90 | 489.76 | 74.6 |",
         "target_exists": true
       }
     ],
@@ -19269,15 +20559,6 @@
         "target_exists": true
       }
     ],
-    "chilime-trishuli-220kv-transmission-line": [
-      {
-        "slug": "trishuli-cascade",
-        "title": "Trishuli Cascade",
-        "category": "entities",
-        "context": "…sponsorship patterns with several Trishuli projects via the chilime-trishuli-220kv-transmission-line.",
-        "target_exists": true
-      }
-    ],
     "uahel-upper-arun-project": [
       {
         "slug": "upper-arun",
@@ -19291,6 +20572,22 @@
         "title": "Decision Dossier — Climate-Risk Requirements in Hydropower Studies",
         "category": "interventions",
         "context": "…n. Dudhkoshi's lender record identifies a broad hazard set; uahel-upper-arun-project records current project parameters and preparation status b…",
+        "target_exists": true
+      }
+    ],
+    "api-power-disclosures": [
+      {
+        "slug": "upper-chameliya",
+        "title": "Upper Chameliya",
+        "category": "entities",
+        "context": "…Y 2025/26 (2082/83 BS) | 262.79 | 199.64 | 76.0% | 57.0%* | api-power-disclosures |",
+        "target_exists": true
+      },
+      {
+        "slug": "data-nepse-hydro-performance",
+        "title": "Listed Hydropower Performance (Starter)",
+        "category": "data",
+        "context": "…tract-versus-delivered tables in its audited annual report (api-power-disclosures, PDF p.50). Delivered vs contract is delivered ÷ contract (…",
         "target_exists": true
       }
     ],
@@ -19318,43 +20615,6 @@
         "title": "Upper Karnali",
         "category": "entities",
         "context": "Upper Karnali — PDA, Financial Closure & Court Record",
-        "target_exists": true
-      }
-    ],
-    "madhya-marsyangdi": [
-      {
-        "slug": "upper-marsyangdi-a",
-        "title": "Upper Marsyangdi A",
-        "category": "entities",
-        "context": "| Cascade position | Upstream of madhya-marsyangdi (70 MW) and Marsyangdi Besi (50 MW, under construction) |",
-        "target_exists": true
-      },
-      {
-        "slug": "hybrid-siting-logic",
-        "title": "Hybrid Siting Logic",
-        "category": "concepts",
-        "context": "marsyangdi / madhya-marsyangdi — cascade co-location, 20–40 MWp combined.",
-        "target_exists": true
-      },
-      {
-        "slug": "q-design-discharge",
-        "title": "Q-Design Discharge",
-        "category": "concepts",
-        "context": "other conservative-design, glacier-fed plants. Madhya Marsyangdi (70 MW, Tilicho-fed) achieves **107.6% of design** — the",
-        "target_exists": true
-      },
-      {
-        "slug": "seasonal-mismatch",
-        "title": "Seasonal Mismatch",
-        "category": "concepts",
-        "context": "…to-dry collapse even in a year at 97% of design generation; Madhya Marsyangdi (70 MW) and Upper Tamakoshi (456 MW) sh…",
-        "target_exists": true
-      },
-      {
-        "slug": "data-plant-annual-generation",
-        "title": "Plant Annual Generation FY 2017/18–2025/26",
-        "category": "data",
-        "context": "| Middle Marsyangdi | madhya-marsyangdi | nea | 70 | 427.91 | 451.58 | 398 | 73.6 |",
         "target_exists": true
       }
     ],
@@ -19459,22 +20719,6 @@
         "title": "Decision Dossier — Climate-Risk Requirements in Hydropower Studies",
         "category": "interventions",
         "context": "wecs-river-basin-plan-2024 documents strong wet–dry seasonality using model-derived ba…",
-        "target_exists": true
-      }
-    ],
-    "chameliya-attariya-132": [
-      {
-        "slug": "western-132-backbone",
-        "title": "Western Nepal 132 kV Backbone",
-        "category": "entities",
-        "context": "chameliya-attariya-132",
-        "target_exists": true
-      },
-      {
-        "slug": "data-layer-transmission-connected-traced-network",
-        "title": "Layer: Major Transmission Network",
-        "category": "data",
-        "context": "chameliya-attariya-132",
         "target_exists": true
       }
     ],
@@ -20796,29 +22040,6 @@
         "title": "Map Layer Labels",
         "category": "data",
         "context": "…floods, dry-season flow, sediment, and delta sensitivity. | data-layer-downstream-dependency-zones |",
-        "target_exists": true
-      }
-    ],
-    "chilime-annual-report-fy2078-79": [
-      {
-        "slug": "ipo-hydropower-bailout",
-        "title": "IPO Hydropower Bailout",
-        "category": "concepts",
-        "context": "chilime-annual-report-fy2078-79",
-        "target_exists": true
-      },
-      {
-        "slug": "figure-index",
-        "title": "Figure Index",
-        "category": "data",
-        "context": "…ed_energy_performance.svg) | SVG | q-design-discharge | chilime-annual-report-fy2078-79, care-ratings-sanima-mai, ukhl-annual-report | A sm…",
-        "target_exists": true
-      },
-      {
-        "slug": "data-plant-annual-generation",
-        "title": "Plant Annual Generation FY 2017/18–2025/26",
-        "category": "data",
-        "context": "…6]] PDF p.111; Chilime FY 2018/19, 2019/20 and 2021/22 from chilime-annual-report-fy2078-79; and Chameliya FY 2023/24 (133.968 GWh) from [[nea-generati…",
         "target_exists": true
       }
     ],
@@ -22644,22 +23865,6 @@
         "target_exists": true
       }
     ],
-    "tingla-132-33kv-substation": [
-      {
-        "slug": "data-substation-inventory",
-        "title": "Grid Substation Inventory",
-        "category": "data",
-        "context": "…place-anchors]] · data-layer-solar-plants-nea-awards · tingla-132-33kv-substation · markichowk-220-132kv-substation",
-        "target_exists": true
-      },
-      {
-        "slug": "data-nea-substation-capacity-fy2076-77",
-        "title": "NEA Substation Capacity FY 2076/77",
-        "category": "data",
-        "context": "tingla-132-33kv-substation, dhungesangu-basantapur-220-132kv, and",
-        "target_exists": true
-      }
-    ],
     "dhungesangu-basantapur-220-132kv": [
       {
         "slug": "data-nea-substation-capacity-fy2076-77",
@@ -22693,15 +23898,6 @@
         "title": "Listed Hydropower Performance (Starter)",
         "category": "data",
         "context": "| Api Power, upper-chameliya (40 MW plant) | 2082/83 | 75.97% of contract energy | 1,766…",
-        "target_exists": true
-      }
-    ],
-    "api-power-disclosures": [
-      {
-        "slug": "data-nepse-hydro-performance",
-        "title": "Listed Hydropower Performance (Starter)",
-        "category": "data",
-        "context": "…tract-versus-delivered tables in its audited annual report (api-power-disclosures, PDF p.50). Delivered vs contract is delivered ÷ contract (…",
         "target_exists": true
       }
     ],
@@ -22747,42 +23943,6 @@
         "title": "Open Data Catalog",
         "category": "data",
         "context": "start-here",
-        "target_exists": true
-      }
-    ],
-    "nea-annual-report-fy2019-20": [
-      {
-        "slug": "data-plant-annual-generation",
-        "title": "Plant Annual Generation FY 2017/18–2025/26",
-        "category": "data",
-        "context": "…history.** The Generation Directorate statistics tables in nea-annual-report-fy2019-20 (PDF p.43), nea-annual-report-fy2020-21 (PDF p.44) and…",
-        "target_exists": true
-      }
-    ],
-    "nea-annual-report-fy2020-21": [
-      {
-        "slug": "data-plant-annual-generation",
-        "title": "Plant Annual Generation FY 2017/18–2025/26",
-        "category": "data",
-        "context": "…stics tables in nea-annual-report-fy2019-20 (PDF p.43), nea-annual-report-fy2020-21 (PDF p.44) and nea-annual-report-fy2023-24 (PDF p.200)…",
-        "target_exists": true
-      }
-    ],
-    "nea-annual-report-fy2023-24": [
-      {
-        "slug": "data-plant-annual-generation",
-        "title": "Plant Annual Generation FY 2017/18–2025/26",
-        "category": "data",
-        "context": "…(PDF p.43), nea-annual-report-fy2020-21 (PDF p.44) and nea-annual-report-fy2023-24 (PDF p.200) print three years of actual generation per NEA…",
-        "target_exists": true
-      }
-    ],
-    "nea-annual-report-fy2022-23": [
-      {
-        "slug": "data-plant-annual-generation",
-        "title": "Plant Annual Generation FY 2017/18–2025/26",
-        "category": "data",
-        "context": "…report's tables are scanned images and were not extracted (nea-annual-report-fy2022-23).",
         "target_exists": true
       }
     ],

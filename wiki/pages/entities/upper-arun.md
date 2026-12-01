@@ -3,7 +3,7 @@ title: Upper Arun Hydroelectric Project
 type: entity
 category: hydropower-project
 created: 2026-04-20
-updated: 2026-11-24
+updated: 2026-12-02
 sources: [nea-transmission-annual-book-2077, nea-annual-report-fy2024-25, uahel-upper-arun-project, doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [pre-construction, hydropower, arun, storage-study, upper-arun]
 images:
@@ -59,6 +59,18 @@ The project has moved beyond the older FY 2019/20 study-stage description: UAHEL
 > with average annual energy of 4,518 GWh excluding eco-flow generation and
 > year-round minimum peaking of 697 MW for six hours daily at Q95 inflow.
 
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Pre-construction · **Plant class:** Hydro · pipeline
+
+**Provenance**
+
+- Project specs: NEA Annual Report FY 2025/26 (Upper Arun section, PDF pp.131-134); as of 2026-11-24
+
+<!-- generated:status:end -->
+
 ## Specifications
 
 | Field | Value |
@@ -74,6 +86,28 @@ The project has moved beyond the older FY 2019/20 study-stage description: UAHEL
 | Evacuation plan | 5.8 km 400 kV double-circuit line to Haitar substation |
 | Target construction entry | 2026 |
 | Target completion | December 2032 |
+
+<!-- generated:owner:start -->
+
+### Ownership
+
+- Owner / developer: Upper Arun Hydro-Electric Limited (NEA subsidiary)
+
+<!-- generated:owner:end -->
+
+<!-- generated:timeline:start -->
+
+## Performance / Timeline
+
+### Timeline
+
+| Date | Event | Status after | Source | Confidence |
+|---|---|---|---|---|
+| 2026-07-16 (BS 2083-03-32) | **Access road, tunnel, camp and hydraulic-model works progressing** (construction) — UAHEL reported preparatory infrastructure works and design review progressing; this does not establish main-works construction start. | pre-construction | [NEA Annual Report FY 2025/26 (A Year in Review)](https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf) | medium |
+
+_Events last verified 2026-11-25._
+
+<!-- generated:timeline:end -->
 
 ## Significance
 

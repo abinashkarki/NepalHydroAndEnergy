@@ -2,7 +2,7 @@
 title: Kokhajor-1
 type: entity
 created: 2026-04-20
-updated: 2026-12-01
+updated: 2026-12-02
 generator: specs-refresh
 page_quality: brief
 sources: [jica-ipsdp-main-report-vol2]
@@ -69,14 +69,6 @@ Kokhajor-1 is a 111.5 MW JICA promising-storage candidate in the Koshi basin. It
 
 <!-- generated:specs:end -->
 
-<!-- generated:sources:start -->
-
-## Sources
-
-- [[jica-ipsdp-main-report-vol2|JICA IPSDP Final Report Annexes (Vol. 2)]]
-
-<!-- generated:sources:end -->
-
 ## Significance
 
 Kokhajor-1 contributes **94.1 GWh** of dry-season energy from **278.9 GWh** annual energy, a **33.7%** dry share. That is the point of the project in the wiki: it is not a top-capacity candidate, but it helps show that smaller storage sites can have strong seasonal value.
@@ -88,6 +80,18 @@ Its analytical role is portfolio logic. Nepal's storage deficit will not be solv
 Kokhajor-1 is a planning candidate from the JICA/NEA storage material. The current wiki evidence set does not carry a confirmed construction start, developer award, or COD target.
 
 The next useful evidence would be an updated feasibility package, project sponsor, environmental review, grid-interconnection plan, and whether it remains in the preferred storage portfolio after newer screening.
+
+<!-- generated:status:start -->
+
+### Data (generated)
+
+**Status:** Survey / study · **Plant class:** Storage · candidate
+
+**Provenance**
+
+- Project specs: JICA Storage Master Plan Vol 2, Salient Features (E-06, p.10-101); as of 2026-11-24
+
+<!-- generated:status:end -->
 
 ## Limitations & Controversies
 
@@ -105,3 +109,11 @@ The current record is planning-stage. It does not verify a developer award, acti
 - [[storage-deficit]]
 - [[firm-power]]
 - [[data-layer-storage-shortlist]]
+
+<!-- generated:sources:start -->
+
+## Sources
+
+- [[jica-ipsdp-main-report-vol2|JICA IPSDP Final Report Annexes (Vol. 2)]]
+
+<!-- generated:sources:end -->

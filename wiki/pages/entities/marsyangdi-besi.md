@@ -2,7 +2,7 @@
 title: Marsyangdi Besi
 type: entity
 created: 2026-04-20
-updated: 2026-05-06
+updated: 2026-12-02
 sources: []
 tags: [project, licensed, gandaki, lamjung]
 images: []
@@ -13,6 +13,19 @@ page_quality: record
 # Marsyangdi Besi
 
 50 MW · generation licence recorded; delivery status unverified · on the Marsyangdi · in Lamjung district.
+
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Pre-construction · **Plant class:** Hydro · pipeline
+
+**Provenance**
+
+- Project specs: DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), generation licence rec 206 (50 MW, issued 2074-06-01 BS); construction not evidenced; as of 2026-12-01
+- DoED registry overlay: Generation licence; DoED table updated 2026-07-02; exact name match (high confidence). The two sources differ on status; the curated project-specs value is shown above
+
+<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -29,13 +42,13 @@ page_quality: record
 
 <!-- generated:specs:end -->
 
-<!-- generated:sources:start -->
+<!-- generated:owner:start -->
 
-## Sources
+### Ownership
 
-_No primary sources have been linked yet._
+- Owner / developer: Divyajyoti Hydropower Ltd.
 
-<!-- generated:sources:end -->
+<!-- generated:owner:end -->
 
 ## Notes
 
@@ -49,3 +62,11 @@ _No primary sources have been linked yet._
 ## Related
 
 - [[gandaki-basin]]
+
+<!-- generated:sources:start -->
+
+## Sources
+
+_No primary sources have been linked yet._
+
+<!-- generated:sources:end -->

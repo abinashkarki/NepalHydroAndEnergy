@@ -864,6 +864,15 @@ def owner_key(ctx_row: dict, is_solar: bool) -> tuple[str, str]:
 
 MAX_OTHER_PLANTS = 25
 
+# Company slugs whose wiki page lives under a different slug.
+COMPANY_PAGE_ALIASES = {"nepal-electricity-authority": "nea"}
+
+
+def company_page_slug(company_slug: str, d) -> str:
+    """Return the entity page slug for a company, or "" if it has no page."""
+    page = COMPANY_PAGE_ALIASES.get(company_slug, company_slug)
+    return page if page and page in d.plant_slugs else ""
+
 
 def render_owner(ctx: Context) -> str | None:
     d = ctx.data
@@ -877,8 +886,9 @@ def render_owner(ctx: Context) -> str | None:
     name = cell((company or {}).get("company_name") or display)
     company_slug = (company or {}).get("company_slug") or row.get("owner_company_slug", "")
     parts = [f"- Owner / developer: {name}"]
-    if company_slug and company_slug in d.plant_slugs:
-        parts[0] = f"- Owner / developer: [[{company_slug}|{name}]]"
+    page = company_page_slug(company_slug, d)
+    if page:
+        parts[0] = f"- Owner / developer: [[{page}|{name}]]"
     if is_solar and ctx.solar.get("developer_type"):
         parts[0] += f" ({cell(ctx.solar['developer_type'])})"
     ticker = row.get("nepse_ticker") or (company or {}).get("nepse_ticker", "")
@@ -893,12 +903,14 @@ def render_owner(ctx: Context) -> str | None:
     for slug, r in pool.items():
         if slug == ctx.slug or slug not in d.plant_slugs:
             continue
+        if r.get("plant_class") == "umbrella":
+            continue  # umbrella pages aggregate member plants; listing them double-counts capacity
         k, _ = owner_key(r, is_solar)
         if (key and k == key) or (company and r.get("owner_company_slug") == company.get("company_slug")):
             others[slug] = _plant_summary(r, is_solar)
     if company:
         for s in split_list(company.get("plants") or company.get("plants_owned") or company.get("project_slugs")):
-            if s != ctx.slug and s in d.plant_slugs and s not in others:
+            if s != ctx.slug and s in d.plant_slugs and s not in others and (d.specs.get(s) or {}).get("plant_class") != "umbrella":
                 others[s] = _plant_summary(d.specs.get(s) or d.solar.get(s) or {}, s in d.solar and s not in d.specs)
     if others:
         def cap_of(item: tuple[str, str]) -> float:

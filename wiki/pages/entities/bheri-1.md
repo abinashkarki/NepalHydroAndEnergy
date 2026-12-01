@@ -2,7 +2,7 @@
 title: Bheri-1 HEP
 type: entity
 created: 2026-04-20
-updated: 2026-05-13
+updated: 2026-12-02
 sources: [moewri-ipsdp-exec-summary-2025]
 tags: [project, top-capacity, survey, karnali, rukum_w]
 images: []
@@ -33,6 +33,14 @@ Bheri-1 HEP is a 440 MW survey-stage project on the Bheri in Rukum West, promote
 | Promoter | Gezhouba Group Power Investment Nepal Pvt. Ltd. |
 
 <!-- generated:specs:end -->
+
+<!-- generated:owner:start -->
+
+### Ownership
+
+- Owner / developer: Gezhouba Group Power Investment Nepal Pvt. Ltd.
+
+<!-- generated:owner:end -->
 
 ## Significance
 

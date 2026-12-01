@@ -2,7 +2,7 @@
 title: Lower Solu Hydropower Project
 type: entity
 created: 2026-04-20
-updated: 2026-11-24
+updated: 2026-12-02
 sources: [sahas-urja-benchmark-icra-2026, doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, operating, koshi, solukhumbu]
 images: []
@@ -19,6 +19,19 @@ Lower Solu is an 82 MW run-of-river hydropower project under construction in the
 ## Summary
 
 **Lower Solu is an 82 MW run-of-river hydropower project under construction on the Solu Khola in Solukhumbu district, part of the Dudh Koshi river system.** It enters a corridor with an established capital-efficiency benchmark set by Sahas Urja's 86 MW Solu Khola project. The page tracks it as a build-cost-discipline case study using the current ICRA/Sahas Urja source set.
+
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Operating · **Plant class:** Hydro · operating
+
+**Provenance**
+
+- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 118, COD 2082-04-24 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 181; project_type: wiki page text; num_units, unit_capacity_mw, turbine_type=Kantipur 2025-07-26 "output of Lower Solu connected to national transmission system" (two 41 MW Pelton turbines); head and discharge not entered because profiles conflict; as of 2026-12-01
+- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
+
+<!-- generated:status:end -->
 
 ## Solu Corridor
 
@@ -49,6 +62,15 @@ The single most important variable determining Lower Solu's financial outcome is
 | Province | Province No 1 |
 
 <!-- generated:specs:end -->
+
+<!-- generated:owner:start -->
+
+### Ownership
+
+- Owner / developer: Solu Hydropower Limited
+- NEPSE ticker: SOHL
+
+<!-- generated:owner:end -->
 
 ## Related
 

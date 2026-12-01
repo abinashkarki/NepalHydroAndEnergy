@@ -2,7 +2,7 @@
 title: Andhi Khola
 type: entity
 created: 2026-04-20
-updated: 2026-05-13
+updated: 2026-12-02
 generator: manual
 page_quality: brief
 sources: [jica-ipsdp-main-report-vol2, wb-ganges-strategic-basin-assessment]
@@ -49,15 +49,6 @@ This page tracks the **180 MW Andhi Khola storage candidate** from the JICA/MP20
 | Total storage | 336.5 MCM |
 | Effective storage | 238.7 MCM |
 
-<!-- generated:sources:start -->
-
-## Sources
-
-- [[nea-transmission-annual-book-2077|NEA Transmission Annual Book 2077]]
-- [[jica-ipsdp-main-report-vol2|JICA IPSDP Final Report Annexes (Vol. 2)]]
-
-<!-- generated:sources:end -->
-
 ## Significance
 
 Andhi Khola matters because it is one of the smaller storage candidates that still looks systemically relevant in Nepal's dry-season problem. At **180 MW** and **137.1 GWh** of dry-season energy, it is not a mega-project like [[budhigandaki]] or [[dudhkoshi-storage]], but it is large enough to matter in a portfolio of medium storage assets.
@@ -69,6 +60,19 @@ It is also a useful discipline case for the wiki itself: river-name continuity d
 The storage-candidate figures come from the JICA/NEA master-plan screening material and should be read as **planning-stage values**, not an active construction programme. The candidate remains a **survey-stage storage concept** in this wiki's project-specs dataset.
 
 The separate 9.4 MW operating plant on the river may still appear in some mapped operating inventories. That operating asset is evidence that the river already hosts generation; it is **not** the same project as this 180 MW storage candidate.
+
+<!-- generated:status:start -->
+
+### Data (generated)
+
+**Status:** Survey / study · **Plant class:** Storage · candidate
+
+**Provenance**
+
+- Project specs: JICA Storage Master Plan Vol 2, Salient Features (C-08, p.10-110); as of 2026-11-24
+- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence). The two sources differ on status; the curated project-specs value is shown above
+
+<!-- generated:status:end -->
 
 ## Limitations & Controversies
 
@@ -88,3 +92,12 @@ The current map anchor for `andhi-khola` should be interpreted conservatively. I
 - [[stranded-generation]]
 - [[data-layer-storage-shortlist]]
 - [[data-layer-priority-watchlist]]
+
+<!-- generated:sources:start -->
+
+## Sources
+
+- [[nea-transmission-annual-book-2077|NEA Transmission Annual Book 2077]]
+- [[jica-ipsdp-main-report-vol2|JICA IPSDP Final Report Annexes (Vol. 2)]]
+
+<!-- generated:sources:end -->

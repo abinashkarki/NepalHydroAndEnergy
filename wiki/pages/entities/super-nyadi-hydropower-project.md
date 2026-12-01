@@ -2,7 +2,7 @@
 title: Super Nyadi Hydropower Project
 type: entity
 created: 2026-04-20
-updated: 2026-04-20
+updated: 2026-12-02
 sources: []
 tags: [project, licensed, lamjung]
 images: []
@@ -16,6 +16,19 @@ page_quality: record
 
 > [!note] **Disambiguation**
 > "Super" is the official Nepal DoED/MoE registry tier — distinct from "Upper". On the same Nyadi river, [[nyadi-khola]] (30 MW) is a separate under-construction project. Super Nyadi is the larger downstream plant in the Nyadi cascade.
+
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Pre-construction · **Plant class:** Hydro · pipeline
+
+**Provenance**
+
+- Project specs: DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), generation licence rec 204 (40.27 MW, issued 2074-05-14 BS); construction not evidenced; as of 2026-12-01
+- DoED registry overlay: Generation licence; DoED table updated 2026-07-02; exact name match (high confidence). The two sources differ on status; the curated project-specs value is shown above
+
+<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -31,6 +44,14 @@ page_quality: record
 | Province | Gandaki Pradesh |
 
 <!-- generated:specs:end -->
+
+<!-- generated:owner:start -->
+
+### Ownership
+
+- Owner / developer: Siuri Nyadi Power Ltd
+
+<!-- generated:owner:end -->
 
 ## Notes
 

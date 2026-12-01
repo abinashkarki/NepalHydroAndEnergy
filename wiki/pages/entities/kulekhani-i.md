@@ -2,7 +2,7 @@
 title: Kulekhani I
 type: entity
 created: 2026-05-04
-updated: 2026-05-13
+updated: 2026-12-02
 sources: [nea-annual-report-fy2024-25]
 tags: [project, operating, storage, reservoir, makawanpur]
 images: []
@@ -21,6 +21,19 @@ page_quality: brief
 
 **Kulekhani I is Nepal's 60 MW upper reservoir hydropower plant and the anchor of the country's only operating storage cascade.** The page documents its seasonal-shifting role, FY 2081/82 operating data, and sedimentation evidence.
 
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Operating · **Plant class:** Storage · operating
+
+**Provenance**
+
+- Project specs: NEA Annual Report FY 2024/25 (Generation Directorate station summary table and station narratives pp. 13-14); NEA Annual Report FY 2025/26 Generation O&M section; 2 x 30 MW; design energy 165 GWh primary + 46 GWh secondary = 211 GWh; 114 m rockfill dam, 85.3 MCM gross and 73.3 MCM live storage (see kulekhani-cascade row sources); COD 1982. Turbine type left blank: wiki page says Francis but the NEA station table text suggests Pelton at 550 m rated head, unresolved.; design_discharge_m3s, turbine_type=nea-annual-report-fy2025-26 PDF p.187 (NEA power-station salient table): 6.05 m3/s per unit x 2 units, vertical Pelton, rated head 550 m; as of 2026-12-01
+- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
+
+<!-- generated:status:end -->
+
 <!-- generated:specs:start -->
 
 ## Specifications
@@ -36,13 +49,38 @@ page_quality: brief
 
 <!-- generated:specs:end -->
 
-<!-- generated:sources:start -->
+<!-- generated:owner:start -->
 
-## Sources
+### Ownership
 
-- [[nea-annual-report-fy2024-25|NEA Annual Report FY 2024/25]]
+- Owner / developer: [[nea|Nepal Electricity Authority]]
 
-<!-- generated:sources:end -->
+Other plants owned by this company:
+
+- [[tamor-storage]] — 200 MW, survey / study
+- [[kali-gandaki-a]] — 144 MW, operating
+- [[madhya-marsyangdi]] — 70 MW, operating
+- [[marsyangdi]] — 69 MW, operating
+- [[upper-trishuli-3a]] — 60 MW, operating
+- [[kulekhani-ii]] — 32 MW, operating
+- [[chameliya-hydropower]] — 30 MW, operating
+- [[trishuli]] — 24 MW, operating
+- [[kulekhani-iii]] — 14 MW, operating
+
+<!-- generated:owner:end -->
+
+<!-- generated:grid:start -->
+
+### Grid evacuation
+
+| Substation | kV | Line / corridor | Basis | Source |
+|---|---|---|---|---|
+| Siuchatar | 66 | Balaju-Siuchatar-KL1 P/S, double circuit, 72 km | Stated in source | [[nea-annual-report-fy2025-26]] (Appendix, Existing High Voltage Transmission Lines, 66 kV list no. 9, printed p.199) |
+| Hetauda | 66 | KL1 P/S-Hetauda-Simara, double circuit, 104 km | Stated in source | [[nea-annual-report-fy2025-26]] (Appendix, Existing High Voltage Transmission Lines, 66 kV list no. 10, printed p.199) |
+
+_Connection points last checked 2026-12-02. Only connections stated in a cited source are shown._
+
+<!-- generated:grid:end -->
 
 ## Specifications (NEA FY 2081/82)
 
@@ -221,6 +259,29 @@ annual sedimentation rate from 13.3 t/ha/yr (2002) to 4.8 t/ha/yr (2018).
 But the cumulative capacity loss continues — and no intervention deployed
 to date has reversed it.
 
+<!-- generated:performance:start -->
+
+## Performance / Timeline
+
+### Performance
+
+| Fiscal year | Design (GWh) | Delivered (GWh) | % of design | Implied PLF | Source |
+|---|---|---|---|---|---|
+| FY 2017/18 | 211 | 62.13 | 29.4% | 11.8% | [[nea-annual-report-fy2019-20]] |
+| FY 2018/19 | 211 | 91.18 | 43.2% | 17.3% | [[nea-annual-report-fy2020-21]] |
+| FY 2019/20 | 211 | 162.97 | 77.2% | 31.0% | [[nea-annual-report-fy2020-21]] |
+| FY 2020/21 | 211 | 195.16 | 92.5% | 37.1% | [[nea-annual-report-fy2020-21]] |
+| FY 2021/22 | 211 | 82.69 | 39.2% | 15.7% | [[nea-annual-report-fy2023-24]] |
+| FY 2022/23 | 211 | 127.76 | 60.5% | 24.3% | [[nea-annual-report-fy2023-24]] |
+| FY 2023/24 | 211 | 103.68 | 49.1% | 19.7% | [[nea-annual-report-fy2023-24]] |
+| FY 2024/25 | 211† | 170.56 | 80.8% | 32.5% | [[nea-annual-report-fy2024-25]] |
+| FY 2025/26 | 211 | 53.05 | 25.1% | 10.1% | [[nea-annual-report-fy2025-26]] |
+
+- † Design energy taken from the project specs table, not the source row.
+- Locators: FY 2017/18: PDF p.43 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2074/75; design generation column same row · FY 2018/19: PDF p.44 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2075/76; design generation column same row · FY 2019/20: PDF p.44 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2076/77; design generation column same row · FY 2020/21: PDF p.44 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2077/78; design generation column same row · FY 2021/22: PDF p.200 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2078/79; design generation column same row · FY 2022/23: PDF p.200 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2079/80; design generation column same row · FY 2023/24: PDF p.200 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2080/81; design generation column same row · FY 2024/25: PDF p.155 Generation Directorate monthly energy generation table (Total Actual, MWh); capacity p.154 · FY 2025/26: PDF p.186 Generation Directorate monthly energy generation table (Total Actual, MWh); capacity p.185; design generation plant fact-sheet p.27
+
+<!-- generated:performance:end -->
+
 ## Limitations & Controversies
 
 Kulekhani I is well documented relative to many entity pages, but its storage-loss figures come from multiple measurement and modeling frames that should not be casually merged. Current live storage, sedimentation rate, operating rule curves, dredging feasibility, and climate-era inflow reliability require updated technical verification before using the page for project-design benchmarking.
@@ -235,3 +296,11 @@ Kulekhani I is well documented relative to many entity pages, but its storage-lo
 - [[sediment-as-design-constraint]] — reservoir sedimentation dynamics
 - [[tanahu-hydropower]] — next proposed reservoir (140 MW, under construction)
 - [[dudhkoshi-storage]] — long-term storage development (635 MW)
+
+<!-- generated:sources:start -->
+
+## Sources
+
+- [[nea-annual-report-fy2024-25|NEA Annual Report FY 2024/25]]
+
+<!-- generated:sources:end -->

@@ -2,7 +2,7 @@
 title: Sun Koshi No.3
 type: entity
 created: 2026-04-20
-updated: 2026-12-01
+updated: 2026-12-02
 generator: specs-refresh
 page_quality: brief
 sources: [jica-ipsdp-main-report-vol2, moewri-ipsdp-exec-summary-2025]
@@ -73,15 +73,6 @@ Sun Koshi No.3 is a 536 MW JICA promising-storage candidate in the Koshi basin. 
 
 <!-- generated:specs:end -->
 
-<!-- generated:sources:start -->
-
-## Sources
-
-- [[jica-ipsdp-main-report-vol2|JICA IPSDP Final Report Annexes (Vol. 2)]]
-- [[moewri-ipsdp-exec-summary-2025|MoEWRI IPSDP Executive Summary]]
-
-<!-- generated:sources:end -->
-
 ## Significance
 
 Sun Koshi No.3 has **1,220 MCM** total storage, **555 MCM** effective storage, and **335.9 GWh** of dry-season energy in the storage-shortlist table. Its dry share, **17.8%**, is lower than Nalsyau Gad, Dudhkoshi, or Kokhajor-1, so the case for the project rests more on total reservoir block and basin position than on dry-share efficiency.
@@ -94,9 +85,31 @@ Sun Koshi No.3 is a planning candidate, not an active construction project in th
 
 Watch for updated feasibility, developer structure, environmental approvals, financing, and how the project is treated in relation to downstream river regulation and cross-border hydrology concerns.
 
+<!-- generated:status:start -->
+
+### Data (generated)
+
+**Status:** Survey / study · **Plant class:** Storage · candidate
+
+**Provenance**
+
+- Project specs: JICA Storage Master Plan Vol 2, Salient Features (E-17, p.10-104); as of 2026-11-24
+
+<!-- generated:status:end -->
+
 ## Map Interpretation
 
 The current map marker is a river anchor. Use it for basin and strategic comparison, not for final dam-axis or reservoir-boundary analysis.
+
+<!-- generated:blockers:start -->
+
+## Blockers & Risks
+
+| Category | Status | Blocked milestone | Detail | Last verified | Source |
+|---|---|---|---|---|---|
+| licence | monitoring | Survey licence renewal | Survey licence #1255 validity ends 2083-08-24 BS (2026-12-10). | 2026-12-01 | [DoED survey licence register](https://doed.gov.np/pages/hydromorethan1) |
+
+<!-- generated:blockers:end -->
 
 ## Limitations & Controversies
 
@@ -114,3 +127,12 @@ The page treats Sun Koshi No.3 as a planning candidate and does not confirm upda
 - [[dudhkoshi-storage]]
 - [[data-ipsdp-milestone-ladder-2022-2040]]
 - [[data-layer-storage-shortlist]]
+
+<!-- generated:sources:start -->
+
+## Sources
+
+- [[jica-ipsdp-main-report-vol2|JICA IPSDP Final Report Annexes (Vol. 2)]]
+- [[moewri-ipsdp-exec-summary-2025|MoEWRI IPSDP Executive Summary]]
+
+<!-- generated:sources:end -->

@@ -2,7 +2,7 @@
 title: Madme Khola
 type: entity
 created: 2026-11-24
-updated: 2026-11-24
+updated: 2026-12-02
 sources: [doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, operating, gandaki, kaski]
 images: []
@@ -13,6 +13,19 @@ page_quality: record
 # Madme Khola
 
 24 MW · operating (DoED operating record) · on the Madme Khola · in Kaski district.
+
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Operating · **Plant class:** Hydro · operating
+
+**Provenance**
+
+- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 299, COD 2082-09-12 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 181; NEA appendix spells it Madame Khola (Kaski); as of 2026-11-24
+- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
+
+<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -42,14 +55,13 @@ page_quality: record
 
 <!-- generated:specs:end -->
 
-<!-- generated:sources:start -->
+<!-- generated:owner:start -->
 
-## Sources
+### Ownership
 
-- [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
-- [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
+- Owner / developer: Madme Khola Hydropower Ltd.
 
-<!-- generated:sources:end -->
+<!-- generated:owner:end -->
 
 ## Notes
 
@@ -62,3 +74,12 @@ page_quality: record
 - [[gandaki-basin]]
 - [[run-of-river-hydropower]]
 - [[data-layer-hydropower-operating]]
+
+<!-- generated:sources:start -->
+
+## Sources
+
+- [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
+- [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
+
+<!-- generated:sources:end -->

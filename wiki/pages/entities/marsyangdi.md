@@ -2,7 +2,7 @@
 title: Marsyangdi
 type: entity
 created: 2026-04-20
-updated: 2026-11-24
+updated: 2026-12-02
 sources: [nea-transmission-annual-book-2077, nea-annual-report-fy2024-25, jica-ipsdp-main-report-vol2, doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, operating, gandaki, gorkha]
 images:
@@ -61,6 +61,19 @@ page_quality: brief
 
 69 MW · operating · on the Marsyangdi · in Gorkha district.
 
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Operating · **Plant class:** Hydro · operating
+
+**Provenance**
+
+- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 1_gtd, COD 2046-07-20 BS; NEA FY 2025/26 Annual Report, Generation Directorate "Summary of NEA Owned Power Plants" appendix p. 178 (type, design generation, runner, year); 3 units per entity page; design_discharge_m3s=nea-annual-report-fy2025-26 PDF p.187 (NEA power-station salient table): 30.5 m3/s per unit x 3 units; net head 90.5 m only, gross head not stated; as of 2026-12-01
+- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
+
+<!-- generated:status:end -->
+
 <!-- generated:specs:start -->
 
 ## Specifications
@@ -77,17 +90,38 @@ page_quality: brief
 
 <!-- generated:specs:end -->
 
-<!-- generated:sources:start -->
+<!-- generated:owner:start -->
 
-## Sources
+### Ownership
 
-- [[nea-transmission-annual-book-2077|NEA Transmission Annual Book 2077]]
-- [[nea-annual-report-fy2024-25|NEA Annual Report FY 2024/25]]
-- [[jica-ipsdp-main-report-vol2|JICA IPSDP Final Report Annexes (Vol. 2)]]
-- [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
-- [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
+- Owner / developer: [[nea|Nepal Electricity Authority]]
 
-<!-- generated:sources:end -->
+Other plants owned by this company:
+
+- [[tamor-storage]] — 200 MW, survey / study
+- [[kali-gandaki-a]] — 144 MW, operating
+- [[madhya-marsyangdi]] — 70 MW, operating
+- [[kulekhani-i]] — 60 MW, operating
+- [[upper-trishuli-3a]] — 60 MW, operating
+- [[kulekhani-ii]] — 32 MW, operating
+- [[chameliya-hydropower]] — 30 MW, operating
+- [[trishuli]] — 24 MW, operating
+- [[kulekhani-iii]] — 14 MW, operating
+
+<!-- generated:owner:end -->
+
+<!-- generated:grid:start -->
+
+### Grid evacuation
+
+| Substation | kV | Line / corridor | Basis | Source |
+|---|---|---|---|---|
+| Bharatpur | 132 | Bharatpur-Marsyangdi P/S, single circuit, 25 km | Stated in source | [[nea-annual-report-fy2025-26]] (Appendix, Existing High Voltage Transmission Lines, 132 kV list no. 7, printed p.197) |
+| Siuchatar | 132 | Marsyangdi P/S-Suichatar, single circuit, 84 km | Stated in source | [[nea-annual-report-fy2025-26]] (Appendix, Existing High Voltage Transmission Lines, 132 kV list no. 9, printed p.197) |
+
+_Connection points last checked 2026-12-02. Only connections stated in a cited source are shown._
+
+<!-- generated:grid:end -->
 
 ## Specifications (NEA FY 2081/82)
 
@@ -166,6 +200,29 @@ crane wire rope, shaft seals — these are not routine wear items. They
 are the visible surface of an aging electromechanical fleet that NEA's
 capital budget will eventually need to confront at scale.
 
+<!-- generated:performance:start -->
+
+## Performance / Timeline
+
+### Performance
+
+| Fiscal year | Design (GWh) | Delivered (GWh) | % of design | Implied PLF | Source |
+|---|---|---|---|---|---|
+| FY 2017/18 | 462.5 | 447.49 | 96.8% | 74.0% | [[nea-annual-report-fy2019-20]] |
+| FY 2018/19 | 462.5 | 475.18 | 102.7% | 78.6% | [[nea-annual-report-fy2020-21]] |
+| FY 2019/20 | 462.5 | 443.85 | 96.0% | 73.4% | [[nea-annual-report-fy2020-21]] |
+| FY 2020/21 | 462.5 | 398.92 | 86.3% | 66.0% | [[nea-annual-report-fy2020-21]] |
+| FY 2021/22 | 467.45 | 464.27 | 99.3% | 76.8% | [[nea-annual-report-fy2023-24]] |
+| FY 2022/23 | 467.45 | 434.56 | 93.0% | 71.9% | [[nea-annual-report-fy2023-24]] |
+| FY 2023/24 | 467.45 | 446.08 | 95.4% | 73.8% | [[nea-annual-report-fy2023-24]] |
+| FY 2024/25 | 462.5† | 451.79 | 97.7% | 74.7% | [[nea-annual-report-fy2024-25]] |
+| FY 2025/26 | 462.5 | 466.86 | 100.9% | 77.2% | [[nea-annual-report-fy2025-26]] |
+
+- † Design energy taken from the project specs table, not the source row.
+- Locators: FY 2017/18: PDF p.43 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2074/75; design generation column same row · FY 2018/19: PDF p.44 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2075/76; design generation column same row · FY 2019/20: PDF p.44 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2076/77; design generation column same row · FY 2020/21: PDF p.44 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2077/78; design generation column same row · FY 2021/22: PDF p.200 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2078/79; design generation column same row · FY 2022/23: PDF p.200 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2079/80; design generation column same row · FY 2023/24: PDF p.200 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2080/81; design generation column same row · FY 2024/25: PDF p.155 Generation Directorate monthly energy generation table (Total Actual, MWh); capacity p.154 · FY 2025/26: PDF p.186 Generation Directorate monthly energy generation table (Total Actual, MWh); capacity p.185; design generation plant fact-sheet p.26
+
+<!-- generated:performance:end -->
+
 ## Limitations & Controversies
 
 **Aging fleet anchor.** At 36 years, Marsyangdi is the second-oldest large NEA plant still in regular service. The Unit 2 overhaul completed in FY 2081/82 is routine, but the plant approaches an age where full electromechanical replacement becomes a binary decision. Every rehab introduces outage risk during dry season — precisely when [[storage-deficit]] exposure peaks.
@@ -184,3 +241,15 @@ capital budget will eventually need to confront at scale.
 - [[claim-mw-not-equal-value]] — nameplate vs delivered energy
 - [[gandaki-basin]] — basin context; the Marsyangdi cascade feeds the Narayani
 - [[run-of-river-hydropower]]
+
+<!-- generated:sources:start -->
+
+## Sources
+
+- [[nea-transmission-annual-book-2077|NEA Transmission Annual Book 2077]]
+- [[nea-annual-report-fy2024-25|NEA Annual Report FY 2024/25]]
+- [[jica-ipsdp-main-report-vol2|JICA IPSDP Final Report Annexes (Vol. 2)]]
+- [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
+- [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
+
+<!-- generated:sources:end -->

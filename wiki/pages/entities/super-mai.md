@@ -2,7 +2,7 @@
 title: Super Mai Hydropower Project
 type: entity
 created: 2026-05-04
-updated: 2026-12-01
+updated: 2026-12-02
 sources: []
 tags: [project, operating, ilam]
 images: []
@@ -16,6 +16,19 @@ page_quality: record
 
 > [!note] **Disambiguation**
 > "Super" is the official Nepal DoED/MoE registry tier — distinct from "Upper". On the same Mai Khola in Ilam, [[mai]] (22 MW) is an operating plant, while Super Mai (7.8 MW) and [[super-mai-a]] (9.6 MW) are smaller operating plants. These are separate assets with different promoters and PPAs.
+
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Operating · **Plant class:** Hydro · operating
+
+**Provenance**
+
+- Project specs: DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), operating record rec 188 (7.8 MW, licence 2073-11-30 BS, COD 2075-07-11 BS = 2018); as of 2026-12-01
+- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
+
+<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -31,6 +44,14 @@ page_quality: record
 | Province | Province No 1 |
 
 <!-- generated:specs:end -->
+
+<!-- generated:owner:start -->
+
+### Ownership
+
+- Owner / developer: Supermai Hydropower Pvt. Ltd.
+
+<!-- generated:owner:end -->
 
 ## Notes
 

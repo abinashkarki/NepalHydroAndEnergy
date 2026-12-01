@@ -2,7 +2,7 @@
 title: Khimti -I
 type: entity
 created: 2026-04-20
-updated: 2026-11-24
+updated: 2026-12-02
 sources: [jica-ipsdp-main-report-vol2, doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, operating, private-ipp, dolakha, ramechhap, first-ipp, koshi]
 images:
@@ -21,6 +21,19 @@ page_quality: brief
 
 60 MW · operating · on the Khimti Khola · in Dolakha and Ramechhap districts. **Nepal's first large private IPP.** Commissioned July 2000 under a January 15, 1996 BOOT PPA.
 
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Operating · **Plant class:** Hydro · operating
+
+**Provenance**
+
+- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 1, COD 2057-03-27 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 178; BOOT PPA structure per Khimti-I research note (entity page); Butwal Power Company reported as 100% owner after Sept 2025; Sprint 2 (2026-11-25): gross head 684 m, 7,885 m HRT, 1,000 m inclined penstock, 1,433 m tailrace, underground powerhouse, 5 x 12.5 MW Pelton, catchment 358 km2 from Himal Power Ltd 'Khimti Power Plant' technical specification page; ~USD 142 M cost, 75% loan / 25% equity from HPL 'Project Generation and Cost' page (hpl.com.np); cost per MW derived; as of 2026-11-25
+- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
+
+<!-- generated:status:end -->
+
 <!-- generated:specs:start -->
 
 ## Specifications
@@ -37,15 +50,25 @@ page_quality: brief
 
 <!-- generated:specs:end -->
 
-<!-- generated:sources:start -->
+<!-- generated:owner:start -->
 
-## Sources
+### Ownership
 
-- [[jica-ipsdp-main-report-vol2|JICA IPSDP Final Report Annexes (Vol. 2)]]
-- [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
-- [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
+- Owner / developer: Himal Power Limited
 
-<!-- generated:sources:end -->
+<!-- generated:owner:end -->
+
+<!-- generated:grid:start -->
+
+### Grid evacuation
+
+| Substation | kV | Line / corridor | Basis | Source |
+|---|---|---|---|---|
+| Lamosangu | 132 | Lamosangu-Khimti P/S, single circuit, 46 km | Stated in source | [[nea-transmission-annual-book-2077]] (Appendix, Existing High Voltage Transmission Lines, 132 kV list no. 12, printed p.240) |
+
+_Connection points last checked 2026-12-02. Only connections stated in a cited source are shown._
+
+<!-- generated:grid:end -->
 
 ## Specifications (HPL project data)
 
@@ -168,6 +191,20 @@ The current NPR flat-rate structure with 3% escalation for eight years leaves pr
 exposed to exactly the long-tenor financial risks that Khimti's currency indexing
 and demand-charge structure protected against. See [[ppa-pricing]].
 
+<!-- generated:timeline:start -->
+
+## Performance / Timeline
+
+### Timeline
+
+| Date | Event | Status after | Source | Confidence |
+|---|---|---|---|---|
+| 2025-09-26 (BS 2082-06-10) | **Butwal Power Company to acquire Statkraft and Eviny stakes in HPL** (ownership) — ShareSansar reports BPC acquiring Statkraft's and Eviny's shareholdings in Himal Power Limited, which owns Khimti-I. | operating | [ShareSansar: Butwal Power Company to acquire major shares in Himal Power Limited](https://www.sharesansar.com/newsdetail/butwal-power-company-to-acquire-major-shares-in-himal-power-limited-2025-09-26) | medium |
+
+_Events last verified 2026-11-25._
+
+<!-- generated:timeline:end -->
+
 ## Limitations & Controversies
 
 **PPA expired — post-2020 commercial structure unclear.** The 20-year BOOT PPA expired in July 2020. NEA acquired 50% equity for NPR 1. BPC then bought out Norwegian partners in September 2025. Whether BPC now operates under the original terms, a renegotiated PPA, or a new standard-form agreement is not confirmed in public sources.
@@ -187,3 +224,13 @@ and demand-charge structure protected against. See [[ppa-pricing]].
 - [[buildability]] — the Khimti–Dhalkebar corridor congestion as grid planning failure
 - [[khimti-dhalkebar-corridor]] — the 220 kV line built to evacuate this plant
 - [[koshi-basin]] — basin context for the Khimti Khola / Sun Koshi system
+
+<!-- generated:sources:start -->
+
+## Sources
+
+- [[jica-ipsdp-main-report-vol2|JICA IPSDP Final Report Annexes (Vol. 2)]]
+- [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
+- [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
+
+<!-- generated:sources:end -->

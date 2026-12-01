@@ -2,7 +2,7 @@
 title: Dudhkoshi Storage Hydroelectric Project
 type: entity
 created: 2026-04-14
-updated: 2026-07-10
+updated: 2026-12-02
 reviewed: 2026-11-04
 review_due: 2027-02-04
 as_of: 2026-07-10
@@ -127,6 +127,14 @@ establish them as firm milestones.
 |-----------|-------|
 | Construction start | Not established in current primary source |
 | Commercial operation | Not established in current primary source |
+
+<!-- generated:owner:start -->
+
+### Ownership
+
+- Owner / developer: NEA / Dudhkoshi Jalvidyut Company Limited
+
+<!-- generated:owner:end -->
 
 ## Current Status and Performance Provenance
 

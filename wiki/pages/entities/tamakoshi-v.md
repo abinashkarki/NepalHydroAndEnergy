@@ -2,7 +2,7 @@
 title: Tamakoshi V
 type: entity
 created: 2026-04-20
-updated: 2026-11-24
+updated: 2026-12-02
 sources: [nea-annual-report-fy2024-25, jica-ipsdp-main-report-vol2, doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, under-construction, nea-subsidiary, koshi, dolakha, cascade]
 images:
@@ -28,6 +28,19 @@ Tamakoshi V is a downstream cascade project of Upper Tamakoshi, developed as an 
 
 99.8 MW · under construction · on the Tama Koshi · in Dolakha district. A **cascade project of [[upper-tamakoshi|Upper Tamakoshi]]** (456 MW), designed to operate in tandem with Nepal's largest power plant.
 
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Under construction · **Plant class:** Hydro · pipeline
+
+**Provenance**
+
+- Project specs: NEA Annual Report FY 2025/26 (Tamakoshi V section, PDF pp.112-113); as of 2026-11-24
+- DoED registry overlay: Generation licence; DoED table updated 2026-07-02; exact name match (high confidence). The two sources differ on status; the curated project-specs value is shown above
+
+<!-- generated:status:end -->
+
 <!-- generated:specs:start -->
 
 ## Specifications
@@ -44,16 +57,13 @@ Tamakoshi V is a downstream cascade project of Upper Tamakoshi, developed as an 
 
 <!-- generated:specs:end -->
 
-<!-- generated:sources:start -->
+<!-- generated:owner:start -->
 
-## Sources
+### Ownership
 
-- [[nea-annual-report-fy2024-25|NEA Annual Report FY 2024/25]]
-- [[jica-ipsdp-main-report-vol2|JICA IPSDP Final Report Annexes (Vol. 2)]]
-- [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
-- [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
+- Owner / developer: Tamakoshi Jalvidhyut Company Limited (NEA subsidiary)
 
-<!-- generated:sources:end -->
+<!-- generated:owner:end -->
 
 ## Specifications (NEA / JICA IPSDP data)
 
@@ -198,6 +208,32 @@ tailwater — is hydrologically elegant but operationally fragile:
   generation offline in a single event. See [[buildability]] and
   [[stranded-generation]].
 
+<!-- generated:timeline:start -->
+
+## Performance / Timeline
+
+### Timeline
+
+| Date | Event | Status after | Source | Confidence |
+|---|---|---|---|---|
+| 2026-07-16 (BS 2083-03-32) | **Cumulative physical progress 21.68% at FY 2082/83 end** (construction) — Cumulative physical progress reached 21.68% and financial progress 25.90%; Lot-2 (electromechanical and transmission) was awarded and mobilised during the year. | under-construction | [NEA Annual Report FY 2025/26 (A Year in Review)](https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf) | high |
+| 2026-03-08 (BS 2082-11-24) | **Construction resumed after eight-month suspension** (construction) — Construction activities resumed on 8 March 2026 following the forest-clearance and land-use approvals. | under-construction | [NEA Annual Report FY 2025/26 (A Year in Review)](https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf) | high |
+| 2026-03-03 (BS 2082-11-19) | **Forest clearance and public-land use approvals received** (licence) — The Ministry of Forests and Environment approvals were received on 2082/11/19 BS after an eight-month work suspension; this is a regulatory milestone, not construction progress. (BS date converted to AD; canonical-lookup) | under-construction | [NEA Annual Report FY 2025/26 (A Year in Review)](https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf) | high |
+
+_Events last verified 2026-11-25._
+
+<!-- generated:timeline:end -->
+
+<!-- generated:blockers:start -->
+
+## Blockers & Risks
+
+| Category | Status | Blocked milestone | Detail | Last verified | Source |
+|---|---|---|---|---|---|
+| permits | resolved | Resumption of construction | An eight-month work suspension during FY 2082/83 awaiting forest clearance and public-land approval ended when approvals were received (2082/11/19 BS) and works resumed on 8 March 2026; first-observed date is the FY start, as the exact suspension date is not stated. | 2026-03-08 | [NEA Annual Report FY 2025/26 (A Year in Review)](https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf) |
+
+<!-- generated:blockers:end -->
+
 ## Limitations & Controversies
 
 The page reconciles multiple public capacity figures but still depends on source snapshots for progress, RCOD, corridor loading, and cascade-operation risk; it does not replace updated project-company disclosures, lender reporting, or dispatch data.
@@ -212,3 +248,14 @@ The page reconciles multiple public capacity figures but still depends on source
 - [[q-design-discharge]] — design discharge and contracted energy
 - [[khimti-dhalkebar-corridor]] — shared 220/400 kV backbone
 - [[likhu-2]] — same corridor, stranded generation precedent
+
+<!-- generated:sources:start -->
+
+## Sources
+
+- [[nea-annual-report-fy2024-25|NEA Annual Report FY 2024/25]]
+- [[jica-ipsdp-main-report-vol2|JICA IPSDP Final Report Annexes (Vol. 2)]]
+- [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
+- [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
+
+<!-- generated:sources:end -->

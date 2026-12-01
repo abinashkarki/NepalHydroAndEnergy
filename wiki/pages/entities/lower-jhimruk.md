@@ -2,7 +2,7 @@
 title: Lower Jhimruk
 type: entity
 created: 2026-04-20
-updated: 2026-12-01
+updated: 2026-12-02
 generator: specs-refresh
 page_quality: brief
 sources: [jica-ipsdp-main-report-vol2]
@@ -65,14 +65,6 @@ Lower Jhimruk is a 142.5 MW JICA promising-storage candidate in the West Rapti b
 
 <!-- generated:specs:end -->
 
-<!-- generated:sources:start -->
-
-## Sources
-
-- [[jica-ipsdp-main-report-vol2|JICA IPSDP Final Report Annexes (Vol. 2)]]
-
-<!-- generated:sources:end -->
-
 ## Significance
 
 Lower Jhimruk contributes **94.4 GWh** of dry-season energy, with **386 MCM** total storage and **211.6 MCM** effective storage. It is not a top-capacity project, but it belongs in the storage shortlist because it helps illustrate the range of medium-basin options.
@@ -84,6 +76,18 @@ The caveat is central: the shortlist notes that Lower Jhimruk's layout conflicts
 Lower Jhimruk is a planning candidate from the JICA/NEA storage material. The current wiki evidence set does not confirm construction start, financing, or a COD target.
 
 The next question is scheme selection: if Naumure advances, Lower Jhimruk may become less relevant or need redesign. If Naumure stalls, Lower Jhimruk remains a smaller West Rapti storage comparator.
+
+<!-- generated:status:start -->
+
+### Data (generated)
+
+**Status:** Survey / study · **Plant class:** Storage · candidate
+
+**Provenance**
+
+- Project specs: JICA Storage Master Plan Vol 2, Salient Features (W-05, p.10-116); as of 2026-11-24
+
+<!-- generated:status:end -->
 
 ## Map Interpretation
 
@@ -104,3 +108,11 @@ The current page is strongest on master-plan and shortlist context. It does not 
 - [[firm-power]]
 - [[naumure-w-rapti]]
 - [[data-layer-storage-shortlist]]
+
+<!-- generated:sources:start -->
+
+## Sources
+
+- [[jica-ipsdp-main-report-vol2|JICA IPSDP Final Report Annexes (Vol. 2)]]
+
+<!-- generated:sources:end -->

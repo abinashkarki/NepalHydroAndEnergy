@@ -2,7 +2,7 @@
 title: Uttarganga Storage Hydropower Project
 type: entity
 created: 2026-04-20
-updated: 2026-07-19
+updated: 2026-12-02
 sources: [nea-transmission-annual-book-2077, moewri-ipsdp-exec-summary-2025]
 tags: [project, top-capacity, survey, baglung]
 generator: manual
@@ -44,6 +44,18 @@ Its location in Gandaki Province also makes it a counterweight to the Karnali-he
 The current map layer treats Uttarganga as survey / study stage. NEA annual-book material provides official visual references for the project site and proposed reservoir area, but the wiki evidence set does not confirm physical construction.
 
 The IPSDP milestone ladder groups **Uttarganga STO** in the **2031-2035** project window. That is the best planning-window anchor currently in the wiki.
+
+<!-- generated:status:start -->
+
+### Data (generated)
+
+**Status:** Survey / study · **Plant class:** Hydro · pipeline
+
+**Provenance**
+
+- DoED registry overlay: Generation-licence application; DoED table updated 2026-07-02; exact name match (high confidence)
+
+<!-- generated:status:end -->
 
 ## Map Interpretation
 

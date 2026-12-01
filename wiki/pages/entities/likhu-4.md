@@ -2,7 +2,7 @@
 title: Likhu-4
 type: entity
 created: 2026-04-20
-updated: 2026-11-24
+updated: 2026-12-02
 sources: [likhu-cascade-research-compilation, jica-ipsdp-main-report-vol2, doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, operating, private-ipp, ramechhap, koshi]
 images:
@@ -18,6 +18,19 @@ page_quality: brief
 # Likhu-4
 
 52.4 MW · operating · on the Likhu Khola · in Ramechhap district. Originally designed as a **120 MW export-oriented project**, completely redesigned and downscaled after a cross-border transmission dispute. Part of the **Likhu Cascade** (213 MW combined).
+
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Operating · **Plant class:** Hydro · operating
+
+**Provenance**
+
+- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 59, COD 2078-07-21 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 179; type from Likhu cascade research compilation (entity page); Sprint 2 (2026-11-25): design discharge 26.7 m3/s at 40% exceedance, gross head 221.27 m, catchment 655 km2 from CARE Ratings Nepal, Green Ventures Ltd issuer/bank-facility ratings reaffirmed (Jun 2023); 75:25 D/E per CARE Nepal GVL rationale (Aug 2020) via Likhu cascade research compilation; as of 2026-11-25
+- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
+
+<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -39,16 +52,26 @@ page_quality: brief
 
 <!-- generated:specs:end -->
 
-<!-- generated:sources:start -->
+<!-- generated:owner:start -->
 
-## Sources
+### Ownership
 
-- [[likhu-cascade-research-compilation|Likhu Cascade Research Compilation]]
-- [[jica-ipsdp-main-report-vol2|JICA IPSDP Final Report Annexes (Vol. 2)]]
-- [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
-- [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
+- Owner / developer: Green Ventures Limited
+- NEPSE ticker: GVL
 
-<!-- generated:sources:end -->
+<!-- generated:owner:end -->
+
+<!-- generated:grid:start -->
+
+### Grid evacuation
+
+| Substation | kV | Line / corridor | Basis | Source |
+|---|---|---|---|---|
+| New Khimti | — | New Khimti substation into the Khimti-Dhalkebar 220 kV line — [[khimti-dhalkebar-corridor]] | Stated in source | [[likhu-cascade-research-compilation]] (Key data extracted, Cascade bullet (all four plants share New Khimti evacuation)) |
+
+_Connection points last checked 2026-12-02. Only connections stated in a cited source are shown._
+
+<!-- generated:grid:end -->
 
 ## Specifications (CARE Nepal / DoED data)
 
@@ -174,3 +197,14 @@ The current page is strongest on regulatory-history and credit-rating context. I
 - [[koshi-basin]] — basin context for the Likhu Khola system
 - [[khimti-dhalkebar-corridor]] — the 220 kV backbone the cascade depends on
 - [[arun-3]] — the India-developed export archetype Likhu-4's original design was modelled on
+
+<!-- generated:sources:start -->
+
+## Sources
+
+- [[likhu-cascade-research-compilation|Likhu Cascade Research Compilation]]
+- [[jica-ipsdp-main-report-vol2|JICA IPSDP Final Report Annexes (Vol. 2)]]
+- [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
+- [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
+
+<!-- generated:sources:end -->

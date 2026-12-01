@@ -2,7 +2,7 @@
 title: Barahi Hydropower
 type: entity
 created: 2026-05-02
-updated: 2026-12-01
+updated: 2026-12-02
 reviewed: 2026-11-04
 review_due: 2027-02-04
 as_of: 2026-07-19
@@ -22,6 +22,26 @@ maturity: working-page
 This slug is retained because legacy research identified Barahi Hydropower as a possible project-level case concerning availability-declaration deductions. The current source set does not contain the underlying audited financial statement, the applicable PPA, an ERC decision or a court record.
 
 The page must not be cited as an audited demonstration of the [[nea-triple-authority]] conflict.
+
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Operating · **Plant class:** Hydro · operating
+
+**Provenance**
+
+- Project specs: DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), operating record rec 140 (Theule Khola HPP, 1.5 MW, Baglung; COD 2075-03-24 BS = 2018); project identity via alias theule-khola-hpp; the AD-penalty research lead on the page remains unverified; as of 2026-12-01
+
+<!-- generated:status:end -->
+
+<!-- generated:owner:start -->
+
+### Ownership
+
+- Owner / developer: Barahi Hydropower Pvt Ltd
+
+<!-- generated:owner:end -->
 
 ## Current Evidence Status
 

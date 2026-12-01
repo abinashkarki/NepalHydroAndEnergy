@@ -2,7 +2,7 @@
 title: Humla Karnali 1 HPP
 type: entity
 created: 2026-04-20
-updated: 2026-05-06
+updated: 2026-12-02
 sources: [jica-ipsdp-main-report-vol2]
 tags: [project, survey, karnali, humla]
 images:
@@ -24,6 +24,19 @@ page_quality: record
 
 235 MW · survey / study · on the Humla Karnali · in Humla district.
 
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Survey / study · **Plant class:** Hydro · pipeline
+
+**Provenance**
+
+- Project specs: DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), generation application rec 6019 (235 MW, applied 2079-12-26 BS); as of 2026-12-01
+- DoED registry overlay: Generation-licence application; DoED table updated 2026-07-02; exact name match (high confidence)
+
+<!-- generated:status:end -->
+
 <!-- generated:specs:start -->
 
 ## Specifications
@@ -39,13 +52,17 @@ page_quality: record
 
 <!-- generated:specs:end -->
 
-<!-- generated:sources:start -->
+<!-- generated:owner:start -->
 
-## Sources
+### Ownership
 
-- [[jica-ipsdp-main-report-vol2|JICA IPSDP Final Report Annexes (Vol. 2)]]
+- Owner / developer: Ruru Jalbidyut Pariyojana Ltd.
 
-<!-- generated:sources:end -->
+Other plants owned by this company:
+
+- [[humla-karnali-2]] — 335 MW, survey / study
+
+<!-- generated:owner:end -->
 
 ## Notes
 
@@ -59,3 +76,11 @@ page_quality: record
 
 - [[karnali-basin]]
 - [[buildability]]
+
+<!-- generated:sources:start -->
+
+## Sources
+
+- [[jica-ipsdp-main-report-vol2|JICA IPSDP Final Report Annexes (Vol. 2)]]
+
+<!-- generated:sources:end -->

@@ -2,7 +2,7 @@
 title: Kali Gandaki Kowan
 type: entity
 created: 2026-04-20
-updated: 2026-12-01
+updated: 2026-12-02
 sources: [kali-gandaki-a-adb-evaluation]
 tags: [project, licensed, gandaki]
 images: ['- src: kali-gandaki-kowan/ipsdpv2-p263-img00.png']
@@ -17,6 +17,19 @@ Kali Gandaki-Kowan is a 400 MW generation-licensed hydropower project on the Kal
 ## Summary
 
 **Kali Gandaki-Kowan is tracked as a 400 MW generation-licensed hydropower project on the Kali Gandaki River; the DoED registry does not evidence construction.** The page situates it in the Gandaki basin and frames its main analytical questions around evacuation capacity, construction scale, and project-delivery risk.
+
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Pre-construction · **Plant class:** Hydro · pipeline
+
+**Provenance**
+
+- Project specs: DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), generation licence rec 167 (Kaligandaki Koban, 400 MW, issued 2073-04-31 BS); NEA 403.7 MW survey application rec 1487 cancelled; the page tag under-construction is not supported by a primary source, so status is set to pre-construction; as of 2026-12-01
+- DoED registry overlay: Generation licence; DoED table updated 2026-07-02; alias name match (high confidence). The two sources differ on status; the curated project-specs value is shown above
+
+<!-- generated:status:end -->
 
 ## Kali Gandaki Basin
 
@@ -44,6 +57,14 @@ Projects in this capacity range face proportionally higher execution risk. The K
 | Province | Gandaki Pradesh |
 
 <!-- generated:specs:end -->
+
+<!-- generated:owner:start -->
+
+### Ownership
+
+- Owner / developer: Ambeshwor Engineering Hydropower Pvt. Ltd.
+
+<!-- generated:owner:end -->
 
 ## Limitations & Controversies
 

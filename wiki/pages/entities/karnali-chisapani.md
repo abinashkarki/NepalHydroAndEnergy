@@ -2,7 +2,7 @@
 title: Karnali Chisapani Project
 type: entity
 created: 2026-04-14
-updated: 2026-05-11
+updated: 2026-12-02
 generator: specs-refresh
 page_quality: brief
 sources: [wecs-hydropower-potential-2019, wb-ganges-strategic-basin-assessment, jica-ipsdp-main-report-vol2]
@@ -14,6 +14,18 @@ tags: [project, storage, conceptual, karnali, mega-project, bilateral]
 ## Summary
 
 The **largest single hydropower project ever proposed for Nepal** at 10,800 MW — an order of magnitude beyond anything operating or under construction. Located on the [[karnali-basin]] main stem near the Chisapani gorge in the western Terai, this is the project that would transform Nepal into one of Asia's major power producers. It is also the most purely conceptual project in the wiki: no DPR, no timeline, and no single institution driving it forward.
+
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Conceptual · **Plant class:** Storage · candidate
+
+**Provenance**
+
+- Project specs: Historical planning documents; as of 2026-05-05
+
+<!-- generated:status:end -->
 
 ## Specifications
 

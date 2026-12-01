@@ -2,7 +2,7 @@
 title: Upper Karnali
 type: entity
 created: 2026-04-20
-updated: 2026-07-10
+updated: 2026-12-02
 reviewed: 2026-11-04
 review_due: 2027-02-04
 as_of: 2026-07-10
@@ -95,6 +95,14 @@ and physical works—not through deadline-extension announcements.
 | Financial closure | Not achieved (as of 2026) |
 | Completion | ~0% |
 | Construction | Not started |
+
+<!-- generated:owner:start -->
+
+### Ownership
+
+- Owner / developer: GMR Upper Karnali Hydropower Limited
+
+<!-- generated:owner:end -->
 
 ## Current Status and Performance Provenance
 

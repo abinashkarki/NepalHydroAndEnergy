@@ -2,7 +2,7 @@
 title: Balephi
 type: entity
 created: 2026-04-20
-updated: 2026-05-06
+updated: 2026-12-02
 sources: [jica-ipsdp-main-report-vol2]
 tags: [project, licensed, koshi, sindhupalchok]
 images: []
@@ -19,6 +19,19 @@ page_quality: record
 
 23.52 MW · generation licence recorded; delivery status unverified · on the Balephi · in Sindhupalchok district.
 
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Cancelled · **Plant class:** Hydro · pipeline
+
+**Provenance**
+
+- Project specs: DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), generation licence (GLC) 23.52 MW listed as cancelled, no holder recorded; later 23.5 MW survey application (rec 6214, Bakaiya Thakur Hydropower) also cancelled; as of 2026-12-01
+- DoED registry overlay: Generation licence cancelled; DoED table updated 2026-07-02; exact name match (high confidence)
+
+<!-- generated:status:end -->
+
 <!-- generated:specs:start -->
 
 ## Specifications
@@ -34,14 +47,6 @@ page_quality: record
 
 <!-- generated:specs:end -->
 
-<!-- generated:sources:start -->
-
-## Sources
-
-- [[jica-ipsdp-main-report-vol2|JICA IPSDP Final Report Annexes (Vol. 2)]]
-
-<!-- generated:sources:end -->
-
 ## Notes
 
 > [!note] This is a registry-backed project record. Capacity, location,
@@ -54,3 +59,11 @@ page_quality: record
 ## Related
 
 - [[koshi-basin]]
+
+<!-- generated:sources:start -->
+
+## Sources
+
+- [[jica-ipsdp-main-report-vol2|JICA IPSDP Final Report Annexes (Vol. 2)]]
+
+<!-- generated:sources:end -->

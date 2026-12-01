@@ -2,7 +2,7 @@
 title: Kimathanka Arun HEP
 type: entity
 created: 2026-04-20
-updated: 2026-05-13
+updated: 2026-12-02
 sources: [moewri-ipsdp-exec-summary-2025]
 tags: [project, top-capacity, survey, koshi, sankhuwasabha]
 images: []
@@ -43,6 +43,32 @@ That makes it important for transmission and sequencing. A 450 MW project in upp
 ## Status And Timing
 
 The current layer treats Kimathanka Arun as survey-stage. The IPSDP milestone ladder groups **Kimathanka Arun** in the **2036-2040** project window. There is no confirmed construction start in the current wiki evidence set.
+
+<!-- generated:status:start -->
+
+### Data (generated)
+
+**Status:** Survey / study · **Plant class:** Hydro · pipeline
+
+**Provenance**
+
+- Project specs: DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), generation application rec 8701 (454 MW, applied 2079-03-06 BS); legacy map/page capacity 450 MW retained; as of 2026-12-01
+- DoED registry overlay: Generation-licence application; DoED table updated 2026-07-02; exact name match (high confidence)
+
+<!-- generated:status:end -->
+
+<!-- generated:owner:start -->
+
+### Ownership
+
+- Owner / developer: Vidhyut Utpadan Company Limited
+
+Other plants owned by this company:
+
+- [[mugu-karnali-storage]] — 1902 MW, pre-construction
+- [[phukot-karnali]] — 426 MW, survey / study
+
+<!-- generated:owner:end -->
 
 ## Limitations & Controversies
 

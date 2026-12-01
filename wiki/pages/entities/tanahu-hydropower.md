@@ -2,7 +2,7 @@
 title: Tanahu Hydropower Project
 type: entity
 created: 2026-04-14
-updated: 2026-11-04
+updated: 2026-12-02
 generator: specs-refresh
 page_quality: analysis
 sources: [nea-annual-report-fy2025-26, adb-tanahu-project-documents-2026, tanahu-adb-status-2025, tanahu-progress-2026, nea-annual-report-fy2024-25, nea-transmission-annual-book-2077]
@@ -112,6 +112,14 @@ extrapolating a completion date from the headline percentage.
 | Completion | ~78% in NEA FY 2025/26; ~75% in Apr 2026 public update; ~67% in FY 2024/25 |
 | Appraisal completion estimate | 31 Dec 2020 |
 | ADB Loan 2990 closing | Original: 30 Jun 2021; revised: 30 Dec 2028 |
+
+<!-- generated:owner:start -->
+
+### Ownership
+
+- Owner / developer: NEA / Tanahu Hydropower Limited
+
+<!-- generated:owner:end -->
 
 ## Current Status
 

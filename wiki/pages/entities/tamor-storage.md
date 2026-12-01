@@ -2,7 +2,7 @@
 title: Tamor Storage
 type: entity
 created: 2026-04-20
-updated: 2026-05-13
+updated: 2026-12-02
 sources: [moewri-ipsdp-exec-summary-2025]
 tags: [project, survey, koshi, storage]
 images: []
@@ -17,6 +17,19 @@ page_quality: brief
 Tamor Storage is a 200 MW survey-stage storage hydropower project on the Tamor River in eastern Nepal.
 
 Tamor Storage is a proposed 200 MW storage hydropower project on the Tamor River in eastern Nepal, currently at the survey/study stage.
+
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Survey / study · **Plant class:** Storage · candidate
+
+**Provenance**
+
+- Project specs: DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), survey licence rec 666 (200 MW, NEA, 2070-04-16 to 2074-04-15 BS, expired); storage type from project name and page source moewri-ipsdp-exec-summary-2025; as of 2026-12-01
+- DoED registry overlay: Survey licence; DoED table updated 2026-07-02; exact name match (high confidence)
+
+<!-- generated:status:end -->
 
 ## Storage Value
 
@@ -51,6 +64,26 @@ In a system increasingly saturated with monsoon-heavy run-of-river generation, T
 | Province | Province No 1 |
 
 <!-- generated:specs:end -->
+
+<!-- generated:owner:start -->
+
+### Ownership
+
+- Owner / developer: [[nea|Nepal Electricity Authority]]
+
+Other plants owned by this company:
+
+- [[kali-gandaki-a]] — 144 MW, operating
+- [[madhya-marsyangdi]] — 70 MW, operating
+- [[marsyangdi]] — 69 MW, operating
+- [[kulekhani-i]] — 60 MW, operating
+- [[upper-trishuli-3a]] — 60 MW, operating
+- [[kulekhani-ii]] — 32 MW, operating
+- [[chameliya-hydropower]] — 30 MW, operating
+- [[trishuli]] — 24 MW, operating
+- [[kulekhani-iii]] — 14 MW, operating
+
+<!-- generated:owner:end -->
 
 ## Limitations & Controversies
 

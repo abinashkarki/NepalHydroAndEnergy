@@ -2,7 +2,7 @@
 title: Chera-1
 type: entity
 created: 2026-05-06
-updated: 2026-05-13
+updated: 2026-12-02
 generator: specs-refresh
 page_quality: brief
 sources: [jica-ipsdp-main-report-vol2, moewri-ipsdp-exec-summary-2025]
@@ -36,15 +36,6 @@ pinned in [[data-layer-storage-shortlist]].
 
 <!-- generated:specs:end -->
 
-<!-- generated:sources:start -->
-
-## Sources
-
-- [[jica-ipsdp-main-report-vol2|JICA IPSDP Final Report Annexes (Vol. 2)]]
-- [[moewri-ipsdp-exec-summary-2025|MoEWRI IPSDP Executive Summary]]
-
-<!-- generated:sources:end -->
-
 ## Significance
 
 Chera-1 offers **563.2 GWh** of annual energy with **120.6 GWh** of dry-season output
@@ -58,6 +49,18 @@ Chera-1 should be read as a planning / promising-storage candidate surfacing fro
 JICA/NEA storage master plan. The IPSDP milestone ladder may place it in a later
 windows (2031–2040). There is no confirmed construction start in the current wiki
 evidence set.
+
+<!-- generated:status:start -->
+
+### Data (generated)
+
+**Status:** Survey / study · **Plant class:** Storage · candidate
+
+**Provenance**
+
+- Project specs: JICA Storage Master Plan Vol 2, Salient Features (W-02, p.10-113); as of 2026-11-24
+
+<!-- generated:status:end -->
 
 ## Limitations & Controversies
 
@@ -77,3 +80,12 @@ The current evidence supports planning-stage comparison, not a confirmed constru
 - [[firm-power]]
 - [[data-layer-storage-shortlist]]
 - [[data-ipsdp-milestone-ladder-2022-2040]]
+
+<!-- generated:sources:start -->
+
+## Sources
+
+- [[jica-ipsdp-main-report-vol2|JICA IPSDP Final Report Annexes (Vol. 2)]]
+- [[moewri-ipsdp-exec-summary-2025|MoEWRI IPSDP Executive Summary]]
+
+<!-- generated:sources:end -->

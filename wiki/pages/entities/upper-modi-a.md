@@ -2,7 +2,7 @@
 title: Upper Modi A
 type: entity
 created: 2026-04-20
-updated: 2026-05-06
+updated: 2026-12-02
 sources: []
 tags: [project, licensed, gandaki, kaski]
 images: []
@@ -13,6 +13,19 @@ page_quality: record
 # Upper Modi A
 
 42 MW · generation licence recorded; delivery status unverified · on the Modi Khola · in Kaski district.
+
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Pre-construction · **Plant class:** Hydro · pipeline
+
+**Provenance**
+
+- Project specs: DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), generation licence rec 135 (42 MW, issued 2072-03-04 BS); construction not evidenced; as of 2026-12-01
+- DoED registry overlay: Generation licence; DoED table updated 2026-07-02; exact name match (high confidence). The two sources differ on status; the curated project-specs value is shown above
+
+<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -29,13 +42,38 @@ page_quality: record
 
 <!-- generated:specs:end -->
 
-<!-- generated:sources:start -->
+<!-- generated:owner:start -->
 
-## Sources
+### Ownership
 
-_No primary sources have been linked yet._
+- Owner / developer: Modi Jalavidhyut Company Ltd.
 
-<!-- generated:sources:end -->
+<!-- generated:owner:end -->
+
+<!-- generated:timeline:start -->
+
+## Performance / Timeline
+
+### Timeline
+
+| Date | Event | Status after | Source | Confidence |
+|---|---|---|---|---|
+| 2026-07-16 (BS 2083-03-32) | **Civil construction progressing after pre-construction milestones** (construction) — Licensing, environmental approval, financing and land acquisition are complete and civil construction is progressing on Upper Modi A and Upper Modi. | under-construction | [NEA Annual Report FY 2025/26 (A Year in Review)](https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf) | medium |
+| 2025-07-15 (BS 2082-03-31) | **Supplementary syndicated loan agreement signed** (financing) — NEA reports (by FY 2081/82 end; signing date not stated, event dated to the report) financial closure via a supplementary syndicated loan agreement for UMAHEP with NMB Bank, HIDCL and Sanima Bank. | under-construction | [NEA Annual Report FY 2024/25](https://nea.org.np/admin/assets/uploads/annual_publications/Annual_Report_2024_25.pdf) | medium |
+
+_Events last verified 2026-11-25._
+
+<!-- generated:timeline:end -->
+
+<!-- generated:blockers:start -->
+
+## Blockers & Risks
+
+| Category | Status | Blocked milestone | Detail | Last verified | Source |
+|---|---|---|---|---|---|
+| procurement | active | Electromechanical contract award | The UMAHEP electromechanical (Lot-2) package was to be re-tendered in FY 2025/26. | 2025-07-15 | [NEA Annual Report FY 2024/25](https://nea.org.np/admin/assets/uploads/annual_publications/Annual_Report_2024_25.pdf) |
+
+<!-- generated:blockers:end -->
 
 ## Notes
 
@@ -49,3 +87,11 @@ _No primary sources have been linked yet._
 ## Related
 
 - [[gandaki-basin]]
+
+<!-- generated:sources:start -->
+
+## Sources
+
+_No primary sources have been linked yet._
+
+<!-- generated:sources:end -->

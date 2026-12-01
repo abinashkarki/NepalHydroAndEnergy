@@ -2,7 +2,7 @@
 title: Mathillo Thulo Khola A
 type: entity
 created: 2026-11-24
-updated: 2026-11-24
+updated: 2026-12-02
 sources: [doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, operating, gandaki, myagdi]
 images: []
@@ -13,6 +13,18 @@ page_quality: record
 # Mathillo Thulo Khola A
 
 22.5 MW · operating (DoED operating record) · on the Thulo Khola · in Myagdi district.
+
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Operating · **Plant class:** Hydro · operating
+
+**Provenance**
+
+- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 371, COD 2082-12-16 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 181; NEA appendix names it Upper Thulo Khola-A (Myagdi); as of 2026-11-24
+
+<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -42,14 +54,13 @@ page_quality: record
 
 <!-- generated:specs:end -->
 
-<!-- generated:sources:start -->
+<!-- generated:owner:start -->
 
-## Sources
+### Ownership
 
-- [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
-- [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
+- Owner / developer: Thulo Khola Hydropower Pvt. Ltd
 
-<!-- generated:sources:end -->
+<!-- generated:owner:end -->
 
 ## Notes
 
@@ -62,3 +73,12 @@ page_quality: record
 - [[gandaki-basin]]
 - [[run-of-river-hydropower]]
 - [[data-layer-hydropower-operating]]
+
+<!-- generated:sources:start -->
+
+## Sources
+
+- [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
+- [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
+
+<!-- generated:sources:end -->

@@ -2,7 +2,7 @@
 title: West Seti Hydroelectric Project
 type: entity
 created: 2026-04-14
-updated: 2026-05-11
+updated: 2026-12-02
 generator: specs-refresh
 page_quality: analysis
 sources: [jica-ipsdp-main-report-vol2]
@@ -96,6 +96,26 @@ No construction timeline. NHPC is conducting EIA public hearings and updating th
 - An associated project — **SR-6 (450 MW)** — has been proposed below the confluence of Seti River and Budhiganga, in Doti/Achham districts, with a 207 m dam and potential 652 MW capacity
 - No construction timeline announced
 
+<!-- generated:status:start -->
+
+### Data (generated)
+
+**Status:** Stalled · **Plant class:** Storage · candidate
+
+**Provenance**
+
+- Project specs: NHPC documentation; effective_storage_mcm=jica-ipsdp-main-report-vol2 Table 6.4-1 (GON-064); as of 2026-12-01
+
+<!-- generated:status:end -->
+
+<!-- generated:owner:start -->
+
+### Ownership
+
+- Owner / developer: NHPC Limited
+
+<!-- generated:owner:end -->
+
 ## Why China Left
 
 CTG's withdrawal was not purely technical. The project illustrates the limits of Chinese hydropower engagement in Nepal:
@@ -104,6 +124,16 @@ CTG's withdrawal was not purely technical. The project illustrates the limits of
 2. **Resettlement complexity** — Nepal lacked a clear R&R framework
 3. **Commercial terms** — Nepal proposed PPA payment in USD (unusual for Nepal), and CTG rejected a capacity reduction
 4. **Geopolitical signaling** — India's sensitivity to Chinese infrastructure in border-adjacent areas created an unfavorable operating environment
+
+<!-- generated:blockers:start -->
+
+## Blockers & Risks
+
+| Category | Status | Blocked milestone | Detail | Last verified | Source |
+|---|---|---|---|---|---|
+| licence | active | Survey licence validity | Listed survey-licence validity ended 2083-07-02 BS (2026-10-19) with no recorded extension in the DoED snapshot. | 2026-12-01 | [DoED survey licence register](https://doed.gov.np/pages/hydromorethan1) |
+
+<!-- generated:blockers:end -->
 
 ## Significance
 

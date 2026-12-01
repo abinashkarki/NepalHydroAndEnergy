@@ -2,7 +2,7 @@
 title: Upper Trishuli 3A
 type: entity
 created: 2026-04-20
-updated: 2026-11-24
+updated: 2026-12-02
 sources: [nea-transmission-annual-book-2077, nea-annual-report-fy2024-25, kathmandupost-bhotekoshi-flood-tunnel-rescues-2026, doed-hydropower-registry, nea-annual-report-fy2025-26, kathmandupost-bhotekoshi-flood-hydropower-damage-2026]
 tags: [project, operating, gandaki, rasuwa, nuwakot]
 images:
@@ -33,6 +33,19 @@ Upper Trishuli 3A is a 60 MW operating NEA run-of-river plant on the Trishuli, w
 
 60 MW · operating · on the Trishuli · in Rasuwa and Nuwakot districts.
 
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Operating · **Plant class:** Hydro · operating
+
+**Provenance**
+
+- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 43, COD 2076-05-13 BS; NEA FY 2025/26 Annual Report, Generation Directorate "Summary of NEA Owned Power Plants" appendix p. 178 (type, gross head, design generation, runner, year); 2 x 30 MW units per entity page; affected by the 26 Aug 2026 Bhotekoshi flood (Kathmandu Post, 30 Aug 2026), post-flood output not verified; design_discharge_m3s=nea-annual-report-fy2025-26 PDF p.187 (NEA power-station salient table): 25.5 m3/s per unit x 2 units; as of 2026-12-01
+- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
+
+<!-- generated:status:end -->
+
 <!-- generated:specs:start -->
 
 ## Specifications
@@ -49,18 +62,37 @@ Upper Trishuli 3A is a 60 MW operating NEA run-of-river plant on the Trishuli, w
 
 <!-- generated:specs:end -->
 
-<!-- generated:sources:start -->
+<!-- generated:owner:start -->
 
-## Sources
+### Ownership
 
-- [[nea-transmission-annual-book-2077|NEA Transmission Annual Book 2077]]
-- [[nea-annual-report-fy2024-25|NEA Annual Report FY 2024/25]]
-- [[kathmandupost-bhotekoshi-flood-tunnel-rescues-2026|Kathmandu Post — Hundreds feared trapped in hydropower tunnels after Bhotekoshi flood (2026)]]
-- [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
-- [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
-- [[kathmandupost-bhotekoshi-flood-hydropower-damage-2026|Kathmandu Post — Flood damage to Nepal's hydropower sector could run into billions (2026)]]
+- Owner / developer: [[nea|Nepal Electricity Authority]]
 
-<!-- generated:sources:end -->
+Other plants owned by this company:
+
+- [[tamor-storage]] — 200 MW, survey / study
+- [[kali-gandaki-a]] — 144 MW, operating
+- [[madhya-marsyangdi]] — 70 MW, operating
+- [[marsyangdi]] — 69 MW, operating
+- [[kulekhani-i]] — 60 MW, operating
+- [[kulekhani-ii]] — 32 MW, operating
+- [[chameliya-hydropower]] — 30 MW, operating
+- [[trishuli]] — 24 MW, operating
+- [[kulekhani-iii]] — 14 MW, operating
+
+<!-- generated:owner:end -->
+
+<!-- generated:grid:start -->
+
+### Grid evacuation
+
+| Substation | kV | Line / corridor | Basis | Source |
+|---|---|---|---|---|
+| Trishuli 3B Hub | 132 | Trishuli 3A-Trishuli 3B Hub, double circuit, 6 km | Stated in source | [[nea-annual-report-fy2025-26]] (Appendix, Existing High Voltage Transmission Lines, 132 kV list no. 43, printed p.198) |
+
+_Connection points last checked 2026-12-02. Only connections stated in a cited source are shown._
+
+<!-- generated:grid:end -->
 
 ## Specifications (NEA FY 2081/82)
 
@@ -159,6 +191,43 @@ instructive: headworks damage alone left operators able to respond, while
 a burial event severs the access path that rescue — and recovery — depend
 on.
 
+<!-- generated:performance:start -->
+
+## Performance / Timeline
+
+### Performance
+
+| Fiscal year | Design (GWh) | Delivered (GWh) | % of design | Implied PLF | Source |
+|---|---|---|---|---|---|
+| FY 2018/19 | 489.76 | 16.19 | 3.3% | 3.1% | [[nea-annual-report-fy2020-21]] |
+| FY 2019/20 | 489.76 | 407.55 | 83.2% | 77.5% | [[nea-annual-report-fy2020-21]] |
+| FY 2020/21 | 489.76 | 314.77 | 64.3% | 59.9% | [[nea-annual-report-fy2020-21]] |
+| FY 2021/22 | 489.76 | 172.75 | 35.3% | 32.9% | [[nea-annual-report-fy2023-24]] |
+| FY 2022/23 | 489.76 | 437.12 | 89.3% | 83.2% | [[nea-annual-report-fy2023-24]] |
+| FY 2023/24 | 489.76 | 427.06 | 87.2% | 81.3% | [[nea-annual-report-fy2023-24]] |
+| FY 2024/25 | 489.8† | 355.97 | 72.7% | 67.7% | [[nea-annual-report-fy2024-25]] |
+| FY 2025/26 | 489.76 | 391.9 | 80.0% | 74.6% | [[nea-annual-report-fy2025-26]] |
+
+- † Design energy taken from the project specs table, not the source row.
+- Locators: FY 2018/19: PDF p.44 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2075/76; design generation column same row · FY 2019/20: PDF p.44 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2076/77; design generation column same row · FY 2020/21: PDF p.44 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2077/78; design generation column same row · FY 2021/22: PDF p.200 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2078/79; design generation column same row · FY 2022/23: PDF p.200 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2079/80; design generation column same row · FY 2023/24: PDF p.200 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2080/81; design generation column same row · FY 2024/25: PDF p.155 Generation Directorate monthly energy generation table (Total Actual, MWh); capacity p.154 · FY 2025/26: PDF p.186 Generation Directorate monthly energy generation table (Total Actual, MWh); capacity p.185; design generation plant fact-sheet p.26
+
+<!-- generated:performance:end -->
+
+<!-- generated:hazards:start -->
+
+## Blockers & Risks
+
+### Hazard exposure
+
+| Date | Hazard | Impact | Confidence | Source |
+|---|---|---|---|---|
+| 2026-11-25 (BS 2083-08-09) | GLOF lake upstream (downstream on the river network; derived, HydroRIVERS) | ICIMOD-listed potentially dangerous lake GL085630E28162N (Gandaki/Trishuli, rank I); indicative river-network proximity, not a flood-routing result | high | [[icimod-glacial-lake-inventory-2020]] |
+| 2026-08-30 (BS 2083-05-14) | Flood (Aug 2026 register) | **severe** — Ministry of Energy: special operation under way to reach underground powerhouse; cable tunnel entrance buried; Army and technical teams excavating with heavy equipment. | confirmed_official | [[kathmandupost-bhotekoshi-flood-tunnel-rescues-2026]] |
+
+_Sources: the 2026 flood impact register and the infrastructure hazard register. Glacial-lake links are derived by tracing the river network downstream of each ICIMOD-listed lake (HydroRIVERS, 150 km) and are indicative only._
+
+<!-- generated:hazards:end -->
+
 ## Significance — NEA's Highest-Design-Energy RoR Asset
 
 Upper Trishuli 3A's design energy (489.76 GWh from 60 MW) reflects
@@ -185,3 +254,16 @@ The page corrects stale registry status using NEA operating data, but its analys
 - [[glof-risk]] — the broader hazard context for Himalayan RoR headworks
 - [[gandaki-basin]] — basin context; the Trishuli feeds the Narayani
 - [[run-of-river-hydropower]]
+
+<!-- generated:sources:start -->
+
+## Sources
+
+- [[nea-transmission-annual-book-2077|NEA Transmission Annual Book 2077]]
+- [[nea-annual-report-fy2024-25|NEA Annual Report FY 2024/25]]
+- [[kathmandupost-bhotekoshi-flood-tunnel-rescues-2026|Kathmandu Post — Hundreds feared trapped in hydropower tunnels after Bhotekoshi flood (2026)]]
+- [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
+- [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
+- [[kathmandupost-bhotekoshi-flood-hydropower-damage-2026|Kathmandu Post — Flood damage to Nepal's hydropower sector could run into billions (2026)]]
+
+<!-- generated:sources:end -->

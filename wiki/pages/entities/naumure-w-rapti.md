@@ -2,7 +2,7 @@
 title: Naumure (W. Rapti)
 type: entity
 created: 2026-04-20
-updated: 2026-12-01
+updated: 2026-12-02
 generator: specs-refresh
 page_quality: brief
 sources: [jica-ipsdp-main-report-vol2, moewri-ipsdp-exec-summary-2025]
@@ -69,15 +69,6 @@ Naumure is a 245 MW JICA promising-storage candidate in the West Rapti basin. It
 
 <!-- generated:specs:end -->
 
-<!-- generated:sources:start -->
-
-## Sources
-
-- [[jica-ipsdp-main-report-vol2|JICA IPSDP Final Report Annexes (Vol. 2)]]
-- [[moewri-ipsdp-exec-summary-2025|MoEWRI IPSDP Executive Summary]]
-
-<!-- generated:sources:end -->
-
 ## Significance
 
 Naumure is not the largest storage candidate by MW, but it is one of the most interesting by reservoir function: **1,021 MCM** total storage, **580 MCM** effective storage, and **309.9 GWh** of dry-season energy. That combination makes it important to the wiki's argument that Nepal's deficit is about timing and controlled water, not only installed capacity.
@@ -89,6 +80,18 @@ The project also matters because the West Rapti is not usually the headline basi
 Naumure should be read as a planning candidate. The IPSDP milestone ladder groups **Naumure STO** in the **2036-2040** window. There is no confirmed construction start in the current wiki evidence set.
 
 The key open questions are scheme selection, interaction with other West Rapti candidates, environmental and downstream water-use implications, financing, and whether the project becomes a power-only scheme or a broader multipurpose water-storage project.
+
+<!-- generated:status:start -->
+
+### Data (generated)
+
+**Status:** Survey / study · **Plant class:** Storage · candidate
+
+**Provenance**
+
+- Project specs: JICA Storage Master Plan Vol 2, Salient Features (W-25, p.10-125); as of 2026-11-24
+
+<!-- generated:status:end -->
 
 ## Map Interpretation
 
@@ -109,3 +112,12 @@ The current page is strongest on master-plan and shortlist context. It does not 
 - [[firm-power]]
 - [[data-ipsdp-milestone-ladder-2022-2040]]
 - [[data-layer-storage-shortlist]]
+
+<!-- generated:sources:start -->
+
+## Sources
+
+- [[jica-ipsdp-main-report-vol2|JICA IPSDP Final Report Annexes (Vol. 2)]]
+- [[moewri-ipsdp-exec-summary-2025|MoEWRI IPSDP Executive Summary]]
+
+<!-- generated:sources:end -->

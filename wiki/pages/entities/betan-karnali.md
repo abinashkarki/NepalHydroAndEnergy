@@ -2,7 +2,7 @@
 title: Betan Karnali HP
 type: entity
 created: 2026-04-20
-updated: 2026-11-24
+updated: 2026-12-02
 sources: [moewri-ipsdp-exec-summary-2025, doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, watchlist, top-capacity, generation, karnali, achham, semi-reservoir]
 images: []
@@ -33,6 +33,14 @@ Betan Karnali is a large semi-reservoir hydropower project on the Karnali, histo
 | Promoter | Betan Karnali Sanchayakarta Hydropower Company Ltd |
 
 <!-- generated:specs:end -->
+
+<!-- generated:owner:start -->
+
+### Ownership
+
+- Owner / developer: Betan Karnali Sanchayakarta Hydropower Company Ltd
+
+<!-- generated:owner:end -->
 
 ## Significance
 

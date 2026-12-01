@@ -2,7 +2,7 @@
 title: Likhu -2
 type: entity
 created: 2026-04-20
-updated: 2026-11-24
+updated: 2026-12-02
 sources: [likhu-cascade-research-compilation, doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, operating, private-ipp, ramechhap, okhaldhunga, koshi]
 images: []
@@ -15,6 +15,19 @@ page_quality: brief
 ## Summary
 
 55 MW · operating · on the Likhu Khola · in Ramechhap and Okhaldhunga districts. Part of the **Likhu Cascade** (213 MW combined across 4 plants).
+
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Operating · **Plant class:** Hydro · operating
+
+**Provenance**
+
+- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 146, COD 2080-04-15 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 180; type, PPA tariff and lead bank from Likhu cascade research compilation (entity page); NEA appendix lists 52.465 MW; Sprint 2 (2026-11-25): gross head, discharge, 6.57 km HRT, surface powerhouse, Francis per Mogha Energy 'Likhu 2 Hydroelectric Project' page (via Likhu cascade research compilation); contracted energy 242.36 MU at 50.30% PLF for 52.465 MW from CARE Ratings Nepal, Global Hydropower Associate Ltd bank-facility rating revised (Mar 2025); ~78:22 D/E per CARE Nepal GHAL rating reaffirmed (Apr 2024); as of 2026-11-25
+- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
+
+<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -32,15 +45,25 @@ page_quality: brief
 
 <!-- generated:specs:end -->
 
-<!-- generated:sources:start -->
+<!-- generated:owner:start -->
 
-## Sources
+### Ownership
 
-- [[likhu-cascade-research-compilation|Likhu Cascade Research Compilation]]
-- [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
-- [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
+- Owner / developer: Global Hydropower Associate Ltd
 
-<!-- generated:sources:end -->
+<!-- generated:owner:end -->
+
+<!-- generated:grid:start -->
+
+### Grid evacuation
+
+| Substation | kV | Line / corridor | Basis | Source |
+|---|---|---|---|---|
+| New Khimti | — | New Khimti substation into the Khimti-Dhalkebar 220 kV line — [[khimti-dhalkebar-corridor]] | Stated in source | [[likhu-cascade-research-compilation]] (Key data extracted, Cascade bullet (all four plants share New Khimti evacuation)) |
+
+_Connection points last checked 2026-12-02. Only connections stated in a cited source are shown._
+
+<!-- generated:grid:end -->
 
 ## Specifications (CARE Nepal data)
 
@@ -182,6 +205,31 @@ on the Indian civil contractor SSNR Projects. Green Ventures currently carries a
 CARE-NP BB rating, constrained by high capital costs and the legacy of its
 commissioning failures. See [[buildability]].
 
+<!-- generated:timeline:start -->
+
+## Performance / Timeline
+
+### Timeline
+
+| Date | Event | Status after | Source | Confidence |
+|---|---|---|---|---|
+| 2023-07-31 (BS 2080-04-15) | **Commercial operation of 55 MW Likhu-2** (operations) — CARE Ratings Nepal records commercial operation from 31 July 2023 (RCOD extended to the same date, preserving all tariff escalations). | operating | [CARE Ratings Nepal press release: Global Hydropower Associate Ltd (Mar 2025)](https://www.careratingsnepal.com/upload/CompanyFiles/PR/202503040327_Global_Hydropower_Associate_Limited_-_Bank_Facilities_Ratings_Revised.pdf) | high |
+
+_Events last verified 2026-11-25._
+
+<!-- generated:timeline:end -->
+
+<!-- generated:blockers:start -->
+
+## Blockers & Risks
+
+| Category | Status | Blocked milestone | Detail | Last verified | Source |
+|---|---|---|---|---|---|
+| offtake | monitoring | Full offtake of contracted energy | About 25% of contracted energy (19.065 MW added in June 2022) is on take-and-pay terms, exposed to wet-season curtailment. | 2025-03-04 | [CARE Ratings Nepal press release: Global Hydropower Associate Ltd (Mar 2025)](https://www.careratingsnepal.com/upload/CompanyFiles/PR/202503040327_Global_Hydropower_Associate_Limited_-_Bank_Facilities_Ratings_Revised.pdf) |
+| evacuation | resolved | Unconstrained evacuation | FY24 generation was ~60% of contracted energy partly due to transformer problems at NEA's New Khimti substation; performance rose to 93.74% in H1FY25 after the transformer upgrade. | 2025-03-04 | [CARE Ratings Nepal press release: Global Hydropower Associate Ltd (Mar 2025)](https://www.careratingsnepal.com/upload/CompanyFiles/PR/202503040327_Global_Hydropower_Associate_Limited_-_Bank_Facilities_Ratings_Revised.pdf) |
+
+<!-- generated:blockers:end -->
+
 ## Limitations & Controversies
 
 **Grid evacuation bottleneck.** Likhu-2 generated only ~60% of contracted energy in FY 2023/24 because the New Khimti substation transformer was undersized (100 MVA) for the cascade load. This is a state transmission planning failure, not a project failure — but the revenue loss fell entirely on the private developer.
@@ -200,3 +248,13 @@ commissioning failures. See [[buildability]].
 - [[ppa-pricing]] — the wet/dry tariff structure and its effect on Likhu-2's revenue profile
 - [[koshi-basin]] — the Likhu Khola drains to the Sun Koshi
 - [[upper-tamakoshi]] — the 456 MW plant that shared the New Khimti bottleneck
+
+<!-- generated:sources:start -->
+
+## Sources
+
+- [[likhu-cascade-research-compilation|Likhu Cascade Research Compilation]]
+- [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
+- [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
+
+<!-- generated:sources:end -->

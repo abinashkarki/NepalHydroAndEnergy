@@ -2,7 +2,7 @@
 title: Middle Tamor
 type: entity
 created: 2026-04-20
-updated: 2026-11-24
+updated: 2026-12-02
 sources: [nea-annual-report-fy2024-25, urja-khabar-generation-audit, doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, operating, private-ipp, koshi, taplejung]
 images: []
@@ -15,6 +15,19 @@ page_quality: brief
 > [!note] **Status update (24 Nov 2026):** the DoED operating-plants register (snapshot 2 July 2026) lists this plant as operating (record no. 198, commercial operation 2081-01-23 BS, about AD 2024). Descriptions of the project as under construction elsewhere on this page predate commissioning. Source: [[doed-hydropower-registry]].
 
 73 MW · under construction · on the Tamor River · in Taplejung district. A **Sanima Group** private IPP stranded pending completion of evacuation infrastructure in Nepal's easternmost Koshi basin development corridor.
+
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Operating · **Plant class:** Hydro · operating
+
+**Provenance**
+
+- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 198, COD 2081-01-23 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 180; Sprint 2 (2026-11-25): engineering, energy, financing from Sanima Middle Tamor Hydropower Ltd 'Construction Completion Report (April 2024)' sec. 1.2-1.4, Tables 1-2 (middletamor.com; semi-surface powerhouse -> partial; concrete gravity weir 10.5 m; actual 76:24 D/E and contracted 429 MU at 67.15% PLF per CARE Ratings Nepal, Sanima Middle Tamor Hydropower issuer/bank-facility ratings revised (Mar 2026)); dry share derived from listed energy and 73 MW; as of 2026-11-25
+- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
+
+<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -36,16 +49,14 @@ page_quality: brief
 
 <!-- generated:specs:end -->
 
-<!-- generated:sources:start -->
+<!-- generated:owner:start -->
 
-## Sources
+### Ownership
 
-- [[nea-annual-report-fy2024-25|NEA Annual Report FY 2024/25]]
-- [[urja-khabar-generation-audit|Urja Khabar Generation Audit — IPP Generation vs Contracted]]
-- [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
-- [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
+- Owner / developer: Sanima Middle Tamor Hydropower Limited
+- NEPSE ticker: TAMOR
 
-<!-- generated:sources:end -->
+<!-- generated:owner:end -->
 
 ## Specifications (NEA Licence / MoEWRI data)
 
@@ -134,6 +145,30 @@ systemic IPP risk, see [[buildability]]. For the growing inventory of projects
 that commissioned into a grid that could not take their power, see
 [[stranded-generation]].
 
+<!-- generated:timeline:start -->
+
+## Performance / Timeline
+
+### Timeline
+
+| Date | Event | Status after | Source | Confidence |
+|---|---|---|---|---|
+| 2024-05-05 (BS 2081-01-23) | **Commercial operation under contingency evacuation plan** (operations) — CARE Ratings Nepal records commercial operation of the 73 MW plant from 5 May 2024 under a contingency evacuation plan. | operating | [CARE Ratings Nepal press release: Sanima Middle Tamor Hydropower Ltd (Mar 2026)](https://www.careratingsnepal.com/upload/CompanyFiles/PR/202603040344_Sanima_Middle_Tamor_Hydropower_Limited_-_Issuer_and_Bank_Facilities_Ratings_Revised.pdf) | high |
+
+_Events last verified 2026-11-25._
+
+<!-- generated:timeline:end -->
+
+<!-- generated:blockers:start -->
+
+## Blockers & Risks
+
+| Category | Status | Blocked milestone | Detail | Last verified | Source |
+|---|---|---|---|---|---|
+| evacuation | monitoring | Permanent evacuation arrangement | The plant has operated under a contingency evacuation plan since COD; CARE continues to flag power-evacuation risk. | 2026-03-23 | [CARE Ratings Nepal press release: Sanima Middle Tamor Hydropower Ltd (Mar 2026)](https://www.careratingsnepal.com/upload/CompanyFiles/PR/202603040344_Sanima_Middle_Tamor_Hydropower_Limited_-_Issuer_and_Bank_Facilities_Ratings_Revised.pdf) |
+
+<!-- generated:blockers:end -->
+
 ## Limitations & Controversies
 
 The current page is strongest on licence and stranded-generation context from NEA and MoEWRI disclosures. It does not independently verify current construction progress, final cost, commissioning date, financing closure, or environmental/social compliance status beyond the existing source set. The 54 MW vs 73 MW registry discrepancy is noted but not resolved. Hydrological and transmission risk is documented at the corridor level but not quantified for this specific project site.
@@ -145,3 +180,14 @@ The current page is strongest on licence and stranded-generation context from NE
 - [[buildability]] — transmission planning failure as structural IPP risk
 - [[stranded-generation]] — the grid evacuation bottleneck problem
 - [[koshi-basin]] — basin context and eastern Nepal corridor geography
+
+<!-- generated:sources:start -->
+
+## Sources
+
+- [[nea-annual-report-fy2024-25|NEA Annual Report FY 2024/25]]
+- [[urja-khabar-generation-audit|Urja Khabar Generation Audit — IPP Generation vs Contracted]]
+- [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
+- [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
+
+<!-- generated:sources:end -->

@@ -2,7 +2,7 @@
 title: Pancheshwar Multipurpose Project
 type: entity
 created: 2026-04-14
-updated: 2026-07-10
+updated: 2026-12-02
 generator: specs-refresh
 page_quality: flagship
 sources: [pancheshwar-official-project-record, national-water-plan-nepal, wb-ganges-strategic-basin-assessment]
@@ -97,6 +97,14 @@ The Mahakali Treaty was signed in 1996. The DPR was drafted by India's WAPCOS in
 | Construction start | No date |
 | Time since treaty (no output) | **30 years** |
 
+<!-- generated:owner:start -->
+
+### Ownership
+
+- Owner / developer: Pancheshwar Development Authority
+
+<!-- generated:owner:end -->
+
 ## Current Status
 
 **As of 10 July 2026:** stalled before an agreed final DPR. India's
@@ -116,6 +124,18 @@ contentious issues are unresolved.
 The current official websites continue to publish project, disclosure
 and institutional material, but no source reviewed for this update
 establishes final DPR approval or construction commencement.
+
+<!-- generated:timeline:start -->
+
+### Data (generated)
+
+| Date | Event | Status after | Source | Confidence |
+|---|---|---|---|---|
+| 2016-11-01 (BS 2073-07-16) | **Draft final DPR submitted** (bilateral) — India's Ministry of Jal Shakti records that WAPCOS submitted the draft final DPR in November 2016; a mutually acceptable final DPR remains unresolved. | stalled | [Ministry of Jal Shakti Pancheshwar project page](https://www.jalshakti-dowr.gov.in/offerings/schemes-and-services/details/pancheshwar-multipurpose-project-wMwETNtQWa) | high |
+
+_Events last verified 2026-07-10._
+
+<!-- generated:timeline:end -->
 
 ## Blockers & Risks
 

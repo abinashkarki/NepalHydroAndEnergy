@@ -2,7 +2,7 @@
 title: Madhya Bhotekoshi
 type: entity
 created: 2026-04-20
-updated: 2026-11-24
+updated: 2026-12-02
 sources: [sector-financial-analysis-triple-authority-2026, doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, operating, koshi, sindhupalchok, chilime-group]
 images: ['- src: madhya-bhotekoshi/nea2425-p193-img01.png']
@@ -19,6 +19,19 @@ Madhya Bhotekoshi (Middle Bhotekoshi) is a 102 MW run-of-river hydropower projec
 ## Summary
 
 **Madhya Bhotekoshi is a 102 MW run-of-river hydropower project under construction on the Bhote Koshi River in Sindhupalchok district.** It is part of the Chilime Hydropower Company Limited expansion strategy and one of three Chilime-promoted projects forming a ~256 MW cluster in the Trishuli–Bhote Koshi system. The page tracks it as a geologically exposed corridor build using the current NEA and sector-analysis source set.
+
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Operating · **Plant class:** Hydro · operating
+
+**Provenance**
+
+- Project specs: NEA Annual Report FY 2025/26 (Middle Bhotekoshi section, PDF p.118); DoED register; Sprint 2 (2026-11-25): salient features (RoR, 50.8 m3/s, 235 m gross head, 3x34 MW, 542.2 GWh; EPF debt) from NEA Annual Report FY 2024/25, Business Development Directorate sec. 6 Middle Bhotekoshi HEP, p. 86; PLF derived; as of 2026-11-25
+- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
+
+<!-- generated:status:end -->
 
 ## Chilime Group Strategy
 
@@ -47,6 +60,65 @@ At 102 MW, Madhya Bhotekoshi represents a significant block of capacity in the u
 | Province | Bagmati Pradesh |
 
 <!-- generated:specs:end -->
+
+<!-- generated:owner:start -->
+
+### Ownership
+
+- Owner / developer: Madhya Bhotekoshi Jalavidyut Company Limited
+- NEPSE ticker: MBJC
+
+<!-- generated:owner:end -->
+
+<!-- generated:grid:start -->
+
+### Grid evacuation
+
+| Substation | kV | Line / corridor | Basis | Source |
+|---|---|---|---|---|
+| New Khimti | 220 | Barhabise-New Khimti transmission corridor (220 kV) | Stated in source | [[nea-annual-report-fy2025-26]] (Middle Bhotekoshi Hydroelectric Project profile, printed p.107) |
+
+_Connection points last checked 2026-12-02. Only connections stated in a cited source are shown._
+
+<!-- generated:grid:end -->
+
+<!-- generated:performance:start -->
+
+## Performance / Timeline
+
+### Performance
+
+| Fiscal year | Design (GWh) | Delivered (GWh) | % of design | Implied PLF | Source |
+|---|---|---|---|---|---|
+| FY 2025/26 (2082/83 BS) | 542.2† | 413.75 | 76.3% | 46.3%* | [[nea-annual-report-fy2025-26]] |
+
+- \* PLF computed from delivered GWh and installed MW over 8,760 h; source rows without a stated PLF.
+- † Design energy taken from the project specs table, not the source row.
+- Locators: FY 2025/26: NEA FY2025/26 report PDF p.117 (printed p.107), Middle Bhotekoshi section
+
+<!-- generated:performance:end -->
+
+<!-- generated:timeline:start -->
+
+### Timeline
+
+| Date | Event | Status after | Source | Confidence |
+|---|---|---|---|---|
+| 2025-10-06 (BS 2082-06-20) | **Commercial operation of 102 MW plant** (operations) — NEA's operating-projects appendix lists Middle Bhotekoshi (102 MW) commercial operation on 2082.06.20 BS; the MD report states it entered commercial operation in FY 2025/26. (BS date converted to AD; canonical-lookup) | operating | [NEA Annual Report FY 2025/26 (A Year in Review)](https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf) | high |
+
+_Events last verified 2026-11-25._
+
+<!-- generated:timeline:end -->
+
+<!-- generated:blockers:start -->
+
+## Blockers & Risks
+
+| Category | Status | Blocked milestone | Detail | Last verified | Source |
+|---|---|---|---|---|---|
+| evacuation | monitoring | Permanent 400 kV evacuation via Barhabise | Delays at Barhabise substation forced contingency evacuation through New Khimti; in FY 2025/26 a transformer bank was retained for a temporary 220 kV bypass while Barhabise 400 kV charging was only partial in July 2026. | 2026-07-16 | [NEA Annual Report FY 2025/26 (A Year in Review)](https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf) |
+
+<!-- generated:blockers:end -->
 
 ## Related
 

@@ -2,7 +2,7 @@
 title: Khimti Cascade
 type: entity
 created: 2026-05-04
-updated: 2026-05-13
+updated: 2026-12-02
 sources: [jica-ipsdp-main-report-vol2]
 tags: [project, operating, under-construction, cascade, dolakha, koshi]
 images: []
@@ -17,6 +17,18 @@ The Khimti Khola in Dolakha district is one of Nepal's earlier IPP-developed hyd
 ## Summary
 
 **Khimti Cascade is a Dolakha hydropower corridor centered on Khimti Khola projects at operating, construction, and survey stages.** The page groups the corridor so Khimti-I, Khimti-II, and smaller upstream/downstream projects can be read as a shared evacuation and development context.
+
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Operating · **Plant class:** Umbrella / cascade
+
+**Provenance**
+
+- Project specs: Umbrella page (no capacity to avoid double counting): members khimti-i, khimti-ii plus unlinked Upper Khimti, Upper Khimti II and Khimti Ghwang Khola (member table on page, source jica-ipsdp-main-report-vol2); as of 2026-12-01
+
+<!-- generated:status:end -->
 
 ## Plants in the Cascade
 

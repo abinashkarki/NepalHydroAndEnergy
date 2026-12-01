@@ -2,7 +2,7 @@
 title: Sahas Urja — Solu Khola (Dudh Koshi) Hydroelectric Project
 type: entity
 created: 2026-05-02
-updated: 2026-05-13
+updated: 2026-12-02
 sources: [icra-nepal-surveillance-a996-b119, sahas-urja-progress-report-w010, clickmandu-financial-reporting, himalayan-capital-analysis]
 tags: [project, operating, private-IPP, solukhumbu, koshi]
 generator: manual
@@ -14,6 +14,19 @@ page_quality: brief
 ## Summary
 
 86 MW run-of-river hydropower project on the Solu Khola, a tributary of the Dudh Koshi, in Solukhumbu District, Koshi Province. Nepal's most-cited private IPP success story — and the project that shows the standard PPA rate is only viable at exceptional scale.
+
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Operating · **Plant class:** Hydro · operating
+
+**Provenance**
+
+- Project specs: Sahas Urja progress reports; gross_head_m, num_units, turbine_type=power-technology.com Solu Khola profile (613 m gross head; 3 Voith Pelton units); headrace_tunnel_km=Nepal press (4,679 m tunnel, nepalnews/Himalayan Times); unit capacity not entered because sources disagree (30.32 MW x 3 vs 86 MW plant); as of 2026-12-01
+- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
+
+<!-- generated:status:end -->
 
 ## Specifications
 
@@ -57,6 +70,15 @@ Him Prasad Pathak, the founder-chairman, is a central figure in Nepal's energy l
 | Developer | Sahas Urja Limited |
 | Lead financier | Nepal Investment Bank (10-bank consortium) |
 
+
+<!-- generated:owner:start -->
+
+### Ownership
+
+- Owner / developer: Sahas Urja Limited
+- NEPSE ticker: SAHAS
+
+<!-- generated:owner:end -->
 
 ## PPA Structure
 
@@ -124,6 +146,14 @@ Source: Sahas Urja corporate disclosures; ICRA Nepal; Annapurna Express; ShareSa
 
 **Political connection opacity.** Promoter PEP status is not independently verifiable. The SEBON IPO prospectus exists only in non-machine-readable scanned PDF format, frustrating automated accountability tracking.
 
+## Related
+
+- [[ppa-pricing]] — the rate comparison table placing Sahas Urja in context
+- [[nea-triple-authority]] — the institutional framework governing PPA enforcement
+- [[q-design-discharge]] — why Sahas Urja's 87–89% contracted generation performance is exceptional
+- [[upper-tamakoshi]] — the NEA subsidiary comparison case
+- [[chilime]] — the subsidiary with the favorable billing architecture
+
 <!-- generated:sources:start -->
 
 ## Sources
@@ -134,11 +164,3 @@ Source: Sahas Urja corporate disclosures; ICRA Nepal; Annapurna Express; ShareSa
 - [[himalayan-capital-analysis|"Himalayan Capital — Sahas Urja Analysis"]]
 
 <!-- generated:sources:end -->
-
-## Related
-
-- [[ppa-pricing]] — the rate comparison table placing Sahas Urja in context
-- [[nea-triple-authority]] — the institutional framework governing PPA enforcement
-- [[q-design-discharge]] — why Sahas Urja's 87–89% contracted generation performance is exceptional
-- [[upper-tamakoshi]] — the NEA subsidiary comparison case
-- [[chilime]] — the subsidiary with the favorable billing architecture

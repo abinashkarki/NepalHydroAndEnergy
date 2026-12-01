@@ -2,7 +2,7 @@
 title: Likhu -1
 type: entity
 created: 2026-04-20
-updated: 2026-11-24
+updated: 2026-12-02
 sources: [likhu-cascade-research-compilation, doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, operating, private-ipp, ramechhap, solukhumbu, okhaldhunga, koshi]
 images: []
@@ -13,6 +13,19 @@ page_quality: brief
 # Likhu -1
 
 77 MW · operating · on the Likhu Khola · in Solukhumbu, Okhaldhunga, and Ramechhap districts. The **largest plant in the Likhu Cascade** (213 MW combined across 4 plants).
+
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Operating · **Plant class:** Hydro · operating
+
+**Provenance**
+
+- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 145, COD 2080-12-19 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 180; type, discharge, headrace and turbine from Likhu cascade research compilation (entity page); Sprint 2 (2026-11-25): CORRECTION 2026-11-25: discharge 26.4 m3/s, 6.57 km HRT and Francis previously here belong to Likhu-2 (Mogha Energy Likhu 2 page) and were moved; contracted energy 355.52 MU at 52.71% PLF and PPA 4.80/8.40 NPR/kWh from CARE Ratings Nepal, Pan Himalaya Energy Ltd bank-facility rating revised (Mar 2025); 80:20 D/E and Nabil-led consortium per CARE Nepal PHEL rating reaffirmed (Mar 2024) via Likhu cascade research compilation; gross_head_m, num_units, unit_capacity_mw, turbine_type, annual_design_energy_gwh=power-technology.com Likhu 1 profile (534.25 m gross head; 3 Andritz Pelton units of 25.67 MW; 363.11 GWh/yr); Andritz Hydro News Likhu Nepal confirms Andritz supply; as of 2026-12-01
+- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
+
+<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -34,15 +47,25 @@ page_quality: brief
 
 <!-- generated:specs:end -->
 
-<!-- generated:sources:start -->
+<!-- generated:owner:start -->
 
-## Sources
+### Ownership
 
-- [[likhu-cascade-research-compilation|Likhu Cascade Research Compilation]]
-- [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
-- [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
+- Owner / developer: Pan Himalaya Energy Ltd
 
-<!-- generated:sources:end -->
+<!-- generated:owner:end -->
+
+<!-- generated:grid:start -->
+
+### Grid evacuation
+
+| Substation | kV | Line / corridor | Basis | Source |
+|---|---|---|---|---|
+| New Khimti | — | New Khimti substation into the Khimti-Dhalkebar 220 kV line — [[khimti-dhalkebar-corridor]] | Stated in source | [[likhu-cascade-research-compilation]] (Key data extracted, Cascade bullet (all four plants share New Khimti evacuation)) |
+
+_Connection points last checked 2026-12-02. Only connections stated in a cited source are shown._
+
+<!-- generated:grid:end -->
 
 ## Specifications (CARE Nepal / DoED data)
 
@@ -135,6 +158,30 @@ transformed the same corridor that caused stranded generation in 2023 into
 a dual-market export pathway — domestic dispatch in dry season, Indian
 export in monsoon surplus. See [[buildability]].
 
+<!-- generated:timeline:start -->
+
+## Performance / Timeline
+
+### Timeline
+
+| Date | Event | Status after | Source | Confidence |
+|---|---|---|---|---|
+| 2024-04-01 (BS 2080-12-19) | **Commercial operation of 77 MW Likhu-1** (operations) — CARE Ratings Nepal records commercial operation from 1 April 2024; FY24 PLF was ~35.68% of contracted energy over 109 operating days. | operating | [CARE Ratings Nepal press release: Pan Himalaya Energy Ltd (Mar 2025)](https://www.careratingsnepal.com/upload/CompanyFiles/PR/202503040334_Pan_Himalaya_Energy_Limited_-_Bank_Facilities_Ratings_Revised.pdf) | high |
+
+_Events last verified 2026-11-25._
+
+<!-- generated:timeline:end -->
+
+<!-- generated:blockers:start -->
+
+## Blockers & Risks
+
+| Category | Status | Blocked milestone | Detail | Last verified | Source |
+|---|---|---|---|---|---|
+| offtake | monitoring | Full offtake of contracted energy | About 20% of contracted energy (25.60 MW added in June 2022) is on take-and-pay terms, exposed to wet-season curtailment. | 2025-03-04 | [CARE Ratings Nepal press release: Pan Himalaya Energy Ltd (Mar 2025)](https://www.careratingsnepal.com/upload/CompanyFiles/PR/202503040334_Pan_Himalaya_Energy_Limited_-_Bank_Facilities_Ratings_Revised.pdf) |
+
+<!-- generated:blockers:end -->
+
 ## Limitations & Controversies
 
 The current page is strongest on credit-rating and cascade-level context from CARE Nepal disclosures. It does not independently verify final design parameters, construction-phase quality records, current operating performance month-by-month, or environmental/social compliance status beyond the existing source set. The single-corridor evacuation risk is documented at the cascade level but not quantified against real-time grid capacity.
@@ -148,3 +195,13 @@ The current page is strongest on credit-rating and cascade-level context from CA
 - [[ppa-pricing]] — the take-and-pay revenue risk at the cascade level
 - [[koshi-basin]] — basin context for the Likhu Khola system
 - [[khimti-dhalkebar-corridor]] — the 220 kV backbone the cascade depends on
+
+<!-- generated:sources:start -->
+
+## Sources
+
+- [[likhu-cascade-research-compilation|Likhu Cascade Research Compilation]]
+- [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
+- [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
+
+<!-- generated:sources:end -->

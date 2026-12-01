@@ -60,7 +60,8 @@ page_quality: record
 
 ### Ownership
 
-- Owner / developer: Sanima Mai Hydropower Limited
+- Owner / developer: Sanima Mai Hydropower Ltd.
+- NEPSE ticker: SHPC
 
 <!-- generated:owner:end -->
 

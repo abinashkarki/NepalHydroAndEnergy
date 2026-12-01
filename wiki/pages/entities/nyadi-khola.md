@@ -2,7 +2,7 @@
 title: Nyadi Khola
 type: entity
 created: 2026-04-20
-updated: 2026-11-24
+updated: 2026-12-02
 sources: [doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, operating, lamjung]
 images: []
@@ -13,6 +13,19 @@ page_quality: record
 # Nyadi Khola
 
 30 MW · operating (DoED operating record) · on the Nyadi · in Lamjung district.
+
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Operating · **Plant class:** Hydro · operating
+
+**Provenance**
+
+- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 83, COD 2079-01-27 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 179; project_type=RoR per Butwal Power Company bpc.com.np/projects/nyadi and Kathmandu Post 2017-03-24 (30 MW run-of-river) (checked 2026-12-01); as of 2026-12-01
+- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
+
+<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -43,14 +56,14 @@ page_quality: record
 
 <!-- generated:specs:end -->
 
-<!-- generated:sources:start -->
+<!-- generated:owner:start -->
 
-## Sources
+### Ownership
 
-- [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
-- [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
+- Owner / developer: Nyadi Hydropower Limited
+- NEPSE ticker: NYADI
 
-<!-- generated:sources:end -->
+<!-- generated:owner:end -->
 
 ## Notes
 
@@ -60,3 +73,12 @@ page_quality: record
 > Registry data are mirrored in the map data. Narrative context and images are added
 > where public sources are strong enough; the specification table is
 > maintained from the registry.
+
+<!-- generated:sources:start -->
+
+## Sources
+
+- [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
+- [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
+
+<!-- generated:sources:end -->

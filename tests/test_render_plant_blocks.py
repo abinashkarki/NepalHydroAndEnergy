@@ -293,6 +293,16 @@ class BlockGoldenTests(unittest.TestCase):
         out = rpb.render_owner(ctx_for(self.data))
         self.assertIn("[[sister-plant]]", out)  # "Demo Power Ltd (listed)" and "Demo Power Ltd" normalise equal
 
+    def test_owner_skips_umbrella_pages(self) -> None:
+        self.data.specs["sister-plant"]["plant_class"] = "umbrella"
+        out = rpb.render_owner(ctx_for(self.data)) or ""
+        self.assertNotIn("[[sister-plant]]", out)
+
+    def test_company_page_alias(self) -> None:
+        self.data.plant_slugs = set(self.data.plant_slugs) | {"nea"}
+        self.assertEqual(rpb.company_page_slug("nepal-electricity-authority", self.data), "nea")
+        self.assertEqual(rpb.company_page_slug("no-such-company", self.data), "")
+
     def test_solar_specs(self) -> None:
         ctx = rpb.make_context("demo-solar", PAGE.replace("tags: [project, operating]", "tags: [solar]"), self.data)
         check_golden(self, "solar_specs", rpb.render_solar_specs(ctx))

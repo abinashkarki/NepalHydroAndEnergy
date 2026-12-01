@@ -105,6 +105,11 @@ page_quality: brief
 ### Ownership
 
 - Owner / developer: Chilime Hydropower Company Limited
+- NEPSE ticker: CHCL
+
+Other plants owned by this company:
+
+- [[budhi-gandaki-prok-khola]] — 420 MW, pre-construction
 
 <!-- generated:owner:end -->
 
@@ -139,6 +144,23 @@ The Chilime group's subsidiary structure concentrates this exposure: Rasuwagadhi
 _Sources: the 2026 flood impact register and the infrastructure hazard register._
 
 <!-- generated:hazards:end -->
+
+<!-- generated:performance:start -->
+
+## Performance / Timeline
+
+### Performance
+
+| Fiscal year | Design (GWh) | Delivered (GWh) | % of design | Implied PLF | Source |
+|---|---|---|---|---|---|
+| FY 2018/19 | 132.9 | 153.7 | 115.7% | 79.8% | [[chilime-annual-report-fy2078-79]] |
+| FY 2019/20 | 132.9 | 146.3 | 110.1% | 75.9% | [[chilime-annual-report-fy2078-79]] |
+| FY 2021/22 | 132.9 | 156.06 | 117.4% | 81.0% | [[chilime-annual-report-fy2078-79]] |
+| FY 2022/23 | 155.7 | 152.28 | 97.8% | 78.7% | [[nea-annual-report-fy2022-23]] |
+
+- Locators: FY 2018/19: Source page table 'Generation overperformance' (FY 2075/76 row); underlying CHCL report page not recorded · FY 2019/20: Source page table 'Generation overperformance' (FY 2076/77 row); underlying CHCL report page not recorded · FY 2021/22: Source page table 'Dual-tier billing architecture' (total volume, FY 2078/79); underlying CHCL report page not recorded · FY 2022/23: PDF p.103 NEA subsidiaries section, Chilime narrative (generation) and project features (capacity, annual energy)
+
+<!-- generated:performance:end -->
 
 ## Significance / Why It Matters
 

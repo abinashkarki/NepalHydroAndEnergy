@@ -2,7 +2,7 @@
 title: Rasuwagadhi
 type: entity
 created: 2026-04-20
-updated: 2026-11-24
+updated: 2026-12-02
 sources: [nea-engineering-annual-report-2081-82, ndrrma-rasuwa-glacial-flood-sitrep-2025, ppa-data-retrieval-icra-care-2026, sector-financial-analysis-triple-authority-2026, kathmandupost-bhotekoshi-flood-hydropower-damage-2026, kathmandupost-bhotekoshi-flood-tunnel-rescues-2026, doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, operating, hazards, koshi, rasuwa, nea-subsidiary, chilime-group]
 images: []
@@ -15,6 +15,19 @@ page_quality: brief
 ## Summary
 
 Rasuwagadhi is a 111 MW Bhote Koshi run-of-river project in Rasuwa, developed within the Chilime/NEA subsidiary structure. NEA Engineering records commercial commissioning in January 2025, severe flood damage in July 2025 and partial generation returning in December 2025 while longer-term rehabilitation planning continued.
+
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Operating · **Plant class:** Hydro · operating
+
+**Provenance**
+
+- Project specs: NEA Annual Report FY 2025/26 (Rasuwagadhi section, PDF p.130); DoED register (flood-damaged Aug 2026); project_type: NEA Annual Report FY 2025/26 p.119 key features: "Project Type: Run-of-River (ROR)"; as of 2026-11-24
+- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
+
+<!-- generated:status:end -->
 
 ## Ownership & Structure
 
@@ -58,6 +71,55 @@ Located near Nepal's northern border with Tibet in Rasuwa district, Rasuwagadhi 
 | Flood interruption | 8 July 2025 |
 
 <!-- generated:specs:end -->
+
+<!-- generated:owner:start -->
+
+### Ownership
+
+- Owner / developer: Rasuwagadhi Hydropower Company Limited
+- NEPSE ticker: RHPL
+
+<!-- generated:owner:end -->
+
+<!-- generated:timeline:start -->
+
+## Performance / Timeline
+
+### Timeline
+
+| Date | Event | Status after | Source | Confidence |
+|---|---|---|---|---|
+| 2026-05-14 (BS 2083-01-31) | **Unit 3 resumed generation; full rehabilitation still pending** (operations) — The third unit resumed generation on 31 Baisakh 2083; NEA states full restoration and rehabilitation is planned within FY 2083/84. (BS date converted to AD; canonical-lookup) | operating | [NEA Annual Report FY 2025/26 (A Year in Review)](https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf) | medium |
+| 2025-12-25 (BS 2082-09-10) | **Unit 2 resumed generation** (operations) — The second unit resumed generation on 10 Poush 2082. (BS date converted to AD; canonical-lookup) | partially-operational | [NEA Annual Report FY 2025/26 (A Year in Review)](https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf) | medium |
+| 2025-12-06 (BS 2082-08-20) | **Unit 1 resumed generation after flood restoration** (operations) — After about five months of restoration, partial generation from the first unit resumed on 20 Mangsir 2082. (BS date converted to AD; canonical-lookup) | partially-operational | [NEA Annual Report FY 2025/26 (A Year in Review)](https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf) | medium |
+| 2025-07-08 (BS 2082-03-24) | **GLOF-induced flash flood halted generation** (hazard) — A GLOF-induced flash flood on 8 July 2025 (24 Asar 2082) damaged headworks civil and hydro-mechanical structures and inundated the powerhouse MIV and turbine floors; generation was halted. | stalled | [NEA Annual Report FY 2025/26 (A Year in Review)](https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf) | high |
+
+_Events last verified 2026-11-25._
+
+<!-- generated:timeline:end -->
+
+<!-- generated:blockers:start -->
+
+## Blockers & Risks
+
+| Category | Status | Blocked milestone | Detail | Last verified | Source |
+|---|---|---|---|---|---|
+| hazard | active | Full post-flood rehabilitation | All three units have resumed, but full restoration and rehabilitation of the plant after the 8 July 2025 GLOF is planned only within FY 2083/84. | 2026-07-16 | [NEA Annual Report FY 2025/26 (A Year in Review)](https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf) |
+
+<!-- generated:blockers:end -->
+
+<!-- generated:hazards:start -->
+
+### Hazard exposure
+
+| Date | Hazard | Impact | Confidence | Source |
+|---|---|---|---|---|
+| 2026-08-30 (BS 2083-05-14) | Flood (Aug 2026 register) | **destroyed** — NEA spokesperson: project completely washed away. KOEN (Korea South-East Power) reported 90% of its facilities destroyed; NEA preliminary loss estimate runs to hundreds of billions of rupees for the sector. | confirmed_official | [[kathmandupost-bhotekoshi-flood-hydropower-damage-2026]], [[kathmandupost-bhotekoshi-flood-tunnel-rescues-2026]] |
+| 2025-07-08 (BS 2082-03-24) | Glof | Severe damage to civil, hydromechanical and electromechanical works and suspension of generation; one unit back on partial generation on 6 December 2025 and two-unit generation under dry-season flows from 25 December 2025. (outage 151 days) | high | [NEA Engineering Company Annual Report FY 2081/82](https://api.neaec.com.np/uploads/notices/1768814495451-Annual%20Report%202081-82%20for%20Web%20Final.pdf) |
+
+_Sources: the 2026 flood impact register and the infrastructure hazard register._
+
+<!-- generated:hazards:end -->
 
 ## Limitations & Controversies
 

@@ -2,7 +2,7 @@
 title: Kulekhani Cascade
 type: entity
 created: 2026-04-14
-updated: 2026-05-21
+updated: 2026-12-02
 generator: specs-refresh
 page_quality: brief
 sources: [nea-annual-report-fy2024-25, tanahu-progress-2026]
@@ -55,6 +55,18 @@ images:
 ## Summary
 
 Nepal's **only operating reservoir hydropower system**. A cascade of three plants on the Kulekhani River, approximately 50 km south of Kathmandu in Makwanpur district. Built with World Bank support in the 1970s–1980s, it remains — 40+ years later — the single operational counterexample to Nepal's otherwise entirely run-of-river fleet.
+
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Operating · **Plant class:** Umbrella / cascade
+
+**Provenance**
+
+- Project specs: NEA annual report FY 2024/25; Sprint 2 (2026-11-25): 6 units = 2 (KL-I 60 MW) + 2 (KL-II 32 MW) + 2 (KL-III 14 MW) per NEA Annual Report FY 2025/26 Generation Directorate station tables pp. 16-19; Indra Sarobar rock-fill dam 114 m, 85.30 MCM gross storage from Dhap Dam project (dhapdam.gov.np) 'Dam Salient Features' table; 73.3 MCM live storage per World Bank blog 'How World Bank support for a dam kept the lights on in Nepal' (~73 MCM) and Wikipedia Kulekhani Reservoir; COD = KL-I 1982 (first stage); as of 2026-11-25
+
+<!-- generated:status:end -->
 
 ## Specifications
 
@@ -109,6 +121,27 @@ Kulekhani I was commissioned in 1982, making it Nepal's first major storage hydr
 | Kulekhani III commissioned | 2019 |
 | Age of Nepal's only storage anchor | 40+ years |
 
+
+<!-- generated:owner:start -->
+
+### Ownership
+
+- Owner / developer: [[nea|Nepal Electricity Authority]]
+
+Other plants owned by this company:
+
+- [[tamor-storage]] — 200 MW, survey / study
+- [[kali-gandaki-a]] — 144 MW, operating
+- [[madhya-marsyangdi]] — 70 MW, operating
+- [[marsyangdi]] — 69 MW, operating
+- [[kulekhani-i]] — 60 MW, operating
+- [[upper-trishuli-3a]] — 60 MW, operating
+- [[kulekhani-ii]] — 32 MW, operating
+- [[chameliya-hydropower]] — 30 MW, operating
+- [[trishuli]] — 24 MW, operating
+- [[kulekhani-iii]] — 14 MW, operating
+
+<!-- generated:owner:end -->
 
 ## Historical Context
 

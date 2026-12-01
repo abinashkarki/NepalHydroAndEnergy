@@ -2,7 +2,7 @@
 title: Madhya Marsyangdi
 type: entity
 created: 2026-04-20
-updated: 2026-11-24
+updated: 2026-12-02
 sources: [nea-annual-report-fy2024-25, doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, operating, gandaki]
 images:
@@ -27,6 +27,19 @@ Madhya Marsyangdi (Middle Marsyangdi) is a 70 MW operating hydropower project on
 ## Summary
 
 **Madhya Marsyangdi is a 70 MW peaking run-of-river hydropower project operating on the Marsyangdi River in Lamjung district, Gandaki Province.** Commissioned in December 2008, it is the middle anchor of the ~170 MW Marsyangdi cascade and recorded 107.6% of design generation in FY 2081/82. The page tracks it as an operating-plant performance benchmark using the current NEA annual report source set.
+
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Operating · **Plant class:** Hydro · operating
+
+**Provenance**
+
+- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 8, COD 2065-07-16 BS; NEA FY 2025/26 Annual Report, Generation Directorate "Summary of NEA Owned Power Plants" appendix p. 178 (type, gross head, design generation, runner, year); Sprint 2 (2026-11-25): 2 x 35 MW Francis per NEA Annual Report FY 2025/26 Generation Directorate 'Middle Marsyangdi Hydropower Station - General Information' p. 14; design_discharge_m3s=nea-annual-report-fy2025-26 PDF p.187 (NEA power-station salient table): 42.4 m3/s per unit x 2 units; as of 2026-12-01
+- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
+
+<!-- generated:status:end -->
 
 ## Marsyangdi Cascade
 
@@ -55,6 +68,38 @@ The Marsyangdi valley's generation feeds into the national grid via the Marsyang
 | Province | Gandaki Pradesh |
 
 <!-- generated:specs:end -->
+
+<!-- generated:owner:start -->
+
+### Ownership
+
+- Owner / developer: [[nea|Nepal Electricity Authority]]
+
+Other plants owned by this company:
+
+- [[tamor-storage]] — 200 MW, survey / study
+- [[kali-gandaki-a]] — 144 MW, operating
+- [[marsyangdi]] — 69 MW, operating
+- [[kulekhani-i]] — 60 MW, operating
+- [[upper-trishuli-3a]] — 60 MW, operating
+- [[kulekhani-ii]] — 32 MW, operating
+- [[chameliya-hydropower]] — 30 MW, operating
+- [[trishuli]] — 24 MW, operating
+- [[kulekhani-iii]] — 14 MW, operating
+
+<!-- generated:owner:end -->
+
+<!-- generated:grid:start -->
+
+### Grid evacuation
+
+| Substation | kV | Line / corridor | Basis | Source |
+|---|---|---|---|---|
+| Bhulbhule | 132 | Bhulbhule-Middle Marsyangdi P/S, single circuit, 22 km | Stated in source | [[nea-annual-report-fy2025-26]] (Appendix, Existing High Voltage Transmission Lines, 132 kV list no. 35, printed p.197) |
+
+_Connection points last checked 2026-12-02. Only connections stated in a cited source are shown._
+
+<!-- generated:grid:end -->
 
 ## Specifications (NEA FY 2081/82)
 
@@ -142,6 +187,29 @@ outage risk. MMHPS's relatively young age means this transition can
 be done incrementally rather than as an emergency rehab — but it also
 means it is a test case for what that incremental path looks like.
 Every NEA plant eventually follows it.
+
+<!-- generated:performance:start -->
+
+## Performance / Timeline
+
+### Performance
+
+| Fiscal year | Design (GWh) | Delivered (GWh) | % of design | Implied PLF | Source |
+|---|---|---|---|---|---|
+| FY 2017/18 | 398 | 437.29 | 109.9% | 71.3% | [[nea-annual-report-fy2019-20]] |
+| FY 2018/19 | 398 | 471.32 | 118.4% | 76.9% | [[nea-annual-report-fy2020-21]] |
+| FY 2019/20 | 398 | 446.62 | 112.2% | 72.8% | [[nea-annual-report-fy2020-21]] |
+| FY 2020/21 | 398 | 398.85 | 100.2% | 65.0% | [[nea-annual-report-fy2020-21]] |
+| FY 2021/22 | 397.59 | 468.27 | 117.8% | 76.4% | [[nea-annual-report-fy2023-24]] |
+| FY 2022/23 | 397.59 | 428.4 | 107.7% | 69.9% | [[nea-annual-report-fy2023-24]] |
+| FY 2023/24 | 397.59 | 441.13 | 111.0% | 71.9% | [[nea-annual-report-fy2023-24]] |
+| FY 2024/25 | 397.6† | 427.91 | 107.6% | 69.8% | [[nea-annual-report-fy2024-25]] |
+| FY 2025/26 | 398 | 451.58 | 113.5% | 73.6% | [[nea-annual-report-fy2025-26]] |
+
+- † Design energy taken from the project specs table, not the source row.
+- Locators: FY 2017/18: PDF p.43 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2074/75; design generation column same row · FY 2018/19: PDF p.44 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2075/76; design generation column same row · FY 2019/20: PDF p.44 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2076/77; design generation column same row · FY 2020/21: PDF p.44 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2077/78; design generation column same row · FY 2021/22: PDF p.200 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2078/79; design generation column same row · FY 2022/23: PDF p.200 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2079/80; design generation column same row · FY 2023/24: PDF p.200 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2080/81; design generation column same row · FY 2024/25: PDF p.155 Generation Directorate monthly energy generation table (Total Actual, MWh); capacity p.154 · FY 2025/26: PDF p.186 Generation Directorate monthly energy generation table (Total Actual, MWh); capacity p.185; design generation plant fact-sheet p.25
+
+<!-- generated:performance:end -->
 
 ## Sources
 

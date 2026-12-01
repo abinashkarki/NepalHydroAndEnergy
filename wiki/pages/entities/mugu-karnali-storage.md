@@ -2,7 +2,7 @@
 title: Mugu Karnali Storage HEP
 type: entity
 created: 2026-04-20
-updated: 2026-07-10
+updated: 2026-12-02
 generator: specs-refresh
 page_quality: analysis
 sources: [vucl-mugu-karnali-project, mugu-karnali-feasibility-2025]
@@ -101,6 +101,19 @@ set does not establish a firm construction-start or commissioning year.
 | Commercial operation | Not established |
 | Published duration | 10 years |
 
+<!-- generated:owner:start -->
+
+### Ownership
+
+- Owner / developer: Vidhyut Utpadan Company Limited
+
+Other plants owned by this company:
+
+- [[kimathanka-arun]] — 450 MW, survey / study
+- [[phukot-karnali]] — 426 MW, survey / study
+
+<!-- generated:owner:end -->
+
 ## Current Status
 
 **As of 10 July 2026:** pre-construction, with feasibility material
@@ -129,6 +142,18 @@ application visible in the current DoED register.
 | Main project, re-regulating dam and overlapping licence boundaries are not reconciled in one public record | Stable cascade and licence definition | DoED/VUCL boundary decision |
 | Evacuation, financing and partner selection are not established | Construction readiness | Approved transmission and financing package |
 
+
+<!-- generated:hazards:start -->
+
+### Hazard exposure
+
+| Date | Hazard | Impact | Confidence | Source |
+|---|---|---|---|---|
+| 2026-11-25 (BS 2083-08-09) | GLOF lake upstream (downstream on the river network; derived, HydroRIVERS) | ICIMOD-listed potentially dangerous lake GL082673E29802N (Karnali/Mugu, rank II); indicative river-network proximity, not a flood-routing result | high | [[icimod-glacial-lake-inventory-2020]] |
+
+_Sources: the 2026 flood impact register and the infrastructure hazard register. Glacial-lake links are derived by tracing the river network downstream of each ICIMOD-listed lake (HydroRIVERS, 150 km) and are indicative only._
+
+<!-- generated:hazards:end -->
 
 ## Top-Capacity Comparison
 

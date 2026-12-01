@@ -2,7 +2,7 @@
 title: Tamakoshi 3
 type: entity
 created: 2026-04-20
-updated: 2026-05-13
+updated: 2026-12-02
 sources: [moewri-ipsdp-exec-summary-2025]
 tags: [project, top-capacity, survey, koshi, dolakha]
 images: []
@@ -43,6 +43,26 @@ It also matters for basin concentration. Dolakha and the Tama Koshi corridor alr
 ## Status And Timing
 
 The current layer treats Tamakoshi 3 as survey-stage. The IPSDP milestone ladder groups **Tamakoshi 3** in the **2036-2040** project window. There is no confirmed construction start in the current wiki evidence set.
+
+<!-- generated:status:start -->
+
+### Data (generated)
+
+**Status:** Survey / study · **Plant class:** Hydro · pipeline
+
+**Provenance**
+
+- Project specs: DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), survey licence rec 1271 (Tamakoshi 3 PRoR, 650 MW, issued 2081-02-18 BS); PROR from the registry project name; page names TBI Holding Co. Ltd. as earlier promoter; as of 2026-12-01
+
+<!-- generated:status:end -->
+
+<!-- generated:owner:start -->
+
+### Ownership
+
+- Owner / developer: T. Three Hydro Company Private Limited
+
+<!-- generated:owner:end -->
 
 ## Map Interpretation
 

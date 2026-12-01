@@ -2,7 +2,7 @@
 title: Kali Gandaki A
 type: entity
 created: 2026-04-20
-updated: 2026-05-11
+updated: 2026-12-02
 generator: specs-refresh
 page_quality: brief
 sources: [kali-gandaki-a-adb-evaluation, nea-annual-report-fy2024-25, nea-transmission-annual-book-2077]
@@ -46,6 +46,19 @@ useful foil to the newer India-developed export projects: it shows
 what a multilaterally-funded, domestically-dispatched fleet backbone
 looks like — and also what two decades of wear do to one.
 
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Operating · **Plant class:** Hydro · operating
+
+**Provenance**
+
+- Project specs: ADB evaluation documents; design_discharge_m3s=nea-annual-report-fy2025-26 PDF p.187 (NEA power-station salient table): 47 m3/s per unit x 3 units; as of 2026-12-01
+- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
+
+<!-- generated:status:end -->
+
 ## Specifications
 
 | Parameter | Value |
@@ -82,6 +95,62 @@ Built at USD 354.8 million with ADB and JBIC financing, Kali Gandaki A was for t
 | Construction cost | USD 354.8 million |
 | Lead financier | ADB + JBIC |
 
+
+<!-- generated:owner:start -->
+
+### Ownership
+
+- Owner / developer: [[nea|NEA]]
+
+Other plants owned by this company:
+
+- [[tamor-storage]] — 200 MW, survey / study
+- [[madhya-marsyangdi]] — 70 MW, operating
+- [[marsyangdi]] — 69 MW, operating
+- [[kulekhani-i]] — 60 MW, operating
+- [[upper-trishuli-3a]] — 60 MW, operating
+- [[kulekhani-ii]] — 32 MW, operating
+- [[chameliya-hydropower]] — 30 MW, operating
+- [[trishuli]] — 24 MW, operating
+- [[kulekhani-iii]] — 14 MW, operating
+
+<!-- generated:owner:end -->
+
+<!-- generated:grid:start -->
+
+### Grid evacuation
+
+| Substation | kV | Line / corridor | Basis | Source |
+|---|---|---|---|---|
+| Butwal | 132 | Butwal-KGA P/S, double circuit, 116 km | Stated in source | [[nea-annual-report-fy2025-26]] (Appendix, Existing High Voltage Transmission Lines, 132 kV list no. 22, printed p.197) |
+| Lekhnath | 132 | KGA P/S-Lekhnath, double circuit, 96 km | Stated in source | [[nea-annual-report-fy2025-26]] (Appendix, Existing High Voltage Transmission Lines, 132 kV list no. 23, printed p.197) |
+
+_Connection points last checked 2026-12-02. Only connections stated in a cited source are shown._
+
+<!-- generated:grid:end -->
+
+<!-- generated:performance:start -->
+
+## Performance / Timeline
+
+### Performance
+
+| Fiscal year | Design (GWh) | Delivered (GWh) | % of design | Implied PLF | Source |
+|---|---|---|---|---|---|
+| FY 2017/18 | 842 | 865.08 | 102.7% | 68.6% | [[nea-annual-report-fy2019-20]] |
+| FY 2018/19 | 842 | 871.91 | 103.6% | 69.1% | [[nea-annual-report-fy2020-21]] |
+| FY 2019/20 | 842 | 871.47 | 103.5% | 69.1% | [[nea-annual-report-fy2020-21]] |
+| FY 2020/21 | 842 | 817.71 | 97.1% | 64.8% | [[nea-annual-report-fy2020-21]] |
+| FY 2021/22 | 842.57 | 974.83 | 115.7% | 77.3% | [[nea-annual-report-fy2023-24]] |
+| FY 2022/23 | 842.57 | 832.68 | 98.8% | 66.0% | [[nea-annual-report-fy2023-24]] |
+| FY 2023/24 | 842.57 | 841.6 | 99.9% | 66.7% | [[nea-annual-report-fy2023-24]] |
+| FY 2024/25 | 860† | 863.48 | 100.4% | 68.5% | [[nea-annual-report-fy2024-25]] |
+| FY 2025/26 | 842 | 870.02 | 103.3% | 69.0% | [[nea-annual-report-fy2025-26]] |
+
+- † Design energy taken from the project specs table, not the source row.
+- Locators: FY 2017/18: PDF p.43 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2074/75; design generation column same row · FY 2018/19: PDF p.44 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2075/76; design generation column same row · FY 2019/20: PDF p.44 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2076/77; design generation column same row · FY 2020/21: PDF p.44 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2077/78; design generation column same row · FY 2021/22: PDF p.200 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2078/79; design generation column same row · FY 2022/23: PDF p.200 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2079/80; design generation column same row · FY 2023/24: PDF p.200 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2080/81; design generation column same row · FY 2024/25: PDF p.155 Generation Directorate monthly energy generation table (Total Actual, MWh); capacity p.154 · FY 2025/26: PDF p.186 Generation Directorate monthly energy generation table (Total Actual, MWh); capacity p.185; design generation plant fact-sheet p.25
+
+<!-- generated:performance:end -->
 
 ## Significance
 

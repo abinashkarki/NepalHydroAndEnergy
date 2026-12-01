@@ -165,7 +165,8 @@ Commissioned in 2021 after roughly seven years of construction, Upper Tamakoshi 
 
 ### Ownership
 
-- Owner / developer: Upper Tamakoshi Hydropower Limited (NEA subsidiary)
+- Owner / developer: Upper Tamakoshi Hydropower Ltd
+- NEPSE ticker: UPPER
 
 <!-- generated:owner:end -->
 
