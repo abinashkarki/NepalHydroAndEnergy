@@ -75,7 +75,7 @@ Source: `data/processed/tables/spec_completeness_by_class.csv`.
 - **Listed-company financials:** 18 of 33 company-years are `secondary` (NEPSE Q4 filing mirrors), because NEPSE and most company sites block automated access. Listing dates and promoter splits are blank.
 - **IPP generation** isn't itemised by plant in NEA reports; it comes only from company filings and ratings.
 - **FY 2022/23 NEA tables** are scanned images and were not OCR'd.
-- **Locator convention:** 18 rows in `nepse_hydro_performance.csv` carry "cited as PDF p.1 to satisfy the locator convention" for web-copy sources. The test should accept a URL locator; this awaits a decision.
+- **Locator convention (resolved):** `tests/test_nepse_hydro_performance.py` now accepts "web copy"/"web page" locators for single-page web sources, so the 18 web-copy rows no longer carry an invented "PDF p.1".
 - **Open data conflicts** recorded on pages but not resolved: Upper Chameliya unit count, Solu head, Tamor Storage capacity (200 vs 762 MW), Naumure/Lower Badigad/Sun Koshi 3 capacity variants, Khimti-I ownership terms.
 - `build_promised_vs_delivered.py` still regex-parses the completed cost from rating observations; a structured column would remove that.
 

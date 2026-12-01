@@ -37,7 +37,9 @@ class NepseHydroPerformanceTests(unittest.TestCase):
             if row["project_slug"]:
                 self.assertIn(row["project_slug"], project_pages, label)
             self.assertTrue(row["source_url"].startswith("https://"), label)
-            self.assertRegex(row["source_locator"], r"PDF p\.\d+", label)
+            # PDFs cite a page; single-page web copies say so instead of inventing a page number.
+            self.assertRegex(row["source_locator"], r"PDF p\.\d+|web (copy|page)", label)
+            self.assertNotIn("to satisfy the locator convention", row["source_locator"], label)
             self.assertRegex(row["fiscal_year_bs"], r"^20\d\d/\d\d$", label)
             self.assertIn(row["confidence"], {"high", "medium", "low"}, label)
             self.assertIn(row["confidence_tier"], TIERS, label)
