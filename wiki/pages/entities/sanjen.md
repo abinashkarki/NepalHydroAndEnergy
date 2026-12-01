@@ -52,7 +52,7 @@ Sanjen and the nearby Sanjen Khola (78 MW) project are located in Rasuwa distric
 
 The page describes Sanjen from subsidiary, PPA, and registry context, but does not independently confirm latest COD, current physical progress, cost escalation, or realized operating performance.
 
-## See Also
+## Related
 
 - [[run-of-river-hydropower]]
 - [[buildability]]

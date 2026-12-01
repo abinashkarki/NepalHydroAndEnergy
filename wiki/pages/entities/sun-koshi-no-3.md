@@ -2,7 +2,7 @@
 title: Sun Koshi No.3
 type: entity
 created: 2026-04-20
-updated: 2026-11-24
+updated: 2026-12-01
 generator: specs-refresh
 page_quality: brief
 sources: [jica-ipsdp-main-report-vol2, moewri-ipsdp-exec-summary-2025]
@@ -82,7 +82,7 @@ Sun Koshi No.3 is a 536 MW JICA promising-storage candidate in the Koshi basin. 
 
 <!-- generated:sources:end -->
 
-## Why It Matters
+## Significance
 
 Sun Koshi No.3 has **1,220 MCM** total storage, **555 MCM** effective storage, and **335.9 GWh** of dry-season energy in the storage-shortlist table. Its dry share, **17.8%**, is lower than Nalsyau Gad, Dudhkoshi, or Kokhajor-1, so the case for the project rests more on total reservoir block and basin position than on dry-share efficiency.
 
@@ -106,7 +106,7 @@ The page treats Sun Koshi No.3 as a planning candidate and does not confirm upda
 
 - JICA/NEA storage master plan volume 2
 
-## See also
+## Related
 
 - [[koshi-basin]]
 - [[storage-deficit]]

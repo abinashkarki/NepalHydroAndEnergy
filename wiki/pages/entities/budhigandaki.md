@@ -137,7 +137,7 @@ major-works procurement.
 | 8 Jul 2026 | BGJCL published a letter-of-intent notice |
 | 23–30 Jun 2026 | BGJCL published financial-bid opening notices and an addendum |
 
-## Active Blockers
+## Blockers & Risks
 
 | Blocker | Prevents | Required evidence |
 |---|---|---|
@@ -165,7 +165,7 @@ major-works procurement.
   notice shows administrative progress but does not establish notice to
   proceed, mobilisation or physical completion.
 
-## Why It Matters
+## Significance
 
 If built, Budhigandaki would not just add generation — it would **change the economic character of Nepal's electricity system**. It addresses [[storage-deficit]], [[seasonal-mismatch]], and [[firm-power]] simultaneously. The revenue difference from shifting monsoon water to dry-season generation at higher prices makes storage an economic optimization instrument, not just infrastructure.
 

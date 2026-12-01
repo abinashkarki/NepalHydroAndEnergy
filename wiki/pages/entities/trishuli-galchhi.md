@@ -182,7 +182,7 @@ hydrological events where upstream gates affect downstream head.
 
 The page draws together developer, rating, PPA, and registry context, but public progress disclosures are limited; current construction percentage, revised COD, contractor status, and updated financing position remain unverified here.
 
-## See also
+## Related
 
 - [[trishuli-cascade]] — corridor overview and cumulative capacity context
 - [[upper-trishuli-1]] — upstream 216 MW cascade leader

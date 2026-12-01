@@ -48,7 +48,7 @@ The page is a corridor overview rather than a complete project-by-project due-di
 ## Sources
 
 - [[jica-ipsdp-main-report-vol2]]
-## See also
+## Related
 
 - [[khimti-i]]
 - [[khimti-ii]]

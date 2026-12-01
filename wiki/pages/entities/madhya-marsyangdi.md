@@ -140,7 +140,7 @@ Every NEA plant eventually follows it.
 
 The current page is strongest on NEA annual-report and cascade-level context. It does not independently verify long-term maintenance cost trends, remaining useful life estimates, environmental flow compliance, or sediment-management records beyond the existing source set. FY 2081/82 generation data is a single-year snapshot; multi-year performance trends would require additional verification. The renewal-cycle discussion is forward-looking and not yet grounded in completed rehabilitation data.
 
-## See also
+## Related
 
 - [[gandaki-basin]] — the Marsyangdi feeds the Narayani / Gandaki system
 - [[q-design-discharge]] — why MMHPS's 107.6% is a structural signal

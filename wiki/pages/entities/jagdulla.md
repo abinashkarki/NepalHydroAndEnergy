@@ -53,7 +53,7 @@ page_quality: record
 > where public sources are strong enough; the specification table is
 > maintained from the registry.
 
-## See also
+## Related
 
 - [[karnali-basin]]
 - [[buildability]]

@@ -34,7 +34,7 @@ Bheri-1 HEP is a 440 MW survey-stage project on the Bheri in Rukum West, promote
 
 <!-- generated:specs:end -->
 
-## Why It Matters
+## Significance
 
 Bheri-1 matters as a capacity-ranking marker, not because the wiki has strong evidence that it is near construction. Its main analytical role is to keep the Bheri sub-basin visible inside the larger Karnali discussion. The top-10 layer is otherwise dominated by Karnali mainstem, Arun/Koshi, and Tama Koshi projects; Bheri-1 is the large Bheri-side entry in that comparison.
 
@@ -68,7 +68,7 @@ The open questions are basic: project design maturity, sponsor status, licence r
 ## Sources
 
 - [[moewri-ipsdp-exec-summary-2025]]
-## See also
+## Related
 
 - [[karnali-basin]]
 - [[buildability]]

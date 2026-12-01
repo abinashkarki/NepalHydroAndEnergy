@@ -53,7 +53,7 @@ Industry analysis notes that projects in the Trishuli corridor, including Upper 
 
 The page resolves the 3A/3B distinction and PPA context, but does not verify the latest construction percentage, COD, cost escalation, or hydrological coordination with adjacent Trishuli cascade assets.
 
-## See Also
+## Related
 
 - [[run-of-river-hydropower]]
 - [[buildability]]

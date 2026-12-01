@@ -117,7 +117,7 @@ The current official websites continue to publish project, disclosure
 and institutional material, but no source reviewed for this update
 establishes final DPR approval or construction commencement.
 
-## Active Blockers
+## Blockers & Risks
 
 | Blocker | Prevents | Responsible forum |
 |---|---|---|

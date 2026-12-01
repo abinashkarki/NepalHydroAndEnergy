@@ -2,7 +2,7 @@
 title: Nalsyau Gad
 type: entity
 created: 2026-04-20
-updated: 2026-11-24
+updated: 2026-12-01
 generator: specs-refresh
 page_quality: analysis
 sources: [jica-ipsdp-main-report-vol2, moewri-ipsdp-exec-summary-2025]
@@ -77,7 +77,7 @@ contributes the kind of dry-season energy Nepal's run-of-river-heavy system is m
 
 <!-- generated:sources:end -->
 
-## Why It Matters
+## Significance
 
 Nalsyau Gad's value is not just its 410 MW nameplate. The JICA/NEA storage-screening
 figures give it **581.8 GWh** of dry-season energy, equal to **41.4%** of annual energy.
@@ -205,7 +205,7 @@ be treated as a final dam-axis coordinate.
 
 - JICA/NEA storage master plan volume 2
 
-## See also
+## Related
 
 - [[karnali-basin]]
 - [[storage-deficit]]

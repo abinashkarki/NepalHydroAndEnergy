@@ -86,7 +86,7 @@ treated as the final word when a newer filing differs.
 | 13 May 2026 | FY 2082/83 third-quarter financial report published | [UTKHPL project updates](https://utkhpl.org.np/) |
 | 6 Apr 2026 | Sixteenth and seventeenth annual reports published | [UTKHPL annual reports](https://utkhpl.org.np/annual-reports/) |
 
-## Active Blockers
+## Blockers & Risks
 
 | Blocker | Prevents | Current handling |
 |---|---|---|

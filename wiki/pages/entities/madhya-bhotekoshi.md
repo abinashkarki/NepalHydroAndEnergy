@@ -48,7 +48,7 @@ At 102 MW, Madhya Bhotekoshi represents a significant block of capacity in the u
 
 <!-- generated:specs:end -->
 
-## See Also
+## Related
 
 - [[run-of-river-hydropower]]
 - [[buildability]]

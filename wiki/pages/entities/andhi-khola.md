@@ -58,7 +58,7 @@ This page tracks the **180 MW Andhi Khola storage candidate** from the JICA/MP20
 
 <!-- generated:sources:end -->
 
-## Why It Matters
+## Significance
 
 Andhi Khola matters because it is one of the smaller storage candidates that still looks systemically relevant in Nepal's dry-season problem. At **180 MW** and **137.1 GWh** of dry-season energy, it is not a mega-project like [[budhigandaki]] or [[dudhkoshi-storage]], but it is large enough to matter in a portfolio of medium storage assets.
 
@@ -79,7 +79,7 @@ The current map anchor for `andhi-khola` should be interpreted conservatively. I
 - JICA/NEA storage master plan volume 2 drives the storage metrics used here.
 - Public registry and operating-map records may refer to a smaller operating Andhi Khola plant; those records should not be read as describing this 180 MW storage candidate.
 
-## See also
+## Related
 
 - [[gandaki-basin]]
 - [[run-of-river-hydropower]]

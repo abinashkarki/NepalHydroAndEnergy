@@ -121,7 +121,7 @@ application visible in the current DoED register.
 | 2 Jul 2026 | Current DoED register verified the separate re-regulating-dam application |
 | 10 Jul 2026 | Wiki specification record reconciled to the current VUCL design page |
 
-## Active Blockers
+## Blockers & Risks
 
 | Blocker | Prevents | Required evidence |
 |---|---|---|
@@ -177,7 +177,7 @@ dispatch control.
 
 **Competing Karnali priorities.** The Karnali basin has multiple large projects competing for limited development and transmission bandwidth: [[upper-karnali]] (900 MW, stalled), [[phukot-karnali]] (426 MW, survey), [[nalsyau-gad]] (410 MW, survey), [[karnali-chisapani]] (10,800 MW, conceptual). Mugu Karnali must compete for developer attention, financing, and — critically — transmission capacity with projects at varying stages of readiness.
 
-## See also
+## Related
 
 - [[karnali-basin]]
 - [[storage-deficit]]

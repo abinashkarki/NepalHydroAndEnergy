@@ -116,7 +116,7 @@ proceed.
 |---|---|---|
 | 29 Jun 2026 | ICRA recorded the current proposed ownership split and described the project as very early stage | [ICRA rating rationale](https://www.icra.in/Rating/GetRationalReportFilePdf?id=143894) |
 
-## Active Blockers
+## Blockers & Risks
 
 | Blocker | Prevents | Verification rule |
 |---|---|---|
@@ -215,7 +215,7 @@ Tracked official references:
 - [Investment Board Nepal factsheet page](https://ibn.gov.np/resources/details/upper-karnali-factsheet-english-version-3751)
 - [GMR Upper Karnali project page](https://www.gmrgroup.in/energy/upper-karnali/)
 
-## See also
+## Related
 
 - [[karnali-basin]]
 - [[arun-3]]

@@ -41,7 +41,7 @@ Ankhu Khola sits alongside other projects in the rights-share bailout inventory 
 
 The pattern is consistent: pre-COD or immediately post-COD IPOs, followed by rights issues within 2–10 years, with proceeds directed at debt servicing rather than capacity expansion.
 
-## See Also
+## Related
 
 - [[sector-financial-analysis-triple-authority-2026]]
 - [[ipo-hydropower-bailout]]

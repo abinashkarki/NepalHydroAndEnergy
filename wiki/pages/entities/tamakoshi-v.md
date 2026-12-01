@@ -202,7 +202,7 @@ tailwater — is hydrologically elegant but operationally fragile:
 
 The page reconciles multiple public capacity figures but still depends on source snapshots for progress, RCOD, corridor loading, and cascade-operation risk; it does not replace updated project-company disclosures, lender reporting, or dispatch data.
 
-## See also
+## Related
 
 - [[upper-tamakoshi]] — upstream 456 MW anchor plant
 - [[tamakoshi-3]] — 650 MW survey-stage project in the same basin

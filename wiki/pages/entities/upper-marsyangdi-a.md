@@ -132,7 +132,7 @@ and [[seasonal-mismatch]].
 ## Sources
 
 - [[nea-annual-report-fy2024-25]]
-## See also
+## Related
 
 - [[madhya-marsyangdi]] — the downstream 70 MW plant, operating at 107.6% of design
 - [[gandaki-basin]] — the Marsyangdi feeds the Narayani / Gandaki system

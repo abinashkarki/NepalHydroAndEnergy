@@ -1004,10 +1004,6 @@
         "title": "Sahas Urja \u2014 Solu Khola (Dudh Koshi) Hydroelectric Project"
       },
       {
-        "slug": "sanima-mai",
-        "title": "Sanima Mai"
-      },
-      {
         "slug": "sanjen-khola",
         "title": "Sanjen Khola"
       },
@@ -2162,7 +2158,6 @@
     "rpgcl",
     "sagu-khola",
     "sahas-urja",
-    "sanima-mai",
     "sanjen-khola",
     "sanjen",
     "seti-khola-kaski",
@@ -2638,7 +2633,6 @@
     "rpgcl": "entities",
     "sagu-khola": "entities",
     "sahas-urja": "entities",
-    "sanima-mai": "entities",
     "sanjen-khola": "entities",
     "sanjen": "entities",
     "seti-khola-kaski": "entities",
@@ -3114,7 +3108,6 @@
     "rpgcl": "Rastriya Prasaran Grid Company Limited (RPGCL)",
     "sagu-khola": "Sagu Khola",
     "sahas-urja": "Sahas Urja \u2014 Solu Khola (Dudh Koshi) Hydroelectric Project",
-    "sanima-mai": "Sanima Mai",
     "sanjen-khola": "Sanjen Khola",
     "sanjen": "Sanjen",
     "seti-khola-kaski": "Seti Khola HPP (Kaski, 25 MW)",
@@ -3339,5 +3332,5 @@
     "intervention-sebon-data-transparency": "Decision Dossier \u2014 Hydropower Securities Disclosure",
     "intervention-transmission-completion": "Decision Dossier \u2014 Hetauda\u2013Dhalkebar Completion and Community Resolution"
   },
-  "totalPages": 474
+  "totalPages": 473
 }

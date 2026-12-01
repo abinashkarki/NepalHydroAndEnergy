@@ -139,7 +139,7 @@ export in monsoon surplus. See [[buildability]].
 
 The current page is strongest on credit-rating and cascade-level context from CARE Nepal disclosures. It does not independently verify final design parameters, construction-phase quality records, current operating performance month-by-month, or environmental/social compliance status beyond the existing source set. The single-corridor evacuation risk is documented at the cascade level but not quantified against real-time grid capacity.
 
-## See also
+## Related
 
 - [[likhu-2]] — downstream 55 MW plant, stranded generation case study
 - [[buildability]] — transmission planning failure as structural IPP risk

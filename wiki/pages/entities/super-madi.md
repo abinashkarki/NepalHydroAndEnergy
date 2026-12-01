@@ -51,7 +51,7 @@ Super Madi sits within the broader Gandaki basin development landscape, where pr
 
 The page distinguishes the asset and its basin context, but it does not verify current construction progress, commissioning schedule, final offtake arrangements, or cumulative flow and environmental constraints in the Madi Khola valley.
 
-## See Also
+## Related
 
 - [[run-of-river-hydropower]]
 - [[buildability]]

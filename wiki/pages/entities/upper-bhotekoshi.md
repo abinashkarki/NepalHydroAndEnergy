@@ -34,7 +34,7 @@ Upper Bhotekoshi is a 45 MW operating project on the Bhote Koshi in Sindhupalcho
 
 <!-- generated:specs:end -->
 
-## Why It Matters
+## Significance
 
 Upper Bhotekoshi is part of the operating hydro fleet that grounds the wiki's map layers in real assets rather than only future projects. It shows the classic Himalayan run-of-river logic: steep relief, compact valley geometry, and generation that depends on river flow rather than large seasonal storage.
 
@@ -59,7 +59,7 @@ The page confirms operating status and map role but does not provide a full outa
 ## Sources
 
 - [[nea-annual-report-fy2024-25]]
-## See also
+## Related
 
 - [[koshi-basin]]
 - [[run-of-river-hydropower]]

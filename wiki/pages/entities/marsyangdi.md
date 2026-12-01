@@ -176,7 +176,7 @@ capital budget will eventually need to confront at scale.
 
 **Cannot escape seasonal mismatch.** Even at 97% annual performance, Marsyangdi undergoes the classic RoR seasonal collapse — monsoon surplus tapering to a fraction of nameplate in January–February. The plant is a benchmark for design discipline, not a solution to [[seasonal-mismatch]].
 
-## See also
+## Related
 
 - [[kali-gandaki-a]] — the next aging fleet anchor, now entering rehab
 - [[q-design-discharge]] — why Marsyangdi's 97% is striking against the IPP baseline

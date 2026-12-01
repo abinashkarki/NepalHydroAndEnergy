@@ -178,7 +178,7 @@ and demand-charge structure protected against. See [[ppa-pricing]].
 
 **Post-BOOT governance ambiguity.** With NEA holding 50% equity and BPC holding the remaining 50%, the plant's governance straddles the public-private boundary. How NEA's triple-authority role interacts with BPC's private ownership of a strategic corridor asset is not documented in public sources.
 
-## See also
+## Related
 
 - [[ppa-pricing]] — the tariff evolution from Khimti's 1996 USD PPA to the current NPR regime
 - [[q-design-discharge]] — why Khimti's 103% matters against the sector baseline

@@ -115,7 +115,7 @@ project-wide progress denominator.
 | May 2026 | SJVN's investor presentation listed FY 2028/29 Q3 as the expected commissioning schedule, superseding the earlier FY 2027/28 expectation |
 | 10 Jul 2026 | Structured record changed from a stale single percentage/COD to component-aware monitoring |
 
-## Active Blockers
+## Blockers & Risks
 
 | Blocker | Prevents | Monitoring requirement |
 |---|---|---|
@@ -180,7 +180,7 @@ headrace, surge shaft, powerhouse and tailrace alignment.
 
 Source: [SAPDC monthly progress report up to 28 February 2023 (PDF)](https://www.sapdc.com.np/public/uploads/doc/mpr-february-2023-640eb396c8a6d.pdf)
 
-## See also
+## Related
 
 - [[koshi-basin]]
 - [[upper-tamakoshi]]

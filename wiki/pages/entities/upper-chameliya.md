@@ -57,7 +57,7 @@ page_quality: record
 > DoED operating-plants register (snapshot 2 July 2026). NEA's FY 2025/26 annual report lists it as "Upper Chameliya" (Darchula) in its operating IPP appendix (p. 180).
 > The legacy local hydropower map registry has no matching point for every DoED record, so map placement may be absent or approximate.
 
-## See also
+## Related
 
 - [[mahakali-basin]]
 - [[run-of-river-hydropower]]

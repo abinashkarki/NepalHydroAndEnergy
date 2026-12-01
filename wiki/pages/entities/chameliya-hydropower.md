@@ -126,7 +126,7 @@ Earlier research cycles carried an erroneous PPA rate of NPR 8.85/kWh (wet) and 
 
 <!-- generated:sources:end -->
 
-## See also
+## Related
 
 - [[ppa-pricing]] — the rate comparison table and internal generation cost analysis
 - [[nea-triple-authority]] — the institutional governance framework this case exposes

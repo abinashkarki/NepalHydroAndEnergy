@@ -31,7 +31,7 @@ Small demonstration-scale IPP solar plant developed by **Surya Power Company Pvt
 | **Expected annual generation** | ~1.5 GWh/yr |
 | **Status** | Operating |
 
-## Why it matters
+## Significance
 
 Bishnu Priya is the **proof-of-concept scale** — <1 MWp, nominally demonstration but commissioned on commercial terms via a PPA with NEA. It pre-dated the larger Phase I plants ([[butwal-solar-ridi-8-5mwp]], [[mithila-solar-dhanusha-10mwp]]) and was the first grid-tied IPP PV plant Nepal's interconnection and PPA machinery processed end-to-end.
 

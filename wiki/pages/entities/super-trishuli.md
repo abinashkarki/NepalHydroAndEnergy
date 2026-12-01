@@ -53,7 +53,7 @@ The 100 MW mark represents a significant threshold: projects at this scale are l
 
 The page frames Super Trishuli within the Trishuli cascade and standard IPP model, but does not independently confirm latest construction progress, COD, project cost, hydrological energy split, or downstream coordination arrangements.
 
-## See Also
+## Related
 
 - [[run-of-river-hydropower]]
 - [[buildability]]

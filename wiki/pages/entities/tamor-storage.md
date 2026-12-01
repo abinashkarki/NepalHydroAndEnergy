@@ -56,7 +56,7 @@ In a system increasingly saturated with monsoon-heavy run-of-river generation, T
 
 The page describes the project from registry and IPSDP context and does not confirm a final dam design, reservoir boundary, resettlement footprint, financing model, tariff treatment, or construction timeline.
 
-## See Also
+## Related
 
 - [[run-of-river-hydropower]]
 - [[storage-deficit]]

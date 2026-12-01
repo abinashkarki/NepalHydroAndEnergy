@@ -49,7 +49,7 @@ Projects in this capacity range face proportionally higher execution risk. The K
 
 The page is currently strongest on basin context, capacity, and broad transmission/buildability concerns. It does not yet verify final project cost, financing, detailed design, construction progress, COD target, environmental/social risk, or dedicated evacuation arrangements from project-level source documents.
 
-## See Also
+## Related
 
 - [[run-of-river-hydropower]]
 - [[buildability]]

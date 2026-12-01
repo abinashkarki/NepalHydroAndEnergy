@@ -34,7 +34,7 @@ Tamakoshi 3 is a 650 MW survey-stage project on the Tama Koshi in Dolakha. It is
 
 <!-- generated:specs:end -->
 
-## Why It Matters
+## Significance
 
 Tamakoshi 3 matters as a scale comparator. At 650 MW, it is larger than the already-commissioned [[upper-tamakoshi]], but the two projects are at very different delivery stages. The contrast helps the wiki keep capacity and execution separate.
 
@@ -59,7 +59,7 @@ The current evidence set identifies Tamakoshi 3 as survey-stage and does not con
 ## Sources
 
 - [[moewri-ipsdp-exec-summary-2025]]
-## See also
+## Related
 
 - [[koshi-basin]]
 - [[buildability]]

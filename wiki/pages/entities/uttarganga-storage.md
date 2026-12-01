@@ -33,7 +33,7 @@ Uttarganga is an 828 MW storage hydropower project in Baglung promoted by NEA. I
 
 <!-- generated:specs:end -->
 
-## Why It Matters
+## Significance
 
 Uttarganga matters because it combines two properties that rarely overlap in Nepal's project stack: very large capacity and storage. Most top-10 capacity markers are survey-stage run-of-river or peaking run-of-river concepts. Uttarganga is a direct part of the [[storage-deficit]] question.
 
@@ -66,7 +66,7 @@ The official annual-book record described in [[nea-transmission-annual-book-2077
 - [[nea-transmission-annual-book-2077]]
 - [[moewri-ipsdp-exec-summary-2025]]
 
-## See also
+## Related
 
 - [[buildability]]
 - [[storage-deficit]]

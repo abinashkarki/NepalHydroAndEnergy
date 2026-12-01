@@ -32,7 +32,7 @@ Early-round IPP utility solar plant developed by **Eco Power Development Company
 | **Expected annual generation** | ~16 GWh/yr |
 | **Status** | Operating |
 
-## Why it matters
+## Significance
 
 Mithila Solar's siting is the clearest Phase I validation of the **grid-adjacent Terai siting archetype** later encoded in the [[nea-960mw-solar-tender]]:
 

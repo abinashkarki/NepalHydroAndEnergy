@@ -41,7 +41,7 @@ page_quality: record
 > where public sources are strong enough; the specification table is
 > maintained from the registry.
 
-## See also
+## Related
 
 - [[mai]] — the larger operating project on the same river
 - [[super-mai-a]] — adjacent under-construction project on the Mai Khola

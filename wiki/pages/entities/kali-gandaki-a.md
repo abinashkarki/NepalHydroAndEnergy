@@ -125,7 +125,7 @@ falls with them. Nepal's structural answer to that problem still sits
 in pages like [[dudhkoshi-storage]], [[tanahu-hydropower]] and
 [[budhigandaki]] — not here.
 
-## See also
+## Related
 
 - [[gandaki-basin]]
 - [[upper-tamakoshi]]

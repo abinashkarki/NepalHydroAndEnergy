@@ -34,7 +34,7 @@ Betan Karnali is a large semi-reservoir hydropower project on the Karnali, histo
 
 <!-- generated:specs:end -->
 
-## Why It Matters
+## Significance
 
 Betan Karnali is one of the clearest examples of why the wiki separates registry capacity from strategic value. The map's top-10 layer uses the older 688 MW registry record because that is the source field used to rank the display set. Current public project reporting, however, describes a **439 MW semi-reservoir** scheme with an estimated cost around NPR 93-93.4 billion.
 
@@ -74,7 +74,7 @@ The second question is finance and sequencing. Betan's institutional-investor mo
 ## Sources
 
 - [[moewri-ipsdp-exec-summary-2025]]
-## See also
+## Related
 
 - [[karnali-basin]]
 - [[stranded-generation]]

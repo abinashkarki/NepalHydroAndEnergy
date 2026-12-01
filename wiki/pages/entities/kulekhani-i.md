@@ -225,7 +225,7 @@ to date has reversed it.
 
 Kulekhani I is well documented relative to many entity pages, but its storage-loss figures come from multiple measurement and modeling frames that should not be casually merged. Current live storage, sedimentation rate, operating rule curves, dredging feasibility, and climate-era inflow reliability require updated technical verification before using the page for project-design benchmarking.
 
-## See also
+## Related
 
 - [[kulekhani-cascade]] — full three-plant system overview (106 MW combined)
 - [[kulekhani-ii]] — downstream cascade plant (32 MW, commissioned 1986)

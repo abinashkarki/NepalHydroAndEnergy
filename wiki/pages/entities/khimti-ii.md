@@ -205,7 +205,7 @@ assigned to [[likhu-4]] (under construction). The ratings reflect:
 
 Several fields depend on rating reports and source snapshots rather than post-COD operating evidence. RCOD, target COD, construction progress, final cost, IPO status, and corridor congestion exposure should be refreshed against current project disclosures before financial or delivery conclusions are treated as settled.
 
-## See also
+## Related
 
 - [[khimti-i]] — the 60 MW predecessor on the same river (different developer, different era)
 - [[khimti-dhalkebar-corridor]] — the 220 kV backbone shared with the Likhu cascade

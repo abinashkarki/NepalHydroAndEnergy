@@ -148,7 +148,7 @@ vulnerabilities:
 
 The current page is strongest on credit-rating and PPA-structure context from CARE Nepal disclosures. It does not independently verify final design parameters, construction-phase quality records, current operating performance month-by-month, or environmental/social compliance status beyond the existing source set. Hydrological interdependence with downstream cascade plants is noted but not quantified.
 
-## See also
+## Related
 
 - [[likhu-1]] — upstream 77 MW cascade leader with best PPA protection
 - [[likhu-2]] — downstream 55 MW plant, stranded generation case study

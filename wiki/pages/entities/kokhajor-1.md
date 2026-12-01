@@ -2,7 +2,7 @@
 title: Kokhajor-1
 type: entity
 created: 2026-04-20
-updated: 2026-11-24
+updated: 2026-12-01
 generator: specs-refresh
 page_quality: brief
 sources: [jica-ipsdp-main-report-vol2]
@@ -77,7 +77,7 @@ Kokhajor-1 is a 111.5 MW JICA promising-storage candidate in the Koshi basin. It
 
 <!-- generated:sources:end -->
 
-## Why It Matters
+## Significance
 
 Kokhajor-1 contributes **94.1 GWh** of dry-season energy from **278.9 GWh** annual energy, a **33.7%** dry share. That is the point of the project in the wiki: it is not a top-capacity candidate, but it helps show that smaller storage sites can have strong seasonal value.
 
@@ -99,7 +99,7 @@ The current record is planning-stage. It does not verify a developer award, acti
 
 - JICA/NEA storage master plan volume 2
 
-## See also
+## Related
 
 - [[koshi-basin]]
 - [[storage-deficit]]

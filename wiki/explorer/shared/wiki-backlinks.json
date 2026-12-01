@@ -1,7 +1,7 @@
 {
   "generated": "auto",
-  "total_targets": 369,
-  "total_refs": 3058,
+  "total_targets": 368,
+  "total_refs": 3060,
   "backlinks": {
     "buildability": [
       {
@@ -12750,6 +12750,13 @@
         "target_exists": true
       },
       {
+        "slug": "mai",
+        "title": "Mai",
+        "category": "entities",
+        "context": "q-design-discharge",
+        "target_exists": true
+      },
+      {
         "slug": "marsyangdi",
         "title": "Marsyangdi",
         "category": "entities",
@@ -17871,6 +17878,22 @@
         "target_exists": true
       }
     ],
+    "care-ratings-sanima-mai": [
+      {
+        "slug": "mai",
+        "title": "Mai",
+        "category": "entities",
+        "context": "CARE Ratings Nepal: Sanima Mai Hydropower credit assessments (22 MW plant generation vs contract, FY 2076/77 to 2079/80)",
+        "target_exists": true
+      },
+      {
+        "slug": "figure-index",
+        "title": "Figure Index",
+        "category": "data",
+        "context": "…q-design-discharge]] | chilime-annual-report-fy2078-79, care-ratings-sanima-mai, ukhl-annual-report | A small, non-random sample from c…",
+        "target_exists": true
+      }
+    ],
     "udipur-damauli-bharatpur-220": [
       {
         "slug": "marsyangdi-upper-220",
@@ -17896,12 +17919,26 @@
         "target_exists": true
       }
     ],
-    "sanima-mai": [
+    "mai": [
       {
         "slug": "middle-tamor",
         "title": "Middle Tamor",
         "category": "entities",
-        "context": "hydropower developers. Sanima's growing portfolio includes sanima-mai",
+        "context": "hydropower developers. Sanima's growing portfolio includes mai",
+        "target_exists": true
+      },
+      {
+        "slug": "super-mai",
+        "title": "Super Mai Hydropower Project",
+        "category": "entities",
+        "context": "…ier — distinct from \"Upper\". On the same Mai Khola in Ilam, mai (22 MW) is an operating plant, while Super Mai (7.8 MW) and…",
+        "target_exists": true
+      },
+      {
+        "slug": "super-mai-a",
+        "title": "Super Mai-A HPP",
+        "category": "entities",
+        "context": "…epal DoED/MoE registry tier. On the same Mai Khola in Ilam, mai (22 MW) is an operating plant, while super-mai (7.8 MW)…",
         "target_exists": true
       }
     ],
@@ -18502,22 +18539,6 @@
         "title": "Super Madi",
         "category": "entities",
         "context": "…E registry — distinct from \"Upper\". On the same Madi Khola, upper-madi (25 MW) is an upstream operating plant, while Super Madi (4…",
-        "target_exists": true
-      }
-    ],
-    "mai": [
-      {
-        "slug": "super-mai",
-        "title": "Super Mai Hydropower Project",
-        "category": "entities",
-        "context": "…ier — distinct from \"Upper\". On the same Mai Khola in Ilam, mai (22 MW) is an operating plant, while Super Mai (7.8 MW) and…",
-        "target_exists": true
-      },
-      {
-        "slug": "super-mai-a",
-        "title": "Super Mai-A HPP",
-        "category": "entities",
-        "context": "…epal DoED/MoE registry tier. On the same Mai Khola in Ilam, mai (22 MW) is an operating plant, while super-mai (7.8 MW)…",
         "target_exists": true
       }
     ],
@@ -20448,7 +20469,7 @@
         "slug": "data-open-data-catalog",
         "title": "Open Data Catalog",
         "category": "data",
-        "context": "…Hydropower project technical specs | 87 | 41 | 2026-11-25 | hydropower-system | schema | [project_spec…",
+        "context": "…Hydropower project technical specs | 90 | 49 | 2026-12-01 | hydropower-system | schema | [project_spec…",
         "target_exists": true
       }
     ],
@@ -22117,15 +22138,6 @@
         "title": "Grid Substation Inventory",
         "category": "data",
         "context": "…olar-plants-nea-awards]] · tingla-132-33kv-substation · markichowk-220-132kv-substation",
-        "target_exists": true
-      }
-    ],
-    "care-ratings-sanima-mai": [
-      {
-        "slug": "figure-index",
-        "title": "Figure Index",
-        "category": "data",
-        "context": "…q-design-discharge]] | chilime-annual-report-fy2078-79, care-ratings-sanima-mai, ukhl-annual-report | A small, non-random sample from c…",
         "target_exists": true
       }
     ],

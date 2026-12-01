@@ -45,7 +45,7 @@ pinned in [[data-layer-storage-shortlist]].
 
 <!-- generated:sources:end -->
 
-## Why It Matters
+## Significance
 
 Chera-1 offers **563.2 GWh** of annual energy with **120.6 GWh** of dry-season output
 (21.4% dry share) — a meaningful contribution to Karnali-basin firming, though its
@@ -70,7 +70,7 @@ The current evidence supports planning-stage comparison, not a confirmed constru
 
 - JICA/NEA storage master plan volume 2
 
-## See also
+## Related
 
 - [[karnali-basin]]
 - [[storage-deficit]]

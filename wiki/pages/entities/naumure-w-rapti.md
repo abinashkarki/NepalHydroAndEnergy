@@ -2,7 +2,7 @@
 title: Naumure (W. Rapti)
 type: entity
 created: 2026-04-20
-updated: 2026-11-24
+updated: 2026-12-01
 generator: specs-refresh
 page_quality: brief
 sources: [jica-ipsdp-main-report-vol2, moewri-ipsdp-exec-summary-2025]
@@ -78,7 +78,7 @@ Naumure is a 245 MW JICA promising-storage candidate in the West Rapti basin. It
 
 <!-- generated:sources:end -->
 
-## Why It Matters
+## Significance
 
 Naumure is not the largest storage candidate by MW, but it is one of the most interesting by reservoir function: **1,021 MCM** total storage, **580 MCM** effective storage, and **309.9 GWh** of dry-season energy. That combination makes it important to the wiki's argument that Nepal's deficit is about timing and controlled water, not only installed capacity.
 
@@ -102,7 +102,7 @@ The map marker uses a named West Rapti / Rapti River anchor near Dang. It is a b
 
 The current page is strongest on master-plan and shortlist context. It does not independently verify feasibility-study details, environmental and social assessment, financing plan, grid-connection commitment, or construction timeline beyond the existing source set. The IPSDP milestone window (2036–2040) is a planning horizon, not a confirmed construction-start date. The layout conflict with Lower Jhimruk in the current design set means the project should not be counted naively alongside it. Map markers are basin-level references, not final site coordinates.
 
-## See also
+## Related
 
 - [[karnali-basin]]
 - [[storage-deficit]]

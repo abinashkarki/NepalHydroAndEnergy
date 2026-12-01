@@ -57,7 +57,7 @@ The cascade table combines projects at different evidence levels and status stag
 - [[nea-annual-report-fy2024-25]]
 - [[kathmandupost-bhotekoshi-flood-hydropower-damage-2026]]
 - [[kathmandupost-bhotekoshi-flood-sitrep-ndrrma-2026]]
-## See also
+## Related
 
 - [[upper-trishuli-3a]]
 - [[upper-trishuli-3b]] — frequently confused with 3A

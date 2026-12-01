@@ -60,7 +60,7 @@ page_quality: record
 > where public sources are strong enough; the specification table is
 > maintained from the registry.
 
-## See also
+## Related
 
 - [[gandaki-basin]]
 - [[run-of-river-hydropower]]

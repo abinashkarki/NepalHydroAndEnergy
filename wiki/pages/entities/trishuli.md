@@ -160,7 +160,7 @@ that delivers substantially below what the nameplate promises. See
 
 **Rehab does not address hydraulic wear.** New transformers, switchgear, and digital governors improve reliability and safety but do not restore the turbine hydraulic efficiency lost to decades of sediment abrasion. This is a fundamental limitation of electrical-only rehabilitation on aging Himalayan plants.
 
-## See also
+## Related
 
 - [[kali-gandaki-a]] — the next plant in the aging-fleet trajectory
 - [[marsyangdi]] — 36-year-old fleet anchor, approaching its own rehab decision

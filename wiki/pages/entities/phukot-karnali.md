@@ -2,7 +2,7 @@
 title: Phukot Karnali
 type: entity
 created: 2026-04-20
-updated: 2026-11-25
+updated: 2026-12-01
 generator: specs-refresh
 page_quality: analysis
 sources: [nea-transmission-annual-book-2077, jica-ipsdp-main-report-vol2, moewri-ipsdp-exec-summary-2025]
@@ -83,7 +83,7 @@ Phukot Karnali is a 426-480 MW peaking run-of-river project on the Karnali in Ka
 
 <!-- generated:sources:end -->
 
-## Why It Matters
+## Significance
 
 Phukot is a medium-large Karnali project, not a mega-reservoir like [[mugu-karnali-storage]]. That makes it strategically different: it is big enough to matter for the western generation stack, but small enough that its buildability, access, and evacuation questions are less extreme than the very largest Karnali schemes.
 
@@ -120,7 +120,7 @@ It also matters for the [[claim-mw-not-equal-value]] argument. A 426-480 MW Karn
 - VUCL PKHEP status report and current project registry
 - VUCL project-status PDF: [Phukot Karnali Project Status](https://www.vucl.org/source/Phukot%20Karnali%20PROR%20Project%20Status.pdf)
 
-## See also
+## Related
 
 - [[karnali-basin]]
 - [[stranded-generation]]

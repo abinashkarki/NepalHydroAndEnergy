@@ -143,7 +143,7 @@ Kulekhani III's output is second-order dependent on upstream reservoir and casca
 - [[nea-annual-report-fy2024-25]]
 - [[sangroula-ntnu-kulekhani-bathymetry]]
 
-## See also
+## Related
 
 - [[kulekhani-cascade]] — full cascade overview (106 MW total)
 - [[kulekhani-i]] — the reservoir plant that determines everything downstream

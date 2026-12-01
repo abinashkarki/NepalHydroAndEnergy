@@ -137,7 +137,7 @@ or infer a commercial-operation date from it.
 | Aug 2026 | NEA FY 2025/26 annual report: about 78% complete across three construction packages |
 | Jan 2026 | ADB disclosed audited project financial statements for FY 2024/25 |
 
-## Active Blockers
+## Blockers & Risks
 
 | Blocker | Prevents | Monitoring basis |
 |---|---|---|

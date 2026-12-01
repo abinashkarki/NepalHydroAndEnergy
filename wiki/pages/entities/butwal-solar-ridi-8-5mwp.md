@@ -32,7 +32,7 @@ Early-round IPP utility solar plant developed by **Ridi Hydropower Development C
 | **Expected annual generation** | ~13–14 GWh/yr |
 | **Status** | Operating |
 
-## Why it matters
+## Significance
 
 Butwal Solar is one of three plants from the 2016–17 Phase I IPP round that reached COD (the others: [[mithila-solar-dhanusha-10mwp]] and [[bishnu-priya-nawalparasi]]). Together they proved:
 

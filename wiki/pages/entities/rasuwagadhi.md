@@ -63,7 +63,7 @@ Located near Nepal's northern border with Tibet in Rasuwa district, Rasuwagadhi 
 
 The page has a verified commissioning month and a dated partial-restoration record, but it does not establish final rehabilitation completion, current unit availability, the final flood-loss amount, post-restoration generation, the post-delay cost position or any revised tariff treatment.
 
-## See Also
+## Related
 
 - [[run-of-river-hydropower]]
 - [[buildability]]

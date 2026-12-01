@@ -2,7 +2,7 @@
 title: Madi
 type: entity
 created: 2026-04-20
-updated: 2026-11-24
+updated: 2026-12-01
 generator: specs-refresh
 page_quality: brief
 sources: [jica-ipsdp-main-report-vol2, moewri-ipsdp-exec-summary-2025]
@@ -67,7 +67,7 @@ Madi is a 199.8 MW JICA promising-storage candidate in the West Rapti basin. It 
 
 <!-- generated:sources:end -->
 
-## Why It Matters
+## Significance
 
 Madi contributes **170.7 GWh** of dry-season energy in the storage shortlist, with a **27.5%** dry share. That makes it a moderate-size but system-relevant option in a basin where storage can support both seasonal power and broader water-management questions.
 
@@ -91,7 +91,7 @@ The marker is a river anchor suitable for map storytelling and basin comparison.
 
 The current page is strongest on master-plan and shortlist context. It does not independently verify feasibility-study details, environmental and social assessment, financing plan, grid-connection commitment, or construction timeline beyond the existing source set. The IPSDP milestone window (2026–2030) is a planning horizon, not a confirmed construction-start date. Map markers are river anchors suitable for basin comparison, not site-grade coordinates.
 
-## See also
+## Related
 
 - [[karnali-basin]]
 - [[storage-deficit]]

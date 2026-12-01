@@ -50,7 +50,7 @@ At 166 MW, Super Tamor is one of the larger eastern Nepal projects in the curren
 > where public sources are strong enough; the specification table is
 > maintained from the registry.
 
-## See also
+## Related
 
 - [[koshi-basin]]
 - [[upper-tamor]] — the dominant project on the same river (285 MW, under construction)

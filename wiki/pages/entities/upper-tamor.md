@@ -50,7 +50,7 @@ At 285 MW, Upper Tamor's capital requirements place it in the top tier of Nepali
 
 The page frames Upper Tamor's scale, basin position, and financing challenge, but does not verify current construction progress, final COD, project cost, dry-season energy share, or transmission evacuation readiness.
 
-## See Also
+## Related
 
 - [[run-of-river-hydropower]]
 - [[buildability]]

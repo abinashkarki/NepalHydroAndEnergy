@@ -43,7 +43,7 @@ The upper Likhu projects (1, 2, Likhu Khola A) cluster in the Solukhumbu highlan
 
 The current page is strongest on aggregate registry context and corridor-level narrative. It does not independently verify individual plant construction status, commissioning dates, current generation, or financing terms beyond the existing source set. Plant-level details should be checked against the respective entity pages and their source links before detailed use. The aggregate capacity figure includes projects at varying stages of development.
 
-## See also
+## Related
 
 - [[likhu-1]]
 - [[likhu-2]]

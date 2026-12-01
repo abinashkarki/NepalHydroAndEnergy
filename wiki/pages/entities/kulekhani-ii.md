@@ -108,7 +108,7 @@ to the dry-season grid. There is no redundancy. See [[storage-deficit]].
 
 Kulekhani II's performance cannot be evaluated independently of Kulekhani I reservoir operation. The page relies on NEA annual-report operating data and does not separately verify plant-level outage history, remaining equipment life, Rapti/Mandu supplementary-flow reliability, or rehabilitation needs.
 
-## See also
+## Related
 
 - [[kulekhani-cascade]] — full three-plant system overview (106 MW combined)
 - [[kulekhani-i]] — upstream reservoir plant (60 MW, anchor of the cascade)

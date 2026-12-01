@@ -48,7 +48,7 @@ Both Sanjen projects benefit from the Chilime-Trishuli transmission corridor inf
 
 The page is based on annual-report and registry context and does not verify final commissioning timing, current construction percentage, dry-season energy performance, or cumulative environmental effects across the Sanjen River projects.
 
-## See Also
+## Related
 
 - [[run-of-river-hydropower]]
 - [[buildability]]

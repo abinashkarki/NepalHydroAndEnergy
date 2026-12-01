@@ -2,7 +2,7 @@
 title: Lower Badigad
 type: entity
 created: 2026-04-20
-updated: 2026-11-24
+updated: 2026-12-01
 generator: specs-refresh
 page_quality: brief
 sources: [jica-ipsdp-main-report-vol2, moewri-ipsdp-exec-summary-2025]
@@ -78,7 +78,7 @@ Lower Badigad is a 380.3 MW JICA promising-storage candidate in the Gandaki basi
 
 <!-- generated:sources:end -->
 
-## Why It Matters
+## Significance
 
 Lower Badigad is one of the stronger Gandaki storage candidates in the shortlist: **995.9 MCM** total storage, **505.5 MCM** effective storage, and **354.7 GWh** of dry-season energy. Its dry share is lower than Nalsyau Gad or Dudhkoshi, but the reservoir scale is large enough that it remains important for seasonal regulation.
 
@@ -102,7 +102,7 @@ The map marker is a river-aligned project reference. It is appropriate for compa
 
 The current page is strongest on master-plan and shortlist context. It does not independently verify feasibility-study details, environmental and social assessment, financing plan, grid-connection commitment, or construction timeline beyond the existing source set. The IPSDP milestone window (2031–2035) is a planning horizon, not a confirmed construction-start date. Map markers are river-aligned references, not site-grade boundaries.
 
-## See also
+## Related
 
 - [[gandaki-basin]]
 - [[storage-deficit]]

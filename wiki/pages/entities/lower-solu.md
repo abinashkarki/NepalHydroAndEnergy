@@ -50,7 +50,7 @@ The single most important variable determining Lower Solu's financial outcome is
 
 <!-- generated:specs:end -->
 
-## See Also
+## Related
 
 - [[run-of-river-hydropower]]
 - [[buildability]]

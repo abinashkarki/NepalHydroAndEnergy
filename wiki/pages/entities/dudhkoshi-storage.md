@@ -151,7 +151,7 @@ milestones.
 | 5 Feb 2026 | AIIB published the proposed-project summary and financing envelope | [AIIB project summary](https://www.aiib.org/en/projects/details/2026/proposed/nepal-dudhkoshi-storage-hydroelectric-project.html) |
 | 2 Feb 2026 | DKJVCL issued the current market-sounding teaser | [Development teaser](https://dkjvcl.org.np/wp-content/uploads/2026/02/20260202-Teaser-for-Market-Sounding-Final-2.pdf) |
 
-## Active Blockers
+## Blockers & Risks
 
 | Blocker | Prevents | Current evidence |
 |---|---|---|

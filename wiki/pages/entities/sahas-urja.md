@@ -135,7 +135,7 @@ Source: Sahas Urja corporate disclosures; ICRA Nepal; Annapurna Express; ShareSa
 
 <!-- generated:sources:end -->
 
-## See also
+## Related
 
 - [[ppa-pricing]] — the rate comparison table placing Sahas Urja in context
 - [[nea-triple-authority]] — the institutional framework governing PPA enforcement

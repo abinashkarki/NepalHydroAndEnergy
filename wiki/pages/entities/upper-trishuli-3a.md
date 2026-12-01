@@ -177,7 +177,7 @@ structural reason Nepal's RoR-heavy fleet cannot close the
 
 The page corrects stale registry status using NEA operating data, but its analysis is still bounded by the FY 2024/25 annual-report snapshot and does not include a full hydrology series, post-flood recovery data, or independent engineering review of the early-warning gap.
 
-## See also
+## Related
 
 - [[q-design-discharge]] — why 72.7% of design is a structural signal
 - [[seasonal-mismatch]] — the system problem even a well-sited RoR cannot fix

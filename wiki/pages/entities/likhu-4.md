@@ -166,7 +166,7 @@ is the case study.
 
 The current page is strongest on regulatory-history and credit-rating context. It does not independently verify the desanding basin failure root cause, contractor liability adjudication, current month-by-month operating performance, or environmental/social compliance status beyond the existing source set. The redesign from 120 MW to 52.4 MW means some original-design data no longer reflects the built asset.
 
-## See also
+## Related
 
 - [[buildability]] — regulatory risk as a design-determining constraint
 - [[stranded-generation]] — when the grid cannot receive what the plant generates

@@ -75,7 +75,7 @@ The project has moved beyond the older FY 2019/20 study-stage description: UAHEL
 | Target construction entry | 2026 |
 | Target completion | December 2032 |
 
-## Why It Matters
+## Significance
 
 - Upper Arun is a good example of how long the pipeline is between identifying
   a large Himalayan project and reaching bankable execution.
@@ -94,7 +94,7 @@ The project has moved beyond the older FY 2019/20 study-stage description: UAHEL
 
 **Developer-source boundary.** The current specifications come from UAHEL's own project page. They should be cross-checked against NEA annual reports, DoED license records, lender documents, and environmental approvals before being treated as final bankable parameters.
 
-## See also
+## Related
 
 - [[arun-3]]
 - [[nepal-transmission-landscape-2025]]

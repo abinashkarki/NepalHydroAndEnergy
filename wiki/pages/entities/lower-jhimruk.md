@@ -2,7 +2,7 @@
 title: Lower Jhimruk
 type: entity
 created: 2026-04-20
-updated: 2026-11-24
+updated: 2026-12-01
 generator: specs-refresh
 page_quality: brief
 sources: [jica-ipsdp-main-report-vol2]
@@ -73,7 +73,7 @@ Lower Jhimruk is a 142.5 MW JICA promising-storage candidate in the West Rapti b
 
 <!-- generated:sources:end -->
 
-## Why It Matters
+## Significance
 
 Lower Jhimruk contributes **94.4 GWh** of dry-season energy, with **386 MCM** total storage and **211.6 MCM** effective storage. It is not a top-capacity project, but it belongs in the storage shortlist because it helps illustrate the range of medium-basin options.
 
@@ -97,7 +97,7 @@ The marker uses an operating-project registry point near a mapped river reach as
 
 The current page is strongest on master-plan and shortlist context. It does not independently verify feasibility-study details, environmental and social assessment, financing plan, grid-connection commitment, or construction timeline beyond the existing source set. The layout conflict with Naumure means the project should not be counted naively alongside it as if both could necessarily be built in the same configuration. Map markers are planning-layer references, not final site boundaries.
 
-## See also
+## Related
 
 - [[karnali-basin]]
 - [[storage-deficit]]

@@ -192,7 +192,7 @@ commissioning failures. See [[buildability]].
 
 **Single-corridor dependency.** All four Likhu cascade plants share the New Khimti → Khimti–Dhalkebar 220 kV evacuation route. A single substation or line failure returns all four plants to stranded-generation status.
 
-## See also
+## Related
 
 - [[buildability]] — transmission planning failure as a structural IPP risk
 - [[q-design-discharge]] — why Likhu-2's 60% PLF in FY23/24 should not be read as design-energy failure

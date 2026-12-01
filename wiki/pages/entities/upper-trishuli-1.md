@@ -34,7 +34,7 @@ Upper Trishuli-1 is a 216 MW generation-licence / under-construction-stage proje
 
 <!-- generated:specs:end -->
 
-## Why It Matters
+## Significance
 
 Upper Trishuli-1 is not a top-10 capacity project, but it is strategically important because of location. Trishuli projects sit close to the country's central load geography and to transmission corridors that matter immediately for domestic reliability. A 216 MW project in this corridor can be more system-relevant than a larger but remote survey marker if it reaches commissioning and evacuates cleanly.
 
@@ -61,7 +61,7 @@ The page uses registry and IPSDP timing context and does not independently verif
 ## Sources
 
 - [[moewri-ipsdp-exec-summary-2025]]
-## See also
+## Related
 
 - [[gandaki-basin]]
 - [[stranded-generation]]

@@ -34,7 +34,7 @@ Kimathanka Arun HEP is a 450 MW survey-stage project on the Arun in Sankhuwasabh
 
 <!-- generated:specs:end -->
 
-## Why It Matters
+## Significance
 
 Kimathanka Arun matters because it extends the Arun corridor story upstream. [[arun-3]] is the near-term, India-developed 900 MW anchor; Kimathanka Arun is a later-horizon state-promoted project that would add another large block in the same eastern basin.
 
@@ -57,7 +57,7 @@ The current wiki evidence does not confirm construction start, final design, fin
 ## Sources
 
 - [[moewri-ipsdp-exec-summary-2025]]
-## See also
+## Related
 
 - [[koshi-basin]]
 - [[buildability]]

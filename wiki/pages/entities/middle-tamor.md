@@ -138,7 +138,7 @@ that commissioned into a grid that could not take their power, see
 
 The current page is strongest on licence and stranded-generation context from NEA and MoEWRI disclosures. It does not independently verify current construction progress, final cost, commissioning date, financing closure, or environmental/social compliance status beyond the existing source set. The 54 MW vs 73 MW registry discrepancy is noted but not resolved. Hydrological and transmission risk is documented at the corridor level but not quantified for this specific project site.
 
-## See also
+## Related
 
 - [[mai]] — 22 MW Sanima Group operating asset with Q40 data
 - [[q-design-discharge]] — design discharge methodology and Sanima Mai data
