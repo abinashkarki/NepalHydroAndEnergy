@@ -3,7 +3,7 @@ title: Madhya Bhotekoshi
 type: entity
 created: 2026-04-20
 updated: 2026-12-02
-sources: [sector-financial-analysis-triple-authority-2026, doed-hydropower-registry, nea-annual-report-fy2025-26, nea-annual-report-fy2024-25]
+sources: [listed-hydropower-promised-vs-delivered, sector-financial-analysis-triple-authority-2026, doed-hydropower-registry, nea-annual-report-fy2025-26, nea-annual-report-fy2024-25]
 tags: [project, operating, koshi, sindhupalchok, chilime-group]
 images: ['- src: madhya-bhotekoshi/nea2425-p193-img01.png']
 generator: manual
@@ -110,6 +110,8 @@ _Events last verified 2026-11-25._
 
 **Schedule.** The plant's required commercial operation date in NEA's FY 2019/20 listing was 2076-12-28 BS (about April 2020); actual operation began 2082-06-20 BS. The slip is 5.5 years ([[nea-annual-report-fy2025-26]] annex, derived in the COD history). NEA's FY 2025/26 profile says "underground water seepage and grid interconnection bottlenecks" were overcome before commissioning. It gives no dates or cost effects for either problem.
 
+**What the prospectuses promised.** The 2018 placement prospectus (NPR 1,440 million, SEBON record 31 October 2018) projected earnings per share of NPR 0.17, 14.09, 17.57 and 21.42 for FY 2075/76 to 2078/79 on a total project cost of NPR 16,404.3 million including interest during construction. The revised 2021 prospectuses projected EPS of 5.00, 15.07 and 21.36 for FY 2077/78 to 2079/80 on the same cost. All of those years ended before the plant first operated on 6 October 2025, so the projections cannot be tested against reported earnings. The NPR 15.03 billion cost excluding IDC in NEA's report is not comparable with the prospectus figure, which includes IDC. See [[listed-hydropower-promised-vs-delivered]], which sets the 5.5-year slip against NEA's required date beside the other listed companies.
+
 **Evacuation.** The plant connects at 220 kV through the Barhabise-New Khimti corridor. Delays at the Barhabise 400/220 kV substation forced contingency evacuation through New Khimti; NEA retained one transformer bank for a temporary 220 kV bypass, and Barhabise saw only partial 400 kV charging in July 2026 ([[nea-annual-report-fy2025-26]], Transmission Directorate). Barhabise is part of the Khimti-Barhabise-Lapsiphedi 400 kV project, which NEA describes as intended to evacuate Upper Tamakoshi, Madhya Bhotekoshi, Chaku Khola and the Balefi corridor projects; one construction package could not be charged until the Lapsiphedi substation was finished. New Khimti also takes [[upper-tamakoshi]]'s output, so the bypass shares a bottleneck with the largest plant in the country. No curtailment data for Madhya Bhotekoshi exists in the wiki.
 
 
@@ -149,6 +151,7 @@ Two different rivers in Nepal are called Bhote Koshi. This plant is on the Sindh
 - [[rasuwagadhi]] and [[sanjen]] — the other Chilime-group plants
 - [[upper-tamakoshi]] — shares the New Khimti evacuation point
 - [[bhotekoshi-trishuli-flood-2026]]
+- [[listed-hydropower-promised-vs-delivered]] — promised versus delivered for listed hydropower companies
 - [[sector-financial-analysis-triple-authority-2026]]
 
 ## Sources

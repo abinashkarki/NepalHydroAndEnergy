@@ -3,7 +3,7 @@ title: Rasuwagadhi
 type: entity
 created: 2026-04-20
 updated: 2026-12-02
-sources: [nea-engineering-annual-report-2081-82, ndrrma-rasuwa-glacial-flood-sitrep-2025, ppa-data-retrieval-icra-care-2026, sector-financial-analysis-triple-authority-2026, kathmandupost-bhotekoshi-flood-hydropower-damage-2026, kathmandupost-bhotekoshi-flood-tunnel-rescues-2026, doed-hydropower-registry, nea-annual-report-fy2025-26]
+sources: [listed-hydropower-promised-vs-delivered, nea-engineering-annual-report-2081-82, ndrrma-rasuwa-glacial-flood-sitrep-2025, ppa-data-retrieval-icra-care-2026, sector-financial-analysis-triple-authority-2026, kathmandupost-bhotekoshi-flood-hydropower-damage-2026, kathmandupost-bhotekoshi-flood-tunnel-rescues-2026, doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, operating, hazards, koshi, rasuwa, nea-subsidiary, chilime-group]
 images: []
 generator: manual
@@ -14,7 +14,7 @@ page_quality: analysis
 
 ## Summary
 
-**Rasuwagadhi is a 111 MW run-of-river plant on the Rasuwa Bhote Koshi that never completed a full year of normal operation: it entered commercial operation in January 2025, was shut for about 151 days by the 8 July 2025 glacial-lake flood, and was reported destroyed by the 26 August 2026 avalanche flood.** It is a subsidiary of the Chilime group, sits in the NEA-linked state umbrella, and had already slipped about five years against its required commercial operation date. No generation figures for the plant exist in the wiki, so its record is a timeline of interruptions, not a delivery-versus-design comparison. The August 2026 destruction wiped out a recovery that NEA had only just reported as complete at unit level.
+**Rasuwagadhi is a 111 MW run-of-river plant on the Rasuwa Bhote Koshi that never completed a full year of normal operation: it entered commercial operation on 31 December 2024 (NEA's annex; NEA Engineering says January 2025), was shut for about 151 days by the 8 July 2025 glacial-lake flood, and was reported destroyed by the 26 August 2026 avalanche flood.** It is a subsidiary of the Chilime group, sits in the NEA-linked state umbrella, and started about five years later than the targets set at its IPO grading and in NEA's project list ([[listed-hydropower-promised-vs-delivered]]). No generation figures for the plant exist in the wiki, so its record is a timeline of interruptions, not a delivery-versus-design comparison. The August 2026 destruction wiped out a recovery that NEA had only just reported as complete at unit level.
 
 <!-- generated:status:start -->
 
@@ -39,7 +39,7 @@ Rasuwagadhi Hydropower Company Limited is an NEA subsidiary, structurally nested
 
 Rasuwagadhi's PPA was signed in November 2011 under the **standardized IPP tariff structure** of NPR 4.80/kWh (wet season) and NPR 8.40/kWh (dry season), with a 3% annual escalation cap for eight years. By 2011, regulatory pressure from private IPPs had forced the NEA to subject even its own subsidiary ventures to the same commercial tariff schedule as independent developers. There is no evidence of renegotiation to elevate these rates.
 
-The project raised NPR 66 crore through a local/staff IPO in 2018. Unlike Chilime (which IPO'd after 7 years of profitable operations), Rasuwagadhi's shares were sold while the project was still under construction. The listed company (NEPSE: RHPL) carries NPR 6.84 billion of paid-up capital as of 1 December 2026, from a secondary source (MeroLagani). Its shares fell 15% on 26 August 2026, the first trading day after the flood ([[kathmandupost-bhotekoshi-flood-hydropower-damage-2026]]).
+Earlier text on this page said the project raised NPR 66 crore through a local/staff IPO in 2018. The offering file records something different: a general-public IPO of NPR 1,026.3 million described in ICRA Nepal's January 2019 IPO grading (the SEBON archive holds no 2019 prospectus for it) and a 10% local issue of NPR 684.2 million in a SEBON prospectus dated 24 June 2022 (`data/ipo_promises.csv`). The earlier figure is not traced to a source and is left unresolved. Either way, unlike Chilime (which listed after 7 years of profitable operations), Rasuwagadhi's shares were sold while the project was still under construction. ICRA's January 2019 grading put construction at 65-70% complete in mid-December 2018, with a completion target of mid-February 2020 and a cost of NPR 16,785 million, up from NPR 16,331 million earlier ([[listed-hydropower-promised-vs-delivered]]). The listed company (NEPSE: RHPL) carries NPR 6.84 billion of paid-up capital as of 1 December 2026, from a secondary source (MeroLagani). Its shares fell 15% on 26 August 2026, the first trading day after the flood ([[kathmandupost-bhotekoshi-flood-hydropower-damage-2026]]).
 
 The PPA date (2068-07-28 BS, about November 2011) and the 3% escalation cap come from the matrix in [[ppa-data-retrieval-icra-care-2026]]; the escalation note in the data table was itself taken from this page, so it has not been checked against the PPA text. The dry-season rate of NPR 8.40/kWh is worth little to this plant: the specifications record only 84.3 GWh of its 613.9 GWh design energy (13.7%) as dry-season energy.
 
@@ -88,7 +88,7 @@ _Events last verified 2026-11-25._
 
 ### What the record shows
 
-The plant's operating history in days, using the commissioning month and the event dates in the timeline above (the commissioning date is taken as about 31 December 2024, from the BS date in the COD history; days are our arithmetic):
+The plant's operating history in days, using the commissioning date and the event dates in the timeline above (days are our arithmetic). The commissioning date is 31 December 2024 (2081-09-16 BS) in NEA's operating-IPP annex ([[nea-annual-report-fy2025-26]]); NEA Engineering's FY 2081/82 report gives only "January 2025" ([[nea-engineering-annual-report-2081-82]]). The two sources differ by days, not months, and the page uses the annex date:
 
 | Period | Days | Units generating |
 |---|---:|---|
@@ -99,7 +99,7 @@ The plant's operating history in days, using the commissioning month and the eve
 
 About half of the 603 days between commissioning and destruction had all three units available. The first period is itself uncertain: the sources give a commissioning month but not unit-by-unit availability in early 2025.
 
-**Schedule.** NEA's FY 2019/20 listing of under-construction IPP projects gave a required commercial operation date of 2076-09-15 BS (about December 2019). Actual commercial operation came on 2081-09-16 BS, a slip of about five years ([[nea-annual-report-fy2025-26]] annex; the slip figure is derived in the COD history table). The sources in the wiki do not break down the delay.
+**Schedule.** Two earlier targets exist. NEA's FY 2019/20 listing of under-construction IPP projects gave a required commercial operation date of 2076-09-15 BS (31 December 2019), a slip of 5.0 years to actual operation on 2081-09-16 BS ([[nea-annual-report-fy2025-26]] annex; the slip is derived in the COD history). ICRA Nepal's January 2019 IPO grading targeted construction completion in mid-February 2020, a slip of 4.9 years; the same grading records the PPA's required date as mid-January 2019, revised from mid-June 2017. The sources in the wiki do not break down the delay. [[listed-hydropower-promised-vs-delivered]] sets this against the sister company Sanjen, which slipped by the same 4.9 years against a mid-January 2020 target.
 
 **Hazard recurrence.** The plant sits on a corridor that took three events in 26 months: the September 2024 floods, the 8 July 2025 Purepu glacier flood, and the 26 August 2026 Langtang Lirung avalanche flood ([[bhotekoshi-trishuli-flood-2026]]). The plant was inside this corridor for the last two. Restoration after the 2025 event took five months for the first unit and ten for the third, and NEA's report expected full rehabilitation only within FY 2083/84. The 2026 event arrived before that work was done.
 
@@ -153,6 +153,7 @@ It also sits in the corridor leading to the Kerung border crossing between Nepal
 - **"Destroyed" is a media-reported status.** It rests on NEA and company statements to the press as of 30 August 2026. The wiki has no engineering damage assessment, final loss figure, insurance position or rebuild decision for the plant.
 - **Conflicting status sources.** The NEA annual report (published 18 August 2026) describes all three units as running; the flood register (30 August 2026) says the plant was washed away. Both are correct for their dates. The generated status and the specs overlay still say "Operating".
 - **Chilime-group stakes.** Chilime's 33% and NEA's 18% holdings are from earlier research and have no dated source on this page.
+- **IPO size.** The earlier NPR 66 crore figure conflicts with the offering file (NPR 1,026.3 million IPO in ICRA's grading; NPR 684.2 million local issue in 2022).
 - **PPA escalation.** The 3% eight-year escalation is not independently verified.
 - **Registry ambiguity.** Two rivers are called Bhote Koshi in Nepal. This plant is on the Rasuwa river in the Gandaki system, not the Sindhupalchok river in the Koshi system ([[bhotekoshi-trishuli-flood-2026]]).
 
@@ -166,6 +167,8 @@ It also sits in the corridor leading to the Kerung border crossing between Nepal
 - [[seasonal-mismatch]]
 - [[glof-risk]]
 - [[bhotekoshi-trishuli-flood-2026]]
+- [[listed-hydropower-promised-vs-delivered]] — promised versus actual schedule for the listed companies
+- [[sanjen]] — sister Chilime-group plant, commissioned 16 December 2024
 - [[nea-engineering-annual-report-2081-82]]
 - [[ndrrma-rasuwa-glacial-flood-sitrep-2025]]
 - [[kathmandupost-bhotekoshi-flood-hydropower-damage-2026]]

@@ -3,7 +3,7 @@ title: Sahas Urja — Solu Khola (Dudh Koshi) Hydroelectric Project
 type: entity
 created: 2026-05-02
 updated: 2026-12-02
-sources: [icra-nepal-surveillance-a996-b119, sahas-urja-progress-report-w010, clickmandu-financial-reporting, himalayan-capital-analysis, sahas-urja-benchmark-icra-2026, sahas-urja-disclosures, icra-nepal-hydropower-ratings-2026, sebon-hydropower-offering-records, nea-annual-report-fy2025-26]
+sources: [listed-hydropower-promised-vs-delivered, icra-nepal-surveillance-a996-b119, sahas-urja-progress-report-w010, clickmandu-financial-reporting, himalayan-capital-analysis, sahas-urja-benchmark-icra-2026, sahas-urja-disclosures, icra-nepal-hydropower-ratings-2026, sebon-hydropower-offering-records, nea-annual-report-fy2025-26]
 tags: [project, operating, private-IPP, solukhumbu, koshi]
 generator: manual
 page_quality: analysis
@@ -150,7 +150,7 @@ The PPA was signed on 25 February 2015 (2071.11.13 BS). NEA's FY 2019/20 listing
 
 ### What the IPO promised
 
-Sahas Urja's 2021 IPO sold 10.5 million shares at NPR 100 (NPR 1,050 million, 30% of the NPR 3,500 million issued capital), with 3.5 million shares reserved for Solukhumbu residents. The prospectus put project cost at NPR 137.907 million per MW, with a normal payback of 8.02 years and discounted payback of 10.13 years (SEBON record dated 20 September 2021, [[sebon-hydropower-offering-records]]). The reported final cost of NPR 172-175 million per MW is 25-27% above that figure (our arithmetic). No projected annual energy or COD is recorded for the IPO, so delivery against the prospectus can be compared only on cost.
+Sahas Urja's 2021 IPO sold 10.5 million shares at NPR 100 (NPR 1,050 million, 30% of the NPR 3,500 million issued capital), with 3.5 million shares reserved for Solukhumbu residents. The prospectus put project cost at NPR 137.907 million per MW, with a normal payback of 8.02 years and discounted payback of 10.13 years (SEBON record dated 20 September 2021, [[sebon-hydropower-offering-records]]). The reported final cost of NPR 172-175 million per MW is 25-27% above that figure (our arithmetic). No projected annual energy or COD is recorded for the IPO, so delivery against the prospectus can be compared only on cost. The wider cohort comparison is in [[listed-hydropower-promised-vs-delivered]].
 
 ## Blockers & Risks
 
@@ -198,6 +198,7 @@ See [[ppa-pricing]] for the full rate comparison table and [[nea-triple-authorit
 - [[q-design-discharge]] — why Sahas Urja's 87–89% contracted generation performance is exceptional
 - [[upper-tamakoshi]] — the NEA subsidiary comparison case
 - [[chilime]] — the subsidiary with the favorable billing architecture
+- [[listed-hydropower-promised-vs-delivered]] — IPO promises versus outcomes across listed hydropower companies
 - [[lower-solu]] — the neighbouring plant on the same river
 - [[solu-tingla-mirchaiya-132]] — the Solu corridor transmission line
 - [[ippan]] — the producers' association
