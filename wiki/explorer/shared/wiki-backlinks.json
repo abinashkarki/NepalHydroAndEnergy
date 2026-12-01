@@ -1,7 +1,7 @@
 {
   "generated": "auto",
-  "total_targets": 401,
-  "total_refs": 3340,
+  "total_targets": 403,
+  "total_refs": 3346,
   "backlinks": {
     "buildability": [
       {
@@ -1889,6 +1889,20 @@
         "target_exists": true
       },
       {
+        "slug": "chilime-disclosures",
+        "title": "Chilime Hydropower Company Disclosures (FY 2080/81-2082/83)",
+        "category": "sources",
+        "context": "Source for the Chilime rows of data-nepse-hydro-performance and data-listed-hydro-companies. Chilime is the parent…",
+        "target_exists": true
+      },
+      {
+        "slug": "nepse-q4-fy2082-83-filing-mirrors",
+        "title": "NEPSE Final-Quarter Filings FY 2082/83, via NEPSE Trading Mirrors",
+        "category": "sources",
+        "context": "…nd FY 2082/83 rows of the listed-company financial table in data-nepse-hydro-performance.",
+        "target_exists": true
+      },
+      {
         "slug": "sahas-urja-disclosures",
         "title": "Sahas Urja Limited Disclosures (Q4 FY 2082/83)",
         "category": "sources",
@@ -1920,7 +1934,7 @@
         "slug": "data-open-data-catalog",
         "title": "Open Data Catalog",
         "category": "data",
-        "context": "…EPSE-listed hydropower performance | 13 | 27 | 2026-12-01 | data-nepse-hydro-performance | — | [nepse_hydro_performance.csv](../../../data/nepse_hyd…",
+        "context": "…EPSE-listed hydropower performance | 33 | 27 | 2026-12-02 | data-nepse-hydro-performance | — | [nepse_hydro_performance.csv](../../../data/nepse_hyd…",
         "target_exists": true
       }
     ],
@@ -1937,6 +1951,13 @@
         "title": "Butwal Power Company Disclosures (FY 2081/82)",
         "category": "sources",
         "context": "…e Butwal Power rows of data-nepse-hydro-performance and data-listed-hydro-companies.",
+        "target_exists": true
+      },
+      {
+        "slug": "chilime-disclosures",
+        "title": "Chilime Hydropower Company Disclosures (FY 2080/81-2082/83)",
+        "category": "sources",
+        "context": "…or the Chilime rows of data-nepse-hydro-performance and data-listed-hydro-companies. Chilime is the parent of the Rasuwagadhi, Sanjen and Middl…",
         "target_exists": true
       },
       {
@@ -1985,7 +2006,7 @@
         "slug": "data-nepse-hydro-performance",
         "title": "Listed Hydropower Performance (Starter)",
         "category": "data",
-        "context": "…l Hydro, Khanikhola, Himalayan Power Partner) are listed in data-listed-hydro-companies but have no performance rows yet.",
+        "context": "…r in its 2023 rights-issue prospectus (EPS 5.25 actual; see data-listed-hydro-companies).",
         "target_exists": true
       },
       {
@@ -3109,6 +3130,22 @@
         "title": "NEA Standard PPA Rate Schedule",
         "category": "data",
         "context": "…level escalation terms reported in ratings documents are on ppa-pricing and are not used here.",
+        "target_exists": true
+      }
+    ],
+    "nepse-q4-fy2082-83-filing-mirrors": [
+      {
+        "slug": "chilime-disclosures",
+        "title": "Chilime Hydropower Company Disclosures (FY 2080/81-2082/83)",
+        "category": "sources",
+        "context": "…on the company site, so FY 2082/83 comes from a mirror (see nepse-q4-fy2082-83-filing-mirrors).",
+        "target_exists": true
+      },
+      {
+        "slug": "data-nepse-hydro-performance",
+        "title": "Listed Hydropower Performance (Starter)",
+        "category": "data",
+        "context": "…their year-end comparatives as reproduced by an aggregator (nepse-q4-fy2082-83-filing-mirrors), for Chilime, Sanjen, Rasuwagadhi, Middle Bhotekoshi, Arun…",
         "target_exists": true
       }
     ],
@@ -24128,6 +24165,15 @@
         "title": "Nepal Peak Load Curve FY 2024/25",
         "category": "data",
         "context": "The daily shape on the FY peak day shows why main-load-dispatch-centre",
+        "target_exists": true
+      }
+    ],
+    "chilime-disclosures": [
+      {
+        "slug": "data-nepse-hydro-performance",
+        "title": "Listed Hydropower Performance (Starter)",
+        "category": "data",
+        "context": "…cause of its share of losses in the three subsidiaries. See chilime-disclosures.",
         "target_exists": true
       }
     ],

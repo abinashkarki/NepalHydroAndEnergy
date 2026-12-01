@@ -37,21 +37,21 @@ One row per company with an offering record in `data/ipo_promises.csv`. A blank 
 | Company | Promised COD | Actual COD | Slip (yr) | NEA RCOD slip (yr) | Cost, NPR m | EPS, projected vs reported | Delivered vs contract or design | Rights issues | Latest rating | Weakest tier |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Api Power Company Ltd. |  | 2023-08-13 |  | 0.5 |  | 16.62 vs 5.25 (FY 2081/82) | 75.97% (FY 2082/83) | 4; NPR 3,873 m | LB (withdrawn) (ICRA loan, 2022-06-06) | `rating-rationale` |
-| Arun Valley Hydropower Development Co. Ltd. | September 2016 |  |  |  |  |  |  | 3; NPR 2,743 m | LB- (withdrawn) (ICRA loan, 2024-02-12) | `rating-rationale` |
-| Barun Hydropower Co. Ltd. |  |  |  |  |  |  |  | 3; NPR 1,059 m |  | `rating-rationale` |
+| Arun Valley Hydropower Development Co. Ltd. | September 2016 |  |  |  |  | 5.78 vs 11.65 (FY 2081/82); 6.56 vs 3.41 (FY 2082/83) |  | 3; NPR 2,743 m | LB- (withdrawn) (ICRA loan, 2024-02-12) | `secondary` |
+| Barun Hydropower Co. Ltd. |  |  |  |  |  | 3.28 vs 2.08 (FY 2082/83) |  | 3; NPR 1,059 m |  | `secondary` |
 | Chilime Hydropower Company Limited |  | 2003-08-25 |  |  |  |  |  |  |  | `secondary` |
 | Himalayan Power Partner Ltd. |  | 2022-09-30 |  | 3.1 |  |  |  | 1; NPR 533 m |  | `rating-rationale` |
 | Khanikhola Hydropower Co. Ltd. | November 2015 |  |  |  |  |  |  |  | B+ (ICRA issuer, 2026-02-13) | `rating-rationale` |
 | Madhya Bhotekoshi Jalavidyut Company Limited |  | 2025-10-06 |  | 5.5 |  |  | 103.24% (FY 2082/83, partial year, vs deemed-energy target) |  |  | `regulator` |
 | National Hydro Power Company Limited |  |  |  |  |  |  |  | 1; NPR 822 m | BB (ICRA issuer, 2026-03-12) | `rating-rationale` |
 | Rasuwagadhi Hydropower Company Limited | mid-February 2020 | 2024-12-31 | 4.9 | 5.0 |  |  |  |  |  | `rating-rationale` |
-| Ridi Power Company Limited | July 2018 |  |  |  |  |  |  | 2; NPR 890 m |  | `rating-rationale` |
+| Ridi Power Company Limited | July 2018 |  |  |  |  | 6.2 vs 4.6 (FY 2081/82); 6.55 vs 2.04 (FY 2082/83) |  | 2; NPR 890 m |  | `secondary` |
 | Sahas Urja Limited |  | 2023-03-01 |  | 2.4 |  |  |  |  | BBB (ICRA issuer, 2026-04-16) | `rating-rationale` |
 | Sanima Mai Hydropower Ltd. |  | 2015-01-28 |  |  |  |  |  | 1; NPR 1,055 m |  | `rating-rationale` |
 | Sanjen Jalavidhyut Company Limited | mid-January 2020 | 2024-12-16 | 4.9 | 5.0 |  |  |  |  |  | `rating-rationale` |
 | Upper Tamakoshi Hydropower Ltd | mid-January 2019 | 2021-08-20 | 2.6 |  | 35,294 → 65,860 → 90,139 (+155%) |  | 104.69% (FY 2082/83) | 1; NPR 10,590 m | D (ICRA issuer, 2026-05-27) | `rating-rationale` |
 
-14 companies with an offering record. Cells filled: promised COD 6, actual COD 9, slip against the offering-era promise 3, slip against NEA's required COD 6, promised and completed cost 1, projected and reported EPS 1, delivered energy 3, at least one rights issue 8, a rating 6. Weakest-tier counts: regulator 1, rating-rationale 12, secondary 1.
+14 companies with an offering record. Cells filled: promised COD 6, actual COD 9, slip against the offering-era promise 3, slip against NEA's required COD 6, promised and completed cost 1, projected and reported EPS 4, delivered energy 3, at least one rights issue 8, a rating 6. Weakest-tier counts: regulator 1, rating-rationale 9, secondary 4.
 
 <!-- generated:promised-vs-delivered:end -->
 
