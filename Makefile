@@ -1,6 +1,6 @@
 PYTHON ?= python3
 
-.PHONY: wiki-index wiki-site validate serve figures test release-check release-record-check mcp deficit-model wiki-figures lead1-outputs wiki-build dashboard-build dashboard-check dashboard-serve
+.PHONY: plant-blocks plant-blocks-check wiki-index wiki-site validate serve figures test release-check release-record-check mcp deficit-model wiki-figures lead1-outputs wiki-build dashboard-build dashboard-check dashboard-serve
 
 wiki-index:
 	$(PYTHON) scripts/build_wiki_page_index.py
@@ -29,13 +29,27 @@ validate:
 	git diff --check
 
 test:
-	$(PYTHON) -m unittest scripts.test_wiki_search_index scripts.test_explorer_search_runtime scripts.test_extract_pdf_images scripts.test_explorer_performance scripts.test_claim_integrity scripts.test_source_used_by tests.test_apply_doed_project_status_overlay tests.test_benchmark_hydromap_coverage tests.test_build_doed_hydropower_registry tests.test_build_doed_missing_operating_projects tests.test_build_doed_project_status_overlay tests.test_build_tributary_maps_capacity_authority tests.test_build_internal_dashboard tests.test_static_site tests.test_substation_specs tests.test_geocode_infrastructure_assets tests.test_rpgcl_georef tests.test_hazard_register tests.test_build_doed_nonhydro_registry tests.test_enrich_solar_specs tests.test_build_dataset_catalog tests.test_siting_readiness tests.test_nepse_hydro_performance tests.test_refresh_official_registries tests.test_validate_plant_headings
+	$(PYTHON) -m unittest scripts.test_wiki_search_index scripts.test_explorer_search_runtime scripts.test_extract_pdf_images scripts.test_explorer_performance scripts.test_claim_integrity scripts.test_source_used_by tests.test_apply_doed_project_status_overlay tests.test_benchmark_hydromap_coverage tests.test_build_doed_hydropower_registry tests.test_build_doed_missing_operating_projects tests.test_build_doed_project_status_overlay tests.test_build_tributary_maps_capacity_authority tests.test_build_internal_dashboard tests.test_static_site tests.test_substation_specs tests.test_geocode_infrastructure_assets tests.test_rpgcl_georef tests.test_hazard_register tests.test_build_doed_nonhydro_registry tests.test_enrich_solar_specs tests.test_build_dataset_catalog tests.test_siting_readiness tests.test_nepse_hydro_performance tests.test_refresh_official_registries tests.test_validate_plant_headings tests.test_render_plant_blocks
 	node tests/test_wiki_search_intents.js
+	node tests/test_wiki_reader_metadata.js
 	node tests/test_lalupate_stage_one.js
 	node tests/test_internal_dashboard_runtime.js
 	node tests/test_data_explorer.js
 
-release-check: wiki-index wiki-site validate test release-record-check
+# Generated plant-page blocks (status, owner, grid, performance, timeline, blockers,
+# hazards; solar specs). Dry-run by default; refresh blocks with WRITE=1:
+#   make plant-blocks                       # dry-run summary over all plant pages
+#   make plant-blocks WRITE=1               # refresh pages that already carry blocks
+#   make plant-blocks WRITE=1 SCOPE=all     # also add blocks to every plant page
+#   make plant-blocks WRITE=1 SCOPE=solar   # solar pages only
+# Run it BEFORE `make wiki-index` (it edits wiki/pages; the index reads them).
+plant-blocks:
+	$(PYTHON) scripts/render_plant_blocks.py $(if $(WRITE),--write --scope $(or $(SCOPE),managed)) $(if $(REPORT),--report $(REPORT))
+
+plant-blocks-check:
+	$(PYTHON) scripts/render_plant_blocks.py --check
+
+release-check: plant-blocks-check wiki-index wiki-site validate test release-record-check
 	$(PYTHON) scripts/build_internal_dashboard.py
 	$(PYTHON) scripts/build_internal_dashboard.py --check
 	$(PYTHON) scripts/check_generated_ownership.py

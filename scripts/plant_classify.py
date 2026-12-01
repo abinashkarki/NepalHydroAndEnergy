@@ -12,6 +12,7 @@ storage-operating | umbrella | solar
 """
 from __future__ import annotations
 
+import csv
 import sys
 from pathlib import Path
 
@@ -99,3 +100,15 @@ def derive_plant_class(
     if status == "cancelled":
         return ""
     return "storage-candidate" if storage else "hydro-pipeline"
+
+
+def load_slug_rows(path: Path) -> dict[str, dict]:
+    """{slug: row} for a specs-style CSV; missing file gives {}."""
+    if not path.exists():
+        return {}
+    with path.open(newline="", encoding="utf-8-sig") as fh:
+        return {
+            (r.get("slug") or "").strip(): {k.strip(): (v or "").strip() for k, v in r.items() if k}
+            for r in csv.DictReader(fh)
+            if (r.get("slug") or "").strip()
+        }
