@@ -154,9 +154,9 @@ Priority within this phase: by installed MW, then plants that were hit in 2026.
 ## Progress
 
 - [x] Phase 0: Hygiene and schema
-- [ ] Phase 1: Unified template and generated blocks
-- [ ] Phase 2: Operating performance and PPA
-- [ ] Phase 3: Listed-company layer (pilot 15 → all)
-- [ ] Phase 4: Storage and pipeline decision framing
-- [ ] Phase 5: Spec-less pages and fleet fill
-- [ ] Phase 6: Hand-written upgrades and enforcement
+- [x] Phase 1: Unified template and generated blocks
+- [x] Phase 2: Operating performance and PPA (generation 21 NEA plants; IPP generation not itemised by NEA)
+- [x] Phase 3: Listed-company layer (census 112; financials pilot 15, partly secondary)
+- [x] Phase 4: Storage and pipeline decision framing
+- [x] Phase 5: Spec-less pages and fleet fill (engineering fields partial)
+- [x] Phase 6: Hand-written upgrades and enforcement — see docs/operations/plant-pages-upgrade-v1.4-report.md
