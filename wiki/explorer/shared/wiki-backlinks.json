@@ -1,7 +1,7 @@
 {
   "generated": "auto",
-  "total_targets": 400,
-  "total_refs": 3329,
+  "total_targets": 402,
+  "total_refs": 3359,
   "backlinks": {
     "buildability": [
       {
@@ -1192,6 +1192,20 @@
         "target_exists": true
       },
       {
+        "slug": "bishnu-priya-nawalparasi",
+        "title": "Bishnu Priya Solar Farm (Surya Power, ~1 MWp)",
+        "category": "entities",
+        "context": "nea-annual-report-fy2024-25",
+        "target_exists": true
+      },
+      {
+        "slug": "butwal-solar-ridi-8-5mwp",
+        "title": "Butwal Solar (Ridi Hydropower Development, 8.5 MWp)",
+        "category": "entities",
+        "context": "nea-annual-report-fy2024-25",
+        "target_exists": true
+      },
+      {
         "slug": "chameliya-hydropower",
         "title": "Chameliya Hydropower",
         "category": "entities",
@@ -1301,6 +1315,13 @@
         "title": "Middle Tamor",
         "category": "entities",
         "context": "NEA Annual Report FY 2024/25",
+        "target_exists": true
+      },
+      {
+        "slug": "mithila-solar-dhanusha-10mwp",
+        "title": "Mithila Solar PV Electric Project (Eco Power, 10 MWp)",
+        "category": "entities",
+        "context": "nea-annual-report-fy2024-25",
         "target_exists": true
       },
       {
@@ -3323,6 +3344,20 @@
         "target_exists": true
       },
       {
+        "slug": "bishnu-priya-nawalparasi",
+        "title": "Bishnu Priya Solar Farm (Surya Power, ~1 MWp)",
+        "category": "entities",
+        "context": "| PPA date | 23 July 2017 (2074-04-08 BS) | nea-annual-report-fy2025-26 (Appendix, solar IPP table, printed pp. 181-182) |",
+        "target_exists": true
+      },
+      {
+        "slug": "butwal-solar-ridi-8-5mwp",
+        "title": "Butwal Solar (Ridi Hydropower Development, 8.5 MWp)",
+        "category": "entities",
+        "context": "| PPA date | 25 September 2018 (2075-06-09 BS) | nea-annual-report-fy2025-26 (Appendix, solar IPP table, printed pp. 181-182) |",
+        "target_exists": true
+      },
+      {
         "slug": "chainpur-seti",
         "title": "Chainpur Seti",
         "category": "entities",
@@ -3341,6 +3376,20 @@
         "title": "Chilime",
         "category": "entities",
         "context": "…/S-Trishuli P/S, single circuit, 39 km | Stated in source | nea-annual-report-fy2025-26 (Appendix, Existing High Voltage Transmission Lines, 66 kV…",
+        "target_exists": true
+      },
+      {
+        "slug": "dharamnagar-solar",
+        "title": "Dharamnagar Solar Farm Project",
+        "category": "entities",
+        "context": "| 26 Nov 2023 (2080-08-10 BS) | PPA signed with NEA | nea-annual-report-fy2025-26 (Appendix, solar IPP table, printed pp. 181-182) |",
+        "target_exists": true
+      },
+      {
+        "slug": "dharamnagar-solar-ii",
+        "title": "Dharamnagar Solar Farm Project - II Kapilbastu",
+        "category": "entities",
+        "context": "…80-08-10 BS) | PPA signed with NEA (same date as phase I) | nea-annual-report-fy2025-26 (Appendix, solar IPP table, printed pp. 181-182) |",
         "target_exists": true
       },
       {
@@ -3568,10 +3617,24 @@
         "target_exists": true
       },
       {
+        "slug": "mithila-solar-dhanusha-10mwp",
+        "title": "Mithila Solar PV Electric Project (Eco Power, 10 MWp)",
+        "category": "entities",
+        "context": "| PPA date | 31 December 2018 (2075-09-16 BS) | nea-annual-report-fy2025-26 (Appendix, solar IPP table, printed pp. 181-182) |",
+        "target_exists": true
+      },
+      {
         "slug": "mristi-khola",
         "title": "Mristi Khola",
         "category": "entities",
         "context": "NEA Annual Report FY 2025/26",
+        "target_exists": true
+      },
+      {
+        "slug": "nea-960mw-solar-tender",
+        "title": "NEA 960 MW National Solar Tender",
+        "category": "entities",
+        "context": "…m nea-solar-loi-2024. The NEA FY 2025/26 annual report (nea-annual-report-fy2025-26, FY 2082/83 power trade section and solar PPA tables) is th…",
         "target_exists": true
       },
       {
@@ -4580,7 +4643,7 @@
         "slug": "mithila-solar-dhanusha-10mwp",
         "title": "Mithila Solar PV Electric Project (Eco Power, 10 MWp)",
         "category": "entities",
-        "context": "nea-solar",
+        "context": "…e plants reaching COD in 2019-20 (solar-lcoe-crossover, nea-solar). NEA's FY 2025/26 appendix instead shows PPAs in 2017 and…",
         "target_exists": true
       },
       {
@@ -5318,38 +5381,10 @@
         "target_exists": true
       },
       {
-        "slug": "bishnu-priya-nawalparasi",
-        "title": "Bishnu Priya Solar Farm (Surya Power, ~1 MWp)",
-        "category": "entities",
-        "context": "| **Zone (solar-resource-geography-nepal)** | B1 — Central Terai |",
-        "target_exists": true
-      },
-      {
-        "slug": "butwal-solar-ridi-8-5mwp",
-        "title": "Butwal Solar (Ridi Hydropower Development, 8.5 MWp)",
-        "category": "entities",
-        "context": "| **Zone (solar-resource-geography-nepal)** | B2 — Western Terai / Lumbini edge |",
-        "target_exists": true
-      },
-      {
-        "slug": "mithila-solar-dhanusha-10mwp",
-        "title": "Mithila Solar PV Electric Project (Eco Power, 10 MWp)",
-        "category": "entities",
-        "context": "| **Zone (solar-resource-geography-nepal)** | B2 — Eastern Terai / Madhesh |",
-        "target_exists": true
-      },
-      {
         "slug": "mustang-high-altitude-solar-zone",
         "title": "Mustang / Trans-Himalayan High-Altitude Solar Zone",
         "category": "entities",
         "context": "| **Zone (solar-resource-geography-nepal)** | A |",
-        "target_exists": true
-      },
-      {
-        "slug": "nea-960mw-solar-tender",
-        "title": "NEA 960 MW National Solar Tender",
-        "category": "entities",
-        "context": "…he geographic weighting toward Terai provinces reflects the solar-resource-geography-nepal grid-adjacency priority — most awards sit within 10 km of e…",
         "target_exists": true
       },
       {
@@ -5449,7 +5484,7 @@
         "slug": "butwal-solar-ridi-8-5mwp",
         "title": "Butwal Solar (Ridi Hydropower Development, 8.5 MWp)",
         "category": "entities",
-        "context": "…bstations, validating the siting logic later encoded in the nea-960mw-solar-tender.",
+        "context": "…is a Terai plant on a 33 kV connection, a pattern the later nea-960mw-solar-tender repeated at scale. The repo holds no generation series for…",
         "target_exists": true
       },
       {
@@ -7933,6 +7968,20 @@
         "target_exists": true
       },
       {
+        "slug": "dharamnagar-solar",
+        "title": "Dharamnagar Solar Farm Project",
+        "category": "entities",
+        "context": "…solar-lcoe-crossover gives NPR 5.94 to 6.50 per kWh and data-solar-hydro-lcoe gives 6.40 to 6.50.",
+        "target_exists": true
+      },
+      {
+        "slug": "dharamnagar-solar-ii",
+        "title": "Dharamnagar Solar Farm Project - II Kapilbastu",
+        "category": "entities",
+        "context": "…solar-lcoe-crossover gives NPR 5.94 to 6.50 per kWh and data-solar-hydro-lcoe gives 6.40 to 6.50.",
+        "target_exists": true
+      },
+      {
         "slug": "karnali-solar-energy-project",
         "title": "Karnali Solar Energy Project",
         "category": "entities",
@@ -8002,6 +8051,34 @@
         "title": "IRENA Renewable Readiness Assessment and REmap Nepal",
         "category": "sources",
         "context": "…nchmarks this project uses in data-solar-hydro-lcoe and solar-lcoe-crossover.",
+        "target_exists": true
+      },
+      {
+        "slug": "butwal-solar-ridi-8-5mwp",
+        "title": "Butwal Solar (Ridi Hydropower Development, 8.5 MWp)",
+        "category": "entities",
+        "context": "…band of NPR 7.30 to 8.40 per kWh | Round-level figure from solar-lcoe-crossover; the plant's own tariff is not recorded |",
+        "target_exists": true
+      },
+      {
+        "slug": "dharamnagar-solar",
+        "title": "Dharamnagar Solar Farm Project",
+        "category": "entities",
+        "context": "…level tariff pages disagree slightly on the 2023 IPP round: solar-lcoe-crossover gives NPR 5.94 to 6.50 per kWh and [[data-solar-hydro-lcoe]…",
+        "target_exists": true
+      },
+      {
+        "slug": "dharamnagar-solar-ii",
+        "title": "Dharamnagar Solar Farm Project - II Kapilbastu",
+        "category": "entities",
+        "context": "…level tariff pages disagree slightly on the 2023 IPP round: solar-lcoe-crossover gives NPR 5.94 to 6.50 per kWh and [[data-solar-hydro-lcoe]…",
+        "target_exists": true
+      },
+      {
+        "slug": "mithila-solar-dhanusha-10mwp",
+        "title": "Mithila Solar PV Electric Project (Eco Power, 10 MWp)",
+        "category": "entities",
+        "context": "…band of NPR 7.30 to 8.40 per kWh | Round-level figure from solar-lcoe-crossover; the plant's own tariff is not recorded |",
         "target_exists": true
       },
       {
@@ -11672,13 +11749,6 @@
         "target_exists": true
       },
       {
-        "slug": "nea-960mw-solar-tender",
-        "title": "NEA 960 MW National Solar Tender",
-        "category": "entities",
-        "context": "…t within 10 km of existing 132 or 220 kV substations on the hetauda-dhalkebar-inaruwa-backbone and dana-kushma-butwal-corridor.",
-        "target_exists": true
-      },
-      {
         "slug": "niettp",
         "title": "Nepal–India Electricity Transmission and Trade Project (NIETTP)",
         "category": "entities",
@@ -11858,6 +11928,27 @@
         "target_exists": true
       },
       {
+        "slug": "butwal-solar-ridi-8-5mwp",
+        "title": "Butwal Solar (Ridi Hydropower Development, 8.5 MWp)",
+        "category": "entities",
+        "context": "…i solar plant helps the dry-season daytime gap described in seasonal-mismatch and solar-hydro-complementarity. That help is limited:…",
+        "target_exists": true
+      },
+      {
+        "slug": "dharamnagar-solar",
+        "title": "Dharamnagar Solar Farm Project",
+        "category": "entities",
+        "context": "…so the plant helps the dry-season daytime gap described in seasonal-mismatch and solar-hydro-complementarity. That help is limited:…",
+        "target_exists": true
+      },
+      {
+        "slug": "dharamnagar-solar-ii",
+        "title": "Dharamnagar Solar Farm Project - II Kapilbastu",
+        "category": "entities",
+        "context": "…so the plant helps the dry-season daytime gap described in seasonal-mismatch and solar-hydro-complementarity. That help is limited:…",
+        "target_exists": true
+      },
+      {
         "slug": "dudhkoshi-storage",
         "title": "Dudhkoshi Storage Hydroelectric Project",
         "category": "entities",
@@ -11914,10 +12005,24 @@
         "target_exists": true
       },
       {
+        "slug": "mithila-solar-dhanusha-10mwp",
+        "title": "Mithila Solar PV Electric Project (Eco Power, 10 MWp)",
+        "category": "entities",
+        "context": "…i solar plant helps the dry-season daytime gap described in seasonal-mismatch and solar-hydro-complementarity. That help is limited:…",
+        "target_exists": true
+      },
+      {
         "slug": "mugu-karnali-storage",
         "title": "Mugu Karnali Storage HEP",
         "category": "entities",
         "context": "seasonal-mismatch",
+        "target_exists": true
+      },
+      {
+        "slug": "nea-960mw-solar-tender",
+        "title": "NEA 960 MW National Solar Tender",
+        "category": "entities",
+        "context": "…to a fraction of its monsoon peak in January and February (seasonal-mismatch), while dry-season days are the clearest of the year. [[sol…",
         "target_exists": true
       },
       {
@@ -13145,7 +13250,7 @@
         "slug": "barahi-hydropower",
         "title": "Barahi Hydropower",
         "category": "entities",
-        "context": "sector-financial-analysis-triple-authority-2026 — provenance-incomplete secondary research compilation; ret…",
+        "context": "sector-financial-analysis-triple-authority-2026",
         "target_exists": true
       },
       {
@@ -14215,6 +14320,34 @@
         "target_exists": true
       },
       {
+        "slug": "butwal-solar-ridi-8-5mwp",
+        "title": "Butwal Solar (Ridi Hydropower Development, 8.5 MWp)",
+        "category": "entities",
+        "context": "…y-season daytime gap described in seasonal-mismatch and solar-hydro-complementarity. That help is limited: solar output ends at sunset, before…",
+        "target_exists": true
+      },
+      {
+        "slug": "dharamnagar-solar",
+        "title": "Dharamnagar Solar Farm Project",
+        "category": "entities",
+        "context": "…y-season daytime gap described in seasonal-mismatch and solar-hydro-complementarity. That help is limited: solar output ends at sunset, before…",
+        "target_exists": true
+      },
+      {
+        "slug": "dharamnagar-solar-ii",
+        "title": "Dharamnagar Solar Farm Project - II Kapilbastu",
+        "category": "entities",
+        "context": "…y-season daytime gap described in seasonal-mismatch and solar-hydro-complementarity. That help is limited: solar output ends at sunset, before…",
+        "target_exists": true
+      },
+      {
+        "slug": "mithila-solar-dhanusha-10mwp",
+        "title": "Mithila Solar PV Electric Project (Eco Power, 10 MWp)",
+        "category": "entities",
+        "context": "…y-season daytime gap described in seasonal-mismatch and solar-hydro-complementarity. That help is limited: solar output ends at sunset, before…",
+        "target_exists": true
+      },
+      {
         "slug": "mugu-karnali-storage",
         "title": "Mugu Karnali Storage HEP",
         "category": "entities",
@@ -14226,6 +14359,13 @@
         "title": "Mustang / Trans-Himalayan High-Altitude Solar Zone",
         "category": "entities",
         "context": "…orms; winter is cloudless). The complementarity argument in solar-hydro-complementarity is strongest here: Zone A in winter generates ~110% of its…",
+        "target_exists": true
+      },
+      {
+        "slug": "nea-960mw-solar-tender",
+        "title": "NEA 960 MW National Solar Tender",
+        "category": "entities",
+        "context": "…tch]]), while dry-season days are the clearest of the year. solar-hydro-complementarity sets out why solar fills that gap: strong seasonal compleme…",
         "target_exists": true
       },
       {
@@ -14484,6 +14624,13 @@
         "title": "World Bank Grid Solar and Energy Efficiency Project",
         "category": "sources",
         "context": "…li, Nuwakot district** (completed, commissioned 2022) — see bidur-trishuli-solar-25mwp",
+        "target_exists": true
+      },
+      {
+        "slug": "dharamnagar-solar-ii",
+        "title": "Dharamnagar Solar Farm Project - II Kapilbastu",
+        "category": "entities",
+        "context": "…NEA's list; only NEA's own 25 MW plant at Bidur is larger (bidur-trishuli-solar-25mwp).",
         "target_exists": true
       },
       {
@@ -17003,10 +17150,17 @@
         "target_exists": true
       },
       {
+        "slug": "dharamnagar-solar",
+        "title": "Dharamnagar Solar Farm Project",
+        "category": "entities",
+        "context": "…s, against about 25 to 26 months for the first-round plants butwal-solar-ridi-8-5mwp and mithila-solar-dhanusha-10mwp, which supports the wi…",
+        "target_exists": true
+      },
+      {
         "slug": "mithila-solar-dhanusha-10mwp",
         "title": "Mithila Solar PV Electric Project (Eco Power, 10 MWp)",
         "category": "entities",
-        "context": "butwal-solar-ridi-8-5mwp, bishnu-priya-nawalparasi — Phase I cohort",
+        "context": "butwal-solar-ridi-8-5mwp, bishnu-priya-nawalparasi — first-round cohort",
         "target_exists": true
       },
       {
@@ -17029,7 +17183,14 @@
         "slug": "butwal-solar-ridi-8-5mwp",
         "title": "Butwal Solar (Ridi Hydropower Development, 8.5 MWp)",
         "category": "entities",
-        "context": "…the 2016–17 Phase I IPP round that reached COD (the others: mithila-solar-dhanusha-10mwp and bishnu-priya-nawalparasi). Together they proved:",
+        "context": "…ants from the first IPP round that reached COD (the others: mithila-solar-dhanusha-10mwp and bishnu-priya-nawalparasi). Together they showed:",
+        "target_exists": true
+      },
+      {
+        "slug": "dharamnagar-solar",
+        "title": "Dharamnagar Solar Farm Project",
+        "category": "entities",
+        "context": "…for the first-round plants butwal-solar-ridi-8-5mwp and mithila-solar-dhanusha-10mwp, which supports the wiki's view that build times have short…",
         "target_exists": true
       },
       {
@@ -17054,14 +17215,14 @@
         "slug": "butwal-solar-ridi-8-5mwp",
         "title": "Butwal Solar (Ridi Hydropower Development, 8.5 MWp)",
         "category": "entities",
-        "context": "…ached COD (the others: mithila-solar-dhanusha-10mwp and bishnu-priya-nawalparasi). Together they proved:",
+        "context": "…ached COD (the others: mithila-solar-dhanusha-10mwp and bishnu-priya-nawalparasi). Together they showed:",
         "target_exists": true
       },
       {
         "slug": "mithila-solar-dhanusha-10mwp",
         "title": "Mithila Solar PV Electric Project (Eco Power, 10 MWp)",
         "category": "entities",
-        "context": "butwal-solar-ridi-8-5mwp, bishnu-priya-nawalparasi — Phase I cohort",
+        "context": "butwal-solar-ridi-8-5mwp, bishnu-priya-nawalparasi — first-round cohort",
         "target_exists": true
       },
       {
@@ -17069,6 +17230,99 @@
         "title": "NEA Solar Programme",
         "category": "entities",
         "context": "…r Farm** | ~0.96 | Operating (2018) | Surya Power Company | bishnu-priya-nawalparasi |",
+        "target_exists": true
+      }
+    ],
+    "nea-solar-loi-2024": [
+      {
+        "slug": "butwal-solar-ridi-8-5mwp",
+        "title": "Butwal Solar (Ridi Hydropower Development, 8.5 MWp)",
+        "category": "entities",
+        "context": "…ded NPR 4.99 to 5.54 per kWh (capacity-weighted about 5.43; nea-solar-loi-2024), against a first-round band of about 7.30 to 8.40 ([[solar…",
+        "target_exists": true
+      },
+      {
+        "slug": "dharamnagar-solar",
+        "title": "Dharamnagar Solar Farm Project",
+        "category": "entities",
+        "context": "…a capacity-weighted NPR 5.43 awarded in the 960 MW tender (nea-solar-loi-2024).",
+        "target_exists": true
+      },
+      {
+        "slug": "dharamnagar-solar-ii",
+        "title": "Dharamnagar Solar Farm Project - II Kapilbastu",
+        "category": "entities",
+        "context": "…acity-weighted NPR 5.43 awarded later in the 960 MW tender (nea-solar-loi-2024).",
+        "target_exists": true
+      },
+      {
+        "slug": "khungri-solar-hybrid-50mw",
+        "title": "Khungri Solar Award (50 MW, Rolpa)",
+        "category": "entities",
+        "context": "…d Solar Projects, Nov 11 2024 corrected Nov 12 2024; source nea-solar-loi-2024; as of 2024-11-12; confidence low-medium",
+        "target_exists": true
+      },
+      {
+        "slug": "mithila-solar-dhanusha-10mwp",
+        "title": "Mithila Solar PV Electric Project (Eco Power, 10 MWp)",
+        "category": "entities",
+        "context": "…ed (NPR 4.99 to 5.54 per kWh, capacity-weighted about 5.43; nea-solar-loi-2024), so Mithila is a legacy-price plant whose PPA is locked in…",
+        "target_exists": true
+      },
+      {
+        "slug": "nea-960mw-solar-tender",
+        "title": "NEA 960 MW National Solar Tender",
+        "category": "entities",
+        "context": "…carry the stage \"loi-awarded\", from nea-solar-loi-2024. The NEA FY 2025/26 annual report ([[nea-annual-report-fy20…",
+        "target_exists": true
+      },
+      {
+        "slug": "solar-system",
+        "title": "Solar in Nepal's Electricity System",
+        "category": "syntheses",
+        "context": "…han calling all 960 MW a current construction pipeline. See nea-solar-loi-2024.",
+        "target_exists": true
+      },
+      {
+        "slug": "solar-in-the-master-narrative",
+        "title": "Solar in the Master Narrative",
+        "category": "syntheses",
+        "context": "…not as a generic green add-on. The 960 MW national tender (nea-solar-loi-2024) then turned that logic into a market signal: the canonical…",
+        "target_exists": true
+      },
+      {
+        "slug": "claim-solar-cheaper-than-small-hydro",
+        "title": "NEA Solar Award Tariffs Undercut the Standard Small-RoR Blended Tariff",
+        "category": "claims",
+        "context": "The corrected 960 MW award table in nea-solar-loi-2024 contains **63 records** at **4.99–5.54 NPR/kWh**, with a ca…",
+        "target_exists": true
+      },
+      {
+        "slug": "claim-solar-terai-only-short-cycle-build",
+        "title": "Substation-Adjacent Solar Can Offer a Shorter Development Cycle",
+        "category": "claims",
+        "context": "nea-solar-loi-2024 records 63 awards totalling 960 MW around substations or na…",
+        "target_exists": true
+      },
+      {
+        "slug": "figure-index",
+        "title": "Figure Index",
+        "category": "data",
+        "context": "…sumer-tariff-order-2078]], nea-annual-report-fy2025-26, nea-solar-loi-2024 | Energy charges only, without demand, minimum or service c…",
+        "target_exists": true
+      },
+      {
+        "slug": "data-substation-inventory",
+        "title": "Grid Substation Inventory",
+        "category": "data",
+        "context": "nea-solar-loi-2024 — substation names and districts on the 2024 solar award re…",
+        "target_exists": true
+      },
+      {
+        "slug": "data-ppa-standard-rates",
+        "title": "NEA Standard PPA Rate Schedule",
+        "category": "data",
+        "context": "Solar rows aggregate the 63 award rows of nea-solar-loi-2024, as transcribed in . The capa…",
         "target_exists": true
       }
     ],
@@ -18391,6 +18645,31 @@
         "target_exists": true
       }
     ],
+    "dharamnagar-solar": [
+      {
+        "slug": "dharamnagar-solar-ii",
+        "title": "Dharamnagar Solar Farm Project - II Kapilbastu",
+        "category": "entities",
+        "context": "…2025, about 19 months after its PPA.** It follows the 10 MW dharamnagar-solar by the same company, which has the same PPA date and entere…",
+        "target_exists": true
+      },
+      {
+        "slug": "mithila-solar-dhanusha-10mwp",
+        "title": "Mithila Solar PV Electric Project (Eco Power, 10 MWp)",
+        "category": "entities",
+        "context": "…took about 26 months, against about 17 months for the later dharamnagar-solar plant. No generation series exists for Mithila in the repo,…",
+        "target_exists": true
+      }
+    ],
+    "dharamnagar-solar-ii": [
+      {
+        "slug": "dharamnagar-solar",
+        "title": "Dharamnagar Solar Farm Project",
+        "category": "entities",
+        "context": "…17 months after its PPA.** The same company runs the 15 MW dharamnagar-solar-ii in the same district; together the two are 25 MW, about 19%…",
+        "target_exists": true
+      }
+    ],
     "moewri": [
       {
         "slug": "doed",
@@ -18902,13 +19181,6 @@
         "title": "MCA Central 400 kV Corridor (Lapsiphedi–Ratmate–Hetauda–Damauli–Butwal)",
         "category": "entities",
         "context": "dana-kushma-butwal-corridor — the 220 kV it relieves",
-        "target_exists": true
-      },
-      {
-        "slug": "nea-960mw-solar-tender",
-        "title": "NEA 960 MW National Solar Tender",
-        "category": "entities",
-        "context": "…bstations on the hetauda-dhalkebar-inaruwa-backbone and dana-kushma-butwal-corridor.",
         "target_exists": true
       },
       {
@@ -19503,71 +19775,6 @@
         "target_exists": true
       }
     ],
-    "nea-solar-loi-2024": [
-      {
-        "slug": "khungri-solar-hybrid-50mw",
-        "title": "Khungri Solar Award (50 MW, Rolpa)",
-        "category": "entities",
-        "context": "…d Solar Projects, Nov 11 2024 corrected Nov 12 2024; source nea-solar-loi-2024; as of 2024-11-12; confidence low-medium",
-        "target_exists": true
-      },
-      {
-        "slug": "nea-960mw-solar-tender",
-        "title": "NEA 960 MW National Solar Tender",
-        "category": "entities",
-        "context": "nea-solar-loi-2024 — corrected row-level LoI award source",
-        "target_exists": true
-      },
-      {
-        "slug": "solar-system",
-        "title": "Solar in Nepal's Electricity System",
-        "category": "syntheses",
-        "context": "…han calling all 960 MW a current construction pipeline. See nea-solar-loi-2024.",
-        "target_exists": true
-      },
-      {
-        "slug": "solar-in-the-master-narrative",
-        "title": "Solar in the Master Narrative",
-        "category": "syntheses",
-        "context": "…not as a generic green add-on. The 960 MW national tender (nea-solar-loi-2024) then turned that logic into a market signal: the canonical…",
-        "target_exists": true
-      },
-      {
-        "slug": "claim-solar-cheaper-than-small-hydro",
-        "title": "NEA Solar Award Tariffs Undercut the Standard Small-RoR Blended Tariff",
-        "category": "claims",
-        "context": "The corrected 960 MW award table in nea-solar-loi-2024 contains **63 records** at **4.99–5.54 NPR/kWh**, with a ca…",
-        "target_exists": true
-      },
-      {
-        "slug": "claim-solar-terai-only-short-cycle-build",
-        "title": "Substation-Adjacent Solar Can Offer a Shorter Development Cycle",
-        "category": "claims",
-        "context": "nea-solar-loi-2024 records 63 awards totalling 960 MW around substations or na…",
-        "target_exists": true
-      },
-      {
-        "slug": "figure-index",
-        "title": "Figure Index",
-        "category": "data",
-        "context": "…sumer-tariff-order-2078]], nea-annual-report-fy2025-26, nea-solar-loi-2024 | Energy charges only, without demand, minimum or service c…",
-        "target_exists": true
-      },
-      {
-        "slug": "data-substation-inventory",
-        "title": "Grid Substation Inventory",
-        "category": "data",
-        "context": "nea-solar-loi-2024 — substation names and districts on the 2024 solar award re…",
-        "target_exists": true
-      },
-      {
-        "slug": "data-ppa-standard-rates",
-        "title": "NEA Standard PPA Rate Schedule",
-        "category": "data",
-        "context": "Solar rows aggregate the 63 award rows of nea-solar-loi-2024, as transcribed in . The capa…",
-        "target_exists": true
-      }
-    ],
     "phukot-karnali": [
       {
         "slug": "kimathanka-arun",
@@ -20027,6 +20234,22 @@
         "target_exists": true
       }
     ],
+    "khungri-solar-hybrid-50mw": [
+      {
+        "slug": "nea-960mw-solar-tender",
+        "title": "NEA 960 MW National Solar Tender",
+        "category": "entities",
+        "context": "…programme by construction, including mid-hill nodes such as khungri-solar-hybrid-50mw in Rolpa.",
+        "target_exists": true
+      },
+      {
+        "slug": "nea-solar",
+        "title": "NEA Solar Programme",
+        "category": "entities",
+        "context": "…ard** | 50 | LoI-awarded / pre-PPA | Rapti Urja Pvt. Ltd. | khungri-solar-hybrid-50mw |",
+        "target_exists": true
+      }
+    ],
     "claim-solar-terai-only-short-cycle-build": [
       {
         "slug": "nea-960mw-solar-tender",
@@ -20082,15 +20305,6 @@
         "title": "Layer: Solar Plants + NEA 960 MW Awards",
         "category": "data",
         "context": "claim-solar-terai-only-short-cycle-build",
-        "target_exists": true
-      }
-    ],
-    "khungri-solar-hybrid-50mw": [
-      {
-        "slug": "nea-solar",
-        "title": "NEA Solar Programme",
-        "category": "entities",
-        "context": "…ard** | 50 | LoI-awarded / pre-PPA | Rapti Urja Pvt. Ltd. | khungri-solar-hybrid-50mw |",
         "target_exists": true
       }
     ],
