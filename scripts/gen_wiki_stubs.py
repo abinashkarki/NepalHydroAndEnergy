@@ -477,6 +477,21 @@ def capacity_rows(props: dict, csv_row: dict[str, str]) -> list[tuple[str, str]]
     return [("Capacity", curated), (CAPACITY_LEGACY_LABEL, note + ")")]
 
 
+def _norm_name(value: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "", (value or "").lower())
+
+
+def promoter_row(props: dict, csv_row: dict[str, str]) -> tuple[str, str] | None:
+    """Promoter row: the curated developer (DoED registry name) leads; an older map-snapshot name is noted."""
+    snapshot = (props.get("promoter") or "").strip()
+    curated = (csv_row.get("developer") or "").strip()
+    if curated and snapshot and _norm_name(curated) != _norm_name(snapshot):
+        return ("Promoter", f"{curated} (DoED registry; the older map snapshot names {snapshot})")
+    if snapshot or curated:
+        return ("Promoter", snapshot or curated)
+    return None
+
+
 def render_spec_block(entry: dict, specs_lookup: dict[str, dict[str, str]] | None = None) -> str:
     p = entry["props"]
     rows: list[tuple[str, str]] = []
@@ -517,8 +532,9 @@ def render_spec_block(entry: dict, specs_lookup: dict[str, dict[str, str]] | Non
         rows.append(("Total storage", f"{p['total_storage_mcm']} MCM"))
     if p.get("effective_storage_mcm"):
         rows.append(("Effective storage", f"{p['effective_storage_mcm']} MCM"))
-    if p.get("promoter"):
-        rows.append(("Promoter", p["promoter"]))
+    prow = promoter_row(p, csv_row)
+    if prow:
+        rows.append(prow)
 
     lines = [SPEC_START, "", "## Specifications", "", "| Parameter | Value |", "|-----------|-------|"]
     for k, v in rows:
@@ -846,21 +862,34 @@ def refresh_spec_block(md_path: Path, entry: dict, specs_lookup: dict[str, dict[
 CAPACITY_ROW_RE = re.compile(r"^\| Capacity \|.*\|[ \t]*\n(?:\| " + re.escape(CAPACITY_LEGACY_LABEL) + r" \|.*\|[ \t]*\n)?", re.MULTILINE)
 
 
-def refresh_capacity_rows(md_path: Path, props: dict, csv_row: dict[str, str]) -> bool:
-    """Rewrite only the Capacity (and legacy-capacity) rows inside the page's generated specs block."""
-    original = md_path.read_text(encoding="utf-8")
+PROMOTER_ROW_RE = re.compile(r"^\| Promoter \|.*\|[ \t]*\n", re.MULTILINE)
+
+
+def capacity_refresh_text(original: str, props: dict, csv_row: dict[str, str]) -> str:
+    """Page text with only the Capacity, legacy-capacity and Promoter rows of the specs block rewritten."""
     if SPEC_START not in original or SPEC_END not in original:
-        return False
+        return original
     text = hoist_stray_sections(original)
     start = text.index(SPEC_START)
     end = text.index(SPEC_END, start)
     block = text[start:end]
-    rows = capacity_rows(props, csv_row)
     new_block = block
+    rows = capacity_rows(props, csv_row)
     if rows and CAPACITY_ROW_RE.search(block):
         new_rows = "".join(f"| {k} | {v} |\n" for k, v in rows)
-        new_block = CAPACITY_ROW_RE.sub(lambda m: new_rows, block, count=1)
-    new_text = text[:start] + new_block + text[end:]
+        new_block = CAPACITY_ROW_RE.sub(lambda m: new_rows, new_block, count=1)
+    existing = re.search(r"^\| Promoter \| (.*?) \|[ \t]*$", new_block, re.MULTILINE)
+    if existing and "DoED registry" not in existing.group(1):
+        props = {**props, "promoter": existing.group(1)}
+    prow = promoter_row(props, csv_row)
+    if prow and PROMOTER_ROW_RE.search(new_block):
+        new_block = PROMOTER_ROW_RE.sub(lambda m: f"| {prow[0]} | {prow[1]} |\n", new_block, count=1)
+    return text[:start] + new_block + text[end:]
+
+
+def refresh_capacity_rows(md_path: Path, props: dict, csv_row: dict[str, str]) -> bool:
+    original = md_path.read_text(encoding="utf-8")
+    new_text = capacity_refresh_text(original, props, csv_row)
     if new_text == original:
         return False
     new_text = re.sub(r"^updated:\s*.+$", f"updated: {dt.date.today().isoformat()}", new_text, count=1, flags=re.MULTILINE)
@@ -868,45 +897,52 @@ def refresh_capacity_rows(md_path: Path, props: dict, csv_row: dict[str, str]) -
     return True
 
 
-def refresh_capacity_all(specs_lookup: dict[str, dict[str, str]], write: bool) -> list[str]:
-    """Apply capacity_rows to every auto-stub/specs-refresh page that has a map display point."""
+def refresh_capacity_all(specs_lookup: dict[str, dict[str, str]], write: bool, include: frozenset[str] = frozenset()) -> list[str]:
+    """Apply the capacity and promoter rows to every auto-stub/specs-refresh page that has a map display point."""
     path = ROOT / "data" / "processed" / "maps" / "hydropower_project_display_points.geojson"
     data = json.loads(path.read_text(encoding="utf-8"))
     changed = []
+    # Several map features can share a slug; use the one whose capacity differs most from the curated value.
+    chosen: dict[str, dict] = {}
     for ft in data["features"]:
         props = ft.get("properties") or {}
         name = props.get("project") or props.get("label_title") or ""
         slug = slugify(clean_project_name(name))
         if not (ENTITIES / f"{slug}.md").exists() and (ENTITIES / f"{slugify(name)}.md").exists():
             slug = slugify(name)
-        md = ENTITIES / f"{slug}.md"
-        if not slug or not md.exists() or not is_auto_stub(md) or slug not in specs_lookup:
+        if not slug or slug not in specs_lookup:
             continue
         try:
-            if abs(float(specs_lookup[slug]["capacity_mw"]) - float(props.get("capacity_mw"))) <= 0.05:
-                continue
+            gap = abs(float(specs_lookup[slug]["capacity_mw"]) - float(props.get("capacity_mw")))
         except (KeyError, TypeError, ValueError):
+            gap = 0.0
+        if slug not in chosen or gap > chosen[slug]["_gap"]:
+            chosen[slug] = {"props": props, "_gap": gap}
+    for slug, item in sorted(chosen.items()):
+        props = item["props"]
+        md = ENTITIES / f"{slug}.md"
+        if not md.exists() or not (is_auto_stub(md) or slug in include):
             continue
         if write:
             if refresh_capacity_rows(md, props, specs_lookup[slug]):
                 changed.append(slug)
         else:
-            rows = capacity_rows(props, specs_lookup[slug])
-            current = re.search(r"^\| Capacity \| (.*) \|", md.read_text(encoding="utf-8"), re.MULTILINE)
-            if rows and current and current.group(1) != rows[0][1]:
+            original = md.read_text(encoding="utf-8")
+            if capacity_refresh_text(original, props, specs_lookup[slug]) != original:
                 changed.append(slug)
     return changed
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--include-slugs", default="", help="With --refresh-capacity: also refresh these hand-maintained (generator: manual) pages, comma-separated")
     ap.add_argument("--refresh-capacity", action="store_true", help="Rewrite only the Capacity rows in generated spec blocks of auto-stub/specs-refresh pages (curated specs value first, legacy map snapshot second)")
     ap.add_argument("--write", action="store_true", help="Actually write files (default: dry-run)")
     ap.add_argument("--refresh-specs", action="store_true", help="Also refresh generated spec blocks in existing auto-stubs")
     args = ap.parse_args()
 
     if args.refresh_capacity:
-        changed = refresh_capacity_all(load_specs_csv(), args.write)
+        changed = refresh_capacity_all(load_specs_csv(), args.write, frozenset(x for x in args.include_slugs.split(",") if x))
         print(("rewrote" if args.write else "would rewrite") + f" Capacity rows on {len(changed)} pages: {', '.join(changed)}")
         return
 
