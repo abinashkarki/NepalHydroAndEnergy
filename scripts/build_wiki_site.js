@@ -155,6 +155,20 @@ function renderBody(body, known, titles) {
   return renderCallouts(html);
 }
 
+const PLANT_CLASS_LABEL = {
+  "hydro-operating": "Hydro · operating",
+  "hydro-pipeline": "Hydro · pipeline",
+  "storage-candidate": "Storage · candidate",
+  "storage-operating": "Storage · operating",
+  umbrella: "Umbrella / cascade",
+  solar: "Solar",
+};
+const PLANT_STATUS_LABEL = {
+  operating: "Operating", "under-construction": "Under construction", licensed: "Generation licence",
+  survey: "Survey / study", "pre-construction": "Pre-construction", stalled: "Stalled",
+  cancelled: "Cancelled", conceptual: "Conceptual", planned: "Planned",
+};
+
 function renderFacts({ category, frontmatter, meta, today }) {
   const rows = [];
   if (category === "claims") {
@@ -167,6 +181,8 @@ function renderFacts({ category, frontmatter, meta, today }) {
   }
   const maturity = MATURITY_LABEL[meta.maturity] || (meta.is_stub === true ? "Registry record" : "");
   if (maturity) rows.push(["Page status", maturity]);
+  if (PLANT_STATUS_LABEL[meta.plant_status]) rows.push(["Project status", PLANT_STATUS_LABEL[meta.plant_status]]);
+  if (PLANT_CLASS_LABEL[meta.plant_class]) rows.push(["Plant class", PLANT_CLASS_LABEL[meta.plant_class]]);
   if (meta.updated) rows.push(["Updated", meta.updated]);
   const reviewed = frontmatterScalar(frontmatter, "reviewed");
   const reviewDue = frontmatterScalar(frontmatter, "review_due");

@@ -2010,6 +2010,15 @@
       display: none;
     }
 
+    /* Plant-class filter: hides plant markers of other classes. Markers without
+     a plant class (substations, place anchors, ...) are never hidden. */
+    body[data-np-pclass="hydro-operating"] .leaflet-pane .np-marker[class*="np-pc-"]:not(.np-pc-hydro-operating),
+    body[data-np-pclass="hydro-pipeline"] .leaflet-pane .np-marker[class*="np-pc-"]:not(.np-pc-hydro-pipeline),
+    body[data-np-pclass="storage"] .leaflet-pane .np-marker[class*="np-pc-"]:not(.np-pc-storage-candidate):not(.np-pc-storage-operating),
+    body[data-np-pclass="solar"] .leaflet-pane .np-marker[class*="np-pc-"]:not(.np-pc-solar) {
+      display: none;
+    }
+
     /* Tier-filter banner — sits over the top of the map so the state is
      always visible and easy to reverse. */
     .np-tier-banner {
@@ -4494,7 +4503,7 @@
         if (page.dataset.prerenderedSlug !== slug) {
           page.innerHTML = "<div class='placeholder'>loading…</div>";
         }
-        const html = await window.NepalExplorer.renderPage(slug, { spatialSlugs });
+        const html = await window.NepalExplorer.renderPage(slug, { spatialSlugs, plant: pageMeta && pageMeta.bySlug ? pageMeta.bySlug[slug] : null });
         // Treat the "No page for **X**" sentinel from wiki-loader as a failure —
         // don't claim the slug as current, otherwise bound popups render
         // "✓ Showing in reader" while the reader itself says nothing was found.
@@ -5628,6 +5637,13 @@
           <button data-tier="bound"     title="Hide map-only markers and show features that already have wiki pages">Wiki Pages</button>
           <button data-tier="narrated"  title="Show only Working Pages and Verified Core pages">Working + Core</button>
         </div>
+        <div class="lc-tierseg lc-pclassseg" role="group" aria-label="Filter markers by plant class" style="margin-top:6px">
+          <button data-pclass="all"              title="Show every plant class">All classes</button>
+          <button data-pclass="hydro-operating"  title="Operating hydropower plants">Hydro op.</button>
+          <button data-pclass="hydro-pipeline"   title="Hydropower under construction, licensed or in survey">Pipeline</button>
+          <button data-pclass="storage"          title="Storage candidates and operating storage">Storage</button>
+          <button data-pclass="solar"            title="Solar plants and awards">Solar</button>
+        </div>
         <div class="lc-dotcap" style="margin-top:6px; line-height:1.5">
           <div>Dot size ∝ √capacity (MW)</div>
           <div style="margin-top:3px; display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
@@ -5639,14 +5655,21 @@
         </div>
       `;
             overlaysHost.appendChild(foot);
-            foot.querySelectorAll(".lc-tierseg button").forEach((btn) => {
+            foot.querySelectorAll(".lc-tierseg button[data-tier]").forEach((btn) => {
               btn.addEventListener("click", () => setMarkerTier(btn.dataset.tier));
+            });
+            foot.querySelectorAll(".lc-pclassseg button").forEach((btn) => {
+              btn.addEventListener("click", () => setPlantClassFilter(btn.dataset.pclass));
             });
           }
           // Reflect current tier on every rebuild (Leaflet wipes the inner DOM on toggle).
           const tier = document.body.dataset.npTier || "all";
-          foot.querySelectorAll(".lc-tierseg button").forEach((btn) => {
+          foot.querySelectorAll(".lc-tierseg button[data-tier]").forEach((btn) => {
             btn.classList.toggle("active", btn.dataset.tier === tier);
+          });
+          const pclass = document.body.dataset.npPclass || "all";
+          foot.querySelectorAll(".lc-pclassseg button").forEach((btn) => {
+            btn.classList.toggle("active", btn.dataset.pclass === pclass);
           });
           let hpActive = false;
           overlaysHost.querySelectorAll("label").forEach((lbl) => {
@@ -5662,6 +5685,20 @@
         // Tier filter — one of { "all", "bound", "narrated" }, persisted across reloads.
         // Also migrates the old boolean preference (explorer.onlyBound === "1") to the
         // new three-way key so existing users don't lose their setting.
+        // Plant-class filter — one of { all, hydro-operating, hydro-pipeline, storage, solar }.
+        window.setPlantClassFilter = function (pclass) {
+          if (!["all", "hydro-operating", "hydro-pipeline", "storage", "solar"].includes(pclass)) pclass = "all";
+          if (pclass === "all") delete document.body.dataset.npPclass;
+          else document.body.dataset.npPclass = pclass;
+          try { localStorage.setItem("explorer.plantClass", pclass); } catch (e) {}
+          document.querySelectorAll(".leaflet-control-layers .lc-pclassseg button").forEach((b) => {
+            b.classList.toggle("active", b.dataset.pclass === pclass);
+          });
+        };
+        try {
+          const savedPclass = localStorage.getItem("explorer.plantClass");
+          if (savedPclass && savedPclass !== "all") window.setPlantClassFilter(savedPclass);
+        } catch (e) {}
         window.setMarkerTier = function (tier) {
           if (!["all", "bound", "narrated"].includes(tier)) tier = "all";
           document.body.dataset.npTier = tier;
@@ -5824,6 +5861,8 @@
           as_of: v.a || null,
           verified_on: v.v || null,
           superseded_by: v.b || null,
+          plant_class: v.pc || "",
+          plant_status: v.ps || "",
           image_count: 0,
         }));
         pageMeta.bySlug = Object.fromEntries(pageMeta.pages.map((p) => [p.slug, p]));
@@ -5928,8 +5967,13 @@
         const pageQualityBySlug = Object.fromEntries(
           (pageMeta.pages || []).map((p) => [p.slug, p.page_quality || ""])
         );
+        const plantMetaBySlug = Object.fromEntries(
+          (pageMeta.pages || []).filter((p) => p.plant_class || p.plant_status)
+            .map((p) => [p.slug, { plant_class: p.plant_class, plant_status: p.plant_status }])
+        );
         lm = new LayerManager(map, manifest, reverseIdx, {
           onFeatureClick,
+          plantMetaBySlug,
           getCurrentSlug: () => currentSlug,
           pagesWithImages,
           stubSlugs,

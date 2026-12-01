@@ -16,6 +16,7 @@ const {
   frontmatterList,
   publicMaturity,
   renderPageStatus,
+  renderPlantChips,
   renderSourceProvenance,
   renderClaimGovernance,
 } = window.NepalExplorer;
@@ -94,3 +95,11 @@ assert.match(claimCard, /NEA Annual Report FY2024\/25/);
 assert.match(claimCard, /DoED Solar Registry/);
 
 console.log("OK: wiki reader metadata tests passed");
+
+// Plant class + status chips (reader header).
+const chips = renderPlantChips({ plant_class: "hydro-operating", plant_status: "operating" });
+assert.match(chips, /Hydro · operating/);
+assert.match(chips, /plant-status-operating/);
+assert.equal(renderPlantChips(null), "");
+assert.equal(renderPlantChips({ plant_class: "bogus<script>", plant_status: "" }), "");
+assert.match(renderPageStatus("page_quality: record", { plant_class: "solar", plant_status: "planned" }).line, /Planned/);
