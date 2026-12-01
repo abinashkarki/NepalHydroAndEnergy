@@ -1,7 +1,7 @@
 {
   "generated": "auto",
-  "total_targets": 422,
-  "total_refs": 3868,
+  "total_targets": 426,
+  "total_refs": 3948,
   "backlinks": {
     "buildability": [
       {
@@ -78,7 +78,7 @@
         "slug": "budhigandaki",
         "title": "Budhigandaki Hydroelectric Project",
         "category": "entities",
-        "context": "sediment-as-design-constraint and buildability.",
+        "context": "> The project's repeated delays exemplify why buildability and governance matter as much as engineering. Nepal has no…",
         "target_exists": true
       },
       {
@@ -127,7 +127,7 @@
         "slug": "karnali-chisapani",
         "title": "Karnali Chisapani Project",
         "category": "entities",
-        "context": "…r progressed beyond basin-level reconnaissance studies. See buildability and hydro-geopolitics.",
+        "context": "buildability",
         "target_exists": true
       },
       {
@@ -570,14 +570,14 @@
         "slug": "kulekhani-i",
         "title": "Kulekhani I",
         "category": "entities",
-        "context": "tanahu-hydropower — next proposed reservoir (140 MW, under construction)",
+        "context": "2. **A template for new storage.** tanahu-hydropower (140 MW), dudhkoshi-storage (635 MW) and [[budhigandaki…",
         "target_exists": true
       },
       {
         "slug": "lower-badigad",
         "title": "Lower Badigad",
         "category": "entities",
-        "context": "…belongs in the wiki because it is a credible comparator to tanahu-hydropower, kali-gandaki-a, and other Gandaki assets.",
+        "context": "tanahu-hydropower: the Gandaki storage plant under construction",
         "target_exists": true
       },
       {
@@ -1136,6 +1136,13 @@
         "target_exists": true
       },
       {
+        "slug": "kathmandupost-kulekhani-reservoir-fails-to-fill-2025",
+        "title": "Kathmandu Post — Kulekhani reservoir fails to fill (2025)",
+        "category": "sources",
+        "context": "…out 280 GWh in FY 2024/25 (nea-annual-report-fy2025-26, nea-annual-report-fy2024-25).",
+        "target_exists": true
+      },
+      {
         "slug": "nea-annual-report-fy2019-20",
         "title": "NEA Annual Report FY 2019/20",
         "category": "sources",
@@ -1189,6 +1196,13 @@
         "title": "World Bank Grid Solar and Energy Efficiency Project",
         "category": "sources",
         "context": "…he \"cumulative grid impact study for 960 MW solar\" cited in nea-annual-report-fy2024-25 was delivered under this project's TA line",
+        "target_exists": true
+      },
+      {
+        "slug": "andhi-khola",
+        "title": "Andhi Khola",
+        "category": "entities",
+        "context": "…orage\" at 180 MW among NEA's planned and proposed projects (nea-annual-report-fy2024-25, PDF p.154).",
         "target_exists": true
       },
       {
@@ -1283,6 +1297,13 @@
         "target_exists": true
       },
       {
+        "slug": "karnali-chisapani",
+        "title": "Karnali Chisapani Project",
+        "category": "entities",
+        "context": "…EA's feasibility study, which NEA later set out to update | nea-annual-report-fy2024-25 (PDF p.63) |",
+        "target_exists": true
+      },
+      {
         "slug": "khimti-ii",
         "title": "Khimti II",
         "category": "entities",
@@ -1307,7 +1328,7 @@
         "slug": "kulekhani-i",
         "title": "Kulekhani I",
         "category": "entities",
-        "context": "| FY 2024/25 | 211† | 170.56 | 80.8% | 32.5% | nea-annual-report-fy2024-25 |",
+        "context": "…peaking and used for voltage support and system stability (nea-annual-report-fy2024-25).",
         "target_exists": true
       },
       {
@@ -1406,6 +1427,13 @@
         "title": "Seti (Pokhara)",
         "category": "entities",
         "context": "| FY 2024/25 | 9.8† | 11.25 | 114.8% | 85.6% | nea-annual-report-fy2024-25 |",
+        "target_exists": true
+      },
+      {
+        "slug": "sun-koshi-no-3",
+        "title": "Sun Koshi No.3",
+        "category": "entities",
+        "context": "…venture agreement finalised; joint survey with Upper Arun | nea-annual-report-fy2024-25 (PDF p.64) |",
         "target_exists": true
       },
       {
@@ -1789,13 +1817,6 @@
         "target_exists": true
       },
       {
-        "slug": "andhi-khola",
-        "title": "Andhi Khola",
-        "category": "entities",
-        "context": "…n energy, it is not a mega-project like budhigandaki or dudhkoshi-storage, but it is large enough to matter in a portfolio of medium…",
-        "target_exists": true
-      },
-      {
         "slug": "inaruwa-purnea-interconnection",
         "title": "Inaruwa–Purnea 400 kV Cross-Border Interconnection",
         "category": "entities",
@@ -1827,14 +1848,14 @@
         "slug": "kulekhani-i",
         "title": "Kulekhani I",
         "category": "entities",
-        "context": "dudhkoshi-storage — long-term storage development (635 MW)",
+        "context": "…template for new storage.** tanahu-hydropower (140 MW), dudhkoshi-storage (635 MW) and budhigandaki (1,200 MW) are proposed in ca…",
         "target_exists": true
       },
       {
         "slug": "sun-koshi-no-3",
         "title": "Sun Koshi No.3",
         "category": "entities",
-        "context": "This makes it a useful comparator for dudhkoshi-storage. Both are Koshi-basin storage candidates, but they occupy d…",
+        "context": "dudhkoshi-storage: the other Koshi storage candidate",
         "target_exists": true
       },
       {
@@ -2353,7 +2374,7 @@
         "slug": "karnali-chisapani",
         "title": "Karnali Chisapani Project",
         "category": "entities",
-        "context": "…asin-level reconnaissance studies. See buildability and hydro-geopolitics.",
+        "context": "…ion of Karnali Chisapani benefits is in the source set. See hydro-geopolitics and downstream-river-geopolitics.",
         "target_exists": true
       },
       {
@@ -2872,13 +2893,6 @@
         "target_exists": true
       },
       {
-        "slug": "andhi-khola",
-        "title": "Andhi Khola",
-        "category": "entities",
-        "context": "…1 GWh** of dry-season energy, it is not a mega-project like budhigandaki or dudhkoshi-storage, but it is large enough to matter…",
-        "target_exists": true
-      },
-      {
         "slug": "gandaki-basin",
         "title": "Gandaki Basin",
         "category": "entities",
@@ -2896,7 +2910,7 @@
         "slug": "karnali-chisapani",
         "title": "Karnali Chisapani Project",
         "category": "entities",
-        "context": "budhigandaki — the largest domestically-controlled storage advancing",
+        "context": "…: about 2.5 times Pancheshwar's 6,560 MCM and about 7 times budhigandaki's 2,226 MCM (storage-shortlist-compared).",
         "target_exists": true
       },
       {
@@ -2904,6 +2918,13 @@
         "title": "Kulekhani Cascade",
         "category": "entities",
         "context": "…nahu-hydropower]] (140 MW), dudhkoshi-storage (635 MW), budhigandaki (1,200 MW) — would bring the storage-to-RoR ratio from 1:32…",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-i",
+        "title": "Kulekhani I",
+        "category": "entities",
+        "context": "…u-hydropower]] (140 MW), dudhkoshi-storage (635 MW) and budhigandaki (1,200 MW) are proposed in catchments with comparable or hi…",
         "target_exists": true
       },
       {
@@ -3158,6 +3179,13 @@
         "title": "Khimti II",
         "category": "entities",
         "context": "See ppa-pricing.",
+        "target_exists": true
+      },
+      {
+        "slug": "kokhajor-1",
+        "title": "Kokhajor-1",
+        "category": "entities",
+        "context": "…al's tariffs paid a premium for dry-season firm energy (see ppa-pricing and erc-eca-storage-ppa-discussion-paper-2025 for the c…",
         "target_exists": true
       },
       {
@@ -3472,6 +3500,20 @@
         "target_exists": true
       },
       {
+        "slug": "kathmandupost-kulekhani-reservoir-fails-to-fill-2025",
+        "title": "Kathmandu Post — Kulekhani reservoir fails to fill (2025)",
+        "category": "sources",
+        "context": "…t 92 GWh in FY 2025/26 against about 280 GWh in FY 2024/25 (nea-annual-report-fy2025-26, nea-annual-report-fy2024-25).",
+        "target_exists": true
+      },
+      {
+        "slug": "kathmandupost-kulekhani-automation-2025",
+        "title": "Kathmandu Post — Kulekhani units now run fully automated (2025)",
+        "category": "sources",
+        "context": "…th joint-operation testing of Kulekhani I and II completed (nea-annual-report-fy2025-26).",
+        "target_exists": true
+      },
+      {
         "slug": "nea-annual-report-fy2019-20",
         "title": "NEA Annual Report FY 2019/20",
         "category": "sources",
@@ -3647,6 +3689,13 @@
         "target_exists": true
       },
       {
+        "slug": "karnali-chisapani",
+        "title": "Karnali Chisapani Project",
+        "category": "entities",
+        "context": "…r DED and tender documents; no contract award is reported | nea-annual-report-fy2025-26 (PDF p.82) |",
+        "target_exists": true
+      },
+      {
         "slug": "karuwa-seti",
         "title": "Karuwa Seti",
         "category": "entities",
@@ -3728,6 +3777,13 @@
         "title": "Likhu-4",
         "category": "entities",
         "context": "…ruary 2011) and commercial operation came on 2078-07-21 BS (nea-annual-report-fy2025-26 annex): ten years and nine months after the PPA, with the p…",
+        "target_exists": true
+      },
+      {
+        "slug": "lower-badigad",
+        "title": "Lower Badigad",
+        "category": "entities",
+        "context": "…n FY 2080/81 to FY 2082/83; the report does not name them | nea-annual-report-fy2025-26 |",
         "target_exists": true
       },
       {
@@ -3973,6 +4029,13 @@
         "title": "Solu Hydropower Project",
         "category": "entities",
         "context": "NEA Annual Report FY 2025/26",
+        "target_exists": true
+      },
+      {
+        "slug": "sun-koshi-no-3",
+        "title": "Sun Koshi No.3",
+        "category": "entities",
+        "context": "…ement drafted with the Bangladesh Power Development Board | nea-annual-report-fy2025-26 (PDF p.82) |",
         "target_exists": true
       },
       {
@@ -5064,6 +5127,13 @@
         "target_exists": true
       },
       {
+        "slug": "sun-koshi-no-3",
+        "title": "Sun Koshi No.3",
+        "category": "entities",
+        "context": "glof-risk",
+        "target_exists": true
+      },
+      {
         "slug": "upper-tamakoshi",
         "title": "Upper Tamakoshi",
         "category": "entities",
@@ -5244,7 +5314,7 @@
         "slug": "karnali-chisapani",
         "title": "Karnali Chisapani Project",
         "category": "entities",
-        "context": "…irrigation regulation for the Ghaghara system, and massive storage-deficit relief) are strategic promises, not bankable numbers.",
+        "context": "storage-deficit",
         "target_exists": true
       },
       {
@@ -5265,7 +5335,7 @@
         "slug": "kulekhani-i",
         "title": "Kulekhani I",
         "category": "entities",
-        "context": "a hard ceiling on what shifting can accomplish. See storage-deficit",
+        "context": "…the same winter, imports peaked in Falgun at about 273 GWh (storage-deficit).",
         "target_exists": true
       },
       {
@@ -5286,7 +5356,7 @@
         "slug": "lower-badigad",
         "title": "Lower Badigad",
         "category": "entities",
-        "context": "storage-deficit",
+        "context": "…d Narayani system; the repo does not quantify that benefit (storage-deficit).",
         "target_exists": true
       },
       {
@@ -5342,7 +5412,7 @@
         "slug": "tamor-storage",
         "title": "Tamor Storage",
         "category": "entities",
-        "context": "…ollapse during the dry season when system demand peaks. See storage-deficit and seasonal-mismatch.",
+        "context": "…produce in the monsoon and fall away in the dry season. See storage-deficit and seasonal-mismatch. A reservoir on the Tamor would g…",
         "target_exists": true
       },
       {
@@ -6060,6 +6130,13 @@
         "title": "Spotlight Nepal — NEA secures approval from India to sell 594 MW (2026)",
         "category": "sources",
         "context": "…ource for the Seti Khola FY 2026/27 row in data-cross-border-approved-plants.",
+        "target_exists": true
+      },
+      {
+        "slug": "karnali-chisapani",
+        "title": "Karnali Chisapani Project",
+        "category": "entities",
+        "context": "…r approvals are for projects an order of magnitude smaller (data-cross-border-approved-plants). pancheshwar, with a draft final DPR since 2016 and no…",
         "target_exists": true
       },
       {
@@ -7625,7 +7702,7 @@
         "slug": "kulekhani-i",
         "title": "Kulekhani I",
         "category": "entities",
-        "context": "exists. See sediment-as-design-constraint and storage-deficit.",
+        "context": "…ose more than half its capacity within its design life. See sediment-as-design-constraint.",
         "target_exists": true
       },
       {
@@ -8980,6 +9057,13 @@
         "target_exists": true
       },
       {
+        "slug": "andhi-khola",
+        "title": "Andhi Khola",
+        "category": "entities",
+        "context": "…rity list: Adhikhola Storage HEP, 180 MW, COD target 2038 | moewri-ipsdp-exec-summary-2025 |",
+        "target_exists": true
+      },
+      {
         "slug": "betan-karnali",
         "title": "Betan Karnali HP",
         "category": "entities",
@@ -9011,14 +9095,14 @@
         "slug": "lower-badigad",
         "title": "Lower Badigad",
         "category": "entities",
-        "context": "MoEWRI IPSDP Executive Summary",
+        "context": "…035 | IPSDP milestone ladder window for Lower Badigad STO | moewri-ipsdp-exec-summary-2025 |",
         "target_exists": true
       },
       {
         "slug": "madi",
         "title": "Madi",
         "category": "entities",
-        "context": "MoEWRI IPSDP Executive Summary",
+        "context": "…e HEP with a COD target of 2028 (ladder window 2026-2030) | moewri-ipsdp-exec-summary-2025 |",
         "target_exists": true
       },
       {
@@ -9039,7 +9123,7 @@
         "slug": "naumure-w-rapti",
         "title": "Naumure (W. Rapti)",
         "category": "entities",
-        "context": "MoEWRI IPSDP Executive Summary",
+        "context": "…2036-2040 | IPSDP milestone ladder window for Naumure STO | moewri-ipsdp-exec-summary-2025 |",
         "target_exists": true
       },
       {
@@ -9053,7 +9137,7 @@
         "slug": "sun-koshi-no-3",
         "title": "Sun Koshi No.3",
         "category": "entities",
-        "context": "MoEWRI IPSDP Executive Summary",
+        "context": "…priority list shows a 680 MW design with a 2035 COD target (moewri-ipsdp-exec-summary-2025). The MP2014 base case had no Sun Koshi No.3; only the high…",
         "target_exists": true
       },
       {
@@ -9067,7 +9151,7 @@
         "slug": "tamor-storage",
         "title": "Tamor Storage",
         "category": "entities",
-        "context": "moewri-ipsdp-exec-summary-2025",
+        "context": "…6-2030 | MoEWRI milestone ladder window for Tamor Storage | moewri-ipsdp-exec-summary-2025 |",
         "target_exists": true
       },
       {
@@ -9917,13 +10001,6 @@
         "target_exists": true
       },
       {
-        "slug": "lower-badigad",
-        "title": "Lower Badigad",
-        "category": "entities",
-        "context": "…cause it is a credible comparator to tanahu-hydropower, kali-gandaki-a, and other Gandaki assets.",
-        "target_exists": true
-      },
-      {
         "slug": "madhya-marsyangdi",
         "title": "Madhya Marsyangdi",
         "category": "entities",
@@ -10085,7 +10162,7 @@
         "slug": "andhi-khola",
         "title": "Andhi Khola",
         "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "context": "…romising projects; MP2014 base case commissioning 2029/30 | jica-ipsdp-main-report-vol2 Table 4.1-2 |",
         "target_exists": true
       },
       {
@@ -10120,7 +10197,7 @@
         "slug": "chera-1",
         "title": "Chera-1",
         "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "context": "…MP2014 base case commissioning 2031/32, high case 2029/30 | jica-ipsdp-main-report-vol2 Table 4.1-2 |",
         "target_exists": true
       },
       {
@@ -10141,7 +10218,7 @@
         "slug": "karnali-chisapani",
         "title": "Karnali Chisapani Project",
         "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "context": "…o technical data: \"No progress. Impact to protected area\" | jica-ipsdp-main-report-vol2 Table 6.4-1 |",
         "target_exists": true
       },
       {
@@ -10162,6 +10239,13 @@
         "slug": "kokhajor-1",
         "title": "Kokhajor-1",
         "category": "entities",
+        "context": "…RR 7.6%); it was not in the MP2014 commissioning schedule | jica-ipsdp-main-report-vol2 Tables 4.1-1 and 4.1-2 |",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-i",
+        "title": "Kulekhani I",
+        "category": "entities",
         "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
         "target_exists": true
       },
@@ -10176,21 +10260,21 @@
         "slug": "lower-badigad",
         "title": "Lower Badigad",
         "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "context": "…mmission it, and the high case commissioned it in 2031/32 | jica-ipsdp-main-report-vol2 Tables 4.1-1 and 4.1-2 |",
         "target_exists": true
       },
       {
         "slug": "lower-jhimruk",
         "title": "Lower Jhimruk",
         "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "context": "…R 11.5%); it was not in the MP2014 commissioning schedule | jica-ipsdp-main-report-vol2 Tables 4.1-1 and 4.1-2 |",
         "target_exists": true
       },
       {
         "slug": "madi",
         "title": "Madi",
         "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "context": "…MP2014 base case commissioning 2031/32, high case 2030/31 | jica-ipsdp-main-report-vol2 Table 4.1-2 |",
         "target_exists": true
       },
       {
@@ -10211,7 +10295,7 @@
         "slug": "naumure-w-rapti",
         "title": "Naumure (W. Rapti)",
         "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "context": "…mmission it, and the high case commissioned it in 2030/31 | jica-ipsdp-main-report-vol2 Table 4.1-2 |",
         "target_exists": true
       },
       {
@@ -10225,7 +10309,7 @@
         "slug": "sun-koshi-no-3",
         "title": "Sun Koshi No.3",
         "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "context": "…2014 work) and risk C (risks exist, little further study) | jica-ipsdp-main-report-vol2 Table 4.1-4 |",
         "target_exists": true
       },
       {
@@ -10233,6 +10317,13 @@
         "title": "Tamakoshi V",
         "category": "entities",
         "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "tamor-storage",
+        "title": "Tamor Storage",
+        "category": "entities",
+        "context": "…se is to be resubmitted because of the Project upgrading\" | jica-ipsdp-main-report-vol2 Tables 4.1-3 and 4.1-4 |",
         "target_exists": true
       },
       {
@@ -11547,6 +11638,13 @@
         "target_exists": true
       },
       {
+        "slug": "kathmandupost-bhotekoshi-floods-kulekhani-continuous-2026",
+        "title": "Kathmandu Post — Bhotekoshi floods push Kulekhani into continuous generation (2026)",
+        "category": "sources",
+        "context": "…i-i]] for the cascade's system role in FY 2026/27. See also kathmandupost-bhotekoshi-flood-hydropower-damage-2026.",
+        "target_exists": true
+      },
+      {
         "slug": "chilime",
         "title": "Chilime",
         "category": "entities",
@@ -11638,6 +11736,381 @@
         "target_exists": true
       }
     ],
+    "kulekhani-i": [
+      {
+        "slug": "kathmandupost-bhotekoshi-floods-kulekhani-continuous-2026",
+        "title": "Kathmandu Post — Bhotekoshi floods push Kulekhani into continuous generation (2026)",
+        "category": "sources",
+        "context": "Used on kulekhani-i for the cascade's system role in FY 2026/27. See also [[kat…",
+        "target_exists": true
+      },
+      {
+        "slug": "kathmandupost-kulekhani-reservoir-fails-to-fill-2025",
+        "title": "Kathmandu Post — Kulekhani reservoir fails to fill (2025)",
+        "category": "sources",
+        "context": "Used on kulekhani-i to explain why the Kulekhani cascade generated about 92 GWh…",
+        "target_exists": true
+      },
+      {
+        "slug": "kathmandupost-kulekhani-automation-2025",
+        "title": "Kathmandu Post — Kulekhani units now run fully automated (2025)",
+        "category": "sources",
+        "context": "Used on kulekhani-i for the FY 2025/26 shutdown window. NEA's own report descri…",
+        "target_exists": true
+      },
+      {
+        "slug": "chameliya-hydropower",
+        "title": "Chameliya Hydropower",
+        "category": "entities",
+        "context": "kulekhani-i — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "chatara",
+        "title": "Chatara",
+        "category": "entities",
+        "context": "kulekhani-i — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "devighat",
+        "title": "Devighat",
+        "category": "entities",
+        "context": "kulekhani-i — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "fewa",
+        "title": "Fewa",
+        "category": "entities",
+        "context": "kulekhani-i — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "gandak",
+        "title": "Gandak",
+        "category": "entities",
+        "context": "kulekhani-i — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "kali-gandaki-a",
+        "title": "Kali Gandaki A",
+        "category": "entities",
+        "context": "kulekhani-i — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "kokhajor-1",
+        "title": "Kokhajor-1",
+        "category": "entities",
+        "context": "kulekhani-i: Nepal's only operating seasonal-storage plant",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-cascade",
+        "title": "Kulekhani Cascade",
+        "category": "entities",
+        "context": "| Kulekhani I | 60 | Reservoir | kulekhani-i |",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-ii",
+        "title": "Kulekhani II",
+        "category": "entities",
+        "context": "…system. It operates as a cascade plant using discharge from kulekhani-i (60 MW, reservoir). See kulekhani-cascade for the full…",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-iii",
+        "title": "Kulekhani III",
+        "category": "entities",
+        "context": "kulekhani-i — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "madhya-marsyangdi",
+        "title": "Madhya Marsyangdi",
+        "category": "entities",
+        "context": "kulekhani-i — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "marsyangdi",
+        "title": "Marsyangdi",
+        "category": "entities",
+        "context": "kulekhani-i — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "modi-khola-nea",
+        "title": "Modi Khola (NEA)",
+        "category": "entities",
+        "context": "kulekhani-i — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "panauti",
+        "title": "Panauti",
+        "category": "entities",
+        "context": "kulekhani-i — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "puwa-khola",
+        "title": "Puwa Khola (NEA)",
+        "category": "entities",
+        "context": "kulekhani-i — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "seti-pokhara",
+        "title": "Seti (Pokhara)",
+        "category": "entities",
+        "context": "kulekhani-i — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "sundarijal",
+        "title": "Sundarijal",
+        "category": "entities",
+        "context": "kulekhani-i — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "sunkoshi-nea",
+        "title": "Sunkoshi (NEA)",
+        "category": "entities",
+        "context": "kulekhani-i — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "tamor-storage",
+        "title": "Tamor Storage",
+        "category": "entities",
+        "context": "kulekhani-i — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "trishuli",
+        "title": "Trishuli",
+        "category": "entities",
+        "context": "kulekhani-i — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-trishuli-3a",
+        "title": "Upper Trishuli 3A",
+        "category": "entities",
+        "context": "kulekhani-i — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "firm-power",
+        "title": "Firm Power",
+        "category": "concepts",
+        "context": "Kulekhani I (60 MW reservoir storage) can release stored water in dry w…",
+        "target_exists": true
+      },
+      {
+        "slug": "storage-deficit",
+        "title": "Storage Deficit",
+        "category": "concepts",
+        "context": "…kulekhani-cascade** — three plants totaling **106 MW** (Kulekhani I 60 MW reservoir, II 32 MW cascade, [[kulek…",
+        "target_exists": true
+      },
+      {
+        "slug": "master-thesis",
+        "title": "Master Thesis",
+        "category": "syntheses",
+        "context": "…sediment since commissioning in 1982 (storage-deficit, kulekhani-i).",
+        "target_exists": true
+      },
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| kulekhani-i | 60 | 211 | n/a | n/a | 73.3 | 1.22 | n/a | n/a | n/a | n/…",
+        "target_exists": true
+      },
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
+        "category": "data",
+        "context": "| Kulekhani I | kulekhani-i | nea | 60 | 170.56 | 53.05 | 211 | 10.1 |",
+        "target_exists": true
+      }
+    ],
+    "nea-annual-report-fy2023-24": [
+      {
+        "slug": "kathmandupost-kulekhani-reservoir-fails-to-fill-2025",
+        "title": "Kathmandu Post — Kulekhani reservoir fails to fill (2025)",
+        "category": "sources",
+        "context": "…which records a maximum level of 1,523.31 m for that year (nea-annual-report-fy2023-24).",
+        "target_exists": true
+      },
+      {
+        "slug": "chameliya-hydropower",
+        "title": "Chameliya Hydropower",
+        "category": "entities",
+        "context": "| FY 2021/22 | 184.2 | 153.98 | 83.6% | 58.6% | nea-annual-report-fy2023-24 |",
+        "target_exists": true
+      },
+      {
+        "slug": "chatara",
+        "title": "Chatara",
+        "category": "entities",
+        "context": "| FY 2021/22 | 6 | 2.88 | 48.0% | 10.3% | nea-annual-report-fy2023-24 |",
+        "target_exists": true
+      },
+      {
+        "slug": "devighat",
+        "title": "Devighat",
+        "category": "entities",
+        "context": "| FY 2021/22 | 113 | 98.39 | 87.1% | 74.9% | nea-annual-report-fy2023-24 |",
+        "target_exists": true
+      },
+      {
+        "slug": "fewa",
+        "title": "Fewa",
+        "category": "entities",
+        "context": "| FY 2021/22 | 6.5 | 1.86 | 28.6% | 21.3% | nea-annual-report-fy2023-24 |",
+        "target_exists": true
+      },
+      {
+        "slug": "gandak",
+        "title": "Gandak",
+        "category": "entities",
+        "context": "| FY 2021/22 | 71.02 | 15.18 | 21.4% | 11.6% | nea-annual-report-fy2023-24 |",
+        "target_exists": true
+      },
+      {
+        "slug": "kali-gandaki-a",
+        "title": "Kali Gandaki A",
+        "category": "entities",
+        "context": "| FY 2021/22 | 842.57 | 974.83 | 115.7% | 77.3% | nea-annual-report-fy2023-24 |",
+        "target_exists": true
+      },
+      {
+        "slug": "karnali-chisapani",
+        "title": "Karnali Chisapani Project",
+        "category": "entities",
+        "context": "…m), Karnali (Surkhet) and Lumbini (Bardiya) provinces meet (nea-annual-report-fy2023-24). The sources give this sequence:",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-i",
+        "title": "Kulekhani I",
+        "category": "entities",
+        "context": "| FY 2021/22 | 211 | 82.69 | 39.2% | 15.7% | nea-annual-report-fy2023-24 |",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-ii",
+        "title": "Kulekhani II",
+        "category": "entities",
+        "context": "| FY 2022/23 | 104.6 | 60.09 | 57.4% | 21.4% | nea-annual-report-fy2023-24 |",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-iii",
+        "title": "Kulekhani III",
+        "category": "entities",
+        "context": "| FY 2021/22 | 40.85 | 36.24 | 88.7% | 29.6% | nea-annual-report-fy2023-24 |",
+        "target_exists": true
+      },
+      {
+        "slug": "lower-badigad",
+        "title": "Lower Badigad",
+        "category": "entities",
+        "context": "…torage projects and finds an installed capacity of 284 MW | nea-annual-report-fy2023-24 (PDF p.94) |",
+        "target_exists": true
+      },
+      {
+        "slug": "madhya-marsyangdi",
+        "title": "Madhya Marsyangdi",
+        "category": "entities",
+        "context": "| FY 2021/22 | 397.59 | 468.27 | 117.8% | 76.4% | nea-annual-report-fy2023-24 |",
+        "target_exists": true
+      },
+      {
+        "slug": "marsyangdi",
+        "title": "Marsyangdi",
+        "category": "entities",
+        "context": "| FY 2021/22 | 467.45 | 464.27 | 99.3% | 76.8% | nea-annual-report-fy2023-24 |",
+        "target_exists": true
+      },
+      {
+        "slug": "modi-khola-nea",
+        "title": "Modi Khola (NEA)",
+        "category": "entities",
+        "context": "| FY 2021/22 | 91 | 79.6 | 87.5% | 61.4% | nea-annual-report-fy2023-24 |",
+        "target_exists": true
+      },
+      {
+        "slug": "panauti",
+        "title": "Panauti",
+        "category": "entities",
+        "context": "| FY 2021/22 | 6.97 | 3.25 | 46.6% | 15.5% | nea-annual-report-fy2023-24 |",
+        "target_exists": true
+      },
+      {
+        "slug": "puwa-khola",
+        "title": "Puwa Khola (NEA)",
+        "category": "entities",
+        "context": "| FY 2021/22 | 48 | 37.72 | 78.6% | 69.4% | nea-annual-report-fy2023-24 |",
+        "target_exists": true
+      },
+      {
+        "slug": "seti-pokhara",
+        "title": "Seti (Pokhara)",
+        "category": "entities",
+        "context": "| FY 2021/22 | 9.8 | 10.95 | 111.7% | 83.4% | nea-annual-report-fy2023-24 |",
+        "target_exists": true
+      },
+      {
+        "slug": "sun-koshi-no-3",
+        "title": "Sun Koshi No.3",
+        "category": "entities",
+        "context": "…or detailed engineering design (DED) and tender documents | nea-annual-report-fy2023-24 |",
+        "target_exists": true
+      },
+      {
+        "slug": "sundarijal",
+        "title": "Sundarijal",
+        "category": "entities",
+        "context": "| FY 2021/22 | 7.23 | 6.1 | 84.4% | 71.8% | nea-annual-report-fy2023-24 |",
+        "target_exists": true
+      },
+      {
+        "slug": "sunkoshi-nea",
+        "title": "Sunkoshi (NEA)",
+        "category": "entities",
+        "context": "| FY 2021/22 | 62.69 | 63.52 | 101.3% | 72.2% | nea-annual-report-fy2023-24 |",
+        "target_exists": true
+      },
+      {
+        "slug": "trishuli",
+        "title": "Trishuli",
+        "category": "entities",
+        "context": "| FY 2021/22 | 163.8 | 137.11 | 83.7% | 65.2% | nea-annual-report-fy2023-24 |",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-trishuli-3a",
+        "title": "Upper Trishuli 3A",
+        "category": "entities",
+        "context": "| FY 2021/22 | 489.76 | 172.75 | 35.3% | 32.9% | nea-annual-report-fy2023-24 |",
+        "target_exists": true
+      },
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
+        "category": "data",
+        "context": "…(PDF p.43), nea-annual-report-fy2020-21 (PDF p.44) and nea-annual-report-fy2023-24 (PDF p.200) print three years of actual generation per NEA…",
+        "target_exists": true
+      }
+    ],
     "bangladesh-trade-route": [
       {
         "slug": "moewri-ipsdp-exec-summary-2025",
@@ -11658,6 +12131,13 @@
         "title": "Mugu Karnali Storage HEP",
         "category": "entities",
         "context": "bangladesh-trade-route",
+        "target_exists": true
+      },
+      {
+        "slug": "sun-koshi-no-3",
+        "title": "Sun Koshi No.3",
+        "category": "entities",
+        "context": "…on cross-border transit and a buyer for winter energy; see bangladesh-trade-route and nepal-power-trade-schemes. Without a firm offtake t…",
         "target_exists": true
       },
       {
@@ -11763,13 +12243,6 @@
         "target_exists": true
       },
       {
-        "slug": "chera-1",
-        "title": "Chera-1",
-        "category": "entities",
-        "context": "data-ipsdp-milestone-ladder-2022-2040",
-        "target_exists": true
-      },
-      {
         "slug": "kimathanka-arun",
         "title": "Kimathanka Arun HEP",
         "category": "entities",
@@ -11856,6 +12329,13 @@
         "target_exists": true
       },
       {
+        "slug": "sun-koshi-no-3",
+        "title": "Sun Koshi No.3",
+        "category": "entities",
+        "context": "…buyer for winter energy; see bangladesh-trade-route and nepal-power-trade-schemes. Without a firm offtake the wet-season output has little va…",
+        "target_exists": true
+      },
+      {
         "slug": "data-ipsdp-milestone-ladder-2022-2040",
         "title": "IPSDP Milestone Ladder 2022-2040",
         "category": "data",
@@ -11883,6 +12363,13 @@
         "title": "MoEWRI IPSDP Executive Summary",
         "category": "sources",
         "context": "environmental-flow-policy",
+        "target_exists": true
+      },
+      {
+        "slug": "andhi-khola",
+        "title": "Andhi Khola",
+        "category": "entities",
+        "context": "…flow and downstream-use studies are not in the source set (environmental-flow-policy).",
         "target_exists": true
       },
       {
@@ -11922,6 +12409,13 @@
         "title": "VUCL Mugu Karnali Storage HEP Project Page",
         "category": "sources",
         "context": "This is the primary design source for mugu-karnali-storage. It",
+        "target_exists": true
+      },
+      {
+        "slug": "karnali-chisapani",
+        "title": "Karnali Chisapani Project",
+        "category": "entities",
+        "context": "mugu-karnali-storage",
         "target_exists": true
       },
       {
@@ -12077,7 +12571,7 @@
         "slug": "karnali-chisapani",
         "title": "Karnali Chisapani Project",
         "category": "entities",
-        "context": "…nd anything operating or under construction. Located on the karnali-basin main stem near the Chisapani gorge in the western Terai, th…",
+        "context": "| River | Karnali main stem (karnali-basin) |",
         "target_exists": true
       },
       {
@@ -12362,6 +12856,13 @@
         "title": "Khimti -I",
         "category": "entities",
         "context": "…he wiki and NEA's reports do not break out Khimti's output (data-plant-annual-generation).",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-i",
+        "title": "Kulekhani I",
+        "category": "entities",
+        "context": "…design respectively), because they depend on its releases (data-plant-annual-generation). The cascade's value is in the system, not in any single t…",
         "target_exists": true
       },
       {
@@ -12815,7 +13316,7 @@
         "slug": "tamor-storage",
         "title": "Tamor Storage",
         "category": "entities",
-        "context": "…eason when system demand peaks. See storage-deficit and seasonal-mismatch.",
+        "context": "…nd fall away in the dry season. See storage-deficit and seasonal-mismatch. A reservoir on the Tamor would give firm, schedulable capa…",
         "target_exists": true
       },
       {
@@ -13885,7 +14386,7 @@
         "slug": "karnali-chisapani",
         "title": "Karnali Chisapani Project",
         "category": "entities",
-        "context": "| pancheshwar | Nepal/India | 6,480 MW | 315 m | Stalled (30 yrs) |",
+        "context": "…ssment gives it 16,200 MCM of live storage, about 2.5 times pancheshwar's. The JICA IPSDP (2024) records it as \"No progress. Impact…",
         "target_exists": true
       },
       {
@@ -14129,7 +14630,7 @@
         "slug": "tamor-storage",
         "title": "Tamor Storage",
         "category": "entities",
-        "context": "…loan interest, depreciation, and foreign exchange risk. See nea-triple-authority.",
+        "context": "…over loan interest, depreciation and foreign-exchange risk (nea-triple-authority).",
         "target_exists": true
       },
       {
@@ -15256,7 +15757,7 @@
         "slug": "tamor-storage",
         "title": "Tamor Storage",
         "category": "entities",
-        "context": "…ct that adds to the monsoon surplus. See firm-power and solar-hydro-complementarity for the integrated portfolio argument.",
+        "context": "…re than the same MW of run-of-river output (firm-power, solar-hydro-complementarity).",
         "target_exists": true
       },
       {
@@ -16278,6 +16779,744 @@
         "target_exists": true
       }
     ],
+    "doed-hydropower-registry": [
+      {
+        "slug": "andhi-khola",
+        "title": "Andhi Khola",
+        "category": "entities",
+        "context": "…, still an application with no generation licence recorded (doed-hydropower-registry). NEA's FY 2022/23 report says its Project Development Depa…",
+        "target_exists": true
+      },
+      {
+        "slug": "bagmati-nadi",
+        "title": "Bagmati Nadi",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "bheri-1",
+        "title": "Bheri-1 HEP",
+        "category": "entities",
+        "context": "…ity decision keeps both and publishes them as a dual value (doed-hydropower-registry).",
+        "target_exists": true
+      },
+      {
+        "slug": "chainpur-seti",
+        "title": "Chainpur Seti",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "chera-1",
+        "title": "Chera-1",
+        "category": "entities",
+        "context": "…29 MW and 14.9 MW), all in the cancelled-applications list (doed-hydropower-registry).",
+        "target_exists": true
+      },
+      {
+        "slug": "devighat",
+        "title": "Devighat",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "dordi-khola",
+        "title": "Dordi Khola",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "fewa",
+        "title": "Fewa",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "gandak",
+        "title": "Gandak",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "jagdulla",
+        "title": "Jagdulla HEP",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "kabeli-b-1",
+        "title": "Kabeli B - 1",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "kabeli-3",
+        "title": "Kabeli-3 Cascade",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "kali-gandaki-kowan",
+        "title": "Kali Gandaki Kowan",
+        "category": "entities",
+        "context": "…cation for 403.7 MW (record 1487) is recorded as cancelled (doed-hydropower-registry). A licence that is about ten years old with no evidence of…",
+        "target_exists": true
+      },
+      {
+        "slug": "karnali-chisapani",
+        "title": "Karnali Chisapani Project",
+        "category": "entities",
+        "context": "…6-19 BS) all appear in DoED's cancelled-applications list | doed-hydropower-registry |",
+        "target_exists": true
+      },
+      {
+        "slug": "karuwa-seti",
+        "title": "Karuwa Seti",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "khimti-i",
+        "title": "Khimti -I",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "khimti-ii",
+        "title": "Khimti II",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "kimathanka-arun",
+        "title": "Kimathanka Arun HEP",
+        "category": "entities",
+        "context": "…ality threshold in (doed-hydropower-registry).",
+        "target_exists": true
+      },
+      {
+        "slug": "kokhajor-1",
+        "title": "Kokhajor-1",
+        "category": "entities",
+        "context": "…ncelled list are all small run-of-river schemes under 2 MW (doed-hydropower-registry).",
+        "target_exists": true
+      },
+      {
+        "slug": "lapche-khola",
+        "title": "Lapche Khola",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "likhu-1",
+        "title": "Likhu -1",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "likhu-2",
+        "title": "Likhu -2",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "likhu-khola-a",
+        "title": "Likhu Khola 'A",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "likhu-4",
+        "title": "Likhu-4",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "lower-badigad",
+        "title": "Lower Badigad",
+        "category": "entities",
+        "context": "…2026-07-02) and has no survey or generation licence for it (doed-hydropower-registry). Separate private survey and generation licences exist on…",
+        "target_exists": true
+      },
+      {
+        "slug": "lower-hewa",
+        "title": "Lower Hewa",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "lower-jhimruk",
+        "title": "Lower Jhimruk",
+        "category": "entities",
+        "context": "…Storage Project\" (100 MW), in the government-studied table (doed-hydropower-registry).",
+        "target_exists": true
+      },
+      {
+        "slug": "lower-likhu",
+        "title": "Lower Likhu",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "lower-modi-khola",
+        "title": "Lower Modi Khola",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "lower-solu",
+        "title": "Lower Solu Hydropower Project",
+        "category": "entities",
+        "context": "doed-hydropower-registry",
+        "target_exists": true
+      },
+      {
+        "slug": "madhya-bhotekoshi",
+        "title": "Madhya Bhotekoshi",
+        "category": "entities",
+        "context": "…ecord no. 108, commercial operation 2082-06-20 BS). Source: doed-hydropower-registry.",
+        "target_exists": true
+      },
+      {
+        "slug": "madhya-marsyangdi",
+        "title": "Madhya Marsyangdi",
+        "category": "entities",
+        "context": "doed-hydropower-registry",
+        "target_exists": true
+      },
+      {
+        "slug": "madi",
+        "title": "Madi",
+        "category": "entities",
+        "context": "…rage\" 156 MW survey licence in its cancelled-licences list (doed-hydropower-registry). The earlier licence's dates are not published. There is n…",
+        "target_exists": true
+      },
+      {
+        "slug": "madme-khola",
+        "title": "Madme Khola",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "mai",
+        "title": "Mai",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "marsyangdi",
+        "title": "Marsyangdi",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "mathillo-thulo-khola-a",
+        "title": "Mathillo Thulo Khola A",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "mewa-khola-hydropower-project",
+        "title": "Mewa Khola Hydropower Project",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "middle-tamor",
+        "title": "Middle Tamor",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "modi-khola-nea",
+        "title": "Modi Khola (NEA)",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "mristi-khola",
+        "title": "Mristi Khola",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "naumure-w-rapti",
+        "title": "Naumure (W. Rapti)",
+        "category": "entities",
+        "context": "…11-26 BS (2019-03-10), in the cancelled-applications list (doed-hydropower-registry). There is no active survey or generation licence.",
+        "target_exists": true
+      },
+      {
+        "slug": "nilgiri-khola",
+        "title": "Nilgiri Khola",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "nilgiri-khola-ii",
+        "title": "Nilgiri Khola-II Cascade",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "nyadi-khola",
+        "title": "Nyadi Khola",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "panauti",
+        "title": "Panauti",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "puwa-khola",
+        "title": "Puwa Khola (NEA)",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "rahughat",
+        "title": "Rahughat",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "rahughat-mangale",
+        "title": "Rahughat Mangale",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "rasuwa-bhotekoshi",
+        "title": "Rasuwa Bhotekoshi",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "sagu-khola",
+        "title": "Sagu Khola",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "sanjen",
+        "title": "Sanjen",
+        "category": "entities",
+        "context": "…ction elsewhere on this page predate commissioning. Source: doed-hydropower-registry.",
+        "target_exists": true
+      },
+      {
+        "slug": "sanjen-khola",
+        "title": "Sanjen Khola",
+        "category": "entities",
+        "context": "doed-hydropower-registry",
+        "target_exists": true
+      },
+      {
+        "slug": "seti-pokhara",
+        "title": "Seti (Pokhara)",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "seti-khola-kaski",
+        "title": "Seti Khola HPP (Kaski, 25 MW)",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "singati-khola-hydropower-project",
+        "title": "Singati Khola Hydropower Project",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "solu",
+        "title": "Solu Hydropower Project",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "sun-koshi-no-3",
+        "title": "Sun Koshi No.3",
+        "category": "entities",
+        "context": "…blocker table below carries, from the same registry record (doed-hydropower-registry). The registry gives one validity date per licence and no e…",
+        "target_exists": true
+      },
+      {
+        "slug": "sunkoshi-nea",
+        "title": "Sunkoshi (NEA)",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "super-dordi-kha-hydropower-project",
+        "title": "Super Dordi Kha Hydropower Project",
+        "category": "entities",
+        "context": "doed-hydropower-registry",
+        "target_exists": true
+      },
+      {
+        "slug": "super-madi",
+        "title": "Super Madi",
+        "category": "entities",
+        "context": "…ction elsewhere on this page predate commissioning. Source: doed-hydropower-registry.",
+        "target_exists": true
+      },
+      {
+        "slug": "tamakoshi-3",
+        "title": "Tamakoshi 3",
+        "category": "entities",
+        "context": "…e is not shown, so the current legal status is unconfirmed (doed-hydropower-registry).",
+        "target_exists": true
+      },
+      {
+        "slug": "tamakoshi-v",
+        "title": "Tamakoshi V",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "tamor-storage",
+        "title": "Tamor Storage",
+        "category": "entities",
+        "context": "…NEA survey licence 666 granted for 200 MW (2070-04-16 BS) | doed-hydropower-registry |",
+        "target_exists": true
+      },
+      {
+        "slug": "thulo-khola",
+        "title": "Thulo Khola",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "trishuli",
+        "title": "Trishuli",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-arun",
+        "title": "Upper Arun Hydroelectric Project",
+        "category": "entities",
+        "context": "…alid to 2118 BS. The number of extensions is not published (doed-hydropower-registry).",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-balephi-a",
+        "title": "Upper Balephi A",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-chaku-a",
+        "title": "Upper Chaku A",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-chameliya",
+        "title": "Upper Chameliya",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-dordi-a",
+        "title": "Upper Dordi A HEP",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-kalangad",
+        "title": "Upper Kalangad",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-madi",
+        "title": "Upper Madi",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-rahughat",
+        "title": "Upper Rahughat",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-trishuli-3a",
+        "title": "Upper Trishuli 3A",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "data-open-data-catalog",
+        "title": "Open Data Catalog",
+        "category": "data",
+        "context": "| DoED crosswalk dispositions | 31 | 9 | 2026-07-13 | doed-hydropower-registry | — | [doed_crosswalk_dispositions.csv](../../../data/doed_…",
+        "target_exists": true
+      }
+    ],
+    "nea-annual-report-fy2022-23": [
+      {
+        "slug": "andhi-khola",
+        "title": "Andhi Khola",
+        "category": "entities",
+        "context": "…ce and that studies of the storage project were continuing (nea-annual-report-fy2022-23, PDF p.74); its FY 2024/25 and FY 2025/26 reports list \"Aad…",
+        "target_exists": true
+      },
+      {
+        "slug": "chilime",
+        "title": "Chilime",
+        "category": "entities",
+        "context": "| FY 2022/23 | 155.7 | 152.28 | 97.8% | 78.7% | nea-annual-report-fy2022-23 |",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-i",
+        "title": "Kulekhani I",
+        "category": "entities",
+        "context": "…the three plants together generating 174 GWh in FY 2023/24 (nea-annual-report-fy2022-23, nea-annual-report-fy2023-24). The 1,523.31 masl maximu…",
+        "target_exists": true
+      },
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
+        "category": "data",
+        "context": "…report's tables are scanned images and were not extracted (nea-annual-report-fy2022-23).",
+        "target_exists": true
+      }
+    ],
+    "jica-storage-master-plan-vol2": [
+      {
+        "slug": "andhi-khola",
+        "title": "Andhi Khola",
+        "category": "entities",
+        "context": "…| NEA feasibility study is the design basis for the site | jica-storage-master-plan-vol2 Table 10.2.1.1-4 |",
+        "target_exists": true
+      },
+      {
+        "slug": "chera-1",
+        "title": "Chera-1",
+        "category": "entities",
+        "context": "…age identification study is the design basis for the site | jica-storage-master-plan-vol2 Table 10.2.1.1-4 |",
+        "target_exists": true
+      },
+      {
+        "slug": "kokhajor-1",
+        "title": "Kokhajor-1",
+        "category": "entities",
+        "context": "…age identification study is the design basis for the site | jica-storage-master-plan-vol2 Table 10.2.1.1-4 |",
+        "target_exists": true
+      },
+      {
+        "slug": "lower-badigad",
+        "title": "Lower Badigad",
+        "category": "entities",
+        "context": "…age identification study is the design basis for the site | jica-storage-master-plan-vol2 Table 10.2.1.1-4 |",
+        "target_exists": true
+      },
+      {
+        "slug": "lower-jhimruk",
+        "title": "Lower Jhimruk",
+        "category": "entities",
+        "context": "…age identification study is the design basis for the site | jica-storage-master-plan-vol2 Table 10.2.1.1-4 |",
+        "target_exists": true
+      },
+      {
+        "slug": "madi",
+        "title": "Madi",
+        "category": "entities",
+        "context": "…age identification study is the design basis for the site | jica-storage-master-plan-vol2 Table 10.2.1.1-4 |",
+        "target_exists": true
+      },
+      {
+        "slug": "naumure-w-rapti",
+        "title": "Naumure (W. Rapti)",
+        "category": "entities",
+        "context": "…EA pre-feasibility study is the design basis for the site | jica-storage-master-plan-vol2 Table 10.2.1.1-4 |",
+        "target_exists": true
+      },
+      {
+        "slug": "sun-koshi-no-3",
+        "title": "Sun Koshi No.3",
+        "category": "entities",
+        "context": "…romising projects, based on a 1985 JICA Koshi master plan | jica-storage-master-plan-vol2 |",
+        "target_exists": true
+      },
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "jica-storage-master-plan-vol2",
+        "target_exists": true
+      }
+    ],
+    "wb-ganges-strategic-basin-assessment": [
+      {
+        "slug": "andhi-khola",
+        "title": "Andhi Khola",
+        "category": "entities",
+        "context": "…al (238.7 MCM effective) for a 157 m dam in the JICA table (wb-ganges-strategic-basin-assessment). The two describe different dam heights and are not reconc…",
+        "target_exists": true
+      },
+      {
+        "slug": "karnali-chisapani",
+        "title": "Karnali Chisapani Project",
+        "category": "entities",
+        "context": "The storage figures come from the wb-ganges-strategic-basin-assessment and are study-era. NEA's reports give no design energy for…",
+        "target_exists": true
+      },
+      {
+        "slug": "pancheshwar",
+        "title": "Pancheshwar Multipurpose Project",
+        "category": "entities",
+        "context": "World Bank Ganges Strategic Basin Assessment",
+        "target_exists": true
+      }
+    ],
+    "storage-shortlist-compared": [
+      {
+        "slug": "andhi-khola",
+        "title": "Andhi Khola",
+        "category": "entities",
+        "context": "Among the nine JICA sites scored on the same basis (storage-shortlist-compared):",
+        "target_exists": true
+      },
+      {
+        "slug": "chera-1",
+        "title": "Chera-1",
+        "category": "entities",
+        "context": "Among the nine JICA sites scored on the same basis (storage-shortlist-compared):",
+        "target_exists": true
+      },
+      {
+        "slug": "karnali-chisapani",
+        "title": "Karnali Chisapani Project",
+        "category": "entities",
+        "context": "…s 6,560 MCM and about 7 times budhigandaki's 2,226 MCM (storage-shortlist-compared).",
+        "target_exists": true
+      },
+      {
+        "slug": "kokhajor-1",
+        "title": "Kokhajor-1",
+        "category": "entities",
+        "context": "Among the nine JICA sites scored on the same basis (storage-shortlist-compared):",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-i",
+        "title": "Kulekhani I",
+        "category": "entities",
+        "context": "…Its 60 MW and 73.3 MCM of live storage (1.22 MCM per MW, in storage-shortlist-compared) hold monsoon water for the dry season and for evening peak…",
+        "target_exists": true
+      },
+      {
+        "slug": "lower-badigad",
+        "title": "Lower Badigad",
+        "category": "entities",
+        "context": "Among the nine sites scored on the 2014 JICA basis (storage-shortlist-compared):",
+        "target_exists": true
+      },
+      {
+        "slug": "lower-jhimruk",
+        "title": "Lower Jhimruk",
+        "category": "entities",
+        "context": "Among the nine JICA sites scored on the same basis (storage-shortlist-compared):",
+        "target_exists": true
+      },
+      {
+        "slug": "madi",
+        "title": "Madi",
+        "category": "entities",
+        "context": "Among the nine JICA sites scored on the same basis (storage-shortlist-compared):",
+        "target_exists": true
+      },
+      {
+        "slug": "naumure-w-rapti",
+        "title": "Naumure (W. Rapti)",
+        "category": "entities",
+        "context": "Among the nine JICA sites scored on the same basis (storage-shortlist-compared):",
+        "target_exists": true
+      },
+      {
+        "slug": "sun-koshi-no-3",
+        "title": "Sun Koshi No.3",
+        "category": "entities",
+        "context": "…tes on the same basis. Sun Koshi No.3 comes out as follows (storage-shortlist-compared):",
+        "target_exists": true
+      },
+      {
+        "slug": "tamor-storage",
+        "title": "Tamor Storage",
+        "category": "entities",
+        "context": "…s the lowest of any storage design with a sourced volume in storage-shortlist-compared, and that comparison has no energy or cost row for this pro…",
+        "target_exists": true
+      },
+      {
+        "slug": "data-open-data-catalog",
+        "title": "Open Data Catalog",
+        "category": "data",
+        "context": "| Storage plant comparison | 18 | 21 | 2026-12-01 | storage-shortlist-compared | — | [storage_comparison.csv](../../../data/storage_compar…",
+        "target_exists": true
+      }
+    ],
     "firm-power": [
       {
         "slug": "andhi-khola",
@@ -16409,7 +17648,7 @@
         "slug": "tamor-storage",
         "title": "Tamor Storage",
         "category": "entities",
-        "context": "…run-of-river project that adds to the monsoon surplus. See firm-power and solar-hydro-complementarity for the integrated port…",
+        "context": "…hich is worth more than the same MW of run-of-river output (firm-power, solar-hydro-complementarity).",
         "target_exists": true
       },
       {
@@ -16586,35 +17825,35 @@
         "slug": "chera-1",
         "title": "Chera-1",
         "category": "entities",
-        "context": "pinned in data-layer-storage-shortlist.",
+        "context": "data-layer-storage-shortlist",
         "target_exists": true
       },
       {
         "slug": "kokhajor-1",
         "title": "Kokhajor-1",
         "category": "entities",
-        "context": "…ising-storage candidate in the Koshi basin. It is pinned in data-layer-storage-shortlist because it has a high dry-energy share for a relatively sma…",
+        "context": "data-layer-storage-shortlist",
         "target_exists": true
       },
       {
         "slug": "lower-badigad",
         "title": "Lower Badigad",
         "category": "entities",
-        "context": "…ing-storage candidate in the Gandaki basin. It is pinned in data-layer-storage-shortlist because it pairs large carryover storage with meaningful dr…",
+        "context": "data-layer-storage-shortlist",
         "target_exists": true
       },
       {
         "slug": "lower-jhimruk",
         "title": "Lower Jhimruk",
         "category": "entities",
-        "context": "…storage candidate in the West Rapti basin. It is pinned in data-layer-storage-shortlist as a medium-basin storage option, with the important caveat…",
+        "context": "data-layer-storage-shortlist",
         "target_exists": true
       },
       {
         "slug": "madi",
         "title": "Madi",
         "category": "entities",
-        "context": "…storage candidate in the West Rapti basin. It is pinned in data-layer-storage-shortlist because its dry-energy ratio is useful even though it is no…",
+        "context": "data-layer-storage-shortlist",
         "target_exists": true
       },
       {
@@ -16628,14 +17867,14 @@
         "slug": "naumure-w-rapti",
         "title": "Naumure (W. Rapti)",
         "category": "entities",
-        "context": "…storage candidate in the West Rapti basin. It is pinned in data-layer-storage-shortlist because its effective storage is unusually large for its in…",
+        "context": "data-layer-storage-shortlist",
         "target_exists": true
       },
       {
         "slug": "sun-koshi-no-3",
         "title": "Sun Koshi No.3",
         "category": "entities",
-        "context": "…ising-storage candidate in the Koshi basin. It is pinned in data-layer-storage-shortlist because it combines large reservoir scale with meaningful d…",
+        "context": "data-layer-storage-shortlist",
         "target_exists": true
       },
       {
@@ -16919,470 +18158,6 @@
         "title": "Arun 3",
         "category": "entities",
         "context": "Arun-3 Project Status & PDA Summary (2025)",
-        "target_exists": true
-      }
-    ],
-    "doed-hydropower-registry": [
-      {
-        "slug": "bagmati-nadi",
-        "title": "Bagmati Nadi",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "bheri-1",
-        "title": "Bheri-1 HEP",
-        "category": "entities",
-        "context": "…ity decision keeps both and publishes them as a dual value (doed-hydropower-registry).",
-        "target_exists": true
-      },
-      {
-        "slug": "chainpur-seti",
-        "title": "Chainpur Seti",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "devighat",
-        "title": "Devighat",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "dordi-khola",
-        "title": "Dordi Khola",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "fewa",
-        "title": "Fewa",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "gandak",
-        "title": "Gandak",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "jagdulla",
-        "title": "Jagdulla HEP",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "kabeli-b-1",
-        "title": "Kabeli B - 1",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "kabeli-3",
-        "title": "Kabeli-3 Cascade",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "kali-gandaki-kowan",
-        "title": "Kali Gandaki Kowan",
-        "category": "entities",
-        "context": "…cation for 403.7 MW (record 1487) is recorded as cancelled (doed-hydropower-registry). A licence that is about ten years old with no evidence of…",
-        "target_exists": true
-      },
-      {
-        "slug": "karuwa-seti",
-        "title": "Karuwa Seti",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "khimti-i",
-        "title": "Khimti -I",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "khimti-ii",
-        "title": "Khimti II",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "kimathanka-arun",
-        "title": "Kimathanka Arun HEP",
-        "category": "entities",
-        "context": "…ality threshold in (doed-hydropower-registry).",
-        "target_exists": true
-      },
-      {
-        "slug": "lapche-khola",
-        "title": "Lapche Khola",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "likhu-1",
-        "title": "Likhu -1",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "likhu-2",
-        "title": "Likhu -2",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "likhu-khola-a",
-        "title": "Likhu Khola 'A",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "likhu-4",
-        "title": "Likhu-4",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "lower-hewa",
-        "title": "Lower Hewa",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "lower-likhu",
-        "title": "Lower Likhu",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "lower-modi-khola",
-        "title": "Lower Modi Khola",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "lower-solu",
-        "title": "Lower Solu Hydropower Project",
-        "category": "entities",
-        "context": "doed-hydropower-registry",
-        "target_exists": true
-      },
-      {
-        "slug": "madhya-bhotekoshi",
-        "title": "Madhya Bhotekoshi",
-        "category": "entities",
-        "context": "…ecord no. 108, commercial operation 2082-06-20 BS). Source: doed-hydropower-registry.",
-        "target_exists": true
-      },
-      {
-        "slug": "madhya-marsyangdi",
-        "title": "Madhya Marsyangdi",
-        "category": "entities",
-        "context": "doed-hydropower-registry",
-        "target_exists": true
-      },
-      {
-        "slug": "madme-khola",
-        "title": "Madme Khola",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "mai",
-        "title": "Mai",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "marsyangdi",
-        "title": "Marsyangdi",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "mathillo-thulo-khola-a",
-        "title": "Mathillo Thulo Khola A",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "mewa-khola-hydropower-project",
-        "title": "Mewa Khola Hydropower Project",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "middle-tamor",
-        "title": "Middle Tamor",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "modi-khola-nea",
-        "title": "Modi Khola (NEA)",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "mristi-khola",
-        "title": "Mristi Khola",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "nilgiri-khola",
-        "title": "Nilgiri Khola",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "nilgiri-khola-ii",
-        "title": "Nilgiri Khola-II Cascade",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "nyadi-khola",
-        "title": "Nyadi Khola",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "panauti",
-        "title": "Panauti",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "puwa-khola",
-        "title": "Puwa Khola (NEA)",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "rahughat",
-        "title": "Rahughat",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "rahughat-mangale",
-        "title": "Rahughat Mangale",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "rasuwa-bhotekoshi",
-        "title": "Rasuwa Bhotekoshi",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "sagu-khola",
-        "title": "Sagu Khola",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "sanjen",
-        "title": "Sanjen",
-        "category": "entities",
-        "context": "…ction elsewhere on this page predate commissioning. Source: doed-hydropower-registry.",
-        "target_exists": true
-      },
-      {
-        "slug": "sanjen-khola",
-        "title": "Sanjen Khola",
-        "category": "entities",
-        "context": "doed-hydropower-registry",
-        "target_exists": true
-      },
-      {
-        "slug": "seti-pokhara",
-        "title": "Seti (Pokhara)",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "seti-khola-kaski",
-        "title": "Seti Khola HPP (Kaski, 25 MW)",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "singati-khola-hydropower-project",
-        "title": "Singati Khola Hydropower Project",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "solu",
-        "title": "Solu Hydropower Project",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "sunkoshi-nea",
-        "title": "Sunkoshi (NEA)",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "super-dordi-kha-hydropower-project",
-        "title": "Super Dordi Kha Hydropower Project",
-        "category": "entities",
-        "context": "doed-hydropower-registry",
-        "target_exists": true
-      },
-      {
-        "slug": "super-madi",
-        "title": "Super Madi",
-        "category": "entities",
-        "context": "…ction elsewhere on this page predate commissioning. Source: doed-hydropower-registry.",
-        "target_exists": true
-      },
-      {
-        "slug": "tamakoshi-3",
-        "title": "Tamakoshi 3",
-        "category": "entities",
-        "context": "…e is not shown, so the current legal status is unconfirmed (doed-hydropower-registry).",
-        "target_exists": true
-      },
-      {
-        "slug": "tamakoshi-v",
-        "title": "Tamakoshi V",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "thulo-khola",
-        "title": "Thulo Khola",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "trishuli",
-        "title": "Trishuli",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "upper-arun",
-        "title": "Upper Arun Hydroelectric Project",
-        "category": "entities",
-        "context": "…alid to 2118 BS. The number of extensions is not published (doed-hydropower-registry).",
-        "target_exists": true
-      },
-      {
-        "slug": "upper-balephi-a",
-        "title": "Upper Balephi A",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "upper-chaku-a",
-        "title": "Upper Chaku A",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "upper-chameliya",
-        "title": "Upper Chameliya",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "upper-dordi-a",
-        "title": "Upper Dordi A HEP",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "upper-kalangad",
-        "title": "Upper Kalangad",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "upper-madi",
-        "title": "Upper Madi",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "upper-rahughat",
-        "title": "Upper Rahughat",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "upper-trishuli-3a",
-        "title": "Upper Trishuli 3A",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "data-open-data-catalog",
-        "title": "Open Data Catalog",
-        "category": "data",
-        "context": "| DoED crosswalk dispositions | 31 | 9 | 2026-07-13 | doed-hydropower-registry | — | [doed_crosswalk_dispositions.csv](../../../data/doed_…",
         "target_exists": true
       }
     ],
@@ -19022,183 +19797,6 @@
         "target_exists": true
       }
     ],
-    "kulekhani-i": [
-      {
-        "slug": "chameliya-hydropower",
-        "title": "Chameliya Hydropower",
-        "category": "entities",
-        "context": "kulekhani-i — 60 MW, operating",
-        "target_exists": true
-      },
-      {
-        "slug": "chatara",
-        "title": "Chatara",
-        "category": "entities",
-        "context": "kulekhani-i — 60 MW, operating",
-        "target_exists": true
-      },
-      {
-        "slug": "devighat",
-        "title": "Devighat",
-        "category": "entities",
-        "context": "kulekhani-i — 60 MW, operating",
-        "target_exists": true
-      },
-      {
-        "slug": "fewa",
-        "title": "Fewa",
-        "category": "entities",
-        "context": "kulekhani-i — 60 MW, operating",
-        "target_exists": true
-      },
-      {
-        "slug": "gandak",
-        "title": "Gandak",
-        "category": "entities",
-        "context": "kulekhani-i — 60 MW, operating",
-        "target_exists": true
-      },
-      {
-        "slug": "kali-gandaki-a",
-        "title": "Kali Gandaki A",
-        "category": "entities",
-        "context": "kulekhani-i — 60 MW, operating",
-        "target_exists": true
-      },
-      {
-        "slug": "kulekhani-cascade",
-        "title": "Kulekhani Cascade",
-        "category": "entities",
-        "context": "| Kulekhani I | 60 | Reservoir | kulekhani-i |",
-        "target_exists": true
-      },
-      {
-        "slug": "kulekhani-ii",
-        "title": "Kulekhani II",
-        "category": "entities",
-        "context": "…system. It operates as a cascade plant using discharge from kulekhani-i (60 MW, reservoir). See kulekhani-cascade for the full…",
-        "target_exists": true
-      },
-      {
-        "slug": "kulekhani-iii",
-        "title": "Kulekhani III",
-        "category": "entities",
-        "context": "kulekhani-i — 60 MW, operating",
-        "target_exists": true
-      },
-      {
-        "slug": "madhya-marsyangdi",
-        "title": "Madhya Marsyangdi",
-        "category": "entities",
-        "context": "kulekhani-i — 60 MW, operating",
-        "target_exists": true
-      },
-      {
-        "slug": "marsyangdi",
-        "title": "Marsyangdi",
-        "category": "entities",
-        "context": "kulekhani-i — 60 MW, operating",
-        "target_exists": true
-      },
-      {
-        "slug": "modi-khola-nea",
-        "title": "Modi Khola (NEA)",
-        "category": "entities",
-        "context": "kulekhani-i — 60 MW, operating",
-        "target_exists": true
-      },
-      {
-        "slug": "panauti",
-        "title": "Panauti",
-        "category": "entities",
-        "context": "kulekhani-i — 60 MW, operating",
-        "target_exists": true
-      },
-      {
-        "slug": "puwa-khola",
-        "title": "Puwa Khola (NEA)",
-        "category": "entities",
-        "context": "kulekhani-i — 60 MW, operating",
-        "target_exists": true
-      },
-      {
-        "slug": "seti-pokhara",
-        "title": "Seti (Pokhara)",
-        "category": "entities",
-        "context": "kulekhani-i — 60 MW, operating",
-        "target_exists": true
-      },
-      {
-        "slug": "sundarijal",
-        "title": "Sundarijal",
-        "category": "entities",
-        "context": "kulekhani-i — 60 MW, operating",
-        "target_exists": true
-      },
-      {
-        "slug": "sunkoshi-nea",
-        "title": "Sunkoshi (NEA)",
-        "category": "entities",
-        "context": "kulekhani-i — 60 MW, operating",
-        "target_exists": true
-      },
-      {
-        "slug": "tamor-storage",
-        "title": "Tamor Storage",
-        "category": "entities",
-        "context": "kulekhani-i — 60 MW, operating",
-        "target_exists": true
-      },
-      {
-        "slug": "trishuli",
-        "title": "Trishuli",
-        "category": "entities",
-        "context": "kulekhani-i — 60 MW, operating",
-        "target_exists": true
-      },
-      {
-        "slug": "upper-trishuli-3a",
-        "title": "Upper Trishuli 3A",
-        "category": "entities",
-        "context": "kulekhani-i — 60 MW, operating",
-        "target_exists": true
-      },
-      {
-        "slug": "firm-power",
-        "title": "Firm Power",
-        "category": "concepts",
-        "context": "Kulekhani I (60 MW reservoir storage) can release stored water in dry w…",
-        "target_exists": true
-      },
-      {
-        "slug": "storage-deficit",
-        "title": "Storage Deficit",
-        "category": "concepts",
-        "context": "…kulekhani-cascade** — three plants totaling **106 MW** (Kulekhani I 60 MW reservoir, II 32 MW cascade, [[kulek…",
-        "target_exists": true
-      },
-      {
-        "slug": "master-thesis",
-        "title": "Master Thesis",
-        "category": "syntheses",
-        "context": "…sediment since commissioning in 1982 (storage-deficit, kulekhani-i).",
-        "target_exists": true
-      },
-      {
-        "slug": "storage-shortlist-compared",
-        "title": "Storage Shortlist Compared",
-        "category": "syntheses",
-        "context": "| kulekhani-i | 60 | 211 | n/a | n/a | 73.3 | 1.22 | n/a | n/a | n/a | n/…",
-        "target_exists": true
-      },
-      {
-        "slug": "data-plant-annual-generation",
-        "title": "Plant Annual Generation FY 2017/18–2025/26",
-        "category": "data",
-        "context": "| Kulekhani I | kulekhani-i | nea | 60 | 170.56 | 53.05 | 211 | 10.1 |",
-        "target_exists": true
-      }
-    ],
     "upper-trishuli-3a": [
       {
         "slug": "chameliya-hydropower",
@@ -19451,7 +20049,7 @@
         "slug": "kulekhani-i",
         "title": "Kulekhani I",
         "category": "entities",
-        "context": "…ascade]] for the full three-plant system overview including kulekhani-ii (32 MW) and kulekhani-iii (14 MW). Combined generation…",
+        "context": "…ascade]] for the full three-plant system overview including kulekhani-ii (32 MW) and kulekhani-iii (14 MW). The three plants gen…",
         "target_exists": true
       },
       {
@@ -20033,7 +20631,7 @@
         "slug": "kulekhani-i",
         "title": "Kulekhani I",
         "category": "entities",
-        "context": "…lant system overview including kulekhani-ii (32 MW) and kulekhani-iii (14 MW). Combined generation in FY 2081/82: 279.8 GWh acros…",
+        "context": "…lant system overview including kulekhani-ii (32 MW) and kulekhani-iii (14 MW). The three plants generated 279.8 GWh in FY 2024/25…",
         "target_exists": true
       },
       {
@@ -21464,148 +22062,6 @@
         "target_exists": true
       }
     ],
-    "nea-annual-report-fy2023-24": [
-      {
-        "slug": "chameliya-hydropower",
-        "title": "Chameliya Hydropower",
-        "category": "entities",
-        "context": "| FY 2021/22 | 184.2 | 153.98 | 83.6% | 58.6% | nea-annual-report-fy2023-24 |",
-        "target_exists": true
-      },
-      {
-        "slug": "chatara",
-        "title": "Chatara",
-        "category": "entities",
-        "context": "| FY 2021/22 | 6 | 2.88 | 48.0% | 10.3% | nea-annual-report-fy2023-24 |",
-        "target_exists": true
-      },
-      {
-        "slug": "devighat",
-        "title": "Devighat",
-        "category": "entities",
-        "context": "| FY 2021/22 | 113 | 98.39 | 87.1% | 74.9% | nea-annual-report-fy2023-24 |",
-        "target_exists": true
-      },
-      {
-        "slug": "fewa",
-        "title": "Fewa",
-        "category": "entities",
-        "context": "| FY 2021/22 | 6.5 | 1.86 | 28.6% | 21.3% | nea-annual-report-fy2023-24 |",
-        "target_exists": true
-      },
-      {
-        "slug": "gandak",
-        "title": "Gandak",
-        "category": "entities",
-        "context": "| FY 2021/22 | 71.02 | 15.18 | 21.4% | 11.6% | nea-annual-report-fy2023-24 |",
-        "target_exists": true
-      },
-      {
-        "slug": "kali-gandaki-a",
-        "title": "Kali Gandaki A",
-        "category": "entities",
-        "context": "| FY 2021/22 | 842.57 | 974.83 | 115.7% | 77.3% | nea-annual-report-fy2023-24 |",
-        "target_exists": true
-      },
-      {
-        "slug": "kulekhani-i",
-        "title": "Kulekhani I",
-        "category": "entities",
-        "context": "| FY 2021/22 | 211 | 82.69 | 39.2% | 15.7% | nea-annual-report-fy2023-24 |",
-        "target_exists": true
-      },
-      {
-        "slug": "kulekhani-ii",
-        "title": "Kulekhani II",
-        "category": "entities",
-        "context": "| FY 2022/23 | 104.6 | 60.09 | 57.4% | 21.4% | nea-annual-report-fy2023-24 |",
-        "target_exists": true
-      },
-      {
-        "slug": "kulekhani-iii",
-        "title": "Kulekhani III",
-        "category": "entities",
-        "context": "| FY 2021/22 | 40.85 | 36.24 | 88.7% | 29.6% | nea-annual-report-fy2023-24 |",
-        "target_exists": true
-      },
-      {
-        "slug": "madhya-marsyangdi",
-        "title": "Madhya Marsyangdi",
-        "category": "entities",
-        "context": "| FY 2021/22 | 397.59 | 468.27 | 117.8% | 76.4% | nea-annual-report-fy2023-24 |",
-        "target_exists": true
-      },
-      {
-        "slug": "marsyangdi",
-        "title": "Marsyangdi",
-        "category": "entities",
-        "context": "| FY 2021/22 | 467.45 | 464.27 | 99.3% | 76.8% | nea-annual-report-fy2023-24 |",
-        "target_exists": true
-      },
-      {
-        "slug": "modi-khola-nea",
-        "title": "Modi Khola (NEA)",
-        "category": "entities",
-        "context": "| FY 2021/22 | 91 | 79.6 | 87.5% | 61.4% | nea-annual-report-fy2023-24 |",
-        "target_exists": true
-      },
-      {
-        "slug": "panauti",
-        "title": "Panauti",
-        "category": "entities",
-        "context": "| FY 2021/22 | 6.97 | 3.25 | 46.6% | 15.5% | nea-annual-report-fy2023-24 |",
-        "target_exists": true
-      },
-      {
-        "slug": "puwa-khola",
-        "title": "Puwa Khola (NEA)",
-        "category": "entities",
-        "context": "| FY 2021/22 | 48 | 37.72 | 78.6% | 69.4% | nea-annual-report-fy2023-24 |",
-        "target_exists": true
-      },
-      {
-        "slug": "seti-pokhara",
-        "title": "Seti (Pokhara)",
-        "category": "entities",
-        "context": "| FY 2021/22 | 9.8 | 10.95 | 111.7% | 83.4% | nea-annual-report-fy2023-24 |",
-        "target_exists": true
-      },
-      {
-        "slug": "sundarijal",
-        "title": "Sundarijal",
-        "category": "entities",
-        "context": "| FY 2021/22 | 7.23 | 6.1 | 84.4% | 71.8% | nea-annual-report-fy2023-24 |",
-        "target_exists": true
-      },
-      {
-        "slug": "sunkoshi-nea",
-        "title": "Sunkoshi (NEA)",
-        "category": "entities",
-        "context": "| FY 2021/22 | 62.69 | 63.52 | 101.3% | 72.2% | nea-annual-report-fy2023-24 |",
-        "target_exists": true
-      },
-      {
-        "slug": "trishuli",
-        "title": "Trishuli",
-        "category": "entities",
-        "context": "| FY 2021/22 | 163.8 | 137.11 | 83.7% | 65.2% | nea-annual-report-fy2023-24 |",
-        "target_exists": true
-      },
-      {
-        "slug": "upper-trishuli-3a",
-        "title": "Upper Trishuli 3A",
-        "category": "entities",
-        "context": "| FY 2021/22 | 489.76 | 172.75 | 35.3% | 32.9% | nea-annual-report-fy2023-24 |",
-        "target_exists": true
-      },
-      {
-        "slug": "data-plant-annual-generation",
-        "title": "Plant Annual Generation FY 2017/18–2025/26",
-        "category": "data",
-        "context": "…(PDF p.43), nea-annual-report-fy2020-21 (PDF p.44) and nea-annual-report-fy2023-24 (PDF p.200) print three years of actual generation per NEA…",
-        "target_exists": true
-      }
-    ],
     "nea-generation-directorate-2081": [
       {
         "slug": "chameliya-hydropower",
@@ -21705,6 +22161,59 @@
         "target_exists": true
       }
     ],
+    "bheri-4": [
+      {
+        "slug": "chera-1",
+        "title": "Chera-1",
+        "category": "entities",
+        "context": "…h Chera-1, but does not say that is the downstream project. bheri-4's survey licence is itself listed as cancelled in the July…",
+        "target_exists": true
+      }
+    ],
+    "nalsyau-gad": [
+      {
+        "slug": "chera-1",
+        "title": "Chera-1",
+        "category": "entities",
+        "context": "nalsyau-gad: the best-ranked JICA site",
+        "target_exists": true
+      },
+      {
+        "slug": "karnali-chisapani",
+        "title": "Karnali Chisapani Project",
+        "category": "entities",
+        "context": "…800 MW; 16,200 MCM live) and the least defined. By contrast nalsyau-gad (410 MW) has a costed 2014 study and budhigandaki (1,20…",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-i",
+        "title": "Kulekhani I",
+        "category": "entities",
+        "context": "…horizon in dudhkoshi-storage, tanahu-hydropower and nalsyau-gad has to include a sediment plan from the start. A future pum…",
+        "target_exists": true
+      },
+      {
+        "slug": "lower-badigad",
+        "title": "Lower Badigad",
+        "category": "entities",
+        "context": "It is a strong volume plant: only nalsyau-gad adds more dry-season energy. It is a middling efficiency pl…",
+        "target_exists": true
+      },
+      {
+        "slug": "mugu-karnali-storage",
+        "title": "Mugu Karnali Storage HEP",
+        "category": "entities",
+        "context": "…i]] (900 MW, stalled), phukot-karnali (426 MW, survey), nalsyau-gad (410 MW, survey), karnali-chisapani (10,800 MW, concept…",
+        "target_exists": true
+      },
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| nalsyau-gad | 410 | 1406.1 | 581.8 | 41.4 | 296.3 | 0.72 | 966.9 | 1.66…",
+        "target_exists": true
+      }
+    ],
     "budhi-gandaki-prok-khola": [
       {
         "slug": "chilime",
@@ -21785,22 +22294,6 @@
         "title": "Plant Annual Generation FY 2017/18–2025/26",
         "category": "data",
         "context": "…6]] PDF p.111; Chilime FY 2018/19, 2019/20 and 2021/22 from chilime-annual-report-fy2078-79; and Chameliya FY 2023/24 (133.968 GWh) from [[nea-generati…",
-        "target_exists": true
-      }
-    ],
-    "nea-annual-report-fy2022-23": [
-      {
-        "slug": "chilime",
-        "title": "Chilime",
-        "category": "entities",
-        "context": "| FY 2022/23 | 155.7 | 152.28 | 97.8% | 78.7% | nea-annual-report-fy2022-23 |",
-        "target_exists": true
-      },
-      {
-        "slug": "data-plant-annual-generation",
-        "title": "Plant Annual Generation FY 2017/18–2025/26",
-        "category": "data",
-        "context": "…report's tables are scanned images and were not extracted (nea-annual-report-fy2022-23).",
         "target_exists": true
       }
     ],
@@ -22219,6 +22712,13 @@
         "title": "Electricity Regulatory Commission (ERC)",
         "category": "entities",
         "context": "…ve-2082|reservoir PPA directive 2082]] and commissioned the 2025 storage PPA discussion paper. Public reporting also records an [[erc-open-access-directi…",
+        "target_exists": true
+      },
+      {
+        "slug": "kokhajor-1",
+        "title": "Kokhajor-1",
+        "category": "entities",
+        "context": "…premium for dry-season firm energy (see ppa-pricing and erc-eca-storage-ppa-discussion-paper-2025 for the current debate), a plant with a 33.7% dry share wou…",
         "target_exists": true
       },
       {
@@ -22779,6 +23279,13 @@
         "target_exists": true
       },
       {
+        "slug": "sun-koshi-no-3",
+        "title": "Sun Koshi No.3",
+        "category": "entities",
+        "context": "…ed at other large storage sites such as andhi-khola and karnali-chisapani.",
+        "target_exists": true
+      },
+      {
         "slug": "storage-shortlist-compared",
         "title": "Storage Shortlist Compared",
         "category": "syntheses",
@@ -22786,19 +23293,133 @@
         "target_exists": true
       }
     ],
-    "wb-ganges-strategic-basin-assessment": [
+    "ghaghara-ganges-merge": [
       {
         "slug": "karnali-chisapani",
         "title": "Karnali Chisapani Project",
         "category": "entities",
-        "context": "The wb-ganges-strategic-basin-assessment describes a valley-shape paradox that constrains Karnali Ch…",
+        "context": "…flood damage in the eastern Uttar Pradesh and Bihar plains (ghaghara-ganges-merge). NEA lists flow regulation for agriculture \"in both Nepal…",
         "target_exists": true
       },
       {
-        "slug": "pancheshwar",
-        "title": "Pancheshwar Multipurpose Project",
+        "slug": "bihar-ganges-trunk-zone",
+        "title": "Bihar Ganges Trunk Zone",
+        "category": "concepts",
+        "context": "ghaghara-ganges-merge",
+        "target_exists": true
+      },
+      {
+        "slug": "eastern-up-ghaghara-gandak-belt",
+        "title": "Eastern UP Ghaghara-Gandak Belt",
+        "category": "concepts",
+        "context": "Read it with ghaghara-ganges-merge, gandak-ganges-merge, and [[data-layer-future-regulatio…",
+        "target_exists": true
+      },
+      {
+        "slug": "how-to-read-geopolitics-map",
+        "title": "How To Read The Geopolitics Map",
+        "category": "concepts",
+        "context": "2. ghaghara-ganges-merge",
+        "target_exists": true
+      },
+      {
+        "slug": "mahakali-sharda-handoff",
+        "title": "Mahakali/Sharda Handoff",
+        "category": "concepts",
+        "context": "ghaghara-ganges-merge",
+        "target_exists": true
+      },
+      {
+        "slug": "downstream-river-geopolitics",
+        "title": "Downstream River Geopolitics",
+        "category": "syntheses",
+        "context": "| ghaghara-ganges-merge | Karnali/Ghaghara becomes part of the Ganges trunk story.…",
+        "target_exists": true
+      },
+      {
+        "slug": "data-layer-nepal-origin-route-callouts",
+        "title": "Layer: Nepal-Origin Route Callouts",
+        "category": "data",
+        "context": "ghaghara-ganges-merge",
+        "target_exists": true
+      }
+    ],
+    "downstream-river-geopolitics": [
+      {
+        "slug": "karnali-chisapani",
+        "title": "Karnali Chisapani Project",
         "category": "entities",
-        "context": "World Bank Ganges Strategic Basin Assessment",
+        "context": "…enefits is in the source set. See hydro-geopolitics and downstream-river-geopolitics.",
+        "target_exists": true
+      },
+      {
+        "slug": "naumure-w-rapti",
+        "title": "Naumure (W. Rapti)",
+        "category": "entities",
+        "context": "…cheme politically sensitive as well as technically complex (downstream-river-geopolitics).",
+        "target_exists": true
+      },
+      {
+        "slug": "eastern-up-ghaghara-gandak-belt",
+        "title": "Eastern UP Ghaghara-Gandak Belt",
+        "category": "concepts",
+        "context": "downstream-river-geopolitics",
+        "target_exists": true
+      },
+      {
+        "slug": "gandak-ganges-merge",
+        "title": "Gandak-Ganges Merge",
+        "category": "concepts",
+        "context": "downstream-river-geopolitics",
+        "target_exists": true
+      },
+      {
+        "slug": "how-to-read-geopolitics-map",
+        "title": "How To Read The Geopolitics Map",
+        "category": "concepts",
+        "context": "Start with downstream-river-geopolitics. Then follow the route notes:",
+        "target_exists": true
+      },
+      {
+        "slug": "mahakali-sharda-handoff",
+        "title": "Mahakali/Sharda Handoff",
+        "category": "concepts",
+        "context": "downstream-river-geopolitics",
+        "target_exists": true
+      },
+      {
+        "slug": "data-layer-downstream-dependency-zones",
+        "title": "Layer: Downstream Dependency Zones",
+        "category": "data",
+        "context": "…[how-to-read-geopolitics-map]]. For the main synthesis, use downstream-river-geopolitics.",
+        "target_exists": true
+      },
+      {
+        "slug": "data-layer-downstream-population-anchors",
+        "title": "Layer: Downstream Population Anchors",
+        "category": "data",
+        "context": "…e orientation marks for how-to-read-geopolitics-map and downstream-river-geopolitics.",
+        "target_exists": true
+      },
+      {
+        "slug": "data-layer-future-regulation-scenario",
+        "title": "Layer: Future Regulation Scenario",
+        "category": "data",
+        "context": "downstream-river-geopolitics",
+        "target_exists": true
+      },
+      {
+        "slug": "data-layer-nepal-origin-route-callouts",
+        "title": "Layer: Nepal-Origin Route Callouts",
+        "category": "data",
+        "context": "downstream-river-geopolitics",
+        "target_exists": true
+      },
+      {
+        "slug": "data-layer-nepal-origin-ocean-routes",
+        "title": "Layer: Nepal-Origin Routes To Ocean",
+        "category": "data",
+        "context": "downstream-river-geopolitics",
         "target_exists": true
       }
     ],
@@ -23102,12 +23723,153 @@
         "target_exists": true
       }
     ],
+    "kathmandupost-kulekhani-reservoir-fails-to-fill-2025": [
+      {
+        "slug": "kulekhani-i",
+        "title": "Kulekhani I",
+        "category": "entities",
+        "context": "…chment, and the plant was holding water for the dry season (kathmandupost-kulekhani-reservoir-fails-to-fill-2025). The generation limit is 1,484 masl, so a reservoir that s…",
+        "target_exists": true
+      }
+    ],
+    "kathmandupost-kulekhani-automation-2025": [
+      {
+        "slug": "kulekhani-i",
+        "title": "Kulekhani I",
+        "category": "entities",
+        "context": "…rted in the second week of September 2025 and took 55 days (kathmandupost-kulekhani-automation-2025). NEA's report confirms the automation project and the join…",
+        "target_exists": true
+      }
+    ],
+    "kathmandupost-bhotekoshi-floods-kulekhani-continuous-2026": [
+      {
+        "slug": "kulekhani-i",
+        "title": "Kulekhani I",
+        "category": "entities",
+        "context": "…evel after cracks were found following the 2015 earthquake (kathmandupost-bhotekoshi-floods-kulekhani-continuous-2026). That is a press figure, not an NEA disclosure.",
+        "target_exists": true
+      }
+    ],
     "sangroula-ntnu-kulekhani-bathymetry": [
+      {
+        "slug": "kulekhani-i",
+        "title": "Kulekhani I",
+        "category": "entities",
+        "context": "…U doctoral dissertation (2006, DGPS surveys 2009/2010), see sangroula-ntnu-kulekhani-bathymetry; Bokan, L.T. et al., *Potential Sedimentation Rate and its…",
+        "target_exists": true
+      },
       {
         "slug": "kulekhani-iii",
         "title": "Kulekhani III",
         "category": "entities",
         "context": "sangroula-ntnu-kulekhani-bathymetry",
+        "target_exists": true
+      }
+    ],
+    "data-fleet-composition": [
+      {
+        "slug": "kulekhani-i",
+        "title": "Kulekhani I",
+        "category": "entities",
+        "context": "…MW of operating hydropower on the June 2026 DoED register (data-fleet-composition). NEA's Large Generation Department data show that seven pl…",
+        "target_exists": true
+      },
+      {
+        "slug": "nepal-energy-profile",
+        "title": "Nepal Energy Profile",
+        "category": "entities",
+        "context": "data-fleet-composition — fleet breakdown",
+        "target_exists": true
+      },
+      {
+        "slug": "rooftop-minigrid-offgrid",
+        "title": "Rooftop, Mini-Grid, and Off-Grid Solar",
+        "category": "concepts",
+        "context": "…tters to the energy balance is not the utility line item in data-fleet-composition. It is **utility + rooftop + off-grid**, and the latter two…",
+        "target_exists": true
+      },
+      {
+        "slug": "run-of-river-hydropower",
+        "title": "Run-of-River Hydropower",
+        "category": "concepts",
+        "context": "…*~85.7% RoR**, **~9.9% PRoR**, and **~3.7% storage** (see data-fleet-composition). That single sentence is already a forecast: most megawatt…",
+        "target_exists": true
+      },
+      {
+        "slug": "storage-deficit",
+        "title": "Storage Deficit",
+        "category": "concepts",
+        "context": "…'s 106 MW is 2.71% of 3,909.721 MW of operating hydropower (data-fleet-composition); everything else either follows the river or shifts water…",
+        "target_exists": true
+      },
+      {
+        "slug": "master-thesis",
+        "title": "Master Thesis",
+        "category": "syntheses",
+        "context": "…ting seasonal storage, is 106 MW of 3,909.721 MW, or 2.71% (data-fleet-composition). See claim-ror-dominance (C-005, high).",
+        "target_exists": true
+      },
+      {
+        "slug": "start-here",
+        "title": "Nepal Energy Wiki",
+        "category": "syntheses",
+        "context": "| **Hydropower fleet** | hydropower-system · data-fleet-composition · data-plant-annual-generation |",
+        "target_exists": true
+      },
+      {
+        "slug": "claim-mw-not-equal-value",
+        "title": "Installed MW, Energy, Seasonality, and Firm Power Are Routinely Conflated",
+        "category": "claims",
+        "context": "…its April 10, 2026 snapshot and 3,909.721 MW in July 2026 (data-fleet-composition). These are different accounting scopes and dates.",
+        "target_exists": true
+      },
+      {
+        "slug": "claim-systems-conversion-failure",
+        "title": "Nepal Fails on Conversion of Hydrological Advantage Into Deliverable Power",
+        "category": "claims",
+        "context": "…ere the Kulekhani storage cascade is 2.71% of 3,909.721 MW (data-fleet-composition). Current dry-season hydro still falls to roughly **~1,100–…",
+        "target_exists": true
+      },
+      {
+        "slug": "claim-ror-dominance",
+        "title": "Operating Fleet Is Overwhelmingly RoR/PRoR, Not True Storage",
+        "category": "claims",
+        "context": "data-fleet-composition",
+        "target_exists": true
+      },
+      {
+        "slug": "claim-pror-not-storage",
+        "title": "PRoR Is Not Seasonal Storage",
+        "category": "claims",
+        "context": "data-fleet-composition uses a **2–6 hrs peaking** shorthand for PRoR pondage: valu…",
+        "target_exists": true
+      },
+      {
+        "slug": "figure-index",
+        "title": "Figure Index",
+        "category": "data",
+        "context": "…./../../wiki/assets/figures/fleet_capacity_mix.svg) | SVG | data-fleet-composition | nea-annual-report-fy2024-25, [[wecs-energy-synopsis-2…",
+        "target_exists": true
+      },
+      {
+        "slug": "data-mountain-hydro-comparison",
+        "title": "Mountain Hydro System Comparison",
+        "category": "data",
+        "context": "> Nepal's row now aligns with data-fleet-composition by using the NEA FY 2024/25 **hydro-only** installed figure…",
+        "target_exists": true
+      },
+      {
+        "slug": "data-final-energy-mix",
+        "title": "Nepal Final Energy Mix",
+        "category": "data",
+        "context": "…stalled electricity capacity (see nepal-energy-profile, data-fleet-composition). Electricity is **7.23%** of final energy. So:",
+        "target_exists": true
+      },
+      {
+        "slug": "data-solar-fleet-inventory",
+        "title": "Solar Fleet Inventory",
+        "category": "data",
+        "context": "The utility-scale solar analogue of data-fleet-composition. The full \"what is on the ground, what has PPA, what is bei…",
         "target_exists": true
       }
     ],
@@ -23259,19 +24021,56 @@
         "target_exists": true
       }
     ],
-    "naumure-w-rapti": [
+    "madi": [
+      {
+        "slug": "lower-badigad",
+        "title": "Lower Badigad",
+        "category": "entities",
+        "context": "…is a middling efficiency plant: a 26% dry share is close to madi and naumure-w-rapti, and well below Nalsyau Gad's 41.4%…",
+        "target_exists": true
+      },
       {
         "slug": "lower-jhimruk",
         "title": "Lower Jhimruk",
         "category": "entities",
-        "context": "…shortlist notes that Lower Jhimruk's layout conflicts with naumure-w-rapti in the current design. That means the project should not be…",
+        "context": "madi",
+        "target_exists": true
+      },
+      {
+        "slug": "naumure-w-rapti",
+        "title": "Naumure (W. Rapti)",
+        "category": "entities",
+        "context": "5. **Madi and the Rapti cascade.** madi is on a Rapti tributary system, and IMP2019 links it with N…",
+        "target_exists": true
+      },
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| madi | 199.8 | 621.1 | 170.7 | 27.5 | 235.1 | 1.18 | 637.3 | 3.7…",
+        "target_exists": true
+      }
+    ],
+    "naumure-w-rapti": [
+      {
+        "slug": "lower-badigad",
+        "title": "Lower Badigad",
+        "category": "entities",
+        "context": "…efficiency plant: a 26% dry share is close to madi and naumure-w-rapti, and well below Nalsyau Gad's 41.4%. Its cost per dry GWh i…",
+        "target_exists": true
+      },
+      {
+        "slug": "lower-jhimruk",
+        "title": "Lower Jhimruk",
+        "category": "entities",
+        "context": "…registry record and no milestone date. Its fate is tied to naumure-w-rapti.",
         "target_exists": true
       },
       {
         "slug": "madi",
         "title": "Madi",
         "category": "entities",
-        "context": "…ith or complements other West Rapti storage options such as naumure-w-rapti.",
+        "context": "naumure-w-rapti: neighbouring Rapti storage candidate",
         "target_exists": true
       },
       {
@@ -23641,22 +24440,6 @@
         "target_exists": true
       }
     ],
-    "nalsyau-gad": [
-      {
-        "slug": "mugu-karnali-storage",
-        "title": "Mugu Karnali Storage HEP",
-        "category": "entities",
-        "context": "…i]] (900 MW, stalled), phukot-karnali (426 MW, survey), nalsyau-gad (410 MW, survey), karnali-chisapani (10,800 MW, concept…",
-        "target_exists": true
-      },
-      {
-        "slug": "storage-shortlist-compared",
-        "title": "Storage Shortlist Compared",
-        "category": "syntheses",
-        "context": "| nalsyau-gad | 410 | 1406.1 | 581.8 | 41.4 | 296.3 | 0.72 | 966.9 | 1.66…",
-        "target_exists": true
-      }
-    ],
     "west-seti": [
       {
         "slug": "mugu-karnali-storage",
@@ -23765,6 +24548,22 @@
         "target_exists": true
       }
     ],
+    "lower-jhimruk": [
+      {
+        "slug": "naumure-w-rapti",
+        "title": "Naumure (W. Rapti)",
+        "category": "entities",
+        "context": "**Interaction with Lower Jhimruk.** lower-jhimruk lies inside the Naumure reservoir area, so the two cannot b…",
+        "target_exists": true
+      },
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| lower-jhimruk | 142.5 | 454.7 | 94.4 | 20.8 | 211.6 | 1.48 | 520.9 | 5.52…",
+        "target_exists": true
+      }
+    ],
     "khungri-solar-hybrid-50mw": [
       {
         "slug": "nea-960mw-solar-tender",
@@ -23852,106 +24651,6 @@
         "title": "Open Data Catalog",
         "category": "data",
         "context": "…an-industry & compute siting index | 35 | 22 | 2026-11-25 | data-clean-industry-and-compute-siting | — | [clean_industry_siting_index.csv](../../../data/clean…",
-        "target_exists": true
-      }
-    ],
-    "data-fleet-composition": [
-      {
-        "slug": "nepal-energy-profile",
-        "title": "Nepal Energy Profile",
-        "category": "entities",
-        "context": "data-fleet-composition — fleet breakdown",
-        "target_exists": true
-      },
-      {
-        "slug": "rooftop-minigrid-offgrid",
-        "title": "Rooftop, Mini-Grid, and Off-Grid Solar",
-        "category": "concepts",
-        "context": "…tters to the energy balance is not the utility line item in data-fleet-composition. It is **utility + rooftop + off-grid**, and the latter two…",
-        "target_exists": true
-      },
-      {
-        "slug": "run-of-river-hydropower",
-        "title": "Run-of-River Hydropower",
-        "category": "concepts",
-        "context": "…*~85.7% RoR**, **~9.9% PRoR**, and **~3.7% storage** (see data-fleet-composition). That single sentence is already a forecast: most megawatt…",
-        "target_exists": true
-      },
-      {
-        "slug": "storage-deficit",
-        "title": "Storage Deficit",
-        "category": "concepts",
-        "context": "…'s 106 MW is 2.71% of 3,909.721 MW of operating hydropower (data-fleet-composition); everything else either follows the river or shifts water…",
-        "target_exists": true
-      },
-      {
-        "slug": "master-thesis",
-        "title": "Master Thesis",
-        "category": "syntheses",
-        "context": "…ting seasonal storage, is 106 MW of 3,909.721 MW, or 2.71% (data-fleet-composition). See claim-ror-dominance (C-005, high).",
-        "target_exists": true
-      },
-      {
-        "slug": "start-here",
-        "title": "Nepal Energy Wiki",
-        "category": "syntheses",
-        "context": "| **Hydropower fleet** | hydropower-system · data-fleet-composition · data-plant-annual-generation |",
-        "target_exists": true
-      },
-      {
-        "slug": "claim-mw-not-equal-value",
-        "title": "Installed MW, Energy, Seasonality, and Firm Power Are Routinely Conflated",
-        "category": "claims",
-        "context": "…its April 10, 2026 snapshot and 3,909.721 MW in July 2026 (data-fleet-composition). These are different accounting scopes and dates.",
-        "target_exists": true
-      },
-      {
-        "slug": "claim-systems-conversion-failure",
-        "title": "Nepal Fails on Conversion of Hydrological Advantage Into Deliverable Power",
-        "category": "claims",
-        "context": "…ere the Kulekhani storage cascade is 2.71% of 3,909.721 MW (data-fleet-composition). Current dry-season hydro still falls to roughly **~1,100–…",
-        "target_exists": true
-      },
-      {
-        "slug": "claim-ror-dominance",
-        "title": "Operating Fleet Is Overwhelmingly RoR/PRoR, Not True Storage",
-        "category": "claims",
-        "context": "data-fleet-composition",
-        "target_exists": true
-      },
-      {
-        "slug": "claim-pror-not-storage",
-        "title": "PRoR Is Not Seasonal Storage",
-        "category": "claims",
-        "context": "data-fleet-composition uses a **2–6 hrs peaking** shorthand for PRoR pondage: valu…",
-        "target_exists": true
-      },
-      {
-        "slug": "figure-index",
-        "title": "Figure Index",
-        "category": "data",
-        "context": "…./../../wiki/assets/figures/fleet_capacity_mix.svg) | SVG | data-fleet-composition | nea-annual-report-fy2024-25, [[wecs-energy-synopsis-2…",
-        "target_exists": true
-      },
-      {
-        "slug": "data-mountain-hydro-comparison",
-        "title": "Mountain Hydro System Comparison",
-        "category": "data",
-        "context": "> Nepal's row now aligns with data-fleet-composition by using the NEA FY 2024/25 **hydro-only** installed figure…",
-        "target_exists": true
-      },
-      {
-        "slug": "data-final-energy-mix",
-        "title": "Nepal Final Energy Mix",
-        "category": "data",
-        "context": "…stalled electricity capacity (see nepal-energy-profile, data-fleet-composition). Electricity is **7.23%** of final energy. So:",
-        "target_exists": true
-      },
-      {
-        "slug": "data-solar-fleet-inventory",
-        "title": "Solar Fleet Inventory",
-        "category": "data",
-        "context": "The utility-scale solar analogue of data-fleet-composition. The full \"what is on the ground, what has PPA, what is bei…",
         "target_exists": true
       }
     ],
@@ -24292,6 +24991,22 @@
         "target_exists": true
       }
     ],
+    "andhi-khola": [
+      {
+        "slug": "sun-koshi-no-3",
+        "title": "Sun Koshi No.3",
+        "category": "entities",
+        "context": "…ed, a pattern repeated at other large storage sites such as andhi-khola and karnali-chisapani.",
+        "target_exists": true
+      },
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| andhi-khola | 180 | 648.7 | 137.1 | 21.1 | 238.7 | 1.33 | 665.8 | 4.86…",
+        "target_exists": true
+      }
+    ],
     "bagmati-nadi": [
       {
         "slug": "sundarijal",
@@ -24400,6 +25115,13 @@
         "title": "Super Tamor",
         "category": "entities",
         "context": "…stry tier — distinct from \"Upper\". On the same Tamor River, upper-tamor (285 MW) and Super Tamor (166 MW) appear in NEA's FY 2025/2…",
+        "target_exists": true
+      },
+      {
+        "slug": "tamor-storage",
+        "title": "Tamor Storage",
+        "category": "entities",
+        "context": "upper-tamor: run-of-river project in the same basin",
         "target_exists": true
       }
     ],
@@ -25136,50 +25858,6 @@
         "target_exists": true
       }
     ],
-    "ghaghara-ganges-merge": [
-      {
-        "slug": "bihar-ganges-trunk-zone",
-        "title": "Bihar Ganges Trunk Zone",
-        "category": "concepts",
-        "context": "ghaghara-ganges-merge",
-        "target_exists": true
-      },
-      {
-        "slug": "eastern-up-ghaghara-gandak-belt",
-        "title": "Eastern UP Ghaghara-Gandak Belt",
-        "category": "concepts",
-        "context": "Read it with ghaghara-ganges-merge, gandak-ganges-merge, and [[data-layer-future-regulatio…",
-        "target_exists": true
-      },
-      {
-        "slug": "how-to-read-geopolitics-map",
-        "title": "How To Read The Geopolitics Map",
-        "category": "concepts",
-        "context": "2. ghaghara-ganges-merge",
-        "target_exists": true
-      },
-      {
-        "slug": "mahakali-sharda-handoff",
-        "title": "Mahakali/Sharda Handoff",
-        "category": "concepts",
-        "context": "ghaghara-ganges-merge",
-        "target_exists": true
-      },
-      {
-        "slug": "downstream-river-geopolitics",
-        "title": "Downstream River Geopolitics",
-        "category": "syntheses",
-        "context": "| ghaghara-ganges-merge | Karnali/Ghaghara becomes part of the Ganges trunk story.…",
-        "target_exists": true
-      },
-      {
-        "slug": "data-layer-nepal-origin-route-callouts",
-        "title": "Layer: Nepal-Origin Route Callouts",
-        "category": "data",
-        "context": "ghaghara-ganges-merge",
-        "target_exists": true
-      }
-    ],
     "claim-governance-binding": [
       {
         "slug": "buildability",
@@ -25629,71 +26307,6 @@
         "title": "Map Layer Labels",
         "category": "data",
         "context": "…ter timing, downstream sensitivity, and cooperation risk. | data-layer-future-regulation-scenario |",
-        "target_exists": true
-      }
-    ],
-    "downstream-river-geopolitics": [
-      {
-        "slug": "eastern-up-ghaghara-gandak-belt",
-        "title": "Eastern UP Ghaghara-Gandak Belt",
-        "category": "concepts",
-        "context": "downstream-river-geopolitics",
-        "target_exists": true
-      },
-      {
-        "slug": "gandak-ganges-merge",
-        "title": "Gandak-Ganges Merge",
-        "category": "concepts",
-        "context": "downstream-river-geopolitics",
-        "target_exists": true
-      },
-      {
-        "slug": "how-to-read-geopolitics-map",
-        "title": "How To Read The Geopolitics Map",
-        "category": "concepts",
-        "context": "Start with downstream-river-geopolitics. Then follow the route notes:",
-        "target_exists": true
-      },
-      {
-        "slug": "mahakali-sharda-handoff",
-        "title": "Mahakali/Sharda Handoff",
-        "category": "concepts",
-        "context": "downstream-river-geopolitics",
-        "target_exists": true
-      },
-      {
-        "slug": "data-layer-downstream-dependency-zones",
-        "title": "Layer: Downstream Dependency Zones",
-        "category": "data",
-        "context": "…[how-to-read-geopolitics-map]]. For the main synthesis, use downstream-river-geopolitics.",
-        "target_exists": true
-      },
-      {
-        "slug": "data-layer-downstream-population-anchors",
-        "title": "Layer: Downstream Population Anchors",
-        "category": "data",
-        "context": "…e orientation marks for how-to-read-geopolitics-map and downstream-river-geopolitics.",
-        "target_exists": true
-      },
-      {
-        "slug": "data-layer-future-regulation-scenario",
-        "title": "Layer: Future Regulation Scenario",
-        "category": "data",
-        "context": "downstream-river-geopolitics",
-        "target_exists": true
-      },
-      {
-        "slug": "data-layer-nepal-origin-route-callouts",
-        "title": "Layer: Nepal-Origin Route Callouts",
-        "category": "data",
-        "context": "downstream-river-geopolitics",
-        "target_exists": true
-      },
-      {
-        "slug": "data-layer-nepal-origin-ocean-routes",
-        "title": "Layer: Nepal-Origin Routes To Ocean",
-        "category": "data",
-        "context": "downstream-river-geopolitics",
         "target_exists": true
       }
     ],
@@ -27205,24 +27818,6 @@
         "target_exists": true
       }
     ],
-    "madi": [
-      {
-        "slug": "storage-shortlist-compared",
-        "title": "Storage Shortlist Compared",
-        "category": "syntheses",
-        "context": "| madi | 199.8 | 621.1 | 170.7 | 27.5 | 235.1 | 1.18 | 637.3 | 3.7…",
-        "target_exists": true
-      }
-    ],
-    "andhi-khola": [
-      {
-        "slug": "storage-shortlist-compared",
-        "title": "Storage Shortlist Compared",
-        "category": "syntheses",
-        "context": "| andhi-khola | 180 | 648.7 | 137.1 | 21.1 | 238.7 | 1.33 | 665.8 | 4.86…",
-        "target_exists": true
-      }
-    ],
     "chera-1": [
       {
         "slug": "storage-shortlist-compared",
@@ -27232,30 +27827,12 @@
         "target_exists": true
       }
     ],
-    "lower-jhimruk": [
-      {
-        "slug": "storage-shortlist-compared",
-        "title": "Storage Shortlist Compared",
-        "category": "syntheses",
-        "context": "| lower-jhimruk | 142.5 | 454.7 | 94.4 | 20.8 | 211.6 | 1.48 | 520.9 | 5.52…",
-        "target_exists": true
-      }
-    ],
     "kokhajor-1": [
       {
         "slug": "storage-shortlist-compared",
         "title": "Storage Shortlist Compared",
         "category": "syntheses",
         "context": "| kokhajor-1 | 111.5 | 278.9 | 94.1 | 33.7 | 166.1 | 1.49 | 476.5 | 5.06…",
-        "target_exists": true
-      }
-    ],
-    "jica-storage-master-plan-vol2": [
-      {
-        "slug": "storage-shortlist-compared",
-        "title": "Storage Shortlist Compared",
-        "category": "syntheses",
-        "context": "jica-storage-master-plan-vol2",
         "target_exists": true
       }
     ],
@@ -27875,15 +28452,6 @@
         "title": "Listed Hydropower Performance (Starter)",
         "category": "data",
         "context": "…ome from audited annual reports (api-power-disclosures, butwal-power-disclosures) or unaudited fourth-quarter reports ([[sanima-mai-disclosu…",
-        "target_exists": true
-      }
-    ],
-    "storage-shortlist-compared": [
-      {
-        "slug": "data-open-data-catalog",
-        "title": "Open Data Catalog",
-        "category": "data",
-        "context": "| Storage plant comparison | 18 | 21 | 2026-12-01 | storage-shortlist-compared | — | [storage_comparison.csv](../../../data/storage_compar…",
         "target_exists": true
       }
     ],
