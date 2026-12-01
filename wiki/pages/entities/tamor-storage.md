@@ -24,7 +24,7 @@ page_quality: brief
 
 **Provenance**
 
-- Project specs: DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), survey licence rec 666 (200 MW, NEA, 2070-04-16 to 2074-04-15 BS, expired); storage type from project name and page source moewri-ipsdp-exec-summary-2025; as of 2026-12-01
+- Project specs: DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), survey licence rec 666 (200 MW, NEA, 2070-04-16 to 2074-04-15 BS, expired); storage type from project name and page source moewri-ipsdp-exec-summary-2025; capacity_mw stays at the DoED record and IPSDP vol2 Annex 6 Table 6.4-1 No.10 (200 MW, 259 m3/s, 110 m dam, 130.3 MCM effective); alternatives, not adopted: 762 MW in JICA 2018 (IPSDP vol2 Tables 4.1-3 and 4.1-4 row 12, remark "Survey license is to be resubmitted because of the Project upgrading"), 765 MW in IPSDP Table 4.2-2 zoning, 732 MW for the "Tamor 3 HPP" reservoir in the Tamor Morang diversion entry (IPSDP IMP-8), and 380 MW for MP2014 Tamor (Terahathum) E-14; the DoED survey licence 666 expired 2074-04-15 BS (2017-07-30) and the registry still lists it as active; the 732 MW Tamor 3 scheme may be a different scheme; as of 2026-12-02
 - DoED registry overlay: Survey licence; DoED table updated 2026-07-02; exact name match (high confidence)
 
 <!-- generated:status:end -->

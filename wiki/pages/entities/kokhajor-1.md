@@ -24,7 +24,7 @@ images: []
 
 **Provenance**
 
-- Project specs: JICA Storage Master Plan Vol 2, Salient Features (E-06, p.10-101); as of 2026-11-24
+- Project specs: JICA Storage Master Plan Vol 2, Salient Features (E-06, p.10-101); river system: Kokhajor Khola, a Bagmati tributary (IPSDP vol2 Table 6.4-1 No.5, river name Bagmati), not the Koshi system; as of 2026-12-02
 
 <!-- generated:status:end -->
 

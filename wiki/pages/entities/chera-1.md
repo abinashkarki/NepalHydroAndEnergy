@@ -24,7 +24,7 @@ page_quality: analysis
 
 **Provenance**
 
-- Project specs: JICA Storage Master Plan Vol 2, Salient Features (W-02, p.10-113); as of 2026-11-24
+- Project specs: JICA Storage Master Plan Vol 2, Salient Features (W-02, p.10-113); river system: Chera Khola, Jajarkot, Karnali-Bheri system (DoED Chera 1 Storage HPP record; IPSDP vol2 Annex 6 Bheri 4 remark), downstream system Ghaghara, not Rapti; as of 2026-12-02
 
 <!-- generated:status:end -->
 

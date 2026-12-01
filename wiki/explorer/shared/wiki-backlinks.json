@@ -1,7 +1,7 @@
 {
   "generated": "auto",
   "total_targets": 426,
-  "total_refs": 3948,
+  "total_refs": 3953,
   "backlinks": {
     "buildability": [
       {
@@ -1293,7 +1293,7 @@
         "slug": "kali-gandaki-a",
         "title": "Kali Gandaki A",
         "category": "entities",
-        "context": "| FY 2024/25 | 860† | 863.48 | 100.4% | 68.5% | nea-annual-report-fy2024-25 |",
+        "context": "| FY 2024/25 | 842† | 863.48 | 102.6% | 68.5% | nea-annual-report-fy2024-25 |",
         "target_exists": true
       },
       {
@@ -3500,6 +3500,13 @@
         "target_exists": true
       },
       {
+        "slug": "kali-gandaki-a-adb-evaluation",
+        "title": "Kali Gandaki A — ADB Performance Evaluation & Wikipedia",
+        "category": "sources",
+        "context": "…: not stated in the ADB evaluation text; NEA gives 842 GWh (nea-annual-report-fy2025-26, PDF p.25) and 842.6 GWh (PDF p.187)",
+        "target_exists": true
+      },
+      {
         "slug": "kathmandupost-kulekhani-reservoir-fails-to-fill-2025",
         "title": "Kathmandu Post — Kulekhani reservoir fails to fill (2025)",
         "category": "sources",
@@ -3685,7 +3692,7 @@
         "slug": "kali-gandaki-a",
         "title": "Kali Gandaki A",
         "category": "entities",
-        "context": "…Butwal-KGA P/S, double circuit, 116 km | Stated in source | nea-annual-report-fy2025-26 (Appendix, Existing High Voltage Transmission Lines, 132 kV…",
+        "context": "…d 842.6 GWh in its power-station salient table (PDF p.187) (nea-annual-report-fy2025-26); the specifications table uses 842. NEA's generation table…",
         "target_exists": true
       },
       {
@@ -3706,7 +3713,7 @@
         "slug": "khimti-i",
         "title": "Khimti -I",
         "category": "entities",
-        "context": "…habise-Lapsiphedi 400 kV project as built to evacuate them (nea-annual-report-fy2025-26) and the New Khimti transformer capacity history is dispute…",
+        "context": "…habise-Lapsiphedi 400 kV project as built to evacuate them (nea-annual-report-fy2025-26) and the date of the New Khimti transformer capacity increa…",
         "target_exists": true
       },
       {
@@ -3762,7 +3769,7 @@
         "slug": "likhu-2",
         "title": "Likhu -2",
         "category": "entities",
-        "context": "…ribes a 100 to 200 MVA upgrade as in progress in July 2026 (nea-annual-report-fy2025-26). Either the upgrade was later than the compilation says, o…",
+        "context": "…e fix, yet the year closed at 60%. NEA's FY 2025/26 report (nea-annual-report-fy2025-26) gives three pieces of evidence. (1) Its substation appendi…",
         "target_exists": true
       },
       {
@@ -4028,7 +4035,7 @@
         "slug": "solu",
         "title": "Solu Hydropower Project",
         "category": "entities",
-        "context": "NEA Annual Report FY 2025/26",
+        "context": "…8 BS (20 February 2022) in its commercial-operation column (nea-annual-report-fy2025-26). The wiki uses the DoED/ICRA date in the timeline above an…",
         "target_exists": true
       },
       {
@@ -4259,7 +4266,7 @@
         "slug": "storage-and-flexibility",
         "title": "Storage and System Flexibility",
         "category": "syntheses",
-        "context": "….8 GWh** in FY2024/25, falling to **92 GWh** in FY 2025/26 (nea-annual-report-fy2025-26, PDF pp.175–176); the report does not explain the drop. Onl…",
+        "context": "….8 GWh** in FY2024/25, falling to **92 GWh** in FY 2025/26 (nea-annual-report-fy2025-26, PDF pp.175–176); NEA's report does not explain the drop, b…",
         "target_exists": true
       },
       {
@@ -11648,7 +11655,7 @@
         "slug": "chilime",
         "title": "Chilime",
         "category": "entities",
-        "context": "…hilime shares fell 10.12 percent on NEPSE on 26 August. See kathmandupost-bhotekoshi-flood-hydropower-damage-2026, kathmandupost-bhotekoshi-flood-tunnel-rescues-2026 and…",
+        "context": "…14); no restoration reported in the sources cited. Sources: kathmandupost-bhotekoshi-flood-hydropower-damage-2026, kathmandupost-bhotekoshi-flood-tunnel-rescues-2026",
         "target_exists": true
       },
       {
@@ -11676,7 +11683,7 @@
         "slug": "rasuwagadhi",
         "title": "Rasuwagadhi",
         "category": "entities",
-        "context": "…rests on NEA and company statements reported in the press (kathmandupost-bhotekoshi-flood-hydropower-damage-2026).",
+        "context": "…14); no restoration reported in the sources cited. Sources: kathmandupost-bhotekoshi-flood-hydropower-damage-2026, kathmandupost-bhotekoshi-flood-tunnel-rescues-2026",
         "target_exists": true
       },
       {
@@ -11916,7 +11923,7 @@
         "slug": "storage-deficit",
         "title": "Storage Deficit",
         "category": "concepts",
-        "context": "…kulekhani-cascade** — three plants totaling **106 MW** (Kulekhani I 60 MW reservoir, II 32 MW cascade, [[kulek…",
+        "context": "…ears to have held water back for the end of the dry season (kulekhani-i).",
         "target_exists": true
       },
       {
@@ -11927,10 +11934,31 @@
         "target_exists": true
       },
       {
+        "slug": "storage-and-flexibility",
+        "title": "Storage and System Flexibility",
+        "category": "syntheses",
+        "context": "…mation shutdown, and probable rationing of the release; see kulekhani-i). Only Kulekhani I provides the reservoir; II and III reuse…",
+        "target_exists": true
+      },
+      {
         "slug": "storage-shortlist-compared",
         "title": "Storage Shortlist Compared",
         "category": "syntheses",
         "context": "| kulekhani-i | 60 | 211 | n/a | n/a | 73.3 | 1.22 | n/a | n/a | n/a | n/…",
+        "target_exists": true
+      },
+      {
+        "slug": "unresolved-questions",
+        "title": "Unresolved Questions",
+        "category": "syntheses",
+        "context": "…NEA's FY 2025/26 report gives no cause. Partly explained on kulekhani-i: a press report of 29 September 2025 (Kathmandu Post, reser…",
+        "target_exists": true
+      },
+      {
+        "slug": "data-electricity-system-indicators",
+        "title": "Electricity System Indicator Register",
+        "category": "data",
+        "context": "…025, a 55-day automation shutdown, probable rationing); see kulekhani-i.",
         "target_exists": true
       },
       {
@@ -14716,7 +14744,7 @@
         "slug": "budhi-gandaki-prok-khola",
         "title": "Budhi Gandaki Prok Khola HEP",
         "category": "entities",
-        "context": "chilime — 22 MW, operating",
+        "context": "chilime — 22 MW, out of service",
         "target_exists": true
       },
       {
@@ -17141,7 +17169,7 @@
         "slug": "sanjen",
         "title": "Sanjen",
         "category": "entities",
-        "context": "…ction elsewhere on this page predate commissioning. Source: doed-hydropower-registry.",
+        "context": "…the project as under construction has been updated. Source: doed-hydropower-registry.",
         "target_exists": true
       },
       {
@@ -22214,28 +22242,19 @@
         "target_exists": true
       }
     ],
-    "budhi-gandaki-prok-khola": [
-      {
-        "slug": "chilime",
-        "title": "Chilime",
-        "category": "entities",
-        "context": "budhi-gandaki-prok-khola — 420 MW, pre-construction",
-        "target_exists": true
-      }
-    ],
     "kathmandupost-bhotekoshi-flood-tunnel-rescues-2026": [
       {
         "slug": "chilime",
         "title": "Chilime",
         "category": "entities",
-        "context": "…kathmandupost-bhotekoshi-flood-hydropower-damage-2026, kathmandupost-bhotekoshi-flood-tunnel-rescues-2026 and bhotekoshi-trishuli-flood-2026.",
+        "context": "…kathmandupost-bhotekoshi-flood-hydropower-damage-2026, kathmandupost-bhotekoshi-flood-tunnel-rescues-2026",
         "target_exists": true
       },
       {
         "slug": "rasuwagadhi",
         "title": "Rasuwagadhi",
         "category": "entities",
-        "context": "…kathmandupost-bhotekoshi-flood-hydropower-damage-2026, kathmandupost-bhotekoshi-flood-tunnel-rescues-2026 and the event page bhotekoshi-trishuli-flood-2026.",
+        "context": "…kathmandupost-bhotekoshi-flood-hydropower-damage-2026, kathmandupost-bhotekoshi-flood-tunnel-rescues-2026",
         "target_exists": true
       },
       {
@@ -22264,6 +22283,15 @@
         "title": "Bhotekoshi–Trishuli Flood 2026",
         "category": "syntheses",
         "context": "kathmandupost-bhotekoshi-flood-tunnel-rescues-2026",
+        "target_exists": true
+      }
+    ],
+    "budhi-gandaki-prok-khola": [
+      {
+        "slug": "chilime",
+        "title": "Chilime",
+        "category": "entities",
+        "context": "budhi-gandaki-prok-khola — 420 MW, pre-construction",
         "target_exists": true
       }
     ],
@@ -23182,22 +23210,6 @@
         "target_exists": true
       }
     ],
-    "kali-gandaki-a-adb-evaluation": [
-      {
-        "slug": "kali-gandaki-a",
-        "title": "Kali Gandaki A",
-        "category": "entities",
-        "context": "…the table comes from a compilation that includes Wikipedia (kali-gandaki-a-adb-evaluation) and conflicts with NEA's figures; see Limitations & Contro…",
-        "target_exists": true
-      },
-      {
-        "slug": "kali-gandaki-kowan",
-        "title": "Kali Gandaki Kowan",
-        "category": "entities",
-        "context": "…ing), the main local precedent for building in this valley (kali-gandaki-a-adb-evaluation).",
-        "target_exists": true
-      }
-    ],
     "claim-pror-not-storage": [
       {
         "slug": "kali-gandaki-a",
@@ -23253,6 +23265,22 @@
         "title": "Installed MW, Energy, Seasonality, and Firm Power Are Routinely Conflated",
         "category": "claims",
         "context": "…ily pondage shifts energy within a day, not across seasons (claim-pror-not-storage).",
+        "target_exists": true
+      }
+    ],
+    "kali-gandaki-a-adb-evaluation": [
+      {
+        "slug": "kali-gandaki-a",
+        "title": "Kali Gandaki A",
+        "category": "entities",
+        "context": "…n of energy, averaging 600 GWh/year between 2002 and 2010\" (kali-gandaki-a-adb-evaluation). Its own economic table shows annual net sales of 400 to 5…",
+        "target_exists": true
+      },
+      {
+        "slug": "kali-gandaki-kowan",
+        "title": "Kali Gandaki Kowan",
+        "category": "entities",
+        "context": "…ing), the main local precedent for building in this valley (kali-gandaki-a-adb-evaluation).",
         "target_exists": true
       }
     ],
@@ -23492,12 +23520,49 @@
         "target_exists": true
       }
     ],
+    "likhu-cascade": [
+      {
+        "slug": "khimti-i",
+        "title": "Khimti -I",
+        "category": "entities",
+        "context": "…w Khimti serves Upper Tamakoshi, the four Likhu plants (see likhu-cascade for capacity bases) and Madhya Bhotekoshi; NEA describes th…",
+        "target_exists": true
+      },
+      {
+        "slug": "likhu-1",
+        "title": "Likhu -1",
+        "category": "entities",
+        "context": "likhu-cascade — cascade overview",
+        "target_exists": true
+      },
+      {
+        "slug": "likhu-2",
+        "title": "Likhu -2",
+        "category": "entities",
+        "context": "likhu-cascade — cascade overview",
+        "target_exists": true
+      },
+      {
+        "slug": "likhu-khola-a",
+        "title": "Likhu Khola 'A",
+        "category": "entities",
+        "context": "likhu-cascade — cascade overview and corridor context",
+        "target_exists": true
+      },
+      {
+        "slug": "likhu-4",
+        "title": "Likhu-4",
+        "category": "entities",
+        "context": "likhu-cascade — cascade overview",
+        "target_exists": true
+      }
+    ],
     "likhu-1": [
       {
         "slug": "khimti-i",
         "title": "Khimti -I",
         "category": "entities",
-        "context": "…nd the New Khimti transformer capacity history is disputed (likhu-1) |",
+        "context": "…the 100 to 200 MVA upgrade still in progress in July 2026 (likhu-1) |",
         "target_exists": true
       },
       {
@@ -23518,7 +23583,7 @@
         "slug": "likhu-cascade",
         "title": "Likhu Cascade",
         "category": "entities",
-        "context": "| likhu-1 | 77.0 | Under construction | Solukhumbu |",
+        "context": "| likhu-1 | 77.0 | Operating | Solukhumbu |",
         "target_exists": true
       },
       {
@@ -23562,7 +23627,7 @@
         "slug": "likhu-cascade",
         "title": "Likhu Cascade",
         "category": "entities",
-        "context": "| likhu-2 | 55.0 | Under construction | Solukhumbu |",
+        "context": "| likhu-2 | 55.0 (52.465 in NEA's annex) | Operating | Solukhumbu |",
         "target_exists": true
       },
       {
@@ -23576,7 +23641,7 @@
         "slug": "likhu-4",
         "title": "Likhu-4",
         "category": "entities",
-        "context": "…y increase is disputed between sources (see likhu-1 and likhu-2), so that statement is not repeated here.",
+        "context": "likhu-1 and likhu-2 — sibling plants and the shared evacuation node",
         "target_exists": true
       },
       {
@@ -23650,7 +23715,7 @@
         "slug": "likhu-cascade",
         "title": "Likhu Cascade",
         "category": "entities",
-        "context": "| likhu-4 | 52.4 | Under construction | Ramechhap |",
+        "context": "| likhu-4 | 52.4 | Operating | Ramechhap |",
         "target_exists": true
       },
       {
@@ -23680,7 +23745,7 @@
         "slug": "likhu-cascade",
         "title": "Likhu Cascade",
         "category": "entities",
-        "context": "| likhu-khola-a | 29.04 | Operating | Solukhumbu |",
+        "context": "| likhu-khola-a | 51.0 (29.04 in NEA's annex) | Operating | Solukhumbu |",
         "target_exists": true
       }
     ],
@@ -23907,36 +23972,6 @@
         "title": "Likhu-4",
         "category": "entities",
         "context": "…V line — khimti-dhalkebar-corridor | Stated in source | likhu-cascade-research-compilation (Key data extracted, Cascade bullet (all four plants share…",
-        "target_exists": true
-      }
-    ],
-    "likhu-cascade": [
-      {
-        "slug": "likhu-1",
-        "title": "Likhu -1",
-        "category": "entities",
-        "context": "likhu-cascade — cascade overview",
-        "target_exists": true
-      },
-      {
-        "slug": "likhu-2",
-        "title": "Likhu -2",
-        "category": "entities",
-        "context": "likhu-cascade — cascade overview",
-        "target_exists": true
-      },
-      {
-        "slug": "likhu-khola-a",
-        "title": "Likhu Khola 'A",
-        "category": "entities",
-        "context": "likhu-cascade — cascade overview and corridor context",
-        "target_exists": true
-      },
-      {
-        "slug": "likhu-4",
-        "title": "Likhu-4",
-        "category": "entities",
-        "context": "likhu-cascade — cascade overview",
         "target_exists": true
       }
     ],
@@ -24710,7 +24745,7 @@
         "slug": "nilgiri-khola-ii",
         "title": "Nilgiri Khola-II Cascade",
         "category": "entities",
-        "context": "…ists the 38 MW plant also in Myagdi, while the sibling page nilgiri-khola places N1 in Mustang. District is unresolved.",
+        "context": "…Naxa map snapshot placed N1 in Mustang; that was wrong and nilgiri-khola now says Myagdi.",
         "target_exists": true
       }
     ],
@@ -25046,7 +25081,7 @@
         "slug": "super-dordi-kha-hydropower-project",
         "title": "Super Dordi Kha Hydropower Project",
         "category": "entities",
-        "context": "…er\". On the same Dordi river, upper-dordi-a (25 MW) and dordi-khola (27 MW) are separate projects. Super Dordi Kha (54 MW in NE…",
+        "context": "…er\". On the same Dordi river, upper-dordi-a (25 MW) and dordi-khola (27 MW) are separate projects. Super Dordi Kha (54 MW in bo…",
         "target_exists": true
       },
       {
@@ -26183,7 +26218,7 @@
         "slug": "master-thesis",
         "title": "Master Thesis",
         "category": "syntheses",
-        "context": "…works at Kulekhani I and II but does not explain the drop (unresolved-questions).",
+        "context": "…se, with the split between causes unknown (kulekhani-i, unresolved-questions).",
         "target_exists": true
       },
       {

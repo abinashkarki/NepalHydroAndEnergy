@@ -24,7 +24,7 @@ images: []
 
 **Provenance**
 
-- Project specs: JICA Storage Master Plan Vol 2, Salient Features (W-06, p.10-119); total_cost_usd_m=jica-ipsdp-main-report-vol2 Annex 4 Table 4.1-1 (MP2014 project cost, 637.3 MUSD); as of 2026-12-01
+- Project specs: JICA Storage Master Plan Vol 2, Salient Features (W-06, p.10-119); total_cost_usd_m=jica-ipsdp-main-report-vol2 Annex 4 Table 4.1-1 (MP2014 project cost, 637.3 MUSD); design basis: this row is the JICA/NEA 2014 master-plan design (199.8 MW, 235.1 MCM effective storage, USD 637.3 M at 2014 prices). The current design is 156 MW with 323 MCM effective storage (IPSDP vol2 Annex 6 Table 6.4-1 No.4, SL-064, licence no. 1084: 156 MW, 90 m3/s design discharge, full supply level 970 m, 323 MCM effective storage; DoED survey application 8070, 156 MW) and has no published cost or energy figure, so none is recorded here; as of 2026-12-02
 
 <!-- generated:status:end -->
 
