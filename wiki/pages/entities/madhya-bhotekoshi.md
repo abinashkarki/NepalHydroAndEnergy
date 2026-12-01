@@ -28,7 +28,7 @@ Madhya Bhotekoshi (Middle Bhotekoshi) is a 102 MW run-of-river hydropower projec
 
 **Provenance**
 
-- Project specs: NEA Annual Report FY 2025/26 (Middle Bhotekoshi section, PDF p.118); DoED register; Sprint 2 (2026-11-25): salient features (RoR, 50.8 m3/s, 235 m gross head, 3x34 MW, 542.2 GWh; EPF debt) from NEA Annual Report FY 2024/25, Business Development Directorate sec. 6 Middle Bhotekoshi HEP, p. 86; PLF derived; as of 2026-11-25
+- Project specs: NEA Annual Report FY 2025/26 (Middle Bhotekoshi section, PDF p.118); DoED register; Sprint 2 (2026-11-25): salient features (RoR, 50.8 m3/s, 235 m gross head, 3x34 MW, 542.2 GWh; EPF debt) from NEA Annual Report FY 2024/25, Business Development Directorate sec. 6 Middle Bhotekoshi HEP, p. 86; PLF derived; turbine_type=vertical Francis: ANDRITZ Hydro (equipment supplier) Hydronews no. 27, https://www.andritz.com/hydro-en/hydronews/27/hy-news-27-06-midlle-bhotekoshi-hydro; that article prints 3 x 35 MW units while unit_capacity_mw=34 was kept from the NEA report, so the 1 MW difference is unresolved; as of 2026-12-02
 - DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
 
 <!-- generated:status:end -->
@@ -94,7 +94,7 @@ _Connection points last checked 2026-12-02. Only connections stated in a cited s
 
 - \* PLF computed from delivered GWh and installed MW over 8,760 h; source rows without a stated PLF.
 - † Design energy taken from the project specs table, not the source row.
-- Locators: FY 2025/26: NEA FY2025/26 report PDF p.117 (printed p.107), Middle Bhotekoshi section
+- Locators: FY 2025/26: NEA FY2025/26 report PDF p.117 (printed p.107), Middle Bhotekoshi section; financial columns: NEPSE Trading web page of the company Q4 filing https://nepsetrading.com/announcements/madhya-bhotekoshi-jalavidyut-q4-financial-report (columns mislabelled two years behind; matches tearsheet Q4 2082/83), secondary and unaudited
 
 <!-- generated:performance:end -->
 

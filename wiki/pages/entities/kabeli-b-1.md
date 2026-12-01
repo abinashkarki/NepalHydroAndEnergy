@@ -22,7 +22,7 @@ page_quality: record
 
 **Provenance**
 
-- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 98, COD 2076-07-23 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 179; Sprint 2 (2026-11-25): RoR, 710 km2 catchment, contracted 141.74 MU (22.89 dry / 118.86 wet) at 64.72% PLF, PPA 4.80/8.40 NPR/kWh, COD 9 Nov 2019 from CARE Ratings Nepal, Arun Kabeli Power Ltd issuer/bank-facility rating reaffirmed (Oct 2026); dry share derived; as of 2026-11-25
+- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 98, COD 2076-07-23 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 179; Sprint 2 (2026-11-25): RoR, 710 km2 catchment, contracted 141.74 MU (22.89 dry / 118.86 wet) at 64.72% PLF, PPA 4.80/8.40 NPR/kWh, COD 9 Nov 2019 from CARE Ratings Nepal, Arun Kabeli Power Ltd issuer/bank-facility rating reaffirmed (Oct 2026); dry share derived; gross_head_m=93.7, num_units=2, unit_capacity_mw=12.5, turbine_type=horizontal Francis: ANDRITZ Hydro (equipment supplier) Hydronews no. 29, https://www.andritz.com/hydro-en/hydronews/hydro-news-29/hy-news-hn29-31-nepal-kabeli-b1-hydro (pre-commissioning supply description); as of 2026-12-02
 - DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
 
 <!-- generated:status:end -->

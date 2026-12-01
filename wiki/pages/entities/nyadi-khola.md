@@ -22,7 +22,7 @@ page_quality: record
 
 **Provenance**
 
-- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 83, COD 2079-01-27 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 179; project_type=RoR per Butwal Power Company bpc.com.np/projects/nyadi and Kathmandu Post 2017-03-24 (30 MW run-of-river) (checked 2026-12-01); as of 2026-12-01
+- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 83, COD 2079-01-27 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 179; project_type=RoR per Butwal Power Company bpc.com.np/projects/nyadi and Kathmandu Post 2017-03-24 (30 MW run-of-river) (checked 2026-12-01); gross_head_m=334.4, design_discharge_m3s=11.08, headrace_tunnel_km=3.84 (the BPC ground-breaking fact sheet prints 3,983 m), annual_design_energy_gwh=168.5: Butwal Power Company project page https://www.bpc.com.np/projects/nyadi (checked 2026-12-02); turbine and units not stated there; as of 2026-12-02
 - DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
 
 <!-- generated:status:end -->

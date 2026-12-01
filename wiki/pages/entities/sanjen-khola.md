@@ -28,7 +28,7 @@ Sanjen Khola is a 78 MW run-of-river hydropower project under construction on th
 
 **Provenance**
 
-- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 160, COD 2081-10-29 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 180; project_type: wiki page text; as of 2026-11-24
+- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 160, COD 2081-10-29 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 180; project_type: wiki page text; num_units=3, unit_capacity_mw=26, turbine_type=Pelton: ANDRITZ Hydro (equipment supplier) Hydronews local-news listing for Sanjen Khola (Jan 2021, 3 x 26 MW, 952 m head not stored because gross/net is unlabelled), https://www.andritz.com/hydro-en/about-andritz-hydro/locations/kathmandu-nepal/local-news-nepal; as of 2026-12-02
 - DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
 
 <!-- generated:status:end -->

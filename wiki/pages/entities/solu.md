@@ -22,7 +22,7 @@ page_quality: record
 
 **Provenance**
 
-- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 117, COD 2076-12-10 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 179; Sprint 2 (2026-11-25): RoR at Q40, PPA 4.80/8.40 NPR/kWh, 73:27 D/E (NPR 5,000 Mn cost) from ICRA Nepal, Upper Solu Hydro Electric Co. rationales (Jul 2024; withdrawal note Aug 2025); as of 2026-11-25
+- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 117, COD 2076-12-10 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 179; Sprint 2 (2026-11-25): RoR at Q40, PPA 4.80/8.40 NPR/kWh, 73:27 D/E (NPR 5,000 Mn cost) from ICRA Nepal, Upper Solu Hydro Electric Co. rationales (Jul 2024; withdrawal note Aug 2025); num_units=2, unit_capacity_mw=11.75, turbine_type=vertical Francis: ANDRITZ Hydro (equipment supplier) Hydronews no. 30 p.32 (Solu), https://www.andritz.com/resource/blob/74140/23d375554e41a312ee9437d0fbfa0f61/hy-hn30-27-solu-su-pan-1-hatillo-data.pdf; head not stored: ANDRITZ prints 218.66 m while other sources print 229.30 m, gross/net not labelled; as of 2026-12-02
 - DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
 
 <!-- generated:status:end -->

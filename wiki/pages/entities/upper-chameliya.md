@@ -22,7 +22,7 @@ page_quality: record
 
 **Provenance**
 
-- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 273, COD 2080-04-28 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 180; project_type=RoR per GEM wiki Upper_Chameliya_hydroelectric_plant (run-of-river, 3 x 14 MW) (checked 2026-12-01); as of 2026-12-01
+- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 273, COD 2080-04-28 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 180; project_type=RoR per GEM wiki Upper_Chameliya_hydroelectric_plant (run-of-river, 3 x 14 MW) (checked 2026-12-01); gross_head_m=215 (net 204.61 m), design_discharge_m3s=22.79 (40% exceedance), turbine_type=vertical Francis: Api Power Company project page https://apipower.com.np/projects/detail/3 (checked 2026-12-02); num_units left blank: the same page lists two units in the turbine spec but three 14 MW units in the narrative (the GEM wiki also says 3 x 14 MW); the page describes the 5 km headrace as a pipe, so headrace_tunnel_km is not set; as of 2026-12-02
 - DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
 
 <!-- generated:status:end -->

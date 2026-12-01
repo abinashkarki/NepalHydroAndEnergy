@@ -75,14 +75,12 @@ Fewa (DoED: Phewa) is a 1 MW NEA-owned canal-drop plant below Phewa Lake in Pokh
 
 ### Ownership
 
-- Owner / developer: Nepal Electricity Authority
-- Company slug: `nepal-electricity-authority`
+- Owner / developer: [[nea|Nepal Electricity Authority]]
 
-Other plants by this owner:
+Other plants owned by this company:
 
 - [[tamor-storage]] — 200 MW, survey / study
 - [[kali-gandaki-a]] — 144 MW, operating
-- [[kulekhani-cascade]] — 106 MW, operating
 - [[madhya-marsyangdi]] — 70 MW, operating
 - [[marsyangdi]] — 69 MW, operating
 - [[kulekhani-i]] — 60 MW, operating
@@ -100,8 +98,6 @@ Other plants by this owner:
 - [[panauti]] — 2.4 MW, operating
 - [[seti-pokhara]] — 1.5 MW, operating
 - [[sundarijal]] — 0.97 MW, operating
-
-_Grouped by `owner_company_slug`._
 
 <!-- generated:owner:end -->
 
@@ -125,8 +121,6 @@ _Grouped by `owner_company_slug`._
 
 - † Design energy taken from the project specs table, not the source row.
 - Locators: FY 2017/18: PDF p.43 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2074/75; design generation column same row · FY 2018/19: PDF p.44 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2075/76; design generation column same row · FY 2019/20: PDF p.44 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2076/77; design generation column same row · FY 2020/21: PDF p.44 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2077/78; design generation column same row · FY 2021/22: PDF p.200 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2078/79; design generation column same row · FY 2022/23: PDF p.200 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2079/80; design generation column same row · FY 2023/24: PDF p.200 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2080/81; design generation column same row · FY 2024/25: PDF p.155 Generation Directorate monthly energy generation table (Total Actual, MWh); capacity p.154 · FY 2025/26: PDF p.186 Generation Directorate monthly energy generation table (Total Actual, MWh); capacity p.185; design generation plant fact-sheet p.33
-
-_Sources: `data/plant_annual_generation.csv`, `data/nepse_hydro_performance.csv`._
 
 <!-- generated:performance:end -->
 

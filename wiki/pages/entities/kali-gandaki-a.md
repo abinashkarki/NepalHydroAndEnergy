@@ -54,7 +54,7 @@ looks like — and also what two decades of wear do to one.
 
 **Provenance**
 
-- Project specs: ADB evaluation documents; design_discharge_m3s=nea-annual-report-fy2025-26 PDF p.187 (NEA power-station salient table): 47 m3/s per unit x 3 units; as of 2026-12-01
+- Project specs: ADB evaluation documents; design_discharge_m3s=nea-annual-report-fy2025-26 PDF p.187 (NEA power-station salient table): 47 m3/s per unit x 3 units; design-energy check: nea-annual-report-fy2025-26 PDF p.25 prints 842 GWh and p.187 prints 842.6 GWh while annual_design_energy_gwh=860 comes from the earlier ADB figure; left unchanged and flagged as unresolved; as of 2026-12-02
 - DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
 
 <!-- generated:status:end -->
@@ -112,7 +112,17 @@ Other plants owned by this company:
 - [[kulekhani-ii]] — 32 MW, operating
 - [[chameliya-hydropower]] — 30 MW, operating
 - [[trishuli]] — 24 MW, operating
+- [[devighat]] — 15 MW, operating
+- [[gandak]] — 15 MW, operating
+- [[modi-khola-nea]] — 14.8 MW, operating
 - [[kulekhani-iii]] — 14 MW, operating
+- [[sunkoshi-nea]] — 10.05 MW, operating
+- [[puwa-khola]] — 6.2 MW, operating
+- [[chatara]] — 3.2 MW, operating
+- [[panauti]] — 2.4 MW, operating
+- [[seti-pokhara]] — 1.5 MW, operating
+- [[fewa]] — 1 MW, operating
+- [[sundarijal]] — 0.97 MW, operating
 
 <!-- generated:owner:end -->
 

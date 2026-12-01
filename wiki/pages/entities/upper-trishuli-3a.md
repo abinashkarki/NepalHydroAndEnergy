@@ -78,7 +78,17 @@ Other plants owned by this company:
 - [[kulekhani-ii]] — 32 MW, operating
 - [[chameliya-hydropower]] — 30 MW, operating
 - [[trishuli]] — 24 MW, operating
+- [[devighat]] — 15 MW, operating
+- [[gandak]] — 15 MW, operating
+- [[modi-khola-nea]] — 14.8 MW, operating
 - [[kulekhani-iii]] — 14 MW, operating
+- [[sunkoshi-nea]] — 10.05 MW, operating
+- [[puwa-khola]] — 6.2 MW, operating
+- [[chatara]] — 3.2 MW, operating
+- [[panauti]] — 2.4 MW, operating
+- [[seti-pokhara]] — 1.5 MW, operating
+- [[fewa]] — 1 MW, operating
+- [[sundarijal]] — 0.97 MW, operating
 
 <!-- generated:owner:end -->
 

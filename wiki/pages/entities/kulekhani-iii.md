@@ -33,7 +33,7 @@ page_quality: brief
 
 **Provenance**
 
-- Project specs: NEA Annual Report FY 2024/25 (Generation Directorate station summary table and station narratives pp. 13-14); NEA Annual Report FY 2025/26 Generation O&M section; cascade of KL-I and KL-II plus Khani Khola flow; 40.85 GWh annual generation (narrative; the station table prints 43.3, unresolved); gross head 103.70 m; commissioned 2019. Discharge not entered (table value 16 m3/s may be per unit).; as of 2026-12-01
+- Project specs: NEA Annual Report FY 2024/25 (Generation Directorate station summary table and station narratives pp. 13-14); NEA Annual Report FY 2025/26 Generation O&M section; cascade of KL-I and KL-II plus Khani Khola flow; 40.85 GWh annual generation (narrative; the station table prints 43.3, unresolved); gross head 103.70 m; commissioned 2019. Discharge not entered (table value 16 m3/s may be per unit).; gross_head_m corrected from 103.7 to 109.8 (net 103.17 m): nea-annual-report-fy2025-26 PDF p.187; unit_capacity_mw=7 (2 units), turbine_type=Francis: nea-annual-report-fy2025-26 PDF p.30; design_discharge_m3s left blank: p.187 prints 16 m3/s under a 'per unit' column header but 16 m3/s total is the physically consistent reading for 14 MW at about 103 m, so it is not stored; as of 2026-12-02
 
 <!-- generated:status:end -->
 
@@ -68,6 +68,16 @@ Other plants owned by this company:
 - [[kulekhani-ii]] — 32 MW, operating
 - [[chameliya-hydropower]] — 30 MW, operating
 - [[trishuli]] — 24 MW, operating
+- [[devighat]] — 15 MW, operating
+- [[gandak]] — 15 MW, operating
+- [[modi-khola-nea]] — 14.8 MW, operating
+- [[sunkoshi-nea]] — 10.05 MW, operating
+- [[puwa-khola]] — 6.2 MW, operating
+- [[chatara]] — 3.2 MW, operating
+- [[panauti]] — 2.4 MW, operating
+- [[seti-pokhara]] — 1.5 MW, operating
+- [[fewa]] — 1 MW, operating
+- [[sundarijal]] — 0.97 MW, operating
 
 <!-- generated:owner:end -->
 

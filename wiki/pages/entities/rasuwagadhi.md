@@ -24,7 +24,7 @@ Rasuwagadhi is a 111 MW Bhote Koshi run-of-river project in Rasuwa, developed wi
 
 **Provenance**
 
-- Project specs: NEA Annual Report FY 2025/26 (Rasuwagadhi section, PDF p.130); DoED register (flood-damaged Aug 2026); project_type: NEA Annual Report FY 2025/26 p.119 key features: "Project Type: Run-of-River (ROR)"; as of 2026-11-24
+- Project specs: NEA Annual Report FY 2025/26 (Rasuwagadhi section, PDF p.130); DoED register (flood-damaged Aug 2026); project_type: NEA Annual Report FY 2025/26 p.119 key features: "Project Type: Run-of-River (ROR)"; design_discharge_m3s=80 (design flow Q40): nea-annual-report-fy2025-26 PDF p.130 key features; as of 2026-12-02
 - DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
 
 <!-- generated:status:end -->

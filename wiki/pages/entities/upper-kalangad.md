@@ -22,7 +22,7 @@ page_quality: record
 
 **Provenance**
 
-- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 152, COD 2079-11-06 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 180; project_type=RoR per nwrmap.info/hydropower/upper-kalangad (38.46 MW run-of-river, Bajhang) (checked 2026-12-01); as of 2026-12-01
+- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 152, COD 2079-11-06 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 180; project_type=RoR per nwrmap.info/hydropower/upper-kalangad (38.46 MW run-of-river, Bajhang) (checked 2026-12-01); num_units=3, unit_capacity_mw=12.82: ANDRITZ Hydro (equipment supplier) Hydronews local-news listing for Upper Kalanga (May 2023, 3 x 12.82 MW), https://www.andritz.com/hydro-en/about-andritz-hydro/locations/kathmandu-nepal/local-news-nepal; as of 2026-12-02
 - DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
 
 <!-- generated:status:end -->

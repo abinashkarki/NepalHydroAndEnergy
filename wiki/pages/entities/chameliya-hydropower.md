@@ -23,7 +23,7 @@ page_quality: brief
 
 **Provenance**
 
-- Project specs: NEA Generation Directorate report; as of 2026-11-24
+- Project specs: NEA Generation Directorate report; num_units=2, unit_capacity_mw=15, turbine_type=Francis: nea-annual-report-fy2025-26 PDF p.28; gross head 103.70 m (net 94 m) confirmed by nea-annual-report-fy2025-26 PDF p.187; design_discharge_m3s kept at 36 from the earlier NEA generation report: p.187 prints 17.5 m3/s per unit x 2 = 35, an unresolved 1 m3/s difference; as of 2026-12-02
 - DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
 
 <!-- generated:status:end -->
@@ -90,7 +90,17 @@ Other plants owned by this company:
 - [[upper-trishuli-3a]] — 60 MW, operating
 - [[kulekhani-ii]] — 32 MW, operating
 - [[trishuli]] — 24 MW, operating
+- [[devighat]] — 15 MW, operating
+- [[gandak]] — 15 MW, operating
+- [[modi-khola-nea]] — 14.8 MW, operating
 - [[kulekhani-iii]] — 14 MW, operating
+- [[sunkoshi-nea]] — 10.05 MW, operating
+- [[puwa-khola]] — 6.2 MW, operating
+- [[chatara]] — 3.2 MW, operating
+- [[panauti]] — 2.4 MW, operating
+- [[seti-pokhara]] — 1.5 MW, operating
+- [[fewa]] — 1 MW, operating
+- [[sundarijal]] — 0.97 MW, operating
 
 <!-- generated:owner:end -->
 

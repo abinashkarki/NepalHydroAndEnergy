@@ -564,6 +564,10 @@
         "title": "Chandranigahpur Solar Project"
       },
       {
+        "slug": "chatara",
+        "title": "Chatara"
+      },
+      {
         "slug": "chera-1",
         "title": "Chera-1"
       },
@@ -586,6 +590,10 @@
       {
         "slug": "ddb-saurya",
         "title": "DDB Saurya Vidyut Aayojana"
+      },
+      {
+        "slug": "devighat",
+        "title": "Devighat"
       },
       {
         "slug": "dhalkebar-muzaffarpur",
@@ -630,6 +638,14 @@
       {
         "slug": "erc",
         "title": "Electricity Regulatory Commission (ERC)"
+      },
+      {
+        "slug": "fewa",
+        "title": "Fewa"
+      },
+      {
+        "slug": "gandak",
+        "title": "Gandak"
       },
       {
         "slug": "gandaki-basin",
@@ -924,6 +940,10 @@
         "title": "Mithila Solar PV Electric Project (Eco Power, 10 MWp)"
       },
       {
+        "slug": "modi-khola-nea",
+        "title": "Modi Khola (NEA)"
+      },
+      {
         "slug": "modi-lekhnath-132kv",
         "title": "New Modi\u2013Lekhnath 132 kV Transmission Line"
       },
@@ -1000,6 +1020,10 @@
         "title": "Nyadi Khola"
       },
       {
+        "slug": "panauti",
+        "title": "Panauti"
+      },
+      {
         "slug": "pancheshwar",
         "title": "Pancheshwar Multipurpose Project"
       },
@@ -1014,6 +1038,10 @@
       {
         "slug": "purbi-chitwan-132kv-substation",
         "title": "Purbi Chitwan 132 kV Substation"
+      },
+      {
+        "slug": "puwa-khola",
+        "title": "Puwa Khola (NEA)"
       },
       {
         "slug": "rahughat-mangale",
@@ -1068,6 +1096,10 @@
         "title": "Seti Khola HPP (Kaski, 25 MW)"
       },
       {
+        "slug": "seti-pokhara",
+        "title": "Seti (Pokhara)"
+      },
+      {
         "slug": "shivasatakshi-jhapa",
         "title": "Grid Connected Solar Project, Shivasatakshi Jhapa"
       },
@@ -1098,6 +1130,14 @@
       {
         "slug": "sun-koshi-no-3",
         "title": "Sun Koshi No.3"
+      },
+      {
+        "slug": "sundarijal",
+        "title": "Sundarijal"
+      },
+      {
+        "slug": "sunkoshi-nea",
+        "title": "Sunkoshi (NEA)"
       },
       {
         "slug": "super-dordi-kha-hydropower-project",
@@ -2112,12 +2152,14 @@
     "chameliya-hydropower",
     "chameliya-jauljibi-interconnection",
     "chandranigahpur-solar",
+    "chatara",
     "chera-1",
     "chilime-trishuli-220kv-transmission-line",
     "chilime",
     "damak-godak-phidim-132kv",
     "dana-kushma-butwal-corridor",
     "ddb-saurya",
+    "devighat",
     "dhalkebar-muzaffarpur",
     "dhalkebar-solar-1mw",
     "dhalkebar-solar-3mw",
@@ -2129,6 +2171,8 @@
     "dudhkoshi-storage",
     "durbang-myagdi-khola",
     "erc",
+    "fewa",
+    "gandak",
     "gandaki-basin",
     "gorakhpur-butwal-interconnection",
     "hetauda-bharatpur-bardaghat-corridor",
@@ -2202,6 +2246,7 @@
     "mewa-khola-hydropower-project",
     "middle-tamor",
     "mithila-solar-dhanusha-10mwp",
+    "modi-khola-nea",
     "modi-lekhnath-132kv",
     "moewri",
     "morang-utility-solar",
@@ -2221,10 +2266,12 @@
     "nilgiri-khola",
     "noc",
     "nyadi-khola",
+    "panauti",
     "pancheshwar",
     "phukot-karnali",
     "pratappur-solar",
     "purbi-chitwan-132kv-substation",
+    "puwa-khola",
     "rahughat-mangale",
     "rahughat",
     "ramgram-solar",
@@ -2238,6 +2285,7 @@
     "sanjen-khola",
     "sanjen",
     "seti-khola-kaski",
+    "seti-pokhara",
     "shivasatakshi-jhapa",
     "simara-solar",
     "singati-khola-hydropower-project",
@@ -2246,6 +2294,8 @@
     "solu",
     "som-radha-krishna",
     "sun-koshi-no-3",
+    "sundarijal",
+    "sunkoshi-nea",
     "super-dordi-kha-hydropower-project",
     "super-madi",
     "super-mai-a",
@@ -2603,12 +2653,14 @@
     "chameliya-hydropower": "entities",
     "chameliya-jauljibi-interconnection": "entities",
     "chandranigahpur-solar": "entities",
+    "chatara": "entities",
     "chera-1": "entities",
     "chilime-trishuli-220kv-transmission-line": "entities",
     "chilime": "entities",
     "damak-godak-phidim-132kv": "entities",
     "dana-kushma-butwal-corridor": "entities",
     "ddb-saurya": "entities",
+    "devighat": "entities",
     "dhalkebar-muzaffarpur": "entities",
     "dhalkebar-solar-1mw": "entities",
     "dhalkebar-solar-3mw": "entities",
@@ -2620,6 +2672,8 @@
     "dudhkoshi-storage": "entities",
     "durbang-myagdi-khola": "entities",
     "erc": "entities",
+    "fewa": "entities",
+    "gandak": "entities",
     "gandaki-basin": "entities",
     "gorakhpur-butwal-interconnection": "entities",
     "hetauda-bharatpur-bardaghat-corridor": "entities",
@@ -2693,6 +2747,7 @@
     "mewa-khola-hydropower-project": "entities",
     "middle-tamor": "entities",
     "mithila-solar-dhanusha-10mwp": "entities",
+    "modi-khola-nea": "entities",
     "modi-lekhnath-132kv": "entities",
     "moewri": "entities",
     "morang-utility-solar": "entities",
@@ -2712,10 +2767,12 @@
     "nilgiri-khola": "entities",
     "noc": "entities",
     "nyadi-khola": "entities",
+    "panauti": "entities",
     "pancheshwar": "entities",
     "phukot-karnali": "entities",
     "pratappur-solar": "entities",
     "purbi-chitwan-132kv-substation": "entities",
+    "puwa-khola": "entities",
     "rahughat-mangale": "entities",
     "rahughat": "entities",
     "ramgram-solar": "entities",
@@ -2729,6 +2786,7 @@
     "sanjen-khola": "entities",
     "sanjen": "entities",
     "seti-khola-kaski": "entities",
+    "seti-pokhara": "entities",
     "shivasatakshi-jhapa": "entities",
     "simara-solar": "entities",
     "singati-khola-hydropower-project": "entities",
@@ -2737,6 +2795,8 @@
     "solu": "entities",
     "som-radha-krishna": "entities",
     "sun-koshi-no-3": "entities",
+    "sundarijal": "entities",
+    "sunkoshi-nea": "entities",
     "super-dordi-kha-hydropower-project": "entities",
     "super-madi": "entities",
     "super-mai-a": "entities",
@@ -3094,12 +3154,14 @@
     "chameliya-hydropower": "Chameliya Hydropower",
     "chameliya-jauljibi-interconnection": "Chameliya\u2013Jauljibi 220 kV Cross-Border Interconnection",
     "chandranigahpur-solar": "Chandranigahpur Solar Project",
+    "chatara": "Chatara",
     "chera-1": "Chera-1",
     "chilime-trishuli-220kv-transmission-line": "Chilime-Trishuli 220 kV Transmission Line",
     "chilime": "Chilime",
     "damak-godak-phidim-132kv": "Damak\u2013Godak\u2013Phidim 132 kV Corridor",
     "dana-kushma-butwal-corridor": "Dana\u2013Kushma\u2013New Butwal 220 kV Corridor",
     "ddb-saurya": "DDB Saurya Vidyut Aayojana",
+    "devighat": "Devighat",
     "dhalkebar-muzaffarpur": "Dhalkebar\u2013Muzaffarpur 400 kV Cross-Border Interconnection",
     "dhalkebar-solar-1mw": "Solar Power Project, Dhalkebar 11 kV S/S",
     "dhalkebar-solar-3mw": "Grid-Connected Solar Power Project, Dhalkebar 33 kV S/S",
@@ -3111,6 +3173,8 @@
     "dudhkoshi-storage": "Dudhkoshi Storage Hydroelectric Project",
     "durbang-myagdi-khola": "Durbang Myagdi Khola",
     "erc": "Electricity Regulatory Commission (ERC)",
+    "fewa": "Fewa",
+    "gandak": "Gandak",
     "gandaki-basin": "Gandaki Basin",
     "gorakhpur-butwal-interconnection": "Gorakhpur\u2013New Butwal 400 kV Cross-Border Interconnection",
     "hetauda-bharatpur-bardaghat-corridor": "Hetauda\u2013Bharatpur\u2013Bardaghat 220 kV Corridor",
@@ -3184,6 +3248,7 @@
     "mewa-khola-hydropower-project": "Mewa Khola Hydropower Project",
     "middle-tamor": "Middle Tamor",
     "mithila-solar-dhanusha-10mwp": "Mithila Solar PV Electric Project (Eco Power, 10 MWp)",
+    "modi-khola-nea": "Modi Khola (NEA)",
     "modi-lekhnath-132kv": "New Modi\u2013Lekhnath 132 kV Transmission Line",
     "moewri": "Ministry of Energy, Water Resources and Irrigation (MoEWRI)",
     "morang-utility-solar": "Utility Scale Solar PV, Grid Connected Solar Project, Morang",
@@ -3203,10 +3268,12 @@
     "nilgiri-khola": "Nilgiri Khola",
     "noc": "Nepal Oil Corporation (NOC)",
     "nyadi-khola": "Nyadi Khola",
+    "panauti": "Panauti",
     "pancheshwar": "Pancheshwar Multipurpose Project",
     "phukot-karnali": "Phukot Karnali",
     "pratappur-solar": "Solar PV Pratappur",
     "purbi-chitwan-132kv-substation": "Purbi Chitwan 132 kV Substation",
+    "puwa-khola": "Puwa Khola (NEA)",
     "rahughat-mangale": "Rahughat Mangale",
     "rahughat": "Rahughat",
     "ramgram-solar": "Grid Connected Solar PV Project, Ramgram",
@@ -3220,6 +3287,7 @@
     "sanjen-khola": "Sanjen Khola",
     "sanjen": "Sanjen",
     "seti-khola-kaski": "Seti Khola HPP (Kaski, 25 MW)",
+    "seti-pokhara": "Seti (Pokhara)",
     "shivasatakshi-jhapa": "Grid Connected Solar Project, Shivasatakshi Jhapa",
     "simara-solar": "Solar Power Project, Simara 11 kV S/S",
     "singati-khola-hydropower-project": "Singati Khola Hydropower Project",
@@ -3228,6 +3296,8 @@
     "solu": "Solu Hydropower Project",
     "som-radha-krishna": "Som Radha Krishna Solar Farm Project",
     "sun-koshi-no-3": "Sun Koshi No.3",
+    "sundarijal": "Sundarijal",
+    "sunkoshi-nea": "Sunkoshi (NEA)",
     "super-dordi-kha-hydropower-project": "Super Dordi Kha Hydropower Project",
     "super-madi": "Super Madi",
     "super-mai-a": "Super Mai-A HPP",
@@ -3444,5 +3514,5 @@
     "intervention-sebon-data-transparency": "Decision Dossier \u2014 Hydropower Securities Disclosure",
     "intervention-transmission-completion": "Decision Dossier \u2014 Hetauda\u2013Dhalkebar Completion and Community Resolution"
   },
-  "totalPages": 489
+  "totalPages": 499
 }

@@ -49,7 +49,7 @@ page_quality: brief
 
 **Provenance**
 
-- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 1_gtd, COD 2024-01-01 BS; NEA FY 2025/26 Annual Report, Generation Directorate "Summary of NEA Owned Power Plants" appendix p. 178 (type, design generation, runner, year); affected by the 26 Aug 2026 Bhotekoshi flood (Kathmandu Post, 30 Aug 2026), post-flood output not verified; as of 2026-11-24
+- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 1_gtd, COD 2024-01-01 BS; NEA FY 2025/26 Annual Report, Generation Directorate "Summary of NEA Owned Power Plants" appendix p. 178 (type, design generation, runner, year); affected by the 26 Aug 2026 Bhotekoshi flood (Kathmandu Post, 30 Aug 2026), post-flood output not verified; num_units=7 (nea-annual-report-fy2025-26 PDF p.28: six 3.5 MW units and one 3 MW unit, so unit_capacity_mw left blank); design_discharge_m3s=7.8 m3/s x 3 + 8.35 m3/s x 4 units = 56.8 (nea-annual-report-fy2025-26 PDF p.187); gross_head_m left blank: only an unlabelled 51.4 m head is printed; as of 2026-12-02
 - DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
 
 <!-- generated:status:end -->
@@ -86,7 +86,17 @@ Other plants owned by this company:
 - [[upper-trishuli-3a]] — 60 MW, operating
 - [[kulekhani-ii]] — 32 MW, operating
 - [[chameliya-hydropower]] — 30 MW, operating
+- [[devighat]] — 15 MW, operating
+- [[gandak]] — 15 MW, operating
+- [[modi-khola-nea]] — 14.8 MW, operating
 - [[kulekhani-iii]] — 14 MW, operating
+- [[sunkoshi-nea]] — 10.05 MW, operating
+- [[puwa-khola]] — 6.2 MW, operating
+- [[chatara]] — 3.2 MW, operating
+- [[panauti]] — 2.4 MW, operating
+- [[seti-pokhara]] — 1.5 MW, operating
+- [[fewa]] — 1 MW, operating
+- [[sundarijal]] — 0.97 MW, operating
 
 <!-- generated:owner:end -->
 
