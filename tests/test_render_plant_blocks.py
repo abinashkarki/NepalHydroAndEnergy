@@ -86,7 +86,7 @@ def make_data() -> rpb.PlantData:
             "source_note": "fixture note", "confidence": "low-medium", "verified_on": "2026-07-19",
         },
     }
-    d.known_slugs = {"nea-annual-report-fy2025-26", "doed-solar-power-plants-table", "sister-plant", "other-plant"}
+    d.known_slugs = {"nea-annual-report-fy2025-26", "doed-solar-power-plants-table", "sister-plant", "other-plant", "demo-ss"}
     d.plant_slugs = {SLUG, "sister-plant", "demo-solar"}
     d.overlay_by_slug = {SLUG: {
         "doed_status_display": "Generation licence", "doed_source_updated_on": "2026-07-02",
@@ -141,6 +141,16 @@ def make_data() -> rpb.PlantData:
                                   "nepse_ticker": "DPL", "listing_date": "2020-01-01", "parent_group": "Demo Group",
                                   "plants": "sister-plant"}}
     return d
+
+
+GRID_CONN = {SLUG: [
+        {"project_slug": SLUG, "substation_slug": "demo-ss", "substation_name": "Demo SS", "connection_voltage_kv": "132",
+         "line_name": "Demo-Hub, double circuit, 12 km", "corridor_slug": "other-plant", "basis": "stated",
+         "source_slug": "nea-annual-report-fy2025-26", "source_locator": "printed p.197", "verified_on": "2026-12-02"},
+        {"project_slug": SLUG, "substation_slug": "", "substation_name": "Unlisted SS", "connection_voltage_kv": "",
+         "line_name": "", "corridor_slug": "", "basis": "ppa-connection-point",
+         "source_slug": "", "source_locator": "", "verified_on": "2026-12-01"},
+]}
 
 
 def ctx_for(data: rpb.PlantData, slug: str = SLUG, text: str = PAGE, **specs_extra: str) -> rpb.Context:
@@ -219,6 +229,41 @@ class BlockGoldenTests(unittest.TestCase):
         self.assertIsNone(rpb.render_grid(ctx_for(self.data)))  # no grid_substation_slug -> no guess
         out = rpb.render_grid(ctx_for(self.data_grid, grid_substation_slug="demo-ss"))
         check_golden(self, "grid", out)
+
+    def test_grid_connections_csv_rows_render_with_links(self) -> None:
+        self.data.grid_conn = GRID_CONN
+        out = rpb.render_grid(ctx_for(self.data))
+        check_golden(self, "grid_connections", out)
+        self.assertIn("[[demo-ss]]", out)
+        self.assertIn("Unlisted SS", out)
+        self.assertNotIn("`", out)
+
+    def test_inferred_excluded_rows_are_not_loaded_or_rendered(self) -> None:
+        import csv
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            (Path(tmp) / "data").mkdir()
+            with (Path(tmp) / "data" / "plant_grid_connections.csv").open("w", newline="") as fh:
+                w = csv.DictWriter(fh, ["project_slug", "substation_name", "basis"])
+                w.writeheader()
+                w.writerow({"project_slug": "a", "substation_name": "X", "basis": "stated"})
+                w.writerow({"project_slug": "b", "substation_name": "Y", "basis": "inferred-excluded"})
+            gc = rpb.load_data(Path(tmp)).grid_conn
+        self.assertEqual(set(gc), {"a"})
+
+    def test_plant_grid_connections_csv_is_consistent(self) -> None:
+        rows = rpb.read_csv(ROOT / "data" / "plant_grid_connections.csv")
+        subs = {r["slug"] for r in rpb.read_csv(ROOT / "data" / "substation_specs.csv")}
+        cors = {r["slug"] for r in rpb.read_csv(ROOT / "data" / "corridor_specs.csv")}
+        self.assertTrue(rows)
+        for r in rows:
+            self.assertIn(r["basis"], {"stated", "ppa-connection-point", "inferred-excluded"}, r)
+            if r["substation_slug"]:
+                self.assertIn(r["substation_slug"], subs, r)
+            if r["corridor_slug"]:
+                self.assertIn(r["corridor_slug"], cors, r)
+            if r["basis"] != "inferred-excluded":
+                self.assertTrue(r["source_slug"] and r["source_locator"], r)
 
     def test_owner(self) -> None:
         check_golden(self, "owner", rpb.render_owner(ctx_for(self.data)))

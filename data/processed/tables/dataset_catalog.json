@@ -13,8 +13,8 @@
     "system-timeseries": "System indicators & time series"
   },
   "counts": {
-    "datasets": 53,
-    "csv": 38,
+    "datasets": 54,
+    "csv": 39,
     "geojson": 15
   },
   "datasets": [
@@ -400,6 +400,33 @@
       "last_verified_basis": "row verification dates",
       "license": "MIT (repository compilation); upstream public-source terms apply",
       "summary": "66–400 kV substations with voltage ratios, installed and pipeline MVA, status and precision-tagged coordinates."
+    },
+    {
+      "id": "plant-grid-connections",
+      "title": "Plant grid connection points",
+      "domain": "grid-substations",
+      "path": "data/plant_grid_connections.csv",
+      "format": "csv",
+      "rows": 32,
+      "columns": 10,
+      "column_names": [
+        "project_slug",
+        "substation_slug",
+        "substation_name",
+        "connection_voltage_kv",
+        "line_name",
+        "corridor_slug",
+        "basis",
+        "source_slug",
+        "source_locator",
+        "verified_on"
+      ],
+      "schema_path": "",
+      "companion_page_slug": "data-substation-inventory",
+      "last_verified": "2026-12-02",
+      "last_verified_basis": "row verification dates",
+      "license": "MIT (repository compilation); upstream public-source terms apply",
+      "summary": "Which substation and line each plant evacuates through, with the printed source page; only stated connections, name-only matches are listed as excluded."
     },
     {
       "id": "corridor-specs",
@@ -790,7 +817,7 @@
       "path": "data/flood_2026_08_impact_register.csv",
       "format": "csv",
       "rows": 18,
-      "columns": 13,
+      "columns": 14,
       "column_names": [
         "match_name",
         "project",
@@ -804,7 +831,8 @@
         "impact_summary",
         "people_note",
         "sources",
-        "as_of"
+        "as_of",
+        "project_slug"
       ],
       "schema_path": "",
       "companion_page_slug": "bhotekoshi-trishuli-flood-2026",
@@ -820,7 +848,7 @@
       "path": "data/glof_dangerous_lakes.csv",
       "format": "csv",
       "rows": 21,
-      "columns": 21,
+      "columns": 23,
       "column_names": [
         "lake_id",
         "lake_name",
@@ -842,7 +870,9 @@
         "source_locator",
         "confidence",
         "verified_on",
-        "notes"
+        "notes",
+        "exposure_basis",
+        "exposure_source"
       ],
       "schema_path": "",
       "companion_page_slug": "glof-risk",

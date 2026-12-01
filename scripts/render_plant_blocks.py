@@ -125,6 +125,7 @@ class PlantData:
     hazard_events: dict[str, list[dict]] = field(default_factory=dict)
     glof_by_slug: dict[str, list[dict]] = field(default_factory=dict)
     substations: dict[str, dict] = field(default_factory=dict)
+    grid_conn: dict[str, list[dict]] = field(default_factory=dict)
     corridors: dict[str, list[dict]] = field(default_factory=dict)
     companies: dict[str, dict] = field(default_factory=dict)
     company_by_plant: dict[str, dict] = field(default_factory=dict)
@@ -132,6 +133,12 @@ class PlantData:
     plant_slugs: set[str] = field(default_factory=set)
     source_titles: dict[str, str] = field(default_factory=dict)
     aliases: dict[str, str] = field(default_factory=dict)
+
+
+# Only these bases are rendered; "inferred-excluded" rows document name-only
+# matches that were deliberately not published.
+GRID_RENDER_BASES = {"stated", "ppa-connection-point"}
+GRID_BASIS_LABEL = {"stated": "Stated in source", "ppa-connection-point": "PPA connection point"}
 
 
 def index_by(rows: list[dict], key: str) -> dict[str, list[dict]]:
@@ -252,6 +259,9 @@ def load_data(root: Path = ROOT) -> PlantData:
         for s in split_list(r.get("downstream_hydro_exposure")):
             pd.glof_by_slug.setdefault(s, []).append(r)
     pd.substations = {r["slug"]: r for r in read_csv(d / "substation_specs.csv") if r.get("slug")}
+    pd.grid_conn = index_by(
+        [r for r in read_csv(d / "plant_grid_connections.csv") if r.get("basis") in GRID_RENDER_BASES],
+        "project_slug")
     pd.corridors = index_by(read_csv(d / "corridor_specs.csv"), "slug")
     for r in read_csv(d / "listed_hydro_companies.csv"):
         if r.get("company_slug"):
@@ -649,7 +659,7 @@ def render_hazards(ctx: Context) -> str | None:
 
 def _sub_line(slug: str, data: PlantData) -> str:
     sub = data.substations.get(slug)
-    label = f"[[{slug}]]" if slug in data.known_slugs else f"`{slug}`"
+    label = f"[[{slug}]]" if slug in data.known_slugs else slug
     if not sub:
         return f"- Evacuating substation: {label}"
     bits = [sub.get("substation_name") or slug]
@@ -669,7 +679,7 @@ def _corridor_lines(sub: dict, data: PlantData) -> list[str]:
     out = []
     for cslug in split_list(sub.get("corridor_slugs")):
         segs = data.corridors.get(cslug, [])
-        label = f"[[{cslug}]]" if cslug in data.known_slugs else f"`{cslug}`"
+        label = f"[[{cslug}]]" if cslug in data.known_slugs else cslug
         if not segs:
             out.append(f"- Line: {label}")
             continue
@@ -680,6 +690,13 @@ def _corridor_lines(sub: dict, data: PlantData) -> list[str]:
         )
         out.append(f"- Line: {label} — {names}")
     return out
+
+
+PUBLIC_GRID_BASIS = {
+    "grid_substation_slug in project specs": "substation recorded in the project specifications",
+    "substation named in solar_project_specs.csv": "substation named in the solar project record",
+    "plant named explicitly in substation_specs.csv notes": "plant named explicitly in the substation record",
+}
 
 
 def find_explicit_grid(ctx: Context) -> tuple[list[str], str]:
@@ -704,14 +721,41 @@ def find_explicit_grid(ctx: Context) -> tuple[list[str], str]:
     return hits, "plant named explicitly in substation_specs.csv notes"
 
 
+def _render_grid_connections(ctx: Context, rows: list[dict]) -> str:
+    d = ctx.data
+    body = []
+    for r in rows:
+        sub = r.get("substation_slug", "")
+        name = cell(r.get("substation_name") or (d.substations.get(sub, {}).get("substation_name", "")) or sub)
+        sub_cell = f"[[{sub}]] ({name})" if sub and sub in d.known_slugs else name
+        line = cell(r.get("line_name")) or "—"
+        cor = r.get("corridor_slug", "")
+        if cor and cor in d.known_slugs:
+            line += f" — [[{cor}]]"
+        src = link_source(r.get("source_slug", ""), d) or "—"
+        if r.get("source_locator"):
+            src += f" ({cell(r['source_locator'])})"
+        body.append([sub_cell, cell(r.get("connection_voltage_kv")) or "—", line,
+                     GRID_BASIS_LABEL.get(r.get("basis", ""), cell(r.get("basis"))), src])
+    verified = max((r.get("verified_on", "") for r in rows), default="")
+    lines = ["### Grid evacuation", ""]
+    lines += table(["Substation", "kV", "Line / corridor", "Basis", "Source"], body)
+    if verified:
+        lines += ["", f"_Connection points last checked {verified}. Only connections stated in a cited source are shown._"]
+    return "\n".join(lines)
+
+
 def render_grid(ctx: Context) -> str | None:
     d = ctx.data
+    conn = d.grid_conn.get(ctx.slug)
+    if conn:
+        return _render_grid_connections(ctx, conn)
     subs, basis = find_explicit_grid(ctx)
     if not subs:
         if ctx.solar and ctx.solar.get("substation"):
             lines = ["### Grid evacuation", "",
                      f"- Interconnection substation (name as given in the solar record): {cell(ctx.solar['substation'])}",
-                     "", "_Source: `data/solar_project_specs.csv`; not matched to a row in the substation registry._"]
+                     "", "_Source: the solar project registry record; not matched to a row in the substation registry._"]
             return "\n".join(lines)
         return None
     lines = ["### Grid evacuation", ""]
@@ -722,7 +766,7 @@ def render_grid(ctx: Context) -> str | None:
             lines += _corridor_lines(sub, d)
             if sub.get("source_slug"):
                 lines.append(f"  - Substation source: {link_source(sub['source_slug'], d)}")
-    lines += ["", f"_Join basis: {basis}._"]
+    lines += ["", f"_Basis: {PUBLIC_GRID_BASIS.get(basis, basis)}._"]
     return "\n".join(lines)
 
 
