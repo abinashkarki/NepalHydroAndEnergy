@@ -72,7 +72,9 @@ class CohortRows(unittest.TestCase):
         rows = rows_by_slug()
         # Arun Valley states a PPA COD but its plant is not mapped, so no actual COD and no slip.
         arun = rows["arun-valley-hydropower-development-co-limited"]
-        self.assertEqual((arun["actual_cod"], arun["slip"], arun["cost"], arun["eps"]), ("", "", "", ""))
+        self.assertEqual((arun["actual_cod"], arun["slip"], arun["cost"]), ("", "", ""))
+        # Its EPS cell is filled only from projected and reported EPS for the same fiscal year.
+        self.assertIn("(FY 2081/82)", arun["eps"])
         # Himalayan Power Partner's promise says "Not stated": no promised COD, so no offering-era slip.
         hppl = rows["himalayan-power-partner-limited"]
         self.assertEqual((hppl["promised_cod"], hppl["slip"]), ("", ""))
