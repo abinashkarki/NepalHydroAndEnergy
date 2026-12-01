@@ -52,6 +52,11 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import gen_wiki_stubs as gws  # noqa: E402
 import plant_classify as pc  # noqa: E402
 
+try:  # BS calendar converter; dates are shown AD-only when it is unavailable
+    import bs_date  # noqa: E402
+except ImportError:  # pragma: no cover
+    bs_date = None
+
 ROOT = Path(__file__).resolve().parent.parent
 ENTITIES = ROOT / "wiki" / "pages" / "entities"
 DATA = ROOT / "data"
@@ -125,6 +130,7 @@ class PlantData:
     hazard_events: dict[str, list[dict]] = field(default_factory=dict)
     glof_by_slug: dict[str, list[dict]] = field(default_factory=dict)
     substations: dict[str, dict] = field(default_factory=dict)
+    grid_conn: dict[str, list[dict]] = field(default_factory=dict)
     corridors: dict[str, list[dict]] = field(default_factory=dict)
     companies: dict[str, dict] = field(default_factory=dict)
     company_by_plant: dict[str, dict] = field(default_factory=dict)
@@ -132,6 +138,12 @@ class PlantData:
     plant_slugs: set[str] = field(default_factory=set)
     source_titles: dict[str, str] = field(default_factory=dict)
     aliases: dict[str, str] = field(default_factory=dict)
+
+
+# Only these bases are rendered; "inferred-excluded" rows document name-only
+# matches that were deliberately not published.
+GRID_RENDER_BASES = {"stated", "ppa-connection-point"}
+GRID_BASIS_LABEL = {"stated": "Stated in source", "ppa-connection-point": "PPA connection point"}
 
 
 def index_by(rows: list[dict], key: str) -> dict[str, list[dict]]:
@@ -238,17 +250,23 @@ def load_data(root: Path = ROOT) -> PlantData:
     pd.perf = normalise_perf_rows(read_csv(d / "plant_annual_generation.csv"),
                                   read_csv(d / "nepse_hydro_performance.csv"))
     for r in read_csv(d / "flood_2026_08_impact_register.csv"):
-        slug = (resolve_name_slug(r.get("match_name", ""), entity_slugs, pd.aliases)
-                or resolve_name_slug(r.get("project", ""), entity_slugs, pd.aliases))
+        # Prefer the curated project_slug column; fall back to exact name matching.
+        slug = r.get("project_slug", "")
+        if slug not in entity_slugs:
+            slug = (resolve_name_slug(r.get("match_name", ""), entity_slugs, pd.aliases)
+                    or resolve_name_slug(r.get("project", ""), entity_slugs, pd.aliases))
         if slug:
             pd.flood.setdefault(slug, []).append(r)
     pd.hazard_events = index_by(read_csv(d / "infrastructure_hazard_events.csv"), "asset_slug")
-    # GLOF: only an explicit lake -> plant join counts (downstream_hydro_exposure
-    # listing project slugs). There is no basin/river inference in this phase.
+    # GLOF: lake -> plant links come from downstream_hydro_exposure, labelled by
+    # exposure_basis (river-network-derived by scripts/derive_glof_downstream_exposure.py).
     for r in read_csv(d / "glof_dangerous_lakes.csv"):
         for s in split_list(r.get("downstream_hydro_exposure")):
             pd.glof_by_slug.setdefault(s, []).append(r)
     pd.substations = {r["slug"]: r for r in read_csv(d / "substation_specs.csv") if r.get("slug")}
+    pd.grid_conn = index_by(
+        [r for r in read_csv(d / "plant_grid_connections.csv") if r.get("basis") in GRID_RENDER_BASES],
+        "project_slug")
     pd.corridors = index_by(read_csv(d / "corridor_specs.csv"), "slug")
     for r in read_csv(d / "listed_hydro_companies.csv"):
         if r.get("company_slug"):
@@ -278,12 +296,27 @@ def link_source(slug: str, data: PlantData) -> str:
         return ""
     if slug in data.known_slugs:
         return f"[[{slug}]]"
-    return f"`{slug}`"
+    return cell(slug)
 
 
 def md_link(url: str, title: str) -> str:
     title = cell(title) or url
     return f"[{title}]({url})" if re.match(r"^https?://", url or "") else title
+
+
+ISO_DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+
+
+def fmt_date(value: str | None) -> str:
+    """'YYYY-MM-DD' -> 'YYYY-MM-DD (BS YYYY-MM-DD)' when the BS date is computable."""
+    v = (value or "").strip()
+    if bs_date is None or not ISO_DATE_RE.match(v):
+        return cell(v)
+    try:
+        y, m, d = bs_date.ad_to_bs(dt.date.fromisoformat(v))
+    except (ValueError, KeyError):
+        return cell(v)
+    return f"{v} (BS {y}-{m:02d}-{d:02d})"
 
 
 def table(headers: list[str], rows: list[list[str]]) -> list[str]:
@@ -311,6 +344,8 @@ class Context:
     solar: dict
     plant_class: str
     status: str
+    hand_topics: dict = field(default_factory=dict)
+    skip: set = field(default_factory=set)
 
 
 FRONT_RE = re.compile(r"\A---\n(.*?)\n---", re.DOTALL)
@@ -320,7 +355,7 @@ def parse_front(text: str) -> dict[str, str]:
     m = FRONT_RE.match(text)
     front = m.group(1) if m else ""
     out: dict[str, str] = {}
-    for key in ("title", "generator", "tags"):
+    for key in ("title", "generator", "tags", "plant_blocks_skip"):
         mm = re.search(rf"^{key}:\s*(.+?)\s*$", front, re.MULTILINE)
         out[key] = mm.group(1).strip().strip('"').strip("'") if mm else ""
     return out
@@ -345,6 +380,51 @@ def hand_headings(text: str) -> set[str]:
     return {norm_heading(h) for h in H2_RE.findall(body)}
 
 
+# Hand-written H2 headings that cover the same ground as a generated block.
+TOPIC_HEADINGS: dict[str, re.Pattern[str]] = {
+    "status": re.compile(r"^(?:current )?status\b"),
+    "timeline": re.compile(r"^(?:recent updates|timeline|chronology|performance timeline)\b"),
+    "blockers": re.compile(r"^blockers\b"),
+    "performance": re.compile(r"^(?:generation |plant )?performance(?:\s+timeline)?\b(?!\s+(?:of|vs))"),
+}
+TABLE_RE = re.compile(r"^\s*\|.*\|\s*\n\s*\|[\s:|-]+\|", re.MULTILINE)
+
+
+@dataclass
+class HandSection:
+    h2: str          # normalised heading
+    start: int       # offset of the H2 line
+    end: int         # offset of the next H2 (or EOF), generated blocks included
+    has_table: bool
+
+
+def hand_sections(text: str) -> dict[str, HandSection]:
+    """Hand-written H2 sections that match a generated-block topic (first match wins)."""
+    masked = strip_generated_keep_len(text)
+    heads = list(re.finditer(r"^##\s+(.+?)\s*$", masked, re.MULTILINE))
+    out: dict[str, HandSection] = {}
+    for i, m in enumerate(heads):
+        end = heads[i + 1].start() if i + 1 < len(heads) else len(masked)
+        norm = norm_heading(m.group(1))
+        for topic, rx in TOPIC_HEADINGS.items():
+            if topic not in out and rx.match(norm):
+                out[topic] = HandSection(norm, m.start(), end, bool(TABLE_RE.search(masked[m.end():end])))
+    return out
+
+
+def parse_skip(raw: str) -> set[str]:
+    return {t for t in parse_tags(raw) if t in BLOCK_ORDER}
+
+
+def data_h3(ctx: "Context", topic: str) -> str | None:
+    """H3 for a block that lands inside a hand-written section (None when there is none)."""
+    sec = ctx.hand_topics.get(topic)
+    if not sec:
+        return None
+    shared = any(o != topic and ctx.hand_topics.get(o) and ctx.hand_topics[o].h2 == sec.h2 for o in ("performance", "timeline"))
+    return f"### {topic.capitalize()} data (generated)" if shared else "### Data (generated)"
+
+
 def make_context(slug: str, text: str, data: PlantData) -> Context:
     front = parse_front(text)
     tags = parse_tags(front["tags"])
@@ -352,10 +432,17 @@ def make_context(slug: str, text: str, data: PlantData) -> Context:
     solar = data.solar.get(slug, {})
     plant_class = pc.derive_plant_class(slug, tags, specs or None, solar or None)
     status = pc.derive_status(tags, specs or None, solar or None)
+    topics = hand_sections(text)
+    # A hand-written section on the same topic that already has a table wins:
+    # the generated block is skipped (and removed if present). A hand section
+    # without a table hosts the block as an H3 inside it.
+    skip = parse_skip(front["plant_blocks_skip"])
+    skip |= {t for t, sec in topics.items() if sec.has_table}
+    topics = {t: sec for t, sec in topics.items() if not sec.has_table}
     return Context(
         slug=slug, title=front["title"] or slug, tags=tags, generator=front["generator"],
         data=data, hand_h2=hand_headings(text), specs=specs, solar=solar,
-        plant_class=plant_class, status=status,
+        plant_class=plant_class, status=status, hand_topics=topics, skip=skip,
     )
 
 
@@ -434,8 +521,9 @@ def render_status(ctx: Context) -> str | None:
             line += ". The two sources differ on status; the curated project-specs value is shown above"
         prov.append(line)
     if not prov and ctx.status:
-        prov.append("- Derived from page tags; no structured specs row or registry match for this page.")
-    lines = [heading(ctx, "Status & Provenance", "Status and provenance", group={"status provenance", "current status"}), ""]
+        prov.append("- Classified from the page's own description; no structured project record or registry match yet.")
+    head = data_h3(ctx, "status") or heading(ctx, "Status & Provenance", "Status and provenance", group={"status provenance", "current status"})
+    lines = [head, ""]
     lines.append(" · ".join(parts) if parts else "")
     if prov:
         lines += ["", "**Provenance**", ""] + prov
@@ -455,12 +543,12 @@ def render_timeline(ctx: Context) -> str | None:
         if r.get("description"):
             ev += f" — {cell(r['description'])}"
         src = md_link(r.get("source_url", ""), r.get("source_title", ""))
-        body.append([cell(r.get("event_date")), ev, cell(r.get("status_after")) or "—", src, cell(r.get("confidence")) or "—"])
+        body.append([fmt_date(r.get("event_date")), ev, cell(r.get("status_after")) or "—", src, cell(r.get("confidence")) or "—"])
     verified = max((r.get("verified_on", "") for r in rows), default="")
-    lines = [pt_head(ctx, "Timeline", lead=not has_performance(ctx)), ""]
+    lines = [data_h3(ctx, "timeline") or pt_head(ctx, "Timeline", lead=not has_performance(ctx)), ""]
     lines += table(["Date", "Event", "Status after", "Source", "Confidence"], body)
     if verified:
-        lines += ["", f"_Events last verified {verified}. Source: `data/project_events.csv`._"]
+        lines += ["", f"_Events last verified {verified}._"]
     return "\n".join(lines)
 
 
@@ -479,9 +567,8 @@ def render_blockers(ctx: Context) -> str | None:
             cell(r.get("description")), cell(r.get("last_verified_date")) or "—",
             md_link(r.get("source_url", ""), r.get("source_title", "")),
         ])
-    lines = [heading(ctx, "Blockers & Risks", "Tracked blockers"), ""]
+    lines = [data_h3(ctx, "blockers") or heading(ctx, "Blockers & Risks", "Tracked blockers"), ""]
     lines += table(["Category", "Status", "Blocked milestone", "Detail", "Last verified", "Source"], body)
-    lines += ["", "_Source: `data/project_blockers.csv`._"]
     return "\n".join(lines)
 
 
@@ -537,6 +624,12 @@ def has_performance(ctx: Context) -> bool:
     return any(r["actual"] is not None for r in chosen)
 
 
+PERF_ORIGIN_LABEL = {
+    "plant_annual_generation": "Plant generation register",
+    "nepse_hydro_performance": "Listed-company annual report",
+}
+
+
 def render_performance(ctx: Context) -> str | None:
     chosen, notes = resolve_performance(ctx)
     chosen = [r for r in chosen if r["actual"] is not None]
@@ -562,9 +655,9 @@ def render_performance(ctx: Context) -> str | None:
             fy, design_cell, fmt_num(r["actual"]),
             f"{pct:.1f}%" if pct is not None else "—",
             (f"{plf:.1f}%{mark}" if plf is not None else "—"),
-            link_source(r["source_slug"], d) or r["origin"],
+            link_source(r["source_slug"], d) or PERF_ORIGIN_LABEL.get(r["origin"], "Project data"),
         ])
-    lines = [pt_head(ctx, "Performance", lead=True), ""]
+    lines = [data_h3(ctx, "performance") or pt_head(ctx, "Performance", lead=True), ""]
     lines += table(["Fiscal year", "Design (GWh)", "Delivered (GWh)", "% of design", "Implied PLF", "Source"], body)
     foot = []
     if computed_plf:
@@ -582,8 +675,13 @@ def render_performance(ctx: Context) -> str | None:
         lines.append(f"- {f}")
     if locs:
         lines.append("- Locators: " + " · ".join(cell(l) for l in locs))
-    lines += ["", "_Sources: `data/plant_annual_generation.csv`, `data/nepse_hydro_performance.csv`._"]
     return "\n".join(lines)
+
+
+GLOF_BASIS_LABEL = {
+    "river-network-derived": "GLOF lake upstream (downstream on the river network; derived, HydroRIVERS)",
+    "explicit": "GLOF lake upstream (stated in source)",
+}
 
 
 def render_hazards(ctx: Context) -> str | None:
@@ -592,7 +690,7 @@ def render_hazards(ctx: Context) -> str | None:
     for r in d.flood.get(ctx.slug, []):
         src = ", ".join(link_source(s, d) for s in split_list(r.get("sources")))
         impact = f"**{cell(r.get('status_tier'))}** — {cell(r.get('impact_summary'))}"
-        rows.append([cell(r.get("as_of")), "Flood (Aug 2026 register)", impact, cell(r.get("confidence")) or "—", src or "—"])
+        rows.append([fmt_date(r.get("as_of")), "Flood (Aug 2026 register)", impact, cell(r.get("confidence")) or "—", src or "—"])
     for r in d.hazard_events.get(ctx.slug, []):
         if "flood_2026_08_impact_register" in r.get("affected_asset_name", ""):
             continue  # cross-reference row; detail lives in the register
@@ -606,12 +704,17 @@ def render_hazards(ctx: Context) -> str | None:
             extra.append(f"USD {r['estimated_damage_usd_m']} m")
         if extra:
             impact += " (" + "; ".join(extra) + ")"
-        rows.append([cell(r.get("event_date")), cell(r.get("hazard_type")).capitalize(), impact,
+        rows.append([fmt_date(r.get("event_date")), cell(r.get("hazard_type")).capitalize(), impact,
                      cell(r.get("confidence")) or "—", md_link(r.get("source_url", ""), r.get("source_title", ""))])
     for r in d.glof_by_slug.get(ctx.slug, []):
         lake = r.get("lake_name") or r.get("lake_id")
-        rows.append([cell(r.get("verified_on")), "GLOF lake upstream (explicit join)",
-                     f"ICIMOD-listed potentially dangerous lake {cell(lake)} ({cell(r.get('river_basin'))}/{cell(r.get('sub_basin'))}, rank {cell(r.get('rank'))})",
+        basis = r.get("exposure_basis", "")
+        label = GLOF_BASIS_LABEL.get(basis, "GLOF lake upstream (basis not stated)")
+        impact = (f"ICIMOD-listed potentially dangerous lake {cell(lake)} "
+                  f"({cell(r.get('river_basin'))}/{cell(r.get('sub_basin'))}, rank {cell(r.get('rank'))})")
+        if basis == "river-network-derived":
+            impact += "; indicative river-network proximity, not a flood-routing result"
+        rows.append([fmt_date(r.get("verified_on")), label, impact,
                      cell(r.get("confidence")) or "—", link_source(r.get("source_slug", ""), d) or "—"])
     if not rows:
         return None
@@ -619,20 +722,23 @@ def render_hazards(ctx: Context) -> str | None:
     blockers_present = ctx.slug in d.blockers
     if blockers_present:
         head = "### Hazard exposure"
-    elif norm_heading("Blockers & Risks") in ctx.hand_h2:
+    elif any(TOPIC_HEADINGS["blockers"].match(h) for h in ctx.hand_h2):
         head = "### Hazard exposure"
     else:
         head = "## Blockers & Risks\n\n### Hazard exposure"
     lines = [head, ""]
     lines += table(["Date", "Hazard", "Impact", "Confidence", "Source"], rows)
-    lines += ["", "_Sources: `data/flood_2026_08_impact_register.csv`, `data/infrastructure_hazard_events.csv`; "
-                  "GLOF lakes appear only where `glof_dangerous_lakes.csv` names this plant explicitly._"]
+    note = "_Sources: the 2026 flood impact register and the infrastructure hazard register."
+    if any(r.get("exposure_basis") == "river-network-derived" for r in d.glof_by_slug.get(ctx.slug, [])):
+        note += (" Glacial-lake links are derived by tracing the river network downstream of each ICIMOD-listed lake "
+                 "(HydroRIVERS, 150 km) and are indicative only.")
+    lines += ["", note + "_"]
     return "\n".join(lines)
 
 
 def _sub_line(slug: str, data: PlantData) -> str:
     sub = data.substations.get(slug)
-    label = f"[[{slug}]]" if slug in data.known_slugs else f"`{slug}`"
+    label = f"[[{slug}]]" if slug in data.known_slugs else slug
     if not sub:
         return f"- Evacuating substation: {label}"
     bits = [sub.get("substation_name") or slug]
@@ -652,7 +758,7 @@ def _corridor_lines(sub: dict, data: PlantData) -> list[str]:
     out = []
     for cslug in split_list(sub.get("corridor_slugs")):
         segs = data.corridors.get(cslug, [])
-        label = f"[[{cslug}]]" if cslug in data.known_slugs else f"`{cslug}`"
+        label = f"[[{cslug}]]" if cslug in data.known_slugs else cslug
         if not segs:
             out.append(f"- Line: {label}")
             continue
@@ -663,6 +769,13 @@ def _corridor_lines(sub: dict, data: PlantData) -> list[str]:
         )
         out.append(f"- Line: {label} — {names}")
     return out
+
+
+PUBLIC_GRID_BASIS = {
+    "grid_substation_slug in project specs": "substation recorded in the project specifications",
+    "substation named in solar_project_specs.csv": "substation named in the solar project record",
+    "plant named explicitly in substation_specs.csv notes": "plant named explicitly in the substation record",
+}
 
 
 def find_explicit_grid(ctx: Context) -> tuple[list[str], str]:
@@ -687,14 +800,41 @@ def find_explicit_grid(ctx: Context) -> tuple[list[str], str]:
     return hits, "plant named explicitly in substation_specs.csv notes"
 
 
+def _render_grid_connections(ctx: Context, rows: list[dict]) -> str:
+    d = ctx.data
+    body = []
+    for r in rows:
+        sub = r.get("substation_slug", "")
+        name = cell(r.get("substation_name") or (d.substations.get(sub, {}).get("substation_name", "")) or sub)
+        sub_cell = f"[[{sub}]] ({name})" if sub and sub in d.known_slugs else name
+        line = cell(r.get("line_name")) or "—"
+        cor = r.get("corridor_slug", "")
+        if cor and cor in d.known_slugs:
+            line += f" — [[{cor}]]"
+        src = link_source(r.get("source_slug", ""), d) or "—"
+        if r.get("source_locator"):
+            src += f" ({cell(r['source_locator'])})"
+        body.append([sub_cell, cell(r.get("connection_voltage_kv")) or "—", line,
+                     GRID_BASIS_LABEL.get(r.get("basis", ""), cell(r.get("basis"))), src])
+    verified = max((r.get("verified_on", "") for r in rows), default="")
+    lines = ["### Grid evacuation", ""]
+    lines += table(["Substation", "kV", "Line / corridor", "Basis", "Source"], body)
+    if verified:
+        lines += ["", f"_Connection points last checked {verified}. Only connections stated in a cited source are shown._"]
+    return "\n".join(lines)
+
+
 def render_grid(ctx: Context) -> str | None:
     d = ctx.data
+    conn = d.grid_conn.get(ctx.slug)
+    if conn:
+        return _render_grid_connections(ctx, conn)
     subs, basis = find_explicit_grid(ctx)
     if not subs:
         if ctx.solar and ctx.solar.get("substation"):
             lines = ["### Grid evacuation", "",
                      f"- Interconnection substation (name as given in the solar record): {cell(ctx.solar['substation'])}",
-                     "", "_Source: `data/solar_project_specs.csv`; not matched to a row in the substation registry._"]
+                     "", "_Source: the solar project registry record; not matched to a row in the substation registry._"]
             return "\n".join(lines)
         return None
     lines = ["### Grid evacuation", ""]
@@ -705,7 +845,7 @@ def render_grid(ctx: Context) -> str | None:
             lines += _corridor_lines(sub, d)
             if sub.get("source_slug"):
                 lines.append(f"  - Substation source: {link_source(sub['source_slug'], d)}")
-    lines += ["", f"_Join basis: {basis}._"]
+    lines += ["", f"_Basis: {PUBLIC_GRID_BASIS.get(basis, basis)}._"]
     return "\n".join(lines)
 
 
@@ -734,19 +874,20 @@ def render_owner(ctx: Context) -> str | None:
     if not key and not company:
         return None
     lines = ["### Ownership", ""]
-    name = (company or {}).get("company_name") or display
-    parts = [f"- Owner / developer: {cell(name)}"]
+    name = cell((company or {}).get("company_name") or display)
+    company_slug = (company or {}).get("company_slug") or row.get("owner_company_slug", "")
+    parts = [f"- Owner / developer: {name}"]
+    if company_slug and company_slug in d.plant_slugs:
+        parts[0] = f"- Owner / developer: [[{company_slug}|{name}]]"
     if is_solar and ctx.solar.get("developer_type"):
         parts[0] += f" ({cell(ctx.solar['developer_type'])})"
     ticker = row.get("nepse_ticker") or (company or {}).get("nepse_ticker", "")
     if ticker:
-        parts.append(f"- NEPSE ticker: {cell(ticker)}" + (f" (listed {cell(company['listing_date'])})" if company and company.get("listing_date") else ""))
+        parts.append(f"- NEPSE ticker: {cell(ticker)}" + (f"; listed {fmt_date(company['listing_date'])}" if company and company.get("listing_date") else ""))
     if company and company.get("parent_group"):
         parts.append(f"- Parent group: {cell(company['parent_group'])}")
-    if row.get("owner_company_slug") and company is None:
-        parts.append(f"- Company slug: `{row['owner_company_slug']}`")
     lines += parts
-    # Other plants by the same owner.
+    # Other plants owned by the same company.
     others: dict[str, str] = {}
     pool = d.solar if is_solar else d.specs
     for slug, r in pool.items():
@@ -764,13 +905,11 @@ def render_owner(ctx: Context) -> str | None:
             row_ = d.specs.get(item[0]) or d.solar.get(item[0]) or {}
             return -(to_float(row_.get("capacity_mw")) or 0.0)
         ordered = sorted(others.items(), key=lambda kv: (cap_of(kv), kv[0]))
-        lines += ["", "Other plants by this owner:", ""]
+        lines += ["", "Other plants owned by this company:", ""]
         for slug, summ in ordered[:MAX_OTHER_PLANTS]:
             lines.append(f"- [[{slug}]]" + (f" — {summ}" if summ else ""))
         if len(ordered) > MAX_OTHER_PLANTS:
             lines.append(f"- … and {len(ordered) - MAX_OTHER_PLANTS} more")
-    basis = "`owner_company_slug`" if row.get("owner_company_slug") else ("the `owner` field" if is_solar else "the normalised `developer` name")
-    lines += ["", f"_Grouped by {basis}._"]
     return "\n".join(lines)
 
 
@@ -865,7 +1004,7 @@ def wrap(name: str, inner: str) -> str:
 
 
 def render_all(ctx: Context) -> dict[str, str | None]:
-    out: dict[str, str | None] = {n: RENDERERS[n](ctx) for n in BLOCK_ORDER}
+    out: dict[str, str | None] = {n: (None if n in ctx.skip else RENDERERS[n](ctx)) for n in BLOCK_ORDER}
     if ctx.solar:
         out[SOLAR_SPECS] = render_solar_specs(ctx, h2=(ctx.generator != "manual"))
     return out
@@ -916,7 +1055,29 @@ def anchor_end_of_specs(text: str) -> int | None:
     return None
 
 
+def hand_section_index(text: str, name: str) -> int | None:
+    """End of the hand-written section a block belongs in, or None.
+
+    Blocks of the same section keep canonical order: the index hops over any
+    earlier block that already sits at the end of the section.
+    """
+    topic = "blockers" if name == "hazards" else name
+    sec = hand_sections(text).get(topic)
+    if not sec:
+        return None
+    idx = section_end(text, sec.start + 1)
+    while True:
+        m = re.compile(r"\s*<!-- generated:(\w+):start -->").match(text, idx)
+        if not m or m.group(1) not in BLOCK_ORDER or BLOCK_ORDER.index(m.group(1)) >= BLOCK_ORDER.index(name):
+            return idx
+        sp = block_span(text, m.group(1))
+        idx = sp[1] if sp else idx + len(m.group(0))
+
+
 def insertion_index(text: str, name: str) -> int:
+    in_section = hand_section_index(text, name)
+    if in_section is not None:
+        return in_section
     present_before = []
     for earlier in BLOCK_ORDER[: BLOCK_ORDER.index(name)]:
         sp = block_span(text, earlier)

@@ -79,6 +79,8 @@ DATASETS: list[tuple[str, str, str, str, str, str, str]] = [
      "NEA solar award rows and DoED solar plants with capacity, tariff, location precision and delivery status."),
     ("substation-specs", "data/substation_specs.csv", "Grid substation specs", "grid-substations", "data-substation-inventory", "wiki/substation-specs-schema.json",
      "66–400 kV substations with voltage ratios, installed and pipeline MVA, status and precision-tagged coordinates."),
+    ("plant-grid-connections", "data/plant_grid_connections.csv", "Plant grid connection points", "grid-substations", "data-substation-inventory", "",
+     "Which substation and line each plant evacuates through, with the printed source page; only stated connections, name-only matches are listed as excluded."),
     ("corridor-specs", "data/corridor_specs.csv", "Transmission corridor specs", "grid-substations", "transmission-and-cross-border-trade", "",
      "Segment-level transmission corridor status, voltage and length basis."),
     ("nea-grid-infrastructure-summary", "data/nea_grid_infrastructure_summary.csv", "NEA grid infrastructure summary", "grid-substations", "data-nea-grid-infrastructure-fy2025-26", "",

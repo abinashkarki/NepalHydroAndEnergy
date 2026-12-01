@@ -2,7 +2,7 @@
 title: Butwal Solar (Ridi Hydropower Development, 8.5 MWp)
 type: entity
 created: 2026-04-23
-updated: 2026-12-01
+updated: 2026-12-02
 sources: [nea-annual-report-fy2024-25]
 tags: [solar, butwal, ridi, rupandehi, ipp, phase-i, operating]
 generator: manual
@@ -100,8 +100,6 @@ Early-round IPP utility solar plant developed by **Ridi Hydropower Development C
 ### Ownership
 
 - Owner / developer: Ridi Power Company Ltd. (IPP)
-
-_Grouped by the `owner` field._
 
 <!-- generated:owner:end -->
 

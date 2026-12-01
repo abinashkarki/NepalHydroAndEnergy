@@ -2,7 +2,7 @@
 title: "Solar PV Project Banke, block-2"
 type: entity
 created: 2026-05-07
-updated: 2026-12-01
+updated: 2026-12-02
 sources: [doed-solar-power-plants-table]
 tags: [solar, operating, grid-tied, banke]
 generator: auto-stub
@@ -82,11 +82,9 @@ Registry-backed operating solar project from the DoED solar power-plant table.
 
 - Owner / developer: Pure Energy Ltd. (IPP)
 
-Other plants by this owner:
+Other plants owned by this company:
 
 - [[raniyapur-block-1]] — 10 MW, operating
-
-_Grouped by the `owner` field._
 
 <!-- generated:owner:end -->
 

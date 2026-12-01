@@ -86,8 +86,8 @@ def make_data() -> rpb.PlantData:
             "source_note": "fixture note", "confidence": "low-medium", "verified_on": "2026-07-19",
         },
     }
-    d.known_slugs = {"nea-annual-report-fy2025-26", "doed-solar-power-plants-table", "sister-plant", "other-plant"}
-    d.plant_slugs = {SLUG, "sister-plant", "demo-solar"}
+    d.known_slugs = {"nea-annual-report-fy2025-26", "doed-solar-power-plants-table", "sister-plant", "other-plant", "demo-ss"}
+    d.plant_slugs = {SLUG, "sister-plant", "demo-solar", "demo-power"}
     d.overlay_by_slug = {SLUG: {
         "doed_status_display": "Generation licence", "doed_source_updated_on": "2026-07-02",
         "match_status": "exact", "match_confidence": "high"}}
@@ -143,6 +143,20 @@ def make_data() -> rpb.PlantData:
     return d
 
 
+GRID_CONN = {SLUG: [
+        {"project_slug": SLUG, "substation_slug": "demo-ss", "substation_name": "Demo SS", "connection_voltage_kv": "132",
+         "line_name": "Demo-Hub, double circuit, 12 km", "corridor_slug": "other-plant", "basis": "stated",
+         "source_slug": "nea-annual-report-fy2025-26", "source_locator": "printed p.197", "verified_on": "2026-12-02"},
+        {"project_slug": SLUG, "substation_slug": "", "substation_name": "Unlisted SS", "connection_voltage_kv": "",
+         "line_name": "", "corridor_slug": "", "basis": "ppa-connection-point",
+         "source_slug": "", "source_locator": "", "verified_on": "2026-12-01"},
+]}
+
+
+RENDER = {"owner": rpb.render_owner, "timeline": rpb.render_timeline, "blockers": rpb.render_blockers,
+          "performance": rpb.render_performance, "hazards": rpb.render_hazards}
+
+
 def ctx_for(data: rpb.PlantData, slug: str = SLUG, text: str = PAGE, **specs_extra: str) -> rpb.Context:
     if specs_extra:
         data.specs[slug] = {**data.specs[slug], **specs_extra}
@@ -187,6 +201,30 @@ class BlockGoldenTests(unittest.TestCase):
     def test_hazards(self) -> None:
         check_golden(self, "hazards", rpb.render_hazards(ctx_for(self.data)))
 
+    def test_glof_rows_are_labelled_by_exposure_basis(self) -> None:
+        self.data.glof_by_slug = {SLUG: [{"lake_id": "L1", "lake_name": "Demo Tso", "river_basin": "Koshi",
+                                          "sub_basin": "Demo", "rank": "3", "confidence": "medium",
+                                          "verified_on": "2026-12-01", "source_slug": "nea-annual-report-fy2025-26",
+                                          "exposure_basis": "river-network-derived"}]}
+        out = rpb.render_hazards(ctx_for(self.data))
+        self.assertIn("downstream on the river network; derived, HydroRIVERS", out)
+        self.assertNotIn("explicit join", out)
+        self.assertNotIn("`", out)  # no internal file names or slugs in public wording
+
+    def test_flood_register_prefers_project_slug(self) -> None:
+        import csv
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "data").mkdir()
+            (root / "wiki" / "pages" / "entities").mkdir(parents=True)
+            (root / "wiki" / "pages" / "entities" / "real-plant.md").write_text("x")
+            with (root / "data" / "flood_2026_08_impact_register.csv").open("w", newline="") as fh:
+                w = csv.DictWriter(fh, ["match_name", "project", "project_slug", "status_tier"])
+                w.writeheader()
+                w.writerow({"match_name": "Totally Different", "project": "x", "project_slug": "real-plant", "status_tier": "severe"})
+            self.assertIn("real-plant", rpb.load_data(root).flood)
+
     def test_hazards_without_blockers_opens_the_section(self) -> None:
         self.data.blockers = {}
         self.assertIn("## Blockers & Risks", rpb.render_hazards(ctx_for(self.data)))
@@ -196,8 +234,57 @@ class BlockGoldenTests(unittest.TestCase):
         out = rpb.render_grid(ctx_for(self.data_grid, grid_substation_slug="demo-ss"))
         check_golden(self, "grid", out)
 
+    def test_grid_connections_csv_rows_render_with_links(self) -> None:
+        self.data.grid_conn = GRID_CONN
+        out = rpb.render_grid(ctx_for(self.data))
+        check_golden(self, "grid_connections", out)
+        self.assertIn("[[demo-ss]]", out)
+        self.assertIn("Unlisted SS", out)
+        self.assertNotIn("`", out)
+
+    def test_inferred_excluded_rows_are_not_loaded_or_rendered(self) -> None:
+        import csv
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            (Path(tmp) / "data").mkdir()
+            with (Path(tmp) / "data" / "plant_grid_connections.csv").open("w", newline="") as fh:
+                w = csv.DictWriter(fh, ["project_slug", "substation_name", "basis"])
+                w.writeheader()
+                w.writerow({"project_slug": "a", "substation_name": "X", "basis": "stated"})
+                w.writerow({"project_slug": "b", "substation_name": "Y", "basis": "inferred-excluded"})
+            gc = rpb.load_data(Path(tmp)).grid_conn
+        self.assertEqual(set(gc), {"a"})
+
+    def test_plant_grid_connections_csv_is_consistent(self) -> None:
+        rows = rpb.read_csv(ROOT / "data" / "plant_grid_connections.csv")
+        subs = {r["slug"] for r in rpb.read_csv(ROOT / "data" / "substation_specs.csv")}
+        cors = {r["slug"] for r in rpb.read_csv(ROOT / "data" / "corridor_specs.csv")}
+        self.assertTrue(rows)
+        for r in rows:
+            self.assertIn(r["basis"], {"stated", "ppa-connection-point", "inferred-excluded"}, r)
+            if r["substation_slug"]:
+                self.assertIn(r["substation_slug"], subs, r)
+            if r["corridor_slug"]:
+                self.assertIn(r["corridor_slug"], cors, r)
+            if r["basis"] != "inferred-excluded":
+                self.assertTrue(r["source_slug"] and r["source_locator"], r)
+
     def test_owner(self) -> None:
         check_golden(self, "owner", rpb.render_owner(ctx_for(self.data)))
+
+    def test_public_wording_has_no_internal_jargon(self) -> None:
+        self.data.glof_by_slug = {}
+        for name in ("owner", "timeline", "blockers", "performance", "hazards"):
+            out = RENDER[name](ctx_for(self.data))
+            self.assertNotIn("`", out, name)
+            self.assertNotIn(".csv", out, name)
+            self.assertNotIn("Grouped by", out, name)
+
+    def test_dates_show_bs_when_known(self) -> None:
+        self.assertEqual(rpb.fmt_date("2026-07-16"), "2026-07-16 (BS 2083-03-32)")
+        self.assertEqual(rpb.fmt_date("2025"), "2025")
+        self.assertEqual(rpb.fmt_date(""), "")
+        self.assertIn("2025-03-01 (BS 2081-11-17)", rpb.render_timeline(ctx_for(self.data)))
 
     def test_owner_falls_back_to_developer_slug(self) -> None:
         self.data.specs[SLUG]["owner_company_slug"] = ""
@@ -272,7 +359,50 @@ class PageSurgeryTests(unittest.TestCase):
         page = PAGE.replace("## Significance", "## Blockers & Risks\n\nHand blockers.\n\n## Significance")
         new, _ = rpb.process_page(page, SLUG, self.data)
         self.assertEqual(len(re.findall(r"^## Blockers & Risks$", new, re.MULTILINE)), 1)
-        self.assertIn("### Tracked blockers", new)
+        # No table in the hand section: the generated block nests inside it as an H3.
+        self.assertIn("### Data (generated)", new)
+        self.assertLess(new.index("Hand blockers."), new.index(rpb.marker_start("blockers")))
+        self.assertLess(new.index(rpb.marker_start("hazards")), new.index("## Significance"))
+        self.assertGreater(new.index(rpb.marker_start("hazards")), new.index(rpb.marker_end("blockers")))
+        again, _ = rpb.process_page(new, SLUG, self.data)
+        self.assertEqual(new, again)
+
+    def test_hand_section_with_table_skips_generated_block(self) -> None:
+        page = PAGE.replace("## Significance", "## Blockers & Risks\n\n| A | B |\n|---|---|\n| x | y |\n\n"
+                            "## Recent Updates\n\n| Date | Update |\n|---|---|\n| 2026 | z |\n\n## Significance")
+        new, actions = rpb.process_page(page, SLUG, self.data)
+        self.assertNotIn(rpb.marker_start("blockers"), new)
+        self.assertNotIn(rpb.marker_start("timeline"), new)
+        self.assertIn(rpb.marker_start("performance"), new)
+        # Hazards still land at the end of the hand Blockers & Risks section.
+        self.assertIn("### Hazard exposure", new)
+        self.assertLess(new.index("| x | y |"), new.index(rpb.marker_start("hazards")))
+        self.assertLess(new.index(rpb.marker_start("hazards")), new.index("## Recent Updates"))
+        self.assertEqual(strip_blocks(new), strip_blocks(page))
+        # A stale generated block is removed once the hand table exists.
+        stale, _ = rpb.process_page(PAGE, SLUG, self.data)
+        stale = stale.replace("## Significance", "## Recent Updates\n\n| Date | Update |\n|---|---|\n| 2026 | z |\n\n## Significance")
+        gone, acts = rpb.process_page(stale, SLUG, self.data)
+        self.assertEqual(acts["timeline"], "removed")
+        self.assertNotIn("### Timeline", gone)
+
+    def test_plant_blocks_skip_frontmatter(self) -> None:
+        page = PAGE.replace("generator: manual", "generator: manual\nplant_blocks_skip: [status, hazards]")
+        new, _ = rpb.process_page(page, SLUG, self.data)
+        self.assertNotIn(rpb.marker_start("status"), new)
+        self.assertNotIn(rpb.marker_start("hazards"), new)
+        self.assertIn(rpb.marker_start("timeline"), new)
+
+    def test_shared_hand_section_without_table_orders_blocks(self) -> None:
+        page = PAGE.replace("## Significance", "## Performance / Timeline\n\nHand prose only.\n\n## Significance")
+        new, _ = rpb.process_page(page, SLUG, self.data)
+        self.assertEqual(len(re.findall(r"^## Performance / Timeline$", new, re.MULTILINE)), 1)
+        self.assertIn("### Performance data (generated)", new)
+        self.assertIn("### Timeline data (generated)", new)
+        self.assertLess(new.index(rpb.marker_start("performance")), new.index(rpb.marker_start("timeline")))
+        self.assertGreater(new.index(rpb.marker_start("performance")), new.index("Hand prose only."))
+        again, _ = rpb.process_page(new, SLUG, self.data)
+        self.assertEqual(new, again)
 
     def test_solar_auto_stub_migration(self) -> None:
         stub = """---

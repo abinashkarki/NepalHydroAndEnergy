@@ -2,7 +2,7 @@
 title: "Som Radha Krishna Solar Farm Project"
 type: entity
 created: 2026-05-07
-updated: 2026-12-01
+updated: 2026-12-02
 sources: [doed-solar-power-plants-table]
 tags: [solar, operating, grid-tied, kaski]
 generator: auto-stub
@@ -81,8 +81,6 @@ Registry-backed operating solar project from the DoED solar power-plant table.
 ### Ownership
 
 - Owner / developer: Nepal Solar Farm Ltd. (IPP)
-
-_Grouped by the `owner` field._
 
 <!-- generated:owner:end -->
 

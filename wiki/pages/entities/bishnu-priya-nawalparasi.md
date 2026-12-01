@@ -2,7 +2,7 @@
 title: Bishnu Priya Solar Farm (Surya Power, ~1 MWp)
 type: entity
 created: 2026-04-23
-updated: 2026-12-01
+updated: 2026-12-02
 sources: [nea-annual-report-fy2024-25]
 tags: [solar, bishnu-priya, surya-power, nawalparasi, lumbini, ipp, phase-i, operating]
 generator: manual
@@ -99,8 +99,6 @@ Small demonstration-scale IPP solar plant developed by **Surya Power Company Pvt
 ### Ownership
 
 - Owner / developer: Surya Power Company P. Ltd. (IPP)
-
-_Grouped by the `owner` field._
 
 <!-- generated:owner:end -->
 
