@@ -1,7 +1,7 @@
 {
   "generated": "auto",
-  "total_targets": 394,
-  "total_refs": 3146,
+  "total_targets": 406,
+  "total_refs": 3436,
   "backlinks": {
     "buildability": [
       {
@@ -1192,6 +1192,13 @@
         "target_exists": true
       },
       {
+        "slug": "chatara",
+        "title": "Chatara",
+        "category": "entities",
+        "context": "| FY 2024/25 | 6† | 2.31 | 38.5% | 8.2% | nea-annual-report-fy2024-25 |",
+        "target_exists": true
+      },
+      {
         "slug": "chilime",
         "title": "Chilime",
         "category": "entities",
@@ -1203,6 +1210,27 @@
         "title": "Chilime-Trishuli 220 kV Transmission Line",
         "category": "entities",
         "context": "nea-annual-report-fy2024-25, NEA explicitly labels the annual report's front",
+        "target_exists": true
+      },
+      {
+        "slug": "devighat",
+        "title": "Devighat",
+        "category": "entities",
+        "context": "| FY 2024/25 | — | 76.36 | — | 58.1% | nea-annual-report-fy2024-25 |",
+        "target_exists": true
+      },
+      {
+        "slug": "fewa",
+        "title": "Fewa",
+        "category": "entities",
+        "context": "| FY 2024/25 | 6.5† | 0.96 | 14.8% | 11.0% | nea-annual-report-fy2024-25 |",
+        "target_exists": true
+      },
+      {
+        "slug": "gandak",
+        "title": "Gandak",
+        "category": "entities",
+        "context": "| FY 2024/25 | — | 14.32 | — | 10.9% | nea-annual-report-fy2024-25 |",
         "target_exists": true
       },
       {
@@ -1297,6 +1325,13 @@
         "target_exists": true
       },
       {
+        "slug": "modi-khola-nea",
+        "title": "Modi Khola (NEA)",
+        "category": "entities",
+        "context": "| FY 2024/25 | 91† | 75.34 | 82.8% | 58.1% | nea-annual-report-fy2024-25 |",
+        "target_exists": true
+      },
+      {
         "slug": "nea-960mw-solar-tender",
         "title": "NEA 960 MW National Solar Tender",
         "category": "entities",
@@ -1304,10 +1339,45 @@
         "target_exists": true
       },
       {
+        "slug": "panauti",
+        "title": "Panauti",
+        "category": "entities",
+        "context": "| FY 2024/25 | 6.97† | 1.05 | 15.1% | 5.0% | nea-annual-report-fy2024-25 |",
+        "target_exists": true
+      },
+      {
+        "slug": "puwa-khola",
+        "title": "Puwa Khola (NEA)",
+        "category": "entities",
+        "context": "| FY 2024/25 | 48† | 34.61 | 72.1% | 63.7% | nea-annual-report-fy2024-25 |",
+        "target_exists": true
+      },
+      {
         "slug": "sanjen-khola",
         "title": "Sanjen Khola",
         "category": "entities",
         "context": "nea-annual-report-fy2024-25",
+        "target_exists": true
+      },
+      {
+        "slug": "seti-pokhara",
+        "title": "Seti (Pokhara)",
+        "category": "entities",
+        "context": "| FY 2024/25 | 9.8† | 11.25 | 114.8% | 85.6% | nea-annual-report-fy2024-25 |",
+        "target_exists": true
+      },
+      {
+        "slug": "sundarijal",
+        "title": "Sundarijal",
+        "category": "entities",
+        "context": "| FY 2024/25 | — | 6.56 | — | 77.2% | nea-annual-report-fy2024-25 |",
+        "target_exists": true
+      },
+      {
+        "slug": "sunkoshi-nea",
+        "title": "Sunkoshi (NEA)",
+        "category": "entities",
+        "context": "| FY 2024/25 | — | 60.61 | — | 68.8% | nea-annual-report-fy2024-25 |",
         "target_exists": true
       },
       {
@@ -3323,6 +3393,20 @@
         "target_exists": true
       },
       {
+        "slug": "chatara",
+        "title": "Chatara",
+        "category": "entities",
+        "context": "| FY 2025/26 | 6 | 1.9 | 31.7% | 6.8% | nea-annual-report-fy2025-26 |",
+        "target_exists": true
+      },
+      {
+        "slug": "devighat",
+        "title": "Devighat",
+        "category": "entities",
+        "context": "| FY 2025/26 | 114 | 59.53 | 52.2% | 45.3% | nea-annual-report-fy2025-26 |",
+        "target_exists": true
+      },
+      {
         "slug": "dordi-khola",
         "title": "Dordi Khola",
         "category": "entities",
@@ -3334,6 +3418,20 @@
         "title": "Electricity Regulatory Commission (ERC)",
         "category": "entities",
         "context": "nea-annual-report-fy2025-26",
+        "target_exists": true
+      },
+      {
+        "slug": "fewa",
+        "title": "Fewa",
+        "category": "entities",
+        "context": "| FY 2025/26 | 6.5 | 1.34 | 20.6% | 15.3% | nea-annual-report-fy2025-26 |",
+        "target_exists": true
+      },
+      {
+        "slug": "gandak",
+        "title": "Gandak",
+        "category": "entities",
+        "context": "| FY 2025/26 | 106.38 | 15.81 | 14.9% | 12.0% | nea-annual-report-fy2025-26 |",
         "target_exists": true
       },
       {
@@ -3498,6 +3596,13 @@
         "target_exists": true
       },
       {
+        "slug": "modi-khola-nea",
+        "title": "Modi Khola (NEA)",
+        "category": "entities",
+        "context": "| FY 2025/26 | 91 | 75.41 | 82.9% | 58.2% | nea-annual-report-fy2025-26 |",
+        "target_exists": true
+      },
+      {
         "slug": "mristi-khola",
         "title": "Mristi Khola",
         "category": "entities",
@@ -3530,6 +3635,20 @@
         "title": "Nyadi Khola",
         "category": "entities",
         "context": "NEA Annual Report FY 2025/26",
+        "target_exists": true
+      },
+      {
+        "slug": "panauti",
+        "title": "Panauti",
+        "category": "entities",
+        "context": "| FY 2025/26 | 6.97 | 0 | 0.0% | 0.0% | nea-annual-report-fy2025-26 |",
+        "target_exists": true
+      },
+      {
+        "slug": "puwa-khola",
+        "title": "Puwa Khola (NEA)",
+        "category": "entities",
+        "context": "| FY 2025/26 | 48 | 37.89 | 78.9% | 69.8% | nea-annual-report-fy2025-26 |",
         "target_exists": true
       },
       {
@@ -3568,6 +3687,13 @@
         "target_exists": true
       },
       {
+        "slug": "seti-pokhara",
+        "title": "Seti (Pokhara)",
+        "category": "entities",
+        "context": "| FY 2025/26 | 9.8 | 11.96 | 122.0% | 91.0% | nea-annual-report-fy2025-26 |",
+        "target_exists": true
+      },
+      {
         "slug": "seti-khola-kaski",
         "title": "Seti Khola HPP (Kaski, 25 MW)",
         "category": "entities",
@@ -3586,6 +3712,20 @@
         "title": "Solu Hydropower Project",
         "category": "entities",
         "context": "NEA Annual Report FY 2025/26",
+        "target_exists": true
+      },
+      {
+        "slug": "sundarijal",
+        "title": "Sundarijal",
+        "category": "entities",
+        "context": "| FY 2025/26 | 7.18 | 6.41 | 89.3% | 75.5% | nea-annual-report-fy2025-26 |",
+        "target_exists": true
+      },
+      {
+        "slug": "sunkoshi-nea",
+        "title": "Sunkoshi (NEA)",
+        "category": "entities",
+        "context": "| FY 2025/26 | 70 | 64.23 | 91.8% | 73.0% | nea-annual-report-fy2025-26 |",
         "target_exists": true
       },
       {
@@ -6622,6 +6762,13 @@
         "target_exists": true
       },
       {
+        "slug": "chatara",
+        "title": "Chatara",
+        "category": "entities",
+        "context": "| River | Sun Koshi (Koshi canal) (eastern koshi-basin) |",
+        "target_exists": true
+      },
+      {
         "slug": "dudhkoshi-storage",
         "title": "Dudhkoshi Storage Hydroelectric Project",
         "category": "entities",
@@ -6734,6 +6881,20 @@
         "target_exists": true
       },
       {
+        "slug": "panauti",
+        "title": "Panauti",
+        "category": "entities",
+        "context": "koshi-basin",
+        "target_exists": true
+      },
+      {
+        "slug": "puwa-khola",
+        "title": "Puwa Khola (NEA)",
+        "category": "entities",
+        "context": "koshi-basin",
+        "target_exists": true
+      },
+      {
         "slug": "rasuwa-bhotekoshi",
         "title": "Rasuwa Bhotekoshi",
         "category": "entities",
@@ -6752,6 +6913,13 @@
         "title": "Sun Koshi No.3",
         "category": "entities",
         "context": "| Basin | Koshi (koshi-basin) |",
+        "target_exists": true
+      },
+      {
+        "slug": "sunkoshi-nea",
+        "title": "Sunkoshi (NEA)",
+        "category": "entities",
+        "context": "| River | Sun Koshi (eastern koshi-basin) |",
         "target_exists": true
       },
       {
@@ -8630,6 +8798,13 @@
         "target_exists": true
       },
       {
+        "slug": "chatara",
+        "title": "Chatara",
+        "category": "entities",
+        "context": "nea",
+        "target_exists": true
+      },
+      {
         "slug": "chilime-trishuli-220kv-transmission-line",
         "title": "Chilime-Trishuli 220 kV Transmission Line",
         "category": "entities",
@@ -8651,10 +8826,31 @@
         "target_exists": true
       },
       {
+        "slug": "devighat",
+        "title": "Devighat",
+        "category": "entities",
+        "context": "nea",
+        "target_exists": true
+      },
+      {
         "slug": "erc",
         "title": "Electricity Regulatory Commission (ERC)",
         "category": "entities",
         "context": "nea · moewri · ppa-pricing · [[data-ppa-standard-rates]…",
+        "target_exists": true
+      },
+      {
+        "slug": "fewa",
+        "title": "Fewa",
+        "category": "entities",
+        "context": "nea",
+        "target_exists": true
+      },
+      {
+        "slug": "gandak",
+        "title": "Gandak",
+        "category": "entities",
+        "context": "nea",
         "target_exists": true
       },
       {
@@ -8749,6 +8945,13 @@
         "target_exists": true
       },
       {
+        "slug": "modi-khola-nea",
+        "title": "Modi Khola (NEA)",
+        "category": "entities",
+        "context": "nea",
+        "target_exists": true
+      },
+      {
         "slug": "nawalpur-132kv-substation",
         "title": "Nawalpur 132 kV Substation",
         "category": "entities",
@@ -8784,8 +8987,22 @@
         "target_exists": true
       },
       {
+        "slug": "panauti",
+        "title": "Panauti",
+        "category": "entities",
+        "context": "nea",
+        "target_exists": true
+      },
+      {
         "slug": "purbi-chitwan-132kv-substation",
         "title": "Purbi Chitwan 132 kV Substation",
+        "category": "entities",
+        "context": "nea",
+        "target_exists": true
+      },
+      {
+        "slug": "puwa-khola",
+        "title": "Puwa Khola (NEA)",
         "category": "entities",
         "context": "nea",
         "target_exists": true
@@ -8795,6 +9012,27 @@
         "title": "Rastriya Prasaran Grid Company Limited (RPGCL)",
         "category": "entities",
         "context": "RPGCL develops transmission corridors alongside nea. Its website lists 11 transmission-line projects:",
+        "target_exists": true
+      },
+      {
+        "slug": "seti-pokhara",
+        "title": "Seti (Pokhara)",
+        "category": "entities",
+        "context": "nea",
+        "target_exists": true
+      },
+      {
+        "slug": "sundarijal",
+        "title": "Sundarijal",
+        "category": "entities",
+        "context": "nea",
+        "target_exists": true
+      },
+      {
+        "slug": "sunkoshi-nea",
+        "title": "Sunkoshi (NEA)",
+        "category": "entities",
+        "context": "nea",
         "target_exists": true
       },
       {
@@ -8940,10 +9178,38 @@
         "target_exists": true
       },
       {
+        "slug": "chatara",
+        "title": "Chatara",
+        "category": "entities",
+        "context": "kulekhani-cascade — 106 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "devighat",
+        "title": "Devighat",
+        "category": "entities",
+        "context": "kulekhani-cascade — 106 MW, operating",
+        "target_exists": true
+      },
+      {
         "slug": "dudhkoshi-storage",
         "title": "Dudhkoshi Storage Hydroelectric Project",
         "category": "entities",
         "context": "storage. Compare the scale with kulekhani-cascade and the 140 MW",
+        "target_exists": true
+      },
+      {
+        "slug": "fewa",
+        "title": "Fewa",
+        "category": "entities",
+        "context": "kulekhani-cascade — 106 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "gandak",
+        "title": "Gandak",
+        "category": "entities",
+        "context": "kulekhani-cascade — 106 MW, operating",
         "target_exists": true
       },
       {
@@ -8975,6 +9241,13 @@
         "target_exists": true
       },
       {
+        "slug": "modi-khola-nea",
+        "title": "Modi Khola (NEA)",
+        "category": "entities",
+        "context": "kulekhani-cascade — 106 MW, operating",
+        "target_exists": true
+      },
+      {
         "slug": "nalsyau-gad",
         "title": "Nalsyau Gad",
         "category": "entities",
@@ -8986,6 +9259,41 @@
         "title": "Nepal Energy Profile",
         "category": "entities",
         "context": "| Storage capacity | 106 MW (kulekhani-cascade) |",
+        "target_exists": true
+      },
+      {
+        "slug": "panauti",
+        "title": "Panauti",
+        "category": "entities",
+        "context": "kulekhani-cascade — 106 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "puwa-khola",
+        "title": "Puwa Khola (NEA)",
+        "category": "entities",
+        "context": "kulekhani-cascade — 106 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "seti-pokhara",
+        "title": "Seti (Pokhara)",
+        "category": "entities",
+        "context": "kulekhani-cascade — 106 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "sundarijal",
+        "title": "Sundarijal",
+        "category": "entities",
+        "context": "kulekhani-cascade — 106 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "sunkoshi-nea",
+        "title": "Sunkoshi (NEA)",
+        "category": "entities",
+        "context": "kulekhani-cascade — 106 MW, operating",
         "target_exists": true
       },
       {
@@ -9152,10 +9460,38 @@
         "target_exists": true
       },
       {
+        "slug": "chatara",
+        "title": "Chatara",
+        "category": "entities",
+        "context": "kali-gandaki-a — 144 MW, operating",
+        "target_exists": true
+      },
+      {
         "slug": "dana-kushma-butwal-corridor",
         "title": "Dana–Kushma–New Butwal 220 kV Corridor",
         "category": "entities",
         "context": "**Significance for kali-gandaki-a's downstream cascade.** The",
+        "target_exists": true
+      },
+      {
+        "slug": "devighat",
+        "title": "Devighat",
+        "category": "entities",
+        "context": "kali-gandaki-a — 144 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "fewa",
+        "title": "Fewa",
+        "category": "entities",
+        "context": "kali-gandaki-a — 144 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "gandak",
+        "title": "Gandak",
+        "category": "entities",
+        "context": "kali-gandaki-a — 144 MW, operating",
         "target_exists": true
       },
       {
@@ -9184,6 +9520,48 @@
         "title": "Marsyangdi",
         "category": "entities",
         "context": "The parallel is kali-gandaki-a (144 MW, commissioned 2002), where",
+        "target_exists": true
+      },
+      {
+        "slug": "modi-khola-nea",
+        "title": "Modi Khola (NEA)",
+        "category": "entities",
+        "context": "kali-gandaki-a — 144 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "panauti",
+        "title": "Panauti",
+        "category": "entities",
+        "context": "kali-gandaki-a — 144 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "puwa-khola",
+        "title": "Puwa Khola (NEA)",
+        "category": "entities",
+        "context": "kali-gandaki-a — 144 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "seti-pokhara",
+        "title": "Seti (Pokhara)",
+        "category": "entities",
+        "context": "kali-gandaki-a — 144 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "sundarijal",
+        "title": "Sundarijal",
+        "category": "entities",
+        "context": "kali-gandaki-a — 144 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "sunkoshi-nea",
+        "title": "Sunkoshi (NEA)",
+        "category": "entities",
+        "context": "kali-gandaki-a — 144 MW, operating",
         "target_exists": true
       },
       {
@@ -9522,6 +9900,27 @@
         "target_exists": true
       },
       {
+        "slug": "devighat",
+        "title": "Devighat",
+        "category": "entities",
+        "context": "| River | Trishuli (gandaki-basin) |",
+        "target_exists": true
+      },
+      {
+        "slug": "fewa",
+        "title": "Fewa",
+        "category": "entities",
+        "context": "| River | Seti Khola (gandaki-basin) |",
+        "target_exists": true
+      },
+      {
+        "slug": "gandak",
+        "title": "Gandak",
+        "category": "entities",
+        "context": "| River | Narayani (gandaki-basin) |",
+        "target_exists": true
+      },
+      {
         "slug": "gorakhpur-butwal-interconnection",
         "title": "Gorakhpur–New Butwal 400 kV Cross-Border Interconnection",
         "category": "entities",
@@ -9606,6 +10005,13 @@
         "target_exists": true
       },
       {
+        "slug": "modi-khola-nea",
+        "title": "Modi Khola (NEA)",
+        "category": "entities",
+        "context": "| River | Modi Khola (gandaki-basin) |",
+        "target_exists": true
+      },
+      {
         "slug": "nilgiri-khola-ii",
         "title": "Nilgiri Khola-II Cascade",
         "category": "entities",
@@ -9617,6 +10023,13 @@
         "title": "Rasuwagadhi",
         "category": "entities",
         "context": "…asuwa/Lende, upper Trishuli tributary, gandaki-basin) |",
+        "target_exists": true
+      },
+      {
+        "slug": "seti-pokhara",
+        "title": "Seti (Pokhara)",
+        "category": "entities",
+        "context": "| River | Seti Khola (gandaki-basin) |",
         "target_exists": true
       },
       {
@@ -9839,8 +10252,29 @@
         "target_exists": true
       },
       {
+        "slug": "chatara",
+        "title": "Chatara",
+        "category": "entities",
+        "context": "run-of-river-hydropower",
+        "target_exists": true
+      },
+      {
         "slug": "chilime",
         "title": "Chilime",
+        "category": "entities",
+        "context": "run-of-river-hydropower",
+        "target_exists": true
+      },
+      {
+        "slug": "devighat",
+        "title": "Devighat",
+        "category": "entities",
+        "context": "run-of-river-hydropower",
+        "target_exists": true
+      },
+      {
+        "slug": "gandak",
+        "title": "Gandak",
         "category": "entities",
         "context": "run-of-river-hydropower",
         "target_exists": true
@@ -9930,6 +10364,13 @@
         "target_exists": true
       },
       {
+        "slug": "modi-khola-nea",
+        "title": "Modi Khola (NEA)",
+        "category": "entities",
+        "context": "run-of-river-hydropower",
+        "target_exists": true
+      },
+      {
         "slug": "nepal-energy-profile",
         "title": "Nepal Energy Profile",
         "category": "entities",
@@ -9939,6 +10380,20 @@
       {
         "slug": "nilgiri-khola-ii",
         "title": "Nilgiri Khola-II Cascade",
+        "category": "entities",
+        "context": "run-of-river-hydropower",
+        "target_exists": true
+      },
+      {
+        "slug": "panauti",
+        "title": "Panauti",
+        "category": "entities",
+        "context": "run-of-river-hydropower",
+        "target_exists": true
+      },
+      {
+        "slug": "puwa-khola",
+        "title": "Puwa Khola (NEA)",
         "category": "entities",
         "context": "run-of-river-hydropower",
         "target_exists": true
@@ -9974,6 +10429,13 @@
       {
         "slug": "seti-khola-kaski",
         "title": "Seti Khola HPP (Kaski, 25 MW)",
+        "category": "entities",
+        "context": "run-of-river-hydropower",
+        "target_exists": true
+      },
+      {
+        "slug": "sunkoshi-nea",
+        "title": "Sunkoshi (NEA)",
         "category": "entities",
         "context": "run-of-river-hydropower",
         "target_exists": true
@@ -10191,10 +10653,80 @@
         "target_exists": true
       },
       {
+        "slug": "chatara",
+        "title": "Chatara",
+        "category": "entities",
+        "context": "chameliya-hydropower — 30 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "devighat",
+        "title": "Devighat",
+        "category": "entities",
+        "context": "chameliya-hydropower — 30 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "fewa",
+        "title": "Fewa",
+        "category": "entities",
+        "context": "chameliya-hydropower — 30 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "gandak",
+        "title": "Gandak",
+        "category": "entities",
+        "context": "chameliya-hydropower — 30 MW, operating",
+        "target_exists": true
+      },
+      {
         "slug": "kali-gandaki-a",
         "title": "Kali Gandaki A",
         "category": "entities",
         "context": "…are with upper-tamakoshi (NPR 87 billion, domestic) and chameliya-hydropower (USD 226 million for 30 MW, 11-year build) for the cost-eff…",
+        "target_exists": true
+      },
+      {
+        "slug": "modi-khola-nea",
+        "title": "Modi Khola (NEA)",
+        "category": "entities",
+        "context": "chameliya-hydropower — 30 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "panauti",
+        "title": "Panauti",
+        "category": "entities",
+        "context": "chameliya-hydropower — 30 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "puwa-khola",
+        "title": "Puwa Khola (NEA)",
+        "category": "entities",
+        "context": "chameliya-hydropower — 30 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "seti-pokhara",
+        "title": "Seti (Pokhara)",
+        "category": "entities",
+        "context": "chameliya-hydropower — 30 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "sundarijal",
+        "title": "Sundarijal",
+        "category": "entities",
+        "context": "chameliya-hydropower — 30 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "sunkoshi-nea",
+        "title": "Sunkoshi (NEA)",
+        "category": "entities",
+        "context": "chameliya-hydropower — 30 MW, operating",
         "target_exists": true
       },
       {
@@ -10430,6 +10962,13 @@
         "target_exists": true
       },
       {
+        "slug": "devighat",
+        "title": "Devighat",
+        "category": "entities",
+        "context": "trishuli-cascade",
+        "target_exists": true
+      },
+      {
         "slug": "rasuwagadhi",
         "title": "Rasuwagadhi",
         "category": "entities",
@@ -10471,6 +11010,13 @@
         "title": "Chilime",
         "category": "entities",
         "context": "…hilime shares fell 10.12 percent on NEPSE on 26 August. See kathmandupost-bhotekoshi-flood-hydropower-damage-2026, kathmandupost-bhotekoshi-flood-tunnel-rescues-2026 and…",
+        "target_exists": true
+      },
+      {
+        "slug": "devighat",
+        "title": "Devighat",
+        "category": "entities",
+        "context": "…projects in NEA-IPPAN damage reporting. | confirmed_media | kathmandupost-bhotekoshi-flood-hydropower-damage-2026 |",
         "target_exists": true
       },
       {
@@ -15522,8 +16068,29 @@
         "target_exists": true
       },
       {
+        "slug": "devighat",
+        "title": "Devighat",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
         "slug": "dordi-khola",
         "title": "Dordi Khola",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "fewa",
+        "title": "Fewa",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "gandak",
+        "title": "Gandak",
         "category": "entities",
         "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
         "target_exists": true
@@ -15683,6 +16250,13 @@
         "target_exists": true
       },
       {
+        "slug": "modi-khola-nea",
+        "title": "Modi Khola (NEA)",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
         "slug": "mristi-khola",
         "title": "Mristi Khola",
         "category": "entities",
@@ -15706,6 +16280,20 @@
       {
         "slug": "nyadi-khola",
         "title": "Nyadi Khola",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "panauti",
+        "title": "Panauti",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "puwa-khola",
+        "title": "Puwa Khola (NEA)",
         "category": "entities",
         "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
         "target_exists": true
@@ -15753,6 +16341,13 @@
         "target_exists": true
       },
       {
+        "slug": "seti-pokhara",
+        "title": "Seti (Pokhara)",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
         "slug": "seti-khola-kaski",
         "title": "Seti Khola HPP (Kaski, 25 MW)",
         "category": "entities",
@@ -15769,6 +16364,13 @@
       {
         "slug": "solu",
         "title": "Solu Hydropower Project",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "sunkoshi-nea",
+        "title": "Sunkoshi (NEA)",
         "category": "entities",
         "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
         "target_exists": true
@@ -16439,10 +17041,80 @@
         "target_exists": true
       },
       {
+        "slug": "chatara",
+        "title": "Chatara",
+        "category": "entities",
+        "context": "trishuli — 24 MW, operating",
+        "target_exists": true
+      },
+      {
         "slug": "chilime-trishuli-220kv-transmission-line",
         "title": "Chilime-Trishuli 220 kV Transmission Line",
         "category": "entities",
         "context": "trishuli",
+        "target_exists": true
+      },
+      {
+        "slug": "devighat",
+        "title": "Devighat",
+        "category": "entities",
+        "context": "…n Nuwakot, commissioned in 1984 as a cascade development of trishuli (nea-annual-report-fy2019-20 PDF p.33). It evacuates at 66…",
+        "target_exists": true
+      },
+      {
+        "slug": "fewa",
+        "title": "Fewa",
+        "category": "entities",
+        "context": "trishuli — 24 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "gandak",
+        "title": "Gandak",
+        "category": "entities",
+        "context": "trishuli — 24 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "modi-khola-nea",
+        "title": "Modi Khola (NEA)",
+        "category": "entities",
+        "context": "trishuli — 24 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "panauti",
+        "title": "Panauti",
+        "category": "entities",
+        "context": "trishuli — 24 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "puwa-khola",
+        "title": "Puwa Khola (NEA)",
+        "category": "entities",
+        "context": "trishuli — 24 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "seti-pokhara",
+        "title": "Seti (Pokhara)",
+        "category": "entities",
+        "context": "trishuli — 24 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "sundarijal",
+        "title": "Sundarijal",
+        "category": "entities",
+        "context": "trishuli — 24 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "sunkoshi-nea",
+        "title": "Sunkoshi (NEA)",
+        "category": "entities",
+        "context": "trishuli — 24 MW, operating",
         "target_exists": true
       },
       {
@@ -16820,6 +17492,1612 @@
         "target_exists": true
       }
     ],
+    "tamor-storage": [
+      {
+        "slug": "chatara",
+        "title": "Chatara",
+        "category": "entities",
+        "context": "tamor-storage — 200 MW, survey / study",
+        "target_exists": true
+      },
+      {
+        "slug": "devighat",
+        "title": "Devighat",
+        "category": "entities",
+        "context": "tamor-storage — 200 MW, survey / study",
+        "target_exists": true
+      },
+      {
+        "slug": "fewa",
+        "title": "Fewa",
+        "category": "entities",
+        "context": "tamor-storage — 200 MW, survey / study",
+        "target_exists": true
+      },
+      {
+        "slug": "gandak",
+        "title": "Gandak",
+        "category": "entities",
+        "context": "tamor-storage — 200 MW, survey / study",
+        "target_exists": true
+      },
+      {
+        "slug": "modi-khola-nea",
+        "title": "Modi Khola (NEA)",
+        "category": "entities",
+        "context": "tamor-storage — 200 MW, survey / study",
+        "target_exists": true
+      },
+      {
+        "slug": "panauti",
+        "title": "Panauti",
+        "category": "entities",
+        "context": "tamor-storage — 200 MW, survey / study",
+        "target_exists": true
+      },
+      {
+        "slug": "puwa-khola",
+        "title": "Puwa Khola (NEA)",
+        "category": "entities",
+        "context": "tamor-storage — 200 MW, survey / study",
+        "target_exists": true
+      },
+      {
+        "slug": "seti-pokhara",
+        "title": "Seti (Pokhara)",
+        "category": "entities",
+        "context": "tamor-storage — 200 MW, survey / study",
+        "target_exists": true
+      },
+      {
+        "slug": "sundarijal",
+        "title": "Sundarijal",
+        "category": "entities",
+        "context": "tamor-storage — 200 MW, survey / study",
+        "target_exists": true
+      },
+      {
+        "slug": "sunkoshi-nea",
+        "title": "Sunkoshi (NEA)",
+        "category": "entities",
+        "context": "tamor-storage — 200 MW, survey / study",
+        "target_exists": true
+      },
+      {
+        "slug": "super-tamor",
+        "title": "Super Tamor",
+        "category": "entities",
+        "context": "…middle-tamor (73 MW) is in the DoED operating register. tamor-storage (200 MW) is a separate storage proposal. See also the broad…",
+        "target_exists": true
+      },
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| tamor-storage | 200 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a…",
+        "target_exists": true
+      }
+    ],
+    "madhya-marsyangdi": [
+      {
+        "slug": "chatara",
+        "title": "Chatara",
+        "category": "entities",
+        "context": "madhya-marsyangdi — 70 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "devighat",
+        "title": "Devighat",
+        "category": "entities",
+        "context": "madhya-marsyangdi — 70 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "fewa",
+        "title": "Fewa",
+        "category": "entities",
+        "context": "madhya-marsyangdi — 70 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "gandak",
+        "title": "Gandak",
+        "category": "entities",
+        "context": "madhya-marsyangdi — 70 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "modi-khola-nea",
+        "title": "Modi Khola (NEA)",
+        "category": "entities",
+        "context": "madhya-marsyangdi — 70 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "panauti",
+        "title": "Panauti",
+        "category": "entities",
+        "context": "madhya-marsyangdi — 70 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "puwa-khola",
+        "title": "Puwa Khola (NEA)",
+        "category": "entities",
+        "context": "madhya-marsyangdi — 70 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "seti-pokhara",
+        "title": "Seti (Pokhara)",
+        "category": "entities",
+        "context": "madhya-marsyangdi — 70 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "sundarijal",
+        "title": "Sundarijal",
+        "category": "entities",
+        "context": "madhya-marsyangdi — 70 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "sunkoshi-nea",
+        "title": "Sunkoshi (NEA)",
+        "category": "entities",
+        "context": "madhya-marsyangdi — 70 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-marsyangdi-a",
+        "title": "Upper Marsyangdi A",
+        "category": "entities",
+        "context": "| Cascade position | Upstream of madhya-marsyangdi (70 MW) and Marsyangdi Besi (50 MW, under construction) |",
+        "target_exists": true
+      },
+      {
+        "slug": "hybrid-siting-logic",
+        "title": "Hybrid Siting Logic",
+        "category": "concepts",
+        "context": "marsyangdi / madhya-marsyangdi — cascade co-location, 20–40 MWp combined.",
+        "target_exists": true
+      },
+      {
+        "slug": "q-design-discharge",
+        "title": "Q-Design Discharge",
+        "category": "concepts",
+        "context": "other conservative-design, glacier-fed plants. Madhya Marsyangdi (70 MW, Tilicho-fed) achieves **107.6% of design** — the",
+        "target_exists": true
+      },
+      {
+        "slug": "seasonal-mismatch",
+        "title": "Seasonal Mismatch",
+        "category": "concepts",
+        "context": "…to-dry collapse even in a year at 97% of design generation; Madhya Marsyangdi (70 MW) and Upper Tamakoshi (456 MW) sh…",
+        "target_exists": true
+      },
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
+        "category": "data",
+        "context": "| Middle Marsyangdi | madhya-marsyangdi | nea | 70 | 427.91 | 451.58 | 398 | 73.6 |",
+        "target_exists": true
+      }
+    ],
+    "marsyangdi": [
+      {
+        "slug": "chatara",
+        "title": "Chatara",
+        "category": "entities",
+        "context": "marsyangdi — 69 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "devighat",
+        "title": "Devighat",
+        "category": "entities",
+        "context": "marsyangdi — 69 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "fewa",
+        "title": "Fewa",
+        "category": "entities",
+        "context": "marsyangdi — 69 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "gandak",
+        "title": "Gandak",
+        "category": "entities",
+        "context": "marsyangdi — 69 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-iii",
+        "title": "Kulekhani III",
+        "category": "entities",
+        "context": "marsyangdi (69 MW, pure RoR), which generates in a similar GWh range",
+        "target_exists": true
+      },
+      {
+        "slug": "madhya-marsyangdi",
+        "title": "Madhya Marsyangdi",
+        "category": "entities",
+        "context": "marsyangdi — downstream PROR plant (69 MW, commissioned 1989)",
+        "target_exists": true
+      },
+      {
+        "slug": "marsyangdi-upper-220",
+        "title": "Marsyangdi Corridor Manang-Khudi-Udipur 220 kV",
+        "category": "entities",
+        "context": "marsyangdi",
+        "target_exists": true
+      },
+      {
+        "slug": "modi-khola-nea",
+        "title": "Modi Khola (NEA)",
+        "category": "entities",
+        "context": "marsyangdi — 69 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "panauti",
+        "title": "Panauti",
+        "category": "entities",
+        "context": "marsyangdi — 69 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "puwa-khola",
+        "title": "Puwa Khola (NEA)",
+        "category": "entities",
+        "context": "marsyangdi — 69 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "seti-pokhara",
+        "title": "Seti (Pokhara)",
+        "category": "entities",
+        "context": "marsyangdi — 69 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "sundarijal",
+        "title": "Sundarijal",
+        "category": "entities",
+        "context": "marsyangdi — 69 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "sunkoshi-nea",
+        "title": "Sunkoshi (NEA)",
+        "category": "entities",
+        "context": "marsyangdi — 69 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "trishuli",
+        "title": "Trishuli",
+        "category": "entities",
+        "context": "applied to kali-gandaki-a (22 years old) and marsyangdi (36 years old)",
+        "target_exists": true
+      },
+      {
+        "slug": "buildability",
+        "title": "Buildability",
+        "category": "concepts",
+        "context": "…the decades-long path to operation. At the opposite scale, Marsyangdi (69 MW, 36 years old) demonstrates that aging units approac…",
+        "target_exists": true
+      },
+      {
+        "slug": "hybrid-siting-logic",
+        "title": "Hybrid Siting Logic",
+        "category": "concepts",
+        "context": "marsyangdi / madhya-marsyangdi — cascade co-location, 20–40 MWp co…",
+        "target_exists": true
+      },
+      {
+        "slug": "seasonal-mismatch",
+        "title": "Seasonal Mismatch",
+        "category": "concepts",
+        "context": "The pattern is visible plant by plant. Marsyangdi (69 MW) shows the monsoon-to-dry collapse even in a year at…",
+        "target_exists": true
+      },
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
+        "category": "data",
+        "context": "| Marsyangdi | marsyangdi | nea | 69 | 451.79 | 466.86 | 462.5 | 77.2 |",
+        "target_exists": true
+      }
+    ],
+    "kulekhani-i": [
+      {
+        "slug": "chatara",
+        "title": "Chatara",
+        "category": "entities",
+        "context": "kulekhani-i — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "devighat",
+        "title": "Devighat",
+        "category": "entities",
+        "context": "kulekhani-i — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "fewa",
+        "title": "Fewa",
+        "category": "entities",
+        "context": "kulekhani-i — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "gandak",
+        "title": "Gandak",
+        "category": "entities",
+        "context": "kulekhani-i — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-cascade",
+        "title": "Kulekhani Cascade",
+        "category": "entities",
+        "context": "| Kulekhani I | 60 | Reservoir | kulekhani-i |",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-ii",
+        "title": "Kulekhani II",
+        "category": "entities",
+        "context": "…system. It operates as a cascade plant using discharge from kulekhani-i (60 MW, reservoir). See kulekhani-cascade for the full…",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-iii",
+        "title": "Kulekhani III",
+        "category": "entities",
+        "context": "kulekhani-ii (32 MW), which sits below kulekhani-i (60 MW) and",
+        "target_exists": true
+      },
+      {
+        "slug": "modi-khola-nea",
+        "title": "Modi Khola (NEA)",
+        "category": "entities",
+        "context": "kulekhani-i — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "panauti",
+        "title": "Panauti",
+        "category": "entities",
+        "context": "kulekhani-i — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "puwa-khola",
+        "title": "Puwa Khola (NEA)",
+        "category": "entities",
+        "context": "kulekhani-i — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "seti-pokhara",
+        "title": "Seti (Pokhara)",
+        "category": "entities",
+        "context": "kulekhani-i — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "sundarijal",
+        "title": "Sundarijal",
+        "category": "entities",
+        "context": "kulekhani-i — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "sunkoshi-nea",
+        "title": "Sunkoshi (NEA)",
+        "category": "entities",
+        "context": "kulekhani-i — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "firm-power",
+        "title": "Firm Power",
+        "category": "concepts",
+        "context": "Kulekhani I (60 MW reservoir storage) can release stored water in dry w…",
+        "target_exists": true
+      },
+      {
+        "slug": "storage-deficit",
+        "title": "Storage Deficit",
+        "category": "concepts",
+        "context": "…kulekhani-cascade** — three plants totaling **106 MW** (Kulekhani I 60 MW reservoir, II 32 MW cascade, [[kulek…",
+        "target_exists": true
+      },
+      {
+        "slug": "master-thesis",
+        "title": "Master Thesis",
+        "category": "syntheses",
+        "context": "…sediment since commissioning in 1982 (storage-deficit, kulekhani-i).",
+        "target_exists": true
+      },
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| kulekhani-i | 60 | 211 | n/a | n/a | 73.3 | 1.22 | n/a | n/a | n/a | n/…",
+        "target_exists": true
+      },
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
+        "category": "data",
+        "context": "| Kulekhani I | kulekhani-i | nea | 60 | 170.56 | 53.05 | 211 | 10.1 |",
+        "target_exists": true
+      }
+    ],
+    "upper-trishuli-3a": [
+      {
+        "slug": "chatara",
+        "title": "Chatara",
+        "category": "entities",
+        "context": "upper-trishuli-3a — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "devighat",
+        "title": "Devighat",
+        "category": "entities",
+        "context": "upper-trishuli-3a — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "fewa",
+        "title": "Fewa",
+        "category": "entities",
+        "context": "upper-trishuli-3a — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "gandak",
+        "title": "Gandak",
+        "category": "entities",
+        "context": "upper-trishuli-3a — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "modi-khola-nea",
+        "title": "Modi Khola (NEA)",
+        "category": "entities",
+        "context": "upper-trishuli-3a — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "panauti",
+        "title": "Panauti",
+        "category": "entities",
+        "context": "upper-trishuli-3a — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "puwa-khola",
+        "title": "Puwa Khola (NEA)",
+        "category": "entities",
+        "context": "upper-trishuli-3a — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "seti-pokhara",
+        "title": "Seti (Pokhara)",
+        "category": "entities",
+        "context": "upper-trishuli-3a — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "sundarijal",
+        "title": "Sundarijal",
+        "category": "entities",
+        "context": "upper-trishuli-3a — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "sunkoshi-nea",
+        "title": "Sunkoshi (NEA)",
+        "category": "entities",
+        "context": "upper-trishuli-3a — 60 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "super-trishuli",
+        "title": "Super Trishuli",
+        "category": "entities",
+        "context": "…\"Upper\". The Trishuli corridor hosts multiple named tiers: upper-trishuli-3a (60 MW), upper-trishuli-3b (37 MW), [[upper-trishuli-1]…",
+        "target_exists": true
+      },
+      {
+        "slug": "trishuli-cascade",
+        "title": "Trishuli Cascade",
+        "category": "entities",
+        "context": "| upper-trishuli-3a | 60 | Under construction | NEA |",
+        "target_exists": true
+      },
+      {
+        "slug": "trishuli-galchhi",
+        "title": "Trishuli Galchhi",
+        "category": "entities",
+        "context": "projects — including upper-trishuli-3a (60 MW), upper-trishuli-3b (37 MW),",
+        "target_exists": true
+      },
+      {
+        "slug": "buildability",
+        "title": "Buildability",
+        "category": "concepts",
+        "context": "…a]] (11-year build, $7.5M/MW, headrace tunnel collapse) and Upper Trishuli 3A (2024 flood destroyed gates and control room, 88-day outage…",
+        "target_exists": true
+      },
+      {
+        "slug": "q-design-discharge",
+        "title": "Q-Design Discharge",
+        "category": "concepts",
+        "context": "the NEA fleet as well as private IPPs. Upper Trishuli 3A (60 MW, 72.7% of design) and Trishuli (24 MW,…",
+        "target_exists": true
+      },
+      {
+        "slug": "bhotekoshi-trishuli-flood-2026",
+        "title": "Bhotekoshi–Trishuli Flood 2026",
+        "category": "syntheses",
+        "context": "upper-trishuli-3a — the underground-powerhouse rescue case",
+        "target_exists": true
+      },
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
+        "category": "data",
+        "context": "| Upper Trishuli 3A | upper-trishuli-3a | nea | 60 | 355.97 | 391.90 | 489.76 | 74.6 |",
+        "target_exists": true
+      }
+    ],
+    "kulekhani-ii": [
+      {
+        "slug": "chatara",
+        "title": "Chatara",
+        "category": "entities",
+        "context": "kulekhani-ii — 32 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "devighat",
+        "title": "Devighat",
+        "category": "entities",
+        "context": "kulekhani-ii — 32 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "fewa",
+        "title": "Fewa",
+        "category": "entities",
+        "context": "kulekhani-ii — 32 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "gandak",
+        "title": "Gandak",
+        "category": "entities",
+        "context": "kulekhani-ii — 32 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-cascade",
+        "title": "Kulekhani Cascade",
+        "category": "entities",
+        "context": "| Kulekhani II | 32 | Cascade | kulekhani-ii |",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-i",
+        "title": "Kulekhani I",
+        "category": "entities",
+        "context": "…ascade]] for the full three-plant system overview including kulekhani-ii (32 MW) and kulekhani-iii (14 MW). Combined generation…",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-iii",
+        "title": "Kulekhani III",
+        "category": "entities",
+        "context": "kulekhani-ii (32 MW), which sits below kulekhani-i (60 MW) and",
+        "target_exists": true
+      },
+      {
+        "slug": "modi-khola-nea",
+        "title": "Modi Khola (NEA)",
+        "category": "entities",
+        "context": "kulekhani-ii — 32 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "panauti",
+        "title": "Panauti",
+        "category": "entities",
+        "context": "kulekhani-ii — 32 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "puwa-khola",
+        "title": "Puwa Khola (NEA)",
+        "category": "entities",
+        "context": "kulekhani-ii — 32 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "seti-pokhara",
+        "title": "Seti (Pokhara)",
+        "category": "entities",
+        "context": "kulekhani-ii — 32 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "sundarijal",
+        "title": "Sundarijal",
+        "category": "entities",
+        "context": "kulekhani-ii — 32 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "sunkoshi-nea",
+        "title": "Sunkoshi (NEA)",
+        "category": "entities",
+        "context": "kulekhani-ii — 32 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "storage-deficit",
+        "title": "Storage Deficit",
+        "category": "concepts",
+        "context": "…ng **106 MW** (Kulekhani I 60 MW reservoir, II 32 MW cascade, III 14 MW tail-end) with o…",
+        "target_exists": true
+      },
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
+        "category": "data",
+        "context": "| Kulekhani II | kulekhani-ii | nea | 32 | 74.95 | 26.39 | 104.6 | 9.4 |",
+        "target_exists": true
+      }
+    ],
+    "devighat": [
+      {
+        "slug": "chatara",
+        "title": "Chatara",
+        "category": "entities",
+        "context": "devighat — 15 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "fewa",
+        "title": "Fewa",
+        "category": "entities",
+        "context": "devighat — 15 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "gandak",
+        "title": "Gandak",
+        "category": "entities",
+        "context": "devighat — 15 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "modi-khola-nea",
+        "title": "Modi Khola (NEA)",
+        "category": "entities",
+        "context": "devighat — 15 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "panauti",
+        "title": "Panauti",
+        "category": "entities",
+        "context": "devighat — 15 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "puwa-khola",
+        "title": "Puwa Khola (NEA)",
+        "category": "entities",
+        "context": "devighat — 15 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "seti-pokhara",
+        "title": "Seti (Pokhara)",
+        "category": "entities",
+        "context": "devighat — 15 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "sundarijal",
+        "title": "Sundarijal",
+        "category": "entities",
+        "context": "devighat — 15 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "sunkoshi-nea",
+        "title": "Sunkoshi (NEA)",
+        "category": "entities",
+        "context": "devighat — 15 MW, operating",
+        "target_exists": true
+      }
+    ],
+    "gandak": [
+      {
+        "slug": "chatara",
+        "title": "Chatara",
+        "category": "entities",
+        "context": "gandak — 15 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "devighat",
+        "title": "Devighat",
+        "category": "entities",
+        "context": "gandak — 15 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "fewa",
+        "title": "Fewa",
+        "category": "entities",
+        "context": "gandak — 15 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "modi-khola-nea",
+        "title": "Modi Khola (NEA)",
+        "category": "entities",
+        "context": "gandak — 15 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "panauti",
+        "title": "Panauti",
+        "category": "entities",
+        "context": "gandak — 15 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "puwa-khola",
+        "title": "Puwa Khola (NEA)",
+        "category": "entities",
+        "context": "gandak — 15 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "seti-pokhara",
+        "title": "Seti (Pokhara)",
+        "category": "entities",
+        "context": "gandak — 15 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "sundarijal",
+        "title": "Sundarijal",
+        "category": "entities",
+        "context": "gandak — 15 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "sunkoshi-nea",
+        "title": "Sunkoshi (NEA)",
+        "category": "entities",
+        "context": "gandak — 15 MW, operating",
+        "target_exists": true
+      }
+    ],
+    "modi-khola-nea": [
+      {
+        "slug": "chatara",
+        "title": "Chatara",
+        "category": "entities",
+        "context": "modi-khola-nea — 14.8 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "devighat",
+        "title": "Devighat",
+        "category": "entities",
+        "context": "modi-khola-nea — 14.8 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "fewa",
+        "title": "Fewa",
+        "category": "entities",
+        "context": "modi-khola-nea — 14.8 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "gandak",
+        "title": "Gandak",
+        "category": "entities",
+        "context": "modi-khola-nea — 14.8 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "panauti",
+        "title": "Panauti",
+        "category": "entities",
+        "context": "modi-khola-nea — 14.8 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "puwa-khola",
+        "title": "Puwa Khola (NEA)",
+        "category": "entities",
+        "context": "modi-khola-nea — 14.8 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "seti-pokhara",
+        "title": "Seti (Pokhara)",
+        "category": "entities",
+        "context": "modi-khola-nea — 14.8 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "sundarijal",
+        "title": "Sundarijal",
+        "category": "entities",
+        "context": "modi-khola-nea — 14.8 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "sunkoshi-nea",
+        "title": "Sunkoshi (NEA)",
+        "category": "entities",
+        "context": "modi-khola-nea — 14.8 MW, operating",
+        "target_exists": true
+      }
+    ],
+    "kulekhani-iii": [
+      {
+        "slug": "chatara",
+        "title": "Chatara",
+        "category": "entities",
+        "context": "kulekhani-iii — 14 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "devighat",
+        "title": "Devighat",
+        "category": "entities",
+        "context": "kulekhani-iii — 14 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "fewa",
+        "title": "Fewa",
+        "category": "entities",
+        "context": "kulekhani-iii — 14 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "gandak",
+        "title": "Gandak",
+        "category": "entities",
+        "context": "kulekhani-iii — 14 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-cascade",
+        "title": "Kulekhani Cascade",
+        "category": "entities",
+        "context": "| Kulekhani III | 14 | Cascade | kulekhani-iii |",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-i",
+        "title": "Kulekhani I",
+        "category": "entities",
+        "context": "…lant system overview including kulekhani-ii (32 MW) and kulekhani-iii (14 MW). Combined generation in FY 2081/82: 279.8 GWh acros…",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-ii",
+        "title": "Kulekhani II",
+        "category": "entities",
+        "context": "…ascade]] for the full three-plant system overview including kulekhani-iii (14 MW). Combined generation in FY 2081/82: 279.8 GWh.",
+        "target_exists": true
+      },
+      {
+        "slug": "modi-khola-nea",
+        "title": "Modi Khola (NEA)",
+        "category": "entities",
+        "context": "kulekhani-iii — 14 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "panauti",
+        "title": "Panauti",
+        "category": "entities",
+        "context": "kulekhani-iii — 14 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "puwa-khola",
+        "title": "Puwa Khola (NEA)",
+        "category": "entities",
+        "context": "kulekhani-iii — 14 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "seti-pokhara",
+        "title": "Seti (Pokhara)",
+        "category": "entities",
+        "context": "kulekhani-iii — 14 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "sundarijal",
+        "title": "Sundarijal",
+        "category": "entities",
+        "context": "kulekhani-iii — 14 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "sunkoshi-nea",
+        "title": "Sunkoshi (NEA)",
+        "category": "entities",
+        "context": "kulekhani-iii — 14 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "storage-deficit",
+        "title": "Storage Deficit",
+        "category": "concepts",
+        "context": "…ani I]] 60 MW reservoir, II 32 MW cascade, III 14 MW tail-end) with original storage volume of **85.3 MCM*…",
+        "target_exists": true
+      },
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
+        "category": "data",
+        "context": "| Kulekhani III | kulekhani-iii | nea | 14 | 34.28 | 12.92 | 40.85 | 10.5 |",
+        "target_exists": true
+      }
+    ],
+    "sunkoshi-nea": [
+      {
+        "slug": "chatara",
+        "title": "Chatara",
+        "category": "entities",
+        "context": "sunkoshi-nea — 10.05 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "devighat",
+        "title": "Devighat",
+        "category": "entities",
+        "context": "sunkoshi-nea — 10.05 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "fewa",
+        "title": "Fewa",
+        "category": "entities",
+        "context": "sunkoshi-nea — 10.05 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "gandak",
+        "title": "Gandak",
+        "category": "entities",
+        "context": "sunkoshi-nea — 10.05 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "modi-khola-nea",
+        "title": "Modi Khola (NEA)",
+        "category": "entities",
+        "context": "sunkoshi-nea — 10.05 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "panauti",
+        "title": "Panauti",
+        "category": "entities",
+        "context": "sunkoshi-nea — 10.05 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "puwa-khola",
+        "title": "Puwa Khola (NEA)",
+        "category": "entities",
+        "context": "sunkoshi-nea — 10.05 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "seti-pokhara",
+        "title": "Seti (Pokhara)",
+        "category": "entities",
+        "context": "sunkoshi-nea — 10.05 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "sundarijal",
+        "title": "Sundarijal",
+        "category": "entities",
+        "context": "sunkoshi-nea — 10.05 MW, operating",
+        "target_exists": true
+      }
+    ],
+    "puwa-khola": [
+      {
+        "slug": "chatara",
+        "title": "Chatara",
+        "category": "entities",
+        "context": "puwa-khola — 6.2 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "devighat",
+        "title": "Devighat",
+        "category": "entities",
+        "context": "puwa-khola — 6.2 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "fewa",
+        "title": "Fewa",
+        "category": "entities",
+        "context": "puwa-khola — 6.2 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "gandak",
+        "title": "Gandak",
+        "category": "entities",
+        "context": "puwa-khola — 6.2 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "modi-khola-nea",
+        "title": "Modi Khola (NEA)",
+        "category": "entities",
+        "context": "puwa-khola — 6.2 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "panauti",
+        "title": "Panauti",
+        "category": "entities",
+        "context": "puwa-khola — 6.2 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "seti-pokhara",
+        "title": "Seti (Pokhara)",
+        "category": "entities",
+        "context": "puwa-khola — 6.2 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "sundarijal",
+        "title": "Sundarijal",
+        "category": "entities",
+        "context": "puwa-khola — 6.2 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "sunkoshi-nea",
+        "title": "Sunkoshi (NEA)",
+        "category": "entities",
+        "context": "puwa-khola — 6.2 MW, operating",
+        "target_exists": true
+      }
+    ],
+    "panauti": [
+      {
+        "slug": "chatara",
+        "title": "Chatara",
+        "category": "entities",
+        "context": "panauti — 2.4 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "devighat",
+        "title": "Devighat",
+        "category": "entities",
+        "context": "panauti — 2.4 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "fewa",
+        "title": "Fewa",
+        "category": "entities",
+        "context": "panauti — 2.4 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "gandak",
+        "title": "Gandak",
+        "category": "entities",
+        "context": "panauti — 2.4 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "modi-khola-nea",
+        "title": "Modi Khola (NEA)",
+        "category": "entities",
+        "context": "panauti — 2.4 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "puwa-khola",
+        "title": "Puwa Khola (NEA)",
+        "category": "entities",
+        "context": "panauti — 2.4 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "seti-pokhara",
+        "title": "Seti (Pokhara)",
+        "category": "entities",
+        "context": "panauti — 2.4 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "sundarijal",
+        "title": "Sundarijal",
+        "category": "entities",
+        "context": "panauti — 2.4 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "sunkoshi-nea",
+        "title": "Sunkoshi (NEA)",
+        "category": "entities",
+        "context": "panauti — 2.4 MW, operating",
+        "target_exists": true
+      }
+    ],
+    "seti-pokhara": [
+      {
+        "slug": "chatara",
+        "title": "Chatara",
+        "category": "entities",
+        "context": "seti-pokhara — 1.5 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "devighat",
+        "title": "Devighat",
+        "category": "entities",
+        "context": "seti-pokhara — 1.5 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "fewa",
+        "title": "Fewa",
+        "category": "entities",
+        "context": "seti-pokhara — 1.5 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "gandak",
+        "title": "Gandak",
+        "category": "entities",
+        "context": "seti-pokhara — 1.5 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "modi-khola-nea",
+        "title": "Modi Khola (NEA)",
+        "category": "entities",
+        "context": "seti-pokhara — 1.5 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "panauti",
+        "title": "Panauti",
+        "category": "entities",
+        "context": "seti-pokhara — 1.5 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "puwa-khola",
+        "title": "Puwa Khola (NEA)",
+        "category": "entities",
+        "context": "seti-pokhara — 1.5 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "sundarijal",
+        "title": "Sundarijal",
+        "category": "entities",
+        "context": "seti-pokhara — 1.5 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "sunkoshi-nea",
+        "title": "Sunkoshi (NEA)",
+        "category": "entities",
+        "context": "seti-pokhara — 1.5 MW, operating",
+        "target_exists": true
+      }
+    ],
+    "fewa": [
+      {
+        "slug": "chatara",
+        "title": "Chatara",
+        "category": "entities",
+        "context": "fewa — 1 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "devighat",
+        "title": "Devighat",
+        "category": "entities",
+        "context": "fewa — 1 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "gandak",
+        "title": "Gandak",
+        "category": "entities",
+        "context": "fewa — 1 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "modi-khola-nea",
+        "title": "Modi Khola (NEA)",
+        "category": "entities",
+        "context": "fewa — 1 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "panauti",
+        "title": "Panauti",
+        "category": "entities",
+        "context": "fewa — 1 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "puwa-khola",
+        "title": "Puwa Khola (NEA)",
+        "category": "entities",
+        "context": "fewa — 1 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "seti-pokhara",
+        "title": "Seti (Pokhara)",
+        "category": "entities",
+        "context": "fewa — 1 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "sundarijal",
+        "title": "Sundarijal",
+        "category": "entities",
+        "context": "fewa — 1 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "sunkoshi-nea",
+        "title": "Sunkoshi (NEA)",
+        "category": "entities",
+        "context": "fewa — 1 MW, operating",
+        "target_exists": true
+      }
+    ],
+    "sundarijal": [
+      {
+        "slug": "chatara",
+        "title": "Chatara",
+        "category": "entities",
+        "context": "sundarijal — 0.97 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "devighat",
+        "title": "Devighat",
+        "category": "entities",
+        "context": "sundarijal — 0.97 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "fewa",
+        "title": "Fewa",
+        "category": "entities",
+        "context": "sundarijal — 0.97 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "gandak",
+        "title": "Gandak",
+        "category": "entities",
+        "context": "sundarijal — 0.97 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "modi-khola-nea",
+        "title": "Modi Khola (NEA)",
+        "category": "entities",
+        "context": "sundarijal — 0.97 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "panauti",
+        "title": "Panauti",
+        "category": "entities",
+        "context": "sundarijal — 0.97 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "puwa-khola",
+        "title": "Puwa Khola (NEA)",
+        "category": "entities",
+        "context": "sundarijal — 0.97 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "seti-pokhara",
+        "title": "Seti (Pokhara)",
+        "category": "entities",
+        "context": "sundarijal — 0.97 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "sunkoshi-nea",
+        "title": "Sunkoshi (NEA)",
+        "category": "entities",
+        "context": "sundarijal — 0.97 MW, operating",
+        "target_exists": true
+      }
+    ],
+    "nea-annual-report-fy2019-20": [
+      {
+        "slug": "chatara",
+        "title": "Chatara",
+        "category": "entities",
+        "context": "| FY 2017/18 | 6 | 0.02 | 0.3% | 0.1% | nea-annual-report-fy2019-20 |",
+        "target_exists": true
+      },
+      {
+        "slug": "devighat",
+        "title": "Devighat",
+        "category": "entities",
+        "context": "| FY 2017/18 | 114 | 86.24 | 75.6% | 65.6% | nea-annual-report-fy2019-20 |",
+        "target_exists": true
+      },
+      {
+        "slug": "fewa",
+        "title": "Fewa",
+        "category": "entities",
+        "context": "| FY 2017/18 | 6.5 | 1.91 | 29.4% | 21.8% | nea-annual-report-fy2019-20 |",
+        "target_exists": true
+      },
+      {
+        "slug": "gandak",
+        "title": "Gandak",
+        "category": "entities",
+        "context": "| FY 2017/18 | 106.38 | 17.5 | 16.5% | 13.3% | nea-annual-report-fy2019-20 |",
+        "target_exists": true
+      },
+      {
+        "slug": "modi-khola-nea",
+        "title": "Modi Khola (NEA)",
+        "category": "entities",
+        "context": "| FY 2017/18 | 92.5 | 66.42 | 71.8% | 51.2% | nea-annual-report-fy2019-20 |",
+        "target_exists": true
+      },
+      {
+        "slug": "panauti",
+        "title": "Panauti",
+        "category": "entities",
+        "context": "| FY 2017/18 | 6.97 | 1.11 | 15.9% | 5.3% | nea-annual-report-fy2019-20 |",
+        "target_exists": true
+      },
+      {
+        "slug": "puwa-khola",
+        "title": "Puwa Khola (NEA)",
+        "category": "entities",
+        "context": "| FY 2017/18 | 48 | 35.79 | 74.6% | 65.9% | nea-annual-report-fy2019-20 |",
+        "target_exists": true
+      },
+      {
+        "slug": "seti-pokhara",
+        "title": "Seti (Pokhara)",
+        "category": "entities",
+        "context": "| FY 2017/18 | 9.8 | 10.19 | 104.0% | 77.5% | nea-annual-report-fy2019-20 |",
+        "target_exists": true
+      },
+      {
+        "slug": "sundarijal",
+        "title": "Sundarijal",
+        "category": "entities",
+        "context": "| FY 2017/18 | 4.77 | 4.33 | 90.8% | 77.3% | nea-annual-report-fy2019-20 |",
+        "target_exists": true
+      },
+      {
+        "slug": "sunkoshi-nea",
+        "title": "Sunkoshi (NEA)",
+        "category": "entities",
+        "context": "| FY 2017/18 | 70 | 55.05 | 78.6% | 62.5% | nea-annual-report-fy2019-20 |",
+        "target_exists": true
+      },
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
+        "category": "data",
+        "context": "…history.** The Generation Directorate statistics tables in nea-annual-report-fy2019-20 (PDF p.43), nea-annual-report-fy2020-21 (PDF p.44) and…",
+        "target_exists": true
+      }
+    ],
+    "nea-annual-report-fy2020-21": [
+      {
+        "slug": "chatara",
+        "title": "Chatara",
+        "category": "entities",
+        "context": "| FY 2018/19 | 6 | 2.7 | 45.0% | 9.6% | nea-annual-report-fy2020-21 |",
+        "target_exists": true
+      },
+      {
+        "slug": "devighat",
+        "title": "Devighat",
+        "category": "entities",
+        "context": "| FY 2018/19 | 114 | 86.85 | 76.2% | 66.1% | nea-annual-report-fy2020-21 |",
+        "target_exists": true
+      },
+      {
+        "slug": "fewa",
+        "title": "Fewa",
+        "category": "entities",
+        "context": "| FY 2018/19 | 6.5 | 1.53 | 23.5% | 17.5% | nea-annual-report-fy2020-21 |",
+        "target_exists": true
+      },
+      {
+        "slug": "gandak",
+        "title": "Gandak",
+        "category": "entities",
+        "context": "| FY 2018/19 | 106.38 | 11.95 | 11.2% | 9.1% | nea-annual-report-fy2020-21 |",
+        "target_exists": true
+      },
+      {
+        "slug": "modi-khola-nea",
+        "title": "Modi Khola (NEA)",
+        "category": "entities",
+        "context": "| FY 2018/19 | 92.5 | 69.4 | 75.0% | 53.5% | nea-annual-report-fy2020-21 |",
+        "target_exists": true
+      },
+      {
+        "slug": "panauti",
+        "title": "Panauti",
+        "category": "entities",
+        "context": "| FY 2018/19 | 6.97 | 3.01 | 43.2% | 14.3% | nea-annual-report-fy2020-21 |",
+        "target_exists": true
+      },
+      {
+        "slug": "puwa-khola",
+        "title": "Puwa Khola (NEA)",
+        "category": "entities",
+        "context": "| FY 2018/19 | 48 | 34.19 | 71.2% | 63.0% | nea-annual-report-fy2020-21 |",
+        "target_exists": true
+      },
+      {
+        "slug": "seti-pokhara",
+        "title": "Seti (Pokhara)",
+        "category": "entities",
+        "context": "| FY 2018/19 | 9.8 | 10.03 | 102.3% | 76.3% | nea-annual-report-fy2020-21 |",
+        "target_exists": true
+      },
+      {
+        "slug": "sundarijal",
+        "title": "Sundarijal",
+        "category": "entities",
+        "context": "| FY 2018/19 | 4.77 | 3.59 | 75.3% | 64.0% | nea-annual-report-fy2020-21 |",
+        "target_exists": true
+      },
+      {
+        "slug": "sunkoshi-nea",
+        "title": "Sunkoshi (NEA)",
+        "category": "entities",
+        "context": "| FY 2018/19 | 70 | 62.16 | 88.8% | 70.6% | nea-annual-report-fy2020-21 |",
+        "target_exists": true
+      },
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
+        "category": "data",
+        "context": "…stics tables in nea-annual-report-fy2019-20 (PDF p.43), nea-annual-report-fy2020-21 (PDF p.44) and nea-annual-report-fy2023-24 (PDF p.200)…",
+        "target_exists": true
+      }
+    ],
+    "nea-annual-report-fy2023-24": [
+      {
+        "slug": "chatara",
+        "title": "Chatara",
+        "category": "entities",
+        "context": "| FY 2021/22 | 6 | 2.88 | 48.0% | 10.3% | nea-annual-report-fy2023-24 |",
+        "target_exists": true
+      },
+      {
+        "slug": "devighat",
+        "title": "Devighat",
+        "category": "entities",
+        "context": "| FY 2021/22 | 113 | 98.39 | 87.1% | 74.9% | nea-annual-report-fy2023-24 |",
+        "target_exists": true
+      },
+      {
+        "slug": "fewa",
+        "title": "Fewa",
+        "category": "entities",
+        "context": "| FY 2021/22 | 6.5 | 1.86 | 28.6% | 21.3% | nea-annual-report-fy2023-24 |",
+        "target_exists": true
+      },
+      {
+        "slug": "gandak",
+        "title": "Gandak",
+        "category": "entities",
+        "context": "| FY 2021/22 | 71.02 | 15.18 | 21.4% | 11.6% | nea-annual-report-fy2023-24 |",
+        "target_exists": true
+      },
+      {
+        "slug": "modi-khola-nea",
+        "title": "Modi Khola (NEA)",
+        "category": "entities",
+        "context": "| FY 2021/22 | 91 | 79.6 | 87.5% | 61.4% | nea-annual-report-fy2023-24 |",
+        "target_exists": true
+      },
+      {
+        "slug": "panauti",
+        "title": "Panauti",
+        "category": "entities",
+        "context": "| FY 2021/22 | 6.97 | 3.25 | 46.6% | 15.5% | nea-annual-report-fy2023-24 |",
+        "target_exists": true
+      },
+      {
+        "slug": "puwa-khola",
+        "title": "Puwa Khola (NEA)",
+        "category": "entities",
+        "context": "| FY 2021/22 | 48 | 37.72 | 78.6% | 69.4% | nea-annual-report-fy2023-24 |",
+        "target_exists": true
+      },
+      {
+        "slug": "seti-pokhara",
+        "title": "Seti (Pokhara)",
+        "category": "entities",
+        "context": "| FY 2021/22 | 9.8 | 10.95 | 111.7% | 83.4% | nea-annual-report-fy2023-24 |",
+        "target_exists": true
+      },
+      {
+        "slug": "sundarijal",
+        "title": "Sundarijal",
+        "category": "entities",
+        "context": "| FY 2021/22 | 7.23 | 6.1 | 84.4% | 71.8% | nea-annual-report-fy2023-24 |",
+        "target_exists": true
+      },
+      {
+        "slug": "sunkoshi-nea",
+        "title": "Sunkoshi (NEA)",
+        "category": "entities",
+        "context": "| FY 2021/22 | 62.69 | 63.52 | 101.3% | 72.2% | nea-annual-report-fy2023-24 |",
+        "target_exists": true
+      },
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
+        "category": "data",
+        "context": "…(PDF p.43), nea-annual-report-fy2020-21 (PDF p.44) and nea-annual-report-fy2023-24 (PDF p.200) print three years of actual generation per NEA…",
+        "target_exists": true
+      }
+    ],
     "kathmandupost-bhotekoshi-flood-tunnel-rescues-2026": [
       {
         "slug": "chilime",
@@ -16865,6 +19143,71 @@
         "title": "Damak–Godak–Phidim 132 kV Corridor",
         "category": "entities",
         "context": "kabeli-b-1, and the broader claim-transmission-immediate-blocker",
+        "target_exists": true
+      }
+    ],
+    "chatara": [
+      {
+        "slug": "devighat",
+        "title": "Devighat",
+        "category": "entities",
+        "context": "chatara — 3.2 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "fewa",
+        "title": "Fewa",
+        "category": "entities",
+        "context": "chatara — 3.2 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "gandak",
+        "title": "Gandak",
+        "category": "entities",
+        "context": "chatara — 3.2 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "modi-khola-nea",
+        "title": "Modi Khola (NEA)",
+        "category": "entities",
+        "context": "chatara — 3.2 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "panauti",
+        "title": "Panauti",
+        "category": "entities",
+        "context": "chatara — 3.2 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "puwa-khola",
+        "title": "Puwa Khola (NEA)",
+        "category": "entities",
+        "context": "chatara — 3.2 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "seti-pokhara",
+        "title": "Seti (Pokhara)",
+        "category": "entities",
+        "context": "chatara — 3.2 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "sundarijal",
+        "title": "Sundarijal",
+        "category": "entities",
+        "context": "chatara — 3.2 MW, operating",
+        "target_exists": true
+      },
+      {
+        "slug": "sunkoshi-nea",
+        "title": "Sunkoshi (NEA)",
+        "category": "entities",
+        "context": "chatara — 3.2 MW, operating",
         "target_exists": true
       }
     ],
@@ -18024,196 +20367,6 @@
         "target_exists": true
       }
     ],
-    "kulekhani-i": [
-      {
-        "slug": "kulekhani-cascade",
-        "title": "Kulekhani Cascade",
-        "category": "entities",
-        "context": "| Kulekhani I | 60 | Reservoir | kulekhani-i |",
-        "target_exists": true
-      },
-      {
-        "slug": "kulekhani-ii",
-        "title": "Kulekhani II",
-        "category": "entities",
-        "context": "…system. It operates as a cascade plant using discharge from kulekhani-i (60 MW, reservoir). See kulekhani-cascade for the full…",
-        "target_exists": true
-      },
-      {
-        "slug": "kulekhani-iii",
-        "title": "Kulekhani III",
-        "category": "entities",
-        "context": "kulekhani-ii (32 MW), which sits below kulekhani-i (60 MW) and",
-        "target_exists": true
-      },
-      {
-        "slug": "firm-power",
-        "title": "Firm Power",
-        "category": "concepts",
-        "context": "Kulekhani I (60 MW reservoir storage) can release stored water in dry w…",
-        "target_exists": true
-      },
-      {
-        "slug": "storage-deficit",
-        "title": "Storage Deficit",
-        "category": "concepts",
-        "context": "…kulekhani-cascade** — three plants totaling **106 MW** (Kulekhani I 60 MW reservoir, II 32 MW cascade, [[kulek…",
-        "target_exists": true
-      },
-      {
-        "slug": "master-thesis",
-        "title": "Master Thesis",
-        "category": "syntheses",
-        "context": "…sediment since commissioning in 1982 (storage-deficit, kulekhani-i).",
-        "target_exists": true
-      },
-      {
-        "slug": "storage-shortlist-compared",
-        "title": "Storage Shortlist Compared",
-        "category": "syntheses",
-        "context": "| kulekhani-i | 60 | 211 | n/a | n/a | 73.3 | 1.22 | n/a | n/a | n/a | n/…",
-        "target_exists": true
-      },
-      {
-        "slug": "data-plant-annual-generation",
-        "title": "Plant Annual Generation FY 2017/18–2025/26",
-        "category": "data",
-        "context": "| Kulekhani I | kulekhani-i | nea | 60 | 170.56 | 53.05 | 211 | 10.1 |",
-        "target_exists": true
-      }
-    ],
-    "kulekhani-ii": [
-      {
-        "slug": "kulekhani-cascade",
-        "title": "Kulekhani Cascade",
-        "category": "entities",
-        "context": "| Kulekhani II | 32 | Cascade | kulekhani-ii |",
-        "target_exists": true
-      },
-      {
-        "slug": "kulekhani-i",
-        "title": "Kulekhani I",
-        "category": "entities",
-        "context": "…ascade]] for the full three-plant system overview including kulekhani-ii (32 MW) and kulekhani-iii (14 MW). Combined generation…",
-        "target_exists": true
-      },
-      {
-        "slug": "kulekhani-iii",
-        "title": "Kulekhani III",
-        "category": "entities",
-        "context": "kulekhani-ii (32 MW), which sits below kulekhani-i (60 MW) and",
-        "target_exists": true
-      },
-      {
-        "slug": "storage-deficit",
-        "title": "Storage Deficit",
-        "category": "concepts",
-        "context": "…ng **106 MW** (Kulekhani I 60 MW reservoir, II 32 MW cascade, III 14 MW tail-end) with o…",
-        "target_exists": true
-      },
-      {
-        "slug": "data-plant-annual-generation",
-        "title": "Plant Annual Generation FY 2017/18–2025/26",
-        "category": "data",
-        "context": "| Kulekhani II | kulekhani-ii | nea | 32 | 74.95 | 26.39 | 104.6 | 9.4 |",
-        "target_exists": true
-      }
-    ],
-    "kulekhani-iii": [
-      {
-        "slug": "kulekhani-cascade",
-        "title": "Kulekhani Cascade",
-        "category": "entities",
-        "context": "| Kulekhani III | 14 | Cascade | kulekhani-iii |",
-        "target_exists": true
-      },
-      {
-        "slug": "kulekhani-i",
-        "title": "Kulekhani I",
-        "category": "entities",
-        "context": "…lant system overview including kulekhani-ii (32 MW) and kulekhani-iii (14 MW). Combined generation in FY 2081/82: 279.8 GWh acros…",
-        "target_exists": true
-      },
-      {
-        "slug": "kulekhani-ii",
-        "title": "Kulekhani II",
-        "category": "entities",
-        "context": "…ascade]] for the full three-plant system overview including kulekhani-iii (14 MW). Combined generation in FY 2081/82: 279.8 GWh.",
-        "target_exists": true
-      },
-      {
-        "slug": "storage-deficit",
-        "title": "Storage Deficit",
-        "category": "concepts",
-        "context": "…ani I]] 60 MW reservoir, II 32 MW cascade, III 14 MW tail-end) with original storage volume of **85.3 MCM*…",
-        "target_exists": true
-      },
-      {
-        "slug": "data-plant-annual-generation",
-        "title": "Plant Annual Generation FY 2017/18–2025/26",
-        "category": "data",
-        "context": "| Kulekhani III | kulekhani-iii | nea | 14 | 34.28 | 12.92 | 40.85 | 10.5 |",
-        "target_exists": true
-      }
-    ],
-    "marsyangdi": [
-      {
-        "slug": "kulekhani-iii",
-        "title": "Kulekhani III",
-        "category": "entities",
-        "context": "marsyangdi (69 MW, pure RoR), which generates in a similar GWh range",
-        "target_exists": true
-      },
-      {
-        "slug": "madhya-marsyangdi",
-        "title": "Madhya Marsyangdi",
-        "category": "entities",
-        "context": "marsyangdi — downstream PROR plant (69 MW, commissioned 1989)",
-        "target_exists": true
-      },
-      {
-        "slug": "marsyangdi-upper-220",
-        "title": "Marsyangdi Corridor Manang-Khudi-Udipur 220 kV",
-        "category": "entities",
-        "context": "marsyangdi",
-        "target_exists": true
-      },
-      {
-        "slug": "trishuli",
-        "title": "Trishuli",
-        "category": "entities",
-        "context": "applied to kali-gandaki-a (22 years old) and marsyangdi (36 years old)",
-        "target_exists": true
-      },
-      {
-        "slug": "buildability",
-        "title": "Buildability",
-        "category": "concepts",
-        "context": "…the decades-long path to operation. At the opposite scale, Marsyangdi (69 MW, 36 years old) demonstrates that aging units approac…",
-        "target_exists": true
-      },
-      {
-        "slug": "hybrid-siting-logic",
-        "title": "Hybrid Siting Logic",
-        "category": "concepts",
-        "context": "marsyangdi / madhya-marsyangdi — cascade co-location, 20–40 MWp co…",
-        "target_exists": true
-      },
-      {
-        "slug": "seasonal-mismatch",
-        "title": "Seasonal Mismatch",
-        "category": "concepts",
-        "context": "The pattern is visible plant by plant. Marsyangdi (69 MW) shows the monsoon-to-dry collapse even in a year at…",
-        "target_exists": true
-      },
-      {
-        "slug": "data-plant-annual-generation",
-        "title": "Plant Annual Generation FY 2017/18–2025/26",
-        "category": "data",
-        "context": "| Marsyangdi | marsyangdi | nea | 69 | 451.79 | 466.86 | 462.5 | 77.2 |",
-        "target_exists": true
-      }
-    ],
     "sangroula-ntnu-kulekhani-bathymetry": [
       {
         "slug": "kulekhani-iii",
@@ -18373,6 +20526,13 @@
       }
     ],
     "lower-modi-khola": [
+      {
+        "slug": "modi-khola-nea",
+        "title": "Modi Khola (NEA)",
+        "category": "entities",
+        "context": "…82.9 percent of design. Not to be confused with the private lower-modi-khola (20 MW) downstream, or the Upper Modi projects under develo…",
+        "target_exists": true
+      },
       {
         "slug": "modi-lekhnath-132kv",
         "title": "New Modi–Lekhnath 132 kV Transmission Line",
@@ -18968,12 +21128,46 @@
         "target_exists": true
       }
     ],
+    "seti-khola-kaski": [
+      {
+        "slug": "seti-pokhara",
+        "title": "Seti (Pokhara)",
+        "category": "entities",
+        "context": "…ign figure is conservative. It is distinct from the private seti-khola-kaski project and from the Seti projects in the Tanahu and far-we…",
+        "target_exists": true
+      }
+    ],
     "dhalkebar-solar-1mw": [
       {
         "slug": "simara-solar",
         "title": "Solar Power Project, Simara 11 kV S/S",
         "category": "entities",
         "context": "dhalkebar-solar-1mw — 1 MW, operating",
+        "target_exists": true
+      }
+    ],
+    "bagmati-nadi": [
+      {
+        "slug": "sundarijal",
+        "title": "Sundarijal",
+        "category": "entities",
+        "context": "bagmati-nadi",
+        "target_exists": true
+      }
+    ],
+    "sun-koshi-no-3": [
+      {
+        "slug": "sunkoshi-nea",
+        "title": "Sunkoshi (NEA)",
+        "category": "entities",
+        "context": "…he design figure is not stored as a spec. Distinct from the sun-koshi-no-3 storage candidate downstream and from the small private Sun…",
+        "target_exists": true
+      },
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| sun-koshi-no-3 | 536 | 1883.6 | 335.9 | 17.8 | 555.0 | 1.04 | 1690.5 | 5.0…",
         "target_exists": true
       }
     ],
@@ -19046,73 +21240,6 @@
         "title": "Super Tamor",
         "category": "entities",
         "context": "…pear in NEA's FY 2025/26 under-construction appendix, while middle-tamor (73 MW) is in the DoED operating register. [[tamor-storage]…",
-        "target_exists": true
-      }
-    ],
-    "tamor-storage": [
-      {
-        "slug": "super-tamor",
-        "title": "Super Tamor",
-        "category": "entities",
-        "context": "…middle-tamor (73 MW) is in the DoED operating register. tamor-storage (200 MW) is a separate storage proposal. See also the broad…",
-        "target_exists": true
-      },
-      {
-        "slug": "storage-shortlist-compared",
-        "title": "Storage Shortlist Compared",
-        "category": "syntheses",
-        "context": "| tamor-storage | 200 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a…",
-        "target_exists": true
-      }
-    ],
-    "upper-trishuli-3a": [
-      {
-        "slug": "super-trishuli",
-        "title": "Super Trishuli",
-        "category": "entities",
-        "context": "…\"Upper\". The Trishuli corridor hosts multiple named tiers: upper-trishuli-3a (60 MW), upper-trishuli-3b (37 MW), [[upper-trishuli-1]…",
-        "target_exists": true
-      },
-      {
-        "slug": "trishuli-cascade",
-        "title": "Trishuli Cascade",
-        "category": "entities",
-        "context": "| upper-trishuli-3a | 60 | Under construction | NEA |",
-        "target_exists": true
-      },
-      {
-        "slug": "trishuli-galchhi",
-        "title": "Trishuli Galchhi",
-        "category": "entities",
-        "context": "projects — including upper-trishuli-3a (60 MW), upper-trishuli-3b (37 MW),",
-        "target_exists": true
-      },
-      {
-        "slug": "buildability",
-        "title": "Buildability",
-        "category": "concepts",
-        "context": "…a]] (11-year build, $7.5M/MW, headrace tunnel collapse) and Upper Trishuli 3A (2024 flood destroyed gates and control room, 88-day outage…",
-        "target_exists": true
-      },
-      {
-        "slug": "q-design-discharge",
-        "title": "Q-Design Discharge",
-        "category": "concepts",
-        "context": "the NEA fleet as well as private IPPs. Upper Trishuli 3A (60 MW, 72.7% of design) and Trishuli (24 MW,…",
-        "target_exists": true
-      },
-      {
-        "slug": "bhotekoshi-trishuli-flood-2026",
-        "title": "Bhotekoshi–Trishuli Flood 2026",
-        "category": "syntheses",
-        "context": "upper-trishuli-3a — the underground-powerhouse rescue case",
-        "target_exists": true
-      },
-      {
-        "slug": "data-plant-annual-generation",
-        "title": "Plant Annual Generation FY 2017/18–2025/26",
-        "category": "data",
-        "context": "| Upper Trishuli 3A | upper-trishuli-3a | nea | 60 | 355.97 | 391.90 | 489.76 | 74.6 |",
         "target_exists": true
       }
     ],
@@ -19318,43 +21445,6 @@
         "title": "Upper Karnali",
         "category": "entities",
         "context": "Upper Karnali — PDA, Financial Closure & Court Record",
-        "target_exists": true
-      }
-    ],
-    "madhya-marsyangdi": [
-      {
-        "slug": "upper-marsyangdi-a",
-        "title": "Upper Marsyangdi A",
-        "category": "entities",
-        "context": "| Cascade position | Upstream of madhya-marsyangdi (70 MW) and Marsyangdi Besi (50 MW, under construction) |",
-        "target_exists": true
-      },
-      {
-        "slug": "hybrid-siting-logic",
-        "title": "Hybrid Siting Logic",
-        "category": "concepts",
-        "context": "marsyangdi / madhya-marsyangdi — cascade co-location, 20–40 MWp combined.",
-        "target_exists": true
-      },
-      {
-        "slug": "q-design-discharge",
-        "title": "Q-Design Discharge",
-        "category": "concepts",
-        "context": "other conservative-design, glacier-fed plants. Madhya Marsyangdi (70 MW, Tilicho-fed) achieves **107.6% of design** — the",
-        "target_exists": true
-      },
-      {
-        "slug": "seasonal-mismatch",
-        "title": "Seasonal Mismatch",
-        "category": "concepts",
-        "context": "…to-dry collapse even in a year at 97% of design generation; Madhya Marsyangdi (70 MW) and Upper Tamakoshi (456 MW) sh…",
-        "target_exists": true
-      },
-      {
-        "slug": "data-plant-annual-generation",
-        "title": "Plant Annual Generation FY 2017/18–2025/26",
-        "category": "data",
-        "context": "| Middle Marsyangdi | madhya-marsyangdi | nea | 70 | 427.91 | 451.58 | 398 | 73.6 |",
         "target_exists": true
       }
     ],
@@ -20945,7 +23035,7 @@
         "slug": "data-open-data-catalog",
         "title": "Open Data Catalog",
         "category": "data",
-        "context": "…ydropower project technical specs | 127 | 49 | 2026-12-01 | hydropower-system | schema | [project_spec…",
+        "context": "…ydropower project technical specs | 137 | 49 | 2026-12-02 | hydropower-system | schema | [project_spec…",
         "target_exists": true
       }
     ],
@@ -21932,15 +24022,6 @@
         "target_exists": true
       }
     ],
-    "sun-koshi-no-3": [
-      {
-        "slug": "storage-shortlist-compared",
-        "title": "Storage Shortlist Compared",
-        "category": "syntheses",
-        "context": "| sun-koshi-no-3 | 536 | 1883.6 | 335.9 | 17.8 | 555.0 | 1.04 | 1690.5 | 5.0…",
-        "target_exists": true
-      }
-    ],
     "madi": [
       {
         "slug": "storage-shortlist-compared",
@@ -22747,33 +24828,6 @@
         "title": "Open Data Catalog",
         "category": "data",
         "context": "start-here",
-        "target_exists": true
-      }
-    ],
-    "nea-annual-report-fy2019-20": [
-      {
-        "slug": "data-plant-annual-generation",
-        "title": "Plant Annual Generation FY 2017/18–2025/26",
-        "category": "data",
-        "context": "…history.** The Generation Directorate statistics tables in nea-annual-report-fy2019-20 (PDF p.43), nea-annual-report-fy2020-21 (PDF p.44) and…",
-        "target_exists": true
-      }
-    ],
-    "nea-annual-report-fy2020-21": [
-      {
-        "slug": "data-plant-annual-generation",
-        "title": "Plant Annual Generation FY 2017/18–2025/26",
-        "category": "data",
-        "context": "…stics tables in nea-annual-report-fy2019-20 (PDF p.43), nea-annual-report-fy2020-21 (PDF p.44) and nea-annual-report-fy2023-24 (PDF p.200)…",
-        "target_exists": true
-      }
-    ],
-    "nea-annual-report-fy2023-24": [
-      {
-        "slug": "data-plant-annual-generation",
-        "title": "Plant Annual Generation FY 2017/18–2025/26",
-        "category": "data",
-        "context": "…(PDF p.43), nea-annual-report-fy2020-21 (PDF p.44) and nea-annual-report-fy2023-24 (PDF p.200) print three years of actual generation per NEA…",
         "target_exists": true
       }
     ],
