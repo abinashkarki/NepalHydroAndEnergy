@@ -1,7 +1,7 @@
 {
   "generated": "auto",
-  "total_targets": 368,
-  "total_refs": 3060,
+  "total_targets": 372,
+  "total_refs": 3068,
   "backlinks": {
     "buildability": [
       {
@@ -3456,6 +3456,13 @@
         "title": "Upper Rahughat",
         "category": "entities",
         "context": "NEA Annual Report FY 2025/26",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-tamakoshi",
+        "title": "Upper Tamakoshi",
+        "category": "entities",
+        "context": "…2022/23 (2079/80 BS) | 2,281 | 1,945.83 | 85.3% | 48.7%* | nea-annual-report-fy2025-26 |",
         "target_exists": true
       },
       {
@@ -15477,21 +15484,35 @@
         "slug": "bel-chautara-solar",
         "title": "Bel Chautara Solar Farm Project",
         "category": "entities",
-        "context": "| **Source** | doed-solar-power-plants-table |",
+        "context": "…oED Power Plants :: Solar table, updated Jan 9 2026; source doed-solar-power-plants-table; as of 2026-01-09; confidence high",
+        "target_exists": true
+      },
+      {
+        "slug": "bishnu-priya-nawalparasi",
+        "title": "Bishnu Priya Solar Farm (Surya Power, ~1 MWp)",
+        "category": "entities",
+        "context": "…oED Power Plants :: Solar table, updated Jan 9 2026; source doed-solar-power-plants-table; as of 2026-01-09; confidence high",
+        "target_exists": true
+      },
+      {
+        "slug": "butwal-solar-ridi-8-5mwp",
+        "title": "Butwal Solar (Ridi Hydropower Development, 8.5 MWp)",
+        "category": "entities",
+        "context": "…oED Power Plants :: Solar table, updated Jan 9 2026; source doed-solar-power-plants-table; as of 2026-01-09; confidence high",
         "target_exists": true
       },
       {
         "slug": "chandranigahpur-solar",
         "title": "Chandranigahpur Solar Project",
         "category": "entities",
-        "context": "| **Source** | doed-solar-power-plants-table |",
+        "context": "…oED Power Plants :: Solar table, updated Jan 9 2026; source doed-solar-power-plants-table; as of 2026-01-09; confidence high",
         "target_exists": true
       },
       {
         "slug": "ddb-saurya",
         "title": "DDB Saurya Vidyut Aayojana",
         "category": "entities",
-        "context": "| **Source** | doed-solar-power-plants-table |",
+        "context": "…oED Power Plants :: Solar table, updated Jan 9 2026; source doed-solar-power-plants-table; as of 2026-01-09; confidence high",
         "target_exists": true
       },
       {
@@ -15505,98 +15526,114 @@
         "slug": "dharamnagar-solar",
         "title": "Dharamnagar Solar Farm Project",
         "category": "entities",
-        "context": "| **Source** | doed-solar-power-plants-table |",
+        "context": "…oED Power Plants :: Solar table, updated Jan 9 2026; source doed-solar-power-plants-table; as of 2026-01-09; confidence high",
         "target_exists": true
       },
       {
         "slug": "dharamnagar-solar-ii",
         "title": "Dharamnagar Solar Farm Project - II Kapilbastu",
         "category": "entities",
-        "context": "| **Source** | doed-solar-power-plants-table |",
+        "context": "…oED Power Plants :: Solar table, updated Jan 9 2026; source doed-solar-power-plants-table; as of 2026-01-09; confidence high",
         "target_exists": true
       },
       {
         "slug": "shivasatakshi-jhapa",
         "title": "Grid Connected Solar Project, Shivasatakshi Jhapa",
         "category": "entities",
-        "context": "| **Source** | doed-solar-power-plants-table |",
+        "context": "…oED Power Plants :: Solar table, updated Jan 9 2026; source doed-solar-power-plants-table; as of 2026-01-09; confidence high",
         "target_exists": true
       },
       {
         "slug": "ramgram-solar",
         "title": "Grid Connected Solar PV Project, Ramgram",
         "category": "entities",
-        "context": "| **Source** | doed-solar-power-plants-table |",
+        "context": "…oED Power Plants :: Solar table, updated Jan 9 2026; source doed-solar-power-plants-table; as of 2026-01-09; confidence high",
         "target_exists": true
       },
       {
         "slug": "dhalkebar-solar-3mw",
         "title": "Grid-Connected Solar Power Project, Dhalkebar 33 kV S/S",
         "category": "entities",
-        "context": "| **Source** | doed-solar-power-plants-table |",
+        "context": "…oED Power Plants :: Solar table, updated Jan 9 2026; source doed-solar-power-plants-table; as of 2026-01-09; confidence high",
         "target_exists": true
       },
       {
         "slug": "jira-bhawani-sedawa",
         "title": "Jira Bhawani Sedawa PV Project",
         "category": "entities",
-        "context": "| **Source** | doed-solar-power-plants-table |",
+        "context": "…oED Power Plants :: Solar table, updated Jan 9 2026; source doed-solar-power-plants-table; as of 2026-01-09; confidence high",
+        "target_exists": true
+      },
+      {
+        "slug": "mithila-solar-dhanusha-10mwp",
+        "title": "Mithila Solar PV Electric Project (Eco Power, 10 MWp)",
+        "category": "entities",
+        "context": "…oED Power Plants :: Solar table, updated Jan 9 2026; source doed-solar-power-plants-table; as of 2026-01-09; confidence high",
         "target_exists": true
       },
       {
         "slug": "solar-energy-lalitpur",
         "title": "Solar Energy",
         "category": "entities",
-        "context": "| **Source** | doed-solar-power-plants-table |",
+        "context": "…oED Power Plants :: Solar table, updated Jan 9 2026; source doed-solar-power-plants-table; as of 2026-01-09; confidence low",
         "target_exists": true
       },
       {
         "slug": "dhalkebar-solar-1mw",
         "title": "Solar Power Project, Dhalkebar 11 kV S/S",
         "category": "entities",
-        "context": "| **Source** | doed-solar-power-plants-table |",
+        "context": "…oED Power Plants :: Solar table, updated Jan 9 2026; source doed-solar-power-plants-table; as of 2026-01-09; confidence high",
         "target_exists": true
       },
       {
         "slug": "simara-solar",
         "title": "Solar Power Project, Simara 11 kV S/S",
         "category": "entities",
-        "context": "| **Source** | doed-solar-power-plants-table |",
+        "context": "…oED Power Plants :: Solar table, updated Jan 9 2026; source doed-solar-power-plants-table; as of 2026-01-09; confidence high",
         "target_exists": true
       },
       {
         "slug": "pratappur-solar",
         "title": "Solar PV Pratappur",
         "category": "entities",
-        "context": "| **Source** | doed-solar-power-plants-table |",
+        "context": "…oED Power Plants :: Solar table, updated Jan 9 2026; source doed-solar-power-plants-table; as of 2026-01-09; confidence high",
         "target_exists": true
       },
       {
         "slug": "banke-block-2",
         "title": "Solar PV Project Banke, block-2",
         "category": "entities",
-        "context": "| **Source** | doed-solar-power-plants-table |",
+        "context": "…oED Power Plants :: Solar table, updated Jan 9 2026; source doed-solar-power-plants-table; as of 2026-01-09; confidence high",
         "target_exists": true
       },
       {
         "slug": "raniyapur-block-1",
         "title": "Solar PV Project, Raniyapur, Block 1",
         "category": "entities",
-        "context": "| **Source** | doed-solar-power-plants-table |",
+        "context": "…oED Power Plants :: Solar table, updated Jan 9 2026; source doed-solar-power-plants-table; as of 2026-01-09; confidence high",
         "target_exists": true
       },
       {
         "slug": "som-radha-krishna",
         "title": "Som Radha Krishna Solar Farm Project",
         "category": "entities",
-        "context": "| **Source** | doed-solar-power-plants-table |",
+        "context": "…oED Power Plants :: Solar table, updated Jan 9 2026; source doed-solar-power-plants-table; as of 2026-01-09; confidence high",
         "target_exists": true
       },
       {
         "slug": "morang-utility-solar",
         "title": "Utility Scale Solar PV, Grid Connected Solar Project, Morang",
         "category": "entities",
-        "context": "| **Source** | doed-solar-power-plants-table |",
+        "context": "…oED Power Plants :: Solar table, updated Jan 9 2026; source doed-solar-power-plants-table; as of 2026-01-09; confidence high",
+        "target_exists": true
+      }
+    ],
+    "raniyapur-block-1": [
+      {
+        "slug": "banke-block-2",
+        "title": "Solar PV Project Banke, block-2",
+        "category": "entities",
+        "context": "raniyapur-block-1 — 10 MW, operating",
         "target_exists": true
       }
     ],
@@ -16435,6 +16472,15 @@
         "title": "Damak–Godak–Phidim 132 kV Corridor",
         "category": "entities",
         "context": "kabeli-b-1, and the broader claim-transmission-immediate-blocker",
+        "target_exists": true
+      }
+    ],
+    "simara-solar": [
+      {
+        "slug": "dhalkebar-solar-1mw",
+        "title": "Solar Power Project, Dhalkebar 11 kV S/S",
+        "category": "entities",
+        "context": "simara-solar — 1 MW, operating",
         "target_exists": true
       }
     ],
@@ -17555,7 +17601,7 @@
         "slug": "khungri-solar-hybrid-50mw",
         "title": "Khungri Solar Award (50 MW, Rolpa)",
         "category": "entities",
-        "context": "nea-solar-loi-2024 — row-level LoI source",
+        "context": "…d Solar Projects, Nov 11 2024 corrected Nov 12 2024; source nea-solar-loi-2024; as of 2024-11-12; confidence low-medium",
         "target_exists": true
       },
       {
@@ -18472,6 +18518,15 @@
         "target_exists": true
       }
     ],
+    "banke-block-2": [
+      {
+        "slug": "raniyapur-block-1",
+        "title": "Solar PV Project, Raniyapur, Block 1",
+        "category": "entities",
+        "context": "banke-block-2 — 10 MW, operating",
+        "target_exists": true
+      }
+    ],
     "nea-engineering-annual-report-2081-82": [
       {
         "slug": "rasuwagadhi",
@@ -18512,6 +18567,15 @@
         "title": "Sahas Urja — Solu Khola (Dudh Koshi) Hydroelectric Project",
         "category": "entities",
         "context": "\"Himalayan Capital — Sahas Urja Analysis\"",
+        "target_exists": true
+      }
+    ],
+    "dhalkebar-solar-1mw": [
+      {
+        "slug": "simara-solar",
+        "title": "Solar Power Project, Simara 11 kV S/S",
+        "category": "entities",
+        "context": "dhalkebar-solar-1mw — 1 MW, operating",
         "target_exists": true
       }
     ],
