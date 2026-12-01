@@ -146,6 +146,12 @@ _Events last verified 2026-07-10._
 | Financing commitments are not established | Financial close | Both governments / project authority |
 
 
+## Significance
+
+Pancheshwar is the ultimate case study for [[hydro-geopolitics]]. It shows how bilateral treaty structures, domestic politics on both sides, the difficulty of valuing non-electricity benefits, and the absence of a single executing entity can prevent even the most strategically obvious projects from materializing.
+
+The comparison with [[budhigandaki]] — a 1,200 MW domestically-controlled storage project that is actually advancing — supports the [[domestic-led-hydro-strategy]] thesis: projects that Nepal can control unilaterally are slow, but projects that require bilateral consensus may be impossible.
+
 ## Limitations & Controversies
 
 - **Final DPR unresolved.** The 2016 draft remains the central evidence
@@ -240,12 +246,6 @@ how the two governments should resolve them:
    benefit-allocation issues.
 3. An approved cost, financing and implementation package capable of
    supporting procurement and construction.
-
-## Significance
-
-Pancheshwar is the ultimate case study for [[hydro-geopolitics]]. It shows how bilateral treaty structures, domestic politics on both sides, the difficulty of valuing non-electricity benefits, and the absence of a single executing entity can prevent even the most strategically obvious projects from materializing.
-
-The comparison with [[budhigandaki]] — a 1,200 MW domestically-controlled storage project that is actually advancing — supports the [[domestic-led-hydro-strategy]] thesis: projects that Nepal can control unilaterally are slow, but projects that require bilateral consensus may be impossible.
 
 ## Related
 

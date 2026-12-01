@@ -73,14 +73,14 @@ The page documents Uttarganga as a storage candidate with official visual refere
 
 The official annual-book record described in [[nea-transmission-annual-book-2077]] includes project-site and proposed-reservoir visuals. Those project-specific visual assets are not bundled with this public wiki release, so this page does not reproduce them.
 
-## Sources
-
-- [[nea-transmission-annual-book-2077]]
-- [[moewri-ipsdp-exec-summary-2025]]
-
 ## Related
 
 - [[buildability]]
 - [[storage-deficit]]
 - [[data-ipsdp-milestone-ladder-2022-2040]]
 - [[data-layer-top-10-capacity-projects]]
+
+## Sources
+
+- [[nea-transmission-annual-book-2077]]
+- [[moewri-ipsdp-exec-summary-2025]]
