@@ -168,7 +168,7 @@ def find(rows: list[dict], ppa: str, kw: float, tol: float = 0.4) -> dict | None
     return hits[0] if len(hits) == 1 else None
 
 
-def load_inputs(repo: Path) -> tuple[dict, dict, dict]:
+def load_inputs(repo: Path) -> tuple[dict, dict, list[dict]]:
     specs = {r["slug"]: r for r in csv.DictReader((ROOT / "data/project_specs.csv").open(encoding="utf-8"))}
     reg = {r["record_id"]: r for r in csv.DictReader((ROOT / "data/processed/tables/doed_hydropower_registry.csv").open(encoding="utf-8"))}
     overlay = list(csv.DictReader((ROOT / "data/processed/tables/doed_project_status_overlay.csv").open(encoding="utf-8")))
@@ -236,16 +236,17 @@ def build(repo: Path) -> tuple[list[dict], list[dict], list[str]]:
             cands = [x for x in by_cod.get(dr["cod_date_bs"], []) if cap_kw and abs(x["kw"] - cap_kw) / cap_kw < 0.4]
             a = cands[0] if len(cands) == 1 else None
         # ---------------- COD history
-        cod_bs = None
+        cod_bs: str | None = None
+        cod_src, cod_loc, cod_conf = "", "", "high"
+        cod_notes: list[str] = []
         if a:
             cod_bs, cod_src, cod_loc, cod_conf = bs_fmt(a["cod"]), R26, f"PDF p.{a['page']} Power Trade Department annex 'Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation) as of FY 2082/83', Commercial Operation Date column", "high"
-            cod_notes = []
             if dr and bs_fmt(dr["cod_date_bs"]) != cod_bs:
                 cod_notes.append(f"DoED operating register prints {dr['cod_date_bs']} BS (record {dr['record_number']})")
         elif dr and not dr["cod_date_bs"].startswith("2024-") and int(dr["cod_date_bs"][:4]) >= 2000:
             cod_bs, cod_src = bs_fmt(dr["cod_date_bs"]), "doed-hydropower-registry"
             cod_loc = f"DoED operating-plants register (snapshot {dr['source_updated_on']}), record {dr['record_number']}, COD column (cod_date_bs)"
-            cod_conf, cod_notes = "high", []
+            cod_conf = "high"
         target_text, slip, tsrc, tloc = "", "", cod_src if cod_bs else "", ""
         notes = list(cod_notes) if cod_bs else []
         if slug in TARGET_OVERRIDE:
