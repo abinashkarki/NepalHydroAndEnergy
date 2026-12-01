@@ -3,22 +3,20 @@ title: Madhya Bhotekoshi
 type: entity
 created: 2026-04-20
 updated: 2026-12-02
-sources: [sector-financial-analysis-triple-authority-2026, doed-hydropower-registry, nea-annual-report-fy2025-26]
+sources: [sector-financial-analysis-triple-authority-2026, doed-hydropower-registry, nea-annual-report-fy2025-26, nea-annual-report-fy2024-25]
 tags: [project, operating, koshi, sindhupalchok, chilime-group]
 images: ['- src: madhya-bhotekoshi/nea2425-p193-img01.png']
 generator: manual
-page_quality: brief
+page_quality: analysis
 ---
 
 # Madhya Bhotekoshi
 
-> [!note] **Status update (24 Nov 2026):** the DoED operating-plants register (snapshot 2 July 2026) lists this plant as operating (record no. 108, commercial operation 2082-06-20 BS, about AD 2025). Descriptions of the project as under construction elsewhere on this page predate commissioning. Source: [[doed-hydropower-registry]].
-
-Madhya Bhotekoshi (Middle Bhotekoshi) is a 102 MW run-of-river hydropower project under construction on the Bhote Koshi River in Sindhupalchok district. It is one of the key capacity additions in the Bhote Koshi corridor, an area that has seen repeated geological setbacks including landslides and glacial lake outburst floods.
-
 ## Summary
 
-**Madhya Bhotekoshi is a 102 MW run-of-river hydropower project under construction on the Bhote Koshi River in Sindhupalchok district.** It is part of the Chilime Hydropower Company Limited expansion strategy and one of three Chilime-promoted projects forming a ~256 MW cluster in the Trishuli–Bhote Koshi system. The page tracks it as a geologically exposed corridor build using the current NEA and sector-analysis source set.
+**Madhya Bhotekoshi (Middle Bhotekoshi) is a 102 MW run-of-river plant on the Sindhupalchok Bhote Koshi that entered commercial operation on 6 October 2025 (2082-06-20 BS), about 5.5 years after its required date, and delivered 413.75 GWh by mid-July 2026.** NEA reports that figure as 3.24% above the deemed-energy target for that partial period, and the 76.3% "of design" in the performance table below compares nine months of operation with a full-year design figure, so it understates the plant. The plant is promoted by Chilime Hydropower (37%), NEA (10%) and four local companies (4%), with 49% held by the public and all long-term debt from the Employees Provident Fund. Its main open risk is grid evacuation: the permanent 400 kV connection at Barhabise was only partly energised in July 2026, and the plant relies on a temporary 220 kV bypass.
+
+> [!note] **Registry note (24 Nov 2026).** The DoED operating-plants register (snapshot 2 July 2026) lists the plant as operating (record no. 108, commercial operation 2082-06-20 BS). Source: [[doed-hydropower-registry]].
 
 <!-- generated:status:start -->
 
@@ -33,17 +31,13 @@ Madhya Bhotekoshi (Middle Bhotekoshi) is a 102 MW run-of-river hydropower projec
 
 <!-- generated:status:end -->
 
-## Chilime Group Strategy
+### Ownership and Chilime group strategy
 
-Madhya Bhotekoshi is part of the **Chilime Hydropower Company Limited (CHCL) expansion strategy**. After Chilime's own 22.1 MW plant established a highly profitable operational track record, CHCL used its internal accruals and brand equity to spin off downstream subsidiaries — Rasuwagadhi (111 MW), Sanjen (42.5 MW), and Madhya Bhotekoshi (102 MW) — effectively bypassing the terminal BOOT-model cliff where assets must be handed over to the state. This holding company model is the mechanism through which Nepal's most successful hydro entity perpetuates itself.
+Madhya Bhotekoshi is part of the **Chilime Hydropower Company Limited (CHCL) expansion strategy**. After Chilime's own 22.1 MW plant established a profitable operating record, CHCL used its internal accruals and brand to promote downstream subsidiaries: Rasuwagadhi (111 MW), Sanjen (42.5 MW) and Madhya Bhotekoshi (102 MW), about 255.5 MW in total. The holding-company structure also lets the group keep growing instead of facing the handover of assets to the state at the end of a build-own-operate-transfer term. The shareholding is 37% Chilime, 10% NEA, 4% four local companies and 49% general public, including project-affected residents ([[nea-annual-report-fy2025-26]], Middle Bhotekoshi profile). Paid-up capital is NPR 6.0 billion as of 1 December 2026 (NEPSE: MBJC; a secondary source, MeroLagani).
 
-## Bhote Koshi Corridor Risk
+### Cost and financing
 
-The Bhote Koshi valley is one of Nepal's most geologically active river corridors. Projects in this stretch — including the original Bhote Koshi project, Upper Bhotekoshi (45 MW, operating), Madhya Bhotekoshi, and Rasuwagadhi — face elevated construction risk from landslides, flash floods, and seismic activity. Madhya Bhotekoshi's construction timeline and cost profile must be understood within this risk context.
-
-## Significance
-
-At 102 MW, Madhya Bhotekoshi represents a significant block of capacity in the under-construction pipeline. Along with Rasuwagadhi downstream and Sanjen in the adjacent valley, it forms a ~256 MW cluster of Chilime-promoted projects that will shape water allocation and transmission planning in the Trishuli-Bhote Koshi system.
+NEA's FY 2024/25 report gives the project cost as NPR 15.03 billion excluding interest during construction, which is about NPR 147 million per MW (our arithmetic on 102 MW). The report states that the entire long-term debt was arranged from the Employees Provident Fund ([[nea-annual-report-fy2024-25]], [[nea-annual-report-fy2025-26]]). The wiki has no debt size, interest rate or cost-with-IDC figure, and no PPA tariff: the PPA is dated 2068-07-28 BS (about November 2011), which pre-dates the posted-rate schedule, and the rate is not in the sources on disk.
 
 <!-- generated:specs:start -->
 
@@ -110,6 +104,15 @@ _Events last verified 2026-11-25._
 
 <!-- generated:timeline:end -->
 
+### Reading the first year
+
+**Output.** NEA says the plant delivered "over 413.75 GWh" between commercial operation on 6 October 2025 and the end of Ashad 2083 (mid-July 2026), about 283 days, and that this surpassed the initial deemed-energy generation target by 3.24%. That implies a deemed target of about 401 GWh for the period (our arithmetic; NEA does not print the target). The performance table divides the same 413.75 GWh by the 542.2 GWh annual design energy and shows 76.3%. That ratio is not comparable: it divides about nine months of output by a full year's design energy. Scaling by days gives about 534 GWh a year, or 98% of design, but that is crude because river flow is uneven; the period leaves out the high-flow weeks from mid-July to early October, so a full year is likely to run higher. The honest reading is that the plant is on or slightly above its deemed target and that the first full fiscal year will be the first real test against design.
+
+**Schedule.** The plant's required commercial operation date in NEA's FY 2019/20 listing was 2076-12-28 BS (about April 2020); actual operation began 2082-06-20 BS. The slip is 5.5 years ([[nea-annual-report-fy2025-26]] annex, derived in the COD history). NEA's FY 2025/26 profile says "underground water seepage and grid interconnection bottlenecks" were overcome before commissioning. It gives no dates or cost effects for either problem.
+
+**Evacuation.** The plant connects at 220 kV through the Barhabise-New Khimti corridor. Delays at the Barhabise 400/220 kV substation forced contingency evacuation through New Khimti; NEA retained one transformer bank for a temporary 220 kV bypass, and Barhabise saw only partial 400 kV charging in July 2026 ([[nea-annual-report-fy2025-26]], Transmission Directorate). Barhabise is part of the Khimti-Barhabise-Lapsiphedi 400 kV project, which NEA describes as intended to evacuate Upper Tamakoshi, Madhya Bhotekoshi, Chaku Khola and the Balefi corridor projects; one construction package could not be charged until the Lapsiphedi substation was finished. New Khimti also takes [[upper-tamakoshi]]'s output, so the bypass shares a bottleneck with the largest plant in the country. No curtailment data for Madhya Bhotekoshi exists in the wiki.
+
+
 <!-- generated:blockers:start -->
 
 ## Blockers & Risks
@@ -120,17 +123,37 @@ _Events last verified 2026-11-25._
 
 <!-- generated:blockers:end -->
 
+## Significance
+
+At 102 MW the plant is the generating addition NEA highlights for FY 2025/26 ([[nea-annual-report-fy2025-26]]). It uses a 235 m gross head and 50.8 m3/s design discharge to give 542.2 GWh a year, with a plant load factor of 60.7% in the specifications, typical of Nepali [[run-of-river-hydropower]]. As a run-of-river plant it produces mostly in the wet season and falls with river flow in the dry months ([[seasonal-mismatch]]).
+
+Its wider interest is as a worked example of the Chilime group model: promoter equity from one profitable listed company, public equity at listing, and 100% long-term debt from a single state pension fund (EPF). That structure concentrates credit risk on EPF, which is also named among the lenders exposed to Upper Tamakoshi's default (see [[nea-triple-authority]]). The wiki has no EPF exposure figure for this plant.
+
+### Corridor risk
+
+Two different rivers in Nepal are called Bhote Koshi. This plant is on the Sindhupalchok river in the Koshi system, together with Upper Bhotekoshi (45 MW) and other projects in the valley. The river that flooded in July 2025 and August 2026, with Rasuwagadhi destroyed, is the Rasuwa river in the Gandaki system, about 60 km to the west; the flood register excludes Sindhupalchok plants ([[bhotekoshi-trishuli-flood-2026]], [[rasuwagadhi]]). No source in the wiki records flood damage at Madhya Bhotekoshi. The valley is still a steep, landslide-prone corridor and new plants carry that exposure, but it has not been quantified for this site.
+
+## Limitations & Controversies
+
+- **Partial-year data.** Only one period of generation exists (about 283 days), reported as "over 413.75 GWh". The deemed-energy target is not printed, so delivery against contract cannot be checked.
+- **Misleading ratio.** The generated 76.3% of design compares a partial period with an annual figure; do not read it as under-performance.
+- **No tariff, debt or cost-with-IDC figures.** The PPA rate and EPF loan terms are not in the sources, so the plant's financial risk cannot be assessed.
+- **Evacuation status is unclear after July 2026.** The permanent 400 kV connection was only partly charged; whether the 220 kV bypass is still in use is not stated.
+- **Earlier text on this page described the project as under construction.** That predates commissioning and has been replaced.
+
 ## Related
 
 - [[run-of-river-hydropower]]
 - [[buildability]]
-- [[chilime]]
+- [[chilime]] — promoter
+- [[rasuwagadhi]] and [[sanjen]] — the other Chilime-group plants
+- [[upper-tamakoshi]] — shares the New Khimti evacuation point
+- [[bhotekoshi-trishuli-flood-2026]]
 - [[sector-financial-analysis-triple-authority-2026]]
-
-## Limitations & Controversies
-
-The current page is strongest on corporate-strategy and corridor-risk context. It does not independently verify current construction progress, final cost, commissioning date, financing closure, or geological event probability beyond the existing source set. The Bhote Koshi valley's landslide, flash-flood, and seismic risks are documented at the corridor level but not quantified for this specific project site.
 
 ## Sources
 
 - [[sector-financial-analysis-triple-authority-2026]]
+- [[nea-annual-report-fy2025-26]]
+- [[nea-annual-report-fy2024-25]]
+- [[doed-hydropower-registry]]
