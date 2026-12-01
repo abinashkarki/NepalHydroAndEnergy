@@ -1,7 +1,7 @@
 {
   "generated": "auto",
   "total_targets": 403,
-  "total_refs": 3357,
+  "total_refs": 3372,
   "backlinks": {
     "buildability": [
       {
@@ -1192,6 +1192,13 @@
         "target_exists": true
       },
       {
+        "slug": "andhi-khola",
+        "title": "Andhi Khola",
+        "category": "entities",
+        "context": "…orage\" at 180 MW among NEA's planned and proposed projects (nea-annual-report-fy2024-25, PDF p.154).",
+        "target_exists": true
+      },
+      {
         "slug": "arun-3",
         "title": "Arun 3",
         "category": "entities",
@@ -1702,13 +1709,6 @@
         "title": "Thame Valley GLOF 2024 — Causes, Impacts and Future Risks",
         "category": "sources",
         "context": "…ferences on koshi-basin and provides hazard context for dudhkoshi-storage, without establishing the design basis or exposure of that…",
-        "target_exists": true
-      },
-      {
-        "slug": "andhi-khola",
-        "title": "Andhi Khola",
-        "category": "entities",
-        "context": "…n energy, it is not a mega-project like budhigandaki or dudhkoshi-storage, but it is large enough to matter in a portfolio of medium…",
         "target_exists": true
       },
       {
@@ -2743,13 +2743,6 @@
         "title": "Budhigandaki Jalbidhyut Company Project Record and Notices (2026)",
         "category": "sources",
         "context": "This source provides the current company baseline for budhigandaki",
-        "target_exists": true
-      },
-      {
-        "slug": "andhi-khola",
-        "title": "Andhi Khola",
-        "category": "entities",
-        "context": "…1 GWh** of dry-season energy, it is not a mega-project like budhigandaki or dudhkoshi-storage, but it is large enough to matter…",
         "target_exists": true
       },
       {
@@ -8600,6 +8593,13 @@
         "target_exists": true
       },
       {
+        "slug": "andhi-khola",
+        "title": "Andhi Khola",
+        "category": "entities",
+        "context": "…rity list: Adhikhola Storage HEP, 180 MW, COD target 2038 | moewri-ipsdp-exec-summary-2025 |",
+        "target_exists": true
+      },
+      {
         "slug": "betan-karnali",
         "title": "Betan Karnali HP",
         "category": "entities",
@@ -8638,7 +8638,7 @@
         "slug": "madi",
         "title": "Madi",
         "category": "entities",
-        "context": "MoEWRI IPSDP Executive Summary",
+        "context": "…e HEP with a COD target of 2028 (ladder window 2026-2030) | moewri-ipsdp-exec-summary-2025 |",
         "target_exists": true
       },
       {
@@ -8659,7 +8659,7 @@
         "slug": "naumure-w-rapti",
         "title": "Naumure (W. Rapti)",
         "category": "entities",
-        "context": "MoEWRI IPSDP Executive Summary",
+        "context": "…2036-2040 | IPSDP milestone ladder window for Naumure STO | moewri-ipsdp-exec-summary-2025 |",
         "target_exists": true
       },
       {
@@ -9530,7 +9530,7 @@
         "slug": "andhi-khola",
         "title": "Andhi Khola",
         "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "context": "…romising projects; MP2014 base case commissioning 2029/30 | jica-ipsdp-main-report-vol2 Table 4.1-2 |",
         "target_exists": true
       },
       {
@@ -9642,7 +9642,7 @@
         "slug": "madi",
         "title": "Madi",
         "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "context": "…MP2014 base case commissioning 2031/32, high case 2030/31 | jica-ipsdp-main-report-vol2 Table 4.1-2 |",
         "target_exists": true
       },
       {
@@ -9663,7 +9663,7 @@
         "slug": "naumure-w-rapti",
         "title": "Naumure (W. Rapti)",
         "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "context": "…mmission it, and the high case commissioned it in 2030/31 | jica-ipsdp-main-report-vol2 Table 4.1-2 |",
         "target_exists": true
       },
       {
@@ -11367,6 +11367,13 @@
         "title": "MoEWRI IPSDP Executive Summary",
         "category": "sources",
         "context": "environmental-flow-policy",
+        "target_exists": true
+      },
+      {
+        "slug": "andhi-khola",
+        "title": "Andhi Khola",
+        "category": "entities",
+        "context": "…flow and downstream-use studies are not in the source set (environmental-flow-policy).",
         "target_exists": true
       },
       {
@@ -15517,6 +15524,562 @@
         "target_exists": true
       }
     ],
+    "doed-hydropower-registry": [
+      {
+        "slug": "andhi-khola",
+        "title": "Andhi Khola",
+        "category": "entities",
+        "context": "…, still an application with no generation licence recorded (doed-hydropower-registry). NEA's FY 2022/23 report says its Project Development Depa…",
+        "target_exists": true
+      },
+      {
+        "slug": "bagmati-nadi",
+        "title": "Bagmati Nadi",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "chainpur-seti",
+        "title": "Chainpur Seti",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "dordi-khola",
+        "title": "Dordi Khola",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "jagdulla",
+        "title": "Jagdulla HEP",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "kabeli-b-1",
+        "title": "Kabeli B - 1",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "kabeli-3",
+        "title": "Kabeli-3 Cascade",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "karnali-chisapani",
+        "title": "Karnali Chisapani Project",
+        "category": "entities",
+        "context": "…6-19 BS) all appear in DoED's cancelled-applications list | doed-hydropower-registry |",
+        "target_exists": true
+      },
+      {
+        "slug": "karuwa-seti",
+        "title": "Karuwa Seti",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "khimti-i",
+        "title": "Khimti -I",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "khimti-ii",
+        "title": "Khimti II",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "lapche-khola",
+        "title": "Lapche Khola",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "likhu-1",
+        "title": "Likhu -1",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "likhu-2",
+        "title": "Likhu -2",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "likhu-khola-a",
+        "title": "Likhu Khola 'A",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "likhu-4",
+        "title": "Likhu-4",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "lower-badigad",
+        "title": "Lower Badigad",
+        "category": "entities",
+        "context": "…2026-07-02) and has no survey or generation licence for it (doed-hydropower-registry). Separate private survey and generation licences exist on…",
+        "target_exists": true
+      },
+      {
+        "slug": "lower-hewa",
+        "title": "Lower Hewa",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "lower-likhu",
+        "title": "Lower Likhu",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "lower-modi-khola",
+        "title": "Lower Modi Khola",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "lower-solu",
+        "title": "Lower Solu Hydropower Project",
+        "category": "entities",
+        "context": "…ction elsewhere on this page predate commissioning. Source: doed-hydropower-registry.",
+        "target_exists": true
+      },
+      {
+        "slug": "madhya-bhotekoshi",
+        "title": "Madhya Bhotekoshi",
+        "category": "entities",
+        "context": "…ction elsewhere on this page predate commissioning. Source: doed-hydropower-registry.",
+        "target_exists": true
+      },
+      {
+        "slug": "madi",
+        "title": "Madi",
+        "category": "entities",
+        "context": "…rage\" 156 MW survey licence in its cancelled-licences list (doed-hydropower-registry). The earlier licence's dates are not published. There is n…",
+        "target_exists": true
+      },
+      {
+        "slug": "madme-khola",
+        "title": "Madme Khola",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "mai",
+        "title": "Mai",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "marsyangdi",
+        "title": "Marsyangdi",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "mathillo-thulo-khola-a",
+        "title": "Mathillo Thulo Khola A",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "mewa-khola-hydropower-project",
+        "title": "Mewa Khola Hydropower Project",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "middle-tamor",
+        "title": "Middle Tamor",
+        "category": "entities",
+        "context": "…ction elsewhere on this page predate commissioning. Source: doed-hydropower-registry.",
+        "target_exists": true
+      },
+      {
+        "slug": "mristi-khola",
+        "title": "Mristi Khola",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "naumure-w-rapti",
+        "title": "Naumure (W. Rapti)",
+        "category": "entities",
+        "context": "…11-26 BS (2019-03-10), in the cancelled-applications list (doed-hydropower-registry). There is no active survey or generation licence.",
+        "target_exists": true
+      },
+      {
+        "slug": "nilgiri-khola",
+        "title": "Nilgiri Khola",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "nilgiri-khola-ii",
+        "title": "Nilgiri Khola-II Cascade",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "nyadi-khola",
+        "title": "Nyadi Khola",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "rahughat",
+        "title": "Rahughat",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "rahughat-mangale",
+        "title": "Rahughat Mangale",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "rasuwa-bhotekoshi",
+        "title": "Rasuwa Bhotekoshi",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "sagu-khola",
+        "title": "Sagu Khola",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "sanjen",
+        "title": "Sanjen",
+        "category": "entities",
+        "context": "…ction elsewhere on this page predate commissioning. Source: doed-hydropower-registry.",
+        "target_exists": true
+      },
+      {
+        "slug": "sanjen-khola",
+        "title": "Sanjen Khola",
+        "category": "entities",
+        "context": "…ction elsewhere on this page predate commissioning. Source: doed-hydropower-registry.",
+        "target_exists": true
+      },
+      {
+        "slug": "seti-khola-kaski",
+        "title": "Seti Khola HPP (Kaski, 25 MW)",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "singati-khola-hydropower-project",
+        "title": "Singati Khola Hydropower Project",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "solu",
+        "title": "Solu Hydropower Project",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "sun-koshi-no-3",
+        "title": "Sun Koshi No.3",
+        "category": "entities",
+        "context": "…blocker table below carries, from the same registry record (doed-hydropower-registry). The registry gives one validity date per licence and no e…",
+        "target_exists": true
+      },
+      {
+        "slug": "super-madi",
+        "title": "Super Madi",
+        "category": "entities",
+        "context": "…ction elsewhere on this page predate commissioning. Source: doed-hydropower-registry.",
+        "target_exists": true
+      },
+      {
+        "slug": "tamakoshi-v",
+        "title": "Tamakoshi V",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "thulo-khola",
+        "title": "Thulo Khola",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "trishuli",
+        "title": "Trishuli",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-balephi-a",
+        "title": "Upper Balephi A",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-chaku-a",
+        "title": "Upper Chaku A",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-chameliya",
+        "title": "Upper Chameliya",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-dordi-a",
+        "title": "Upper Dordi A HEP",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-kalangad",
+        "title": "Upper Kalangad",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-madi",
+        "title": "Upper Madi",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-rahughat",
+        "title": "Upper Rahughat",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-trishuli-3a",
+        "title": "Upper Trishuli 3A",
+        "category": "entities",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "data-open-data-catalog",
+        "title": "Open Data Catalog",
+        "category": "data",
+        "context": "| DoED crosswalk dispositions | 31 | 9 | 2026-07-13 | doed-hydropower-registry | — | [doed_crosswalk_dispositions.csv](../../../data/doed_…",
+        "target_exists": true
+      }
+    ],
+    "nea-annual-report-fy2022-23": [
+      {
+        "slug": "andhi-khola",
+        "title": "Andhi Khola",
+        "category": "entities",
+        "context": "…ce and that studies of the storage project were continuing (nea-annual-report-fy2022-23, PDF p.74); its FY 2024/25 and FY 2025/26 reports list \"Aad…",
+        "target_exists": true
+      },
+      {
+        "slug": "chilime",
+        "title": "Chilime",
+        "category": "entities",
+        "context": "| FY 2022/23 | 155.7 | 152.28 | 97.8% | 78.7% | nea-annual-report-fy2022-23 |",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-i",
+        "title": "Kulekhani I",
+        "category": "entities",
+        "context": "…the three plants together generating 174 GWh in FY 2023/24 (nea-annual-report-fy2022-23, nea-annual-report-fy2023-24). The 1,523.31 masl maximu…",
+        "target_exists": true
+      },
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
+        "category": "data",
+        "context": "…report's tables are scanned images and were not extracted (nea-annual-report-fy2022-23).",
+        "target_exists": true
+      }
+    ],
+    "jica-storage-master-plan-vol2": [
+      {
+        "slug": "andhi-khola",
+        "title": "Andhi Khola",
+        "category": "entities",
+        "context": "…| NEA feasibility study is the design basis for the site | jica-storage-master-plan-vol2 Table 10.2.1.1-4 |",
+        "target_exists": true
+      },
+      {
+        "slug": "lower-badigad",
+        "title": "Lower Badigad",
+        "category": "entities",
+        "context": "…age identification study is the design basis for the site | jica-storage-master-plan-vol2 Table 10.2.1.1-4 |",
+        "target_exists": true
+      },
+      {
+        "slug": "madi",
+        "title": "Madi",
+        "category": "entities",
+        "context": "…age identification study is the design basis for the site | jica-storage-master-plan-vol2 Table 10.2.1.1-4 |",
+        "target_exists": true
+      },
+      {
+        "slug": "naumure-w-rapti",
+        "title": "Naumure (W. Rapti)",
+        "category": "entities",
+        "context": "…EA pre-feasibility study is the design basis for the site | jica-storage-master-plan-vol2 Table 10.2.1.1-4 |",
+        "target_exists": true
+      },
+      {
+        "slug": "sun-koshi-no-3",
+        "title": "Sun Koshi No.3",
+        "category": "entities",
+        "context": "…romising projects, based on a 1985 JICA Koshi master plan | jica-storage-master-plan-vol2 |",
+        "target_exists": true
+      },
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "jica-storage-master-plan-vol2",
+        "target_exists": true
+      }
+    ],
+    "wb-ganges-strategic-basin-assessment": [
+      {
+        "slug": "andhi-khola",
+        "title": "Andhi Khola",
+        "category": "entities",
+        "context": "…al (238.7 MCM effective) for a 157 m dam in the JICA table (wb-ganges-strategic-basin-assessment). The two describe different dam heights and are not reconc…",
+        "target_exists": true
+      },
+      {
+        "slug": "karnali-chisapani",
+        "title": "Karnali Chisapani Project",
+        "category": "entities",
+        "context": "The storage figures come from the wb-ganges-strategic-basin-assessment and are study-era. NEA's reports give no design energy for…",
+        "target_exists": true
+      },
+      {
+        "slug": "pancheshwar",
+        "title": "Pancheshwar Multipurpose Project",
+        "category": "entities",
+        "context": "World Bank Ganges Strategic Basin Assessment",
+        "target_exists": true
+      }
+    ],
+    "storage-shortlist-compared": [
+      {
+        "slug": "andhi-khola",
+        "title": "Andhi Khola",
+        "category": "entities",
+        "context": "Among the nine JICA sites scored on the same basis (storage-shortlist-compared):",
+        "target_exists": true
+      },
+      {
+        "slug": "karnali-chisapani",
+        "title": "Karnali Chisapani Project",
+        "category": "entities",
+        "context": "…s 6,560 MCM and about 7 times budhigandaki's 2,226 MCM (storage-shortlist-compared).",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-i",
+        "title": "Kulekhani I",
+        "category": "entities",
+        "context": "…Its 60 MW and 73.3 MCM of live storage (1.22 MCM per MW, in storage-shortlist-compared) hold monsoon water for the dry season and for evening peak…",
+        "target_exists": true
+      },
+      {
+        "slug": "lower-badigad",
+        "title": "Lower Badigad",
+        "category": "entities",
+        "context": "Among the nine sites scored on the 2014 JICA basis (storage-shortlist-compared):",
+        "target_exists": true
+      },
+      {
+        "slug": "madi",
+        "title": "Madi",
+        "category": "entities",
+        "context": "Among the nine JICA sites scored on the same basis (storage-shortlist-compared):",
+        "target_exists": true
+      },
+      {
+        "slug": "naumure-w-rapti",
+        "title": "Naumure (W. Rapti)",
+        "category": "entities",
+        "context": "Among the nine JICA sites scored on the same basis (storage-shortlist-compared):",
+        "target_exists": true
+      },
+      {
+        "slug": "sun-koshi-no-3",
+        "title": "Sun Koshi No.3",
+        "category": "entities",
+        "context": "…tes on the same basis. Sun Koshi No.3 comes out as follows (storage-shortlist-compared):",
+        "target_exists": true
+      },
+      {
+        "slug": "data-open-data-catalog",
+        "title": "Open Data Catalog",
+        "category": "data",
+        "context": "| Storage plant comparison | 18 | 21 | 2026-12-01 | storage-shortlist-compared | — | [storage_comparison.csv](../../../data/storage_compar…",
+        "target_exists": true
+      }
+    ],
     "firm-power": [
       {
         "slug": "andhi-khola",
@@ -15853,7 +16416,7 @@
         "slug": "madi",
         "title": "Madi",
         "category": "entities",
-        "context": "…storage candidate in the West Rapti basin. It is pinned in data-layer-storage-shortlist because its dry-energy ratio is useful even though it is no…",
+        "context": "data-layer-storage-shortlist",
         "target_exists": true
       },
       {
@@ -15867,7 +16430,7 @@
         "slug": "naumure-w-rapti",
         "title": "Naumure (W. Rapti)",
         "category": "entities",
-        "context": "…storage candidate in the West Rapti basin. It is pinned in data-layer-storage-shortlist because its effective storage is unusually large for its in…",
+        "context": "data-layer-storage-shortlist",
         "target_exists": true
       },
       {
@@ -16158,386 +16721,6 @@
         "title": "Arun 3",
         "category": "entities",
         "context": "Arun-3 Project Status & PDA Summary (2025)",
-        "target_exists": true
-      }
-    ],
-    "doed-hydropower-registry": [
-      {
-        "slug": "bagmati-nadi",
-        "title": "Bagmati Nadi",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "chainpur-seti",
-        "title": "Chainpur Seti",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "dordi-khola",
-        "title": "Dordi Khola",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "jagdulla",
-        "title": "Jagdulla HEP",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "kabeli-b-1",
-        "title": "Kabeli B - 1",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "kabeli-3",
-        "title": "Kabeli-3 Cascade",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "karnali-chisapani",
-        "title": "Karnali Chisapani Project",
-        "category": "entities",
-        "context": "…6-19 BS) all appear in DoED's cancelled-applications list | doed-hydropower-registry |",
-        "target_exists": true
-      },
-      {
-        "slug": "karuwa-seti",
-        "title": "Karuwa Seti",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "khimti-i",
-        "title": "Khimti -I",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "khimti-ii",
-        "title": "Khimti II",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "lapche-khola",
-        "title": "Lapche Khola",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "likhu-1",
-        "title": "Likhu -1",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "likhu-2",
-        "title": "Likhu -2",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "likhu-khola-a",
-        "title": "Likhu Khola 'A",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "likhu-4",
-        "title": "Likhu-4",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "lower-badigad",
-        "title": "Lower Badigad",
-        "category": "entities",
-        "context": "…2026-07-02) and has no survey or generation licence for it (doed-hydropower-registry). Separate private survey and generation licences exist on…",
-        "target_exists": true
-      },
-      {
-        "slug": "lower-hewa",
-        "title": "Lower Hewa",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "lower-likhu",
-        "title": "Lower Likhu",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "lower-modi-khola",
-        "title": "Lower Modi Khola",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "lower-solu",
-        "title": "Lower Solu Hydropower Project",
-        "category": "entities",
-        "context": "…ction elsewhere on this page predate commissioning. Source: doed-hydropower-registry.",
-        "target_exists": true
-      },
-      {
-        "slug": "madhya-bhotekoshi",
-        "title": "Madhya Bhotekoshi",
-        "category": "entities",
-        "context": "…ction elsewhere on this page predate commissioning. Source: doed-hydropower-registry.",
-        "target_exists": true
-      },
-      {
-        "slug": "madme-khola",
-        "title": "Madme Khola",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "mai",
-        "title": "Mai",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "marsyangdi",
-        "title": "Marsyangdi",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "mathillo-thulo-khola-a",
-        "title": "Mathillo Thulo Khola A",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "mewa-khola-hydropower-project",
-        "title": "Mewa Khola Hydropower Project",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "middle-tamor",
-        "title": "Middle Tamor",
-        "category": "entities",
-        "context": "…ction elsewhere on this page predate commissioning. Source: doed-hydropower-registry.",
-        "target_exists": true
-      },
-      {
-        "slug": "mristi-khola",
-        "title": "Mristi Khola",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "nilgiri-khola",
-        "title": "Nilgiri Khola",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "nilgiri-khola-ii",
-        "title": "Nilgiri Khola-II Cascade",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "nyadi-khola",
-        "title": "Nyadi Khola",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "rahughat",
-        "title": "Rahughat",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "rahughat-mangale",
-        "title": "Rahughat Mangale",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "rasuwa-bhotekoshi",
-        "title": "Rasuwa Bhotekoshi",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "sagu-khola",
-        "title": "Sagu Khola",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "sanjen",
-        "title": "Sanjen",
-        "category": "entities",
-        "context": "…ction elsewhere on this page predate commissioning. Source: doed-hydropower-registry.",
-        "target_exists": true
-      },
-      {
-        "slug": "sanjen-khola",
-        "title": "Sanjen Khola",
-        "category": "entities",
-        "context": "…ction elsewhere on this page predate commissioning. Source: doed-hydropower-registry.",
-        "target_exists": true
-      },
-      {
-        "slug": "seti-khola-kaski",
-        "title": "Seti Khola HPP (Kaski, 25 MW)",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "singati-khola-hydropower-project",
-        "title": "Singati Khola Hydropower Project",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "solu",
-        "title": "Solu Hydropower Project",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "sun-koshi-no-3",
-        "title": "Sun Koshi No.3",
-        "category": "entities",
-        "context": "…blocker table below carries, from the same registry record (doed-hydropower-registry). The registry gives one validity date per licence and no e…",
-        "target_exists": true
-      },
-      {
-        "slug": "super-madi",
-        "title": "Super Madi",
-        "category": "entities",
-        "context": "…ction elsewhere on this page predate commissioning. Source: doed-hydropower-registry.",
-        "target_exists": true
-      },
-      {
-        "slug": "tamakoshi-v",
-        "title": "Tamakoshi V",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "thulo-khola",
-        "title": "Thulo Khola",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "trishuli",
-        "title": "Trishuli",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "upper-balephi-a",
-        "title": "Upper Balephi A",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "upper-chaku-a",
-        "title": "Upper Chaku A",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "upper-chameliya",
-        "title": "Upper Chameliya",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "upper-dordi-a",
-        "title": "Upper Dordi A HEP",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "upper-kalangad",
-        "title": "Upper Kalangad",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "upper-madi",
-        "title": "Upper Madi",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "upper-rahughat",
-        "title": "Upper Rahughat",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "upper-trishuli-3a",
-        "title": "Upper Trishuli 3A",
-        "category": "entities",
-        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
-        "target_exists": true
-      },
-      {
-        "slug": "data-open-data-catalog",
-        "title": "Open Data Catalog",
-        "category": "data",
-        "context": "| DoED crosswalk dispositions | 31 | 9 | 2026-07-13 | doed-hydropower-registry | — | [doed_crosswalk_dispositions.csv](../../../data/doed_…",
         "target_exists": true
       }
     ],
@@ -18402,29 +18585,6 @@
         "target_exists": true
       }
     ],
-    "nea-annual-report-fy2022-23": [
-      {
-        "slug": "chilime",
-        "title": "Chilime",
-        "category": "entities",
-        "context": "| FY 2022/23 | 155.7 | 152.28 | 97.8% | 78.7% | nea-annual-report-fy2022-23 |",
-        "target_exists": true
-      },
-      {
-        "slug": "kulekhani-i",
-        "title": "Kulekhani I",
-        "category": "entities",
-        "context": "…the three plants together generating 174 GWh in FY 2023/24 (nea-annual-report-fy2022-23, nea-annual-report-fy2023-24). The 1,523.31 masl maximu…",
-        "target_exists": true
-      },
-      {
-        "slug": "data-plant-annual-generation",
-        "title": "Plant Annual Generation FY 2017/18–2025/26",
-        "category": "data",
-        "context": "…report's tables are scanned images and were not extracted (nea-annual-report-fy2022-23).",
-        "target_exists": true
-      }
-    ],
     "kabeli-a": [
       {
         "slug": "damak-godak-phidim-132kv",
@@ -19317,59 +19477,6 @@
         "target_exists": true
       }
     ],
-    "wb-ganges-strategic-basin-assessment": [
-      {
-        "slug": "karnali-chisapani",
-        "title": "Karnali Chisapani Project",
-        "category": "entities",
-        "context": "The storage figures come from the wb-ganges-strategic-basin-assessment and are study-era. NEA's reports give no design energy for…",
-        "target_exists": true
-      },
-      {
-        "slug": "pancheshwar",
-        "title": "Pancheshwar Multipurpose Project",
-        "category": "entities",
-        "context": "World Bank Ganges Strategic Basin Assessment",
-        "target_exists": true
-      }
-    ],
-    "storage-shortlist-compared": [
-      {
-        "slug": "karnali-chisapani",
-        "title": "Karnali Chisapani Project",
-        "category": "entities",
-        "context": "…s 6,560 MCM and about 7 times budhigandaki's 2,226 MCM (storage-shortlist-compared).",
-        "target_exists": true
-      },
-      {
-        "slug": "kulekhani-i",
-        "title": "Kulekhani I",
-        "category": "entities",
-        "context": "…Its 60 MW and 73.3 MCM of live storage (1.22 MCM per MW, in storage-shortlist-compared) hold monsoon water for the dry season and for evening peak…",
-        "target_exists": true
-      },
-      {
-        "slug": "lower-badigad",
-        "title": "Lower Badigad",
-        "category": "entities",
-        "context": "Among the nine sites scored on the 2014 JICA basis (storage-shortlist-compared):",
-        "target_exists": true
-      },
-      {
-        "slug": "sun-koshi-no-3",
-        "title": "Sun Koshi No.3",
-        "category": "entities",
-        "context": "…tes on the same basis. Sun Koshi No.3 comes out as follows (storage-shortlist-compared):",
-        "target_exists": true
-      },
-      {
-        "slug": "data-open-data-catalog",
-        "title": "Open Data Catalog",
-        "category": "data",
-        "context": "| Storage plant comparison | 18 | 21 | 2026-12-01 | storage-shortlist-compared | — | [storage_comparison.csv](../../../data/storage_compar…",
-        "target_exists": true
-      }
-    ],
     "nalsyau-gad": [
       {
         "slug": "karnali-chisapani",
@@ -19464,6 +19571,13 @@
         "title": "Karnali Chisapani Project",
         "category": "entities",
         "context": "…enefits is in the source set. See hydro-geopolitics and downstream-river-geopolitics.",
+        "target_exists": true
+      },
+      {
+        "slug": "naumure-w-rapti",
+        "title": "Naumure (W. Rapti)",
+        "category": "entities",
+        "context": "…cheme politically sensitive as well as technically complex (downstream-river-geopolitics).",
         "target_exists": true
       },
       {
@@ -20056,35 +20170,19 @@
         "target_exists": true
       }
     ],
-    "jica-storage-master-plan-vol2": [
-      {
-        "slug": "lower-badigad",
-        "title": "Lower Badigad",
-        "category": "entities",
-        "context": "…age identification study is the design basis for the site | jica-storage-master-plan-vol2 Table 10.2.1.1-4 |",
-        "target_exists": true
-      },
-      {
-        "slug": "sun-koshi-no-3",
-        "title": "Sun Koshi No.3",
-        "category": "entities",
-        "context": "…romising projects, based on a 1985 JICA Koshi master plan | jica-storage-master-plan-vol2 |",
-        "target_exists": true
-      },
-      {
-        "slug": "storage-shortlist-compared",
-        "title": "Storage Shortlist Compared",
-        "category": "syntheses",
-        "context": "jica-storage-master-plan-vol2",
-        "target_exists": true
-      }
-    ],
     "madi": [
       {
         "slug": "lower-badigad",
         "title": "Lower Badigad",
         "category": "entities",
         "context": "…is a middling efficiency plant: a 26% dry share is close to madi and naumure-w-rapti, and well below Nalsyau Gad's 41.4%…",
+        "target_exists": true
+      },
+      {
+        "slug": "naumure-w-rapti",
+        "title": "Naumure (W. Rapti)",
+        "category": "entities",
+        "context": "5. **Madi and the Rapti cascade.** madi is on a Rapti tributary system, and IMP2019 links it with N…",
         "target_exists": true
       },
       {
@@ -20114,7 +20212,7 @@
         "slug": "madi",
         "title": "Madi",
         "category": "entities",
-        "context": "…ith or complements other West Rapti storage options such as naumure-w-rapti.",
+        "context": "naumure-w-rapti: neighbouring Rapti storage candidate",
         "target_exists": true
       },
       {
@@ -20455,6 +20553,22 @@
         "title": "Non-Dam Storage Pipeline (BESS and Pumped Hydro)",
         "category": "data",
         "context": "storage-and-flexibility · storage-deficit · karnali-solar-energy-project · kulekhani-cascade",
+        "target_exists": true
+      }
+    ],
+    "lower-jhimruk": [
+      {
+        "slug": "naumure-w-rapti",
+        "title": "Naumure (W. Rapti)",
+        "category": "entities",
+        "context": "**Interaction with Lower Jhimruk.** lower-jhimruk lies inside the Naumure reservoir area, so the two cannot b…",
+        "target_exists": true
+      },
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| lower-jhimruk | 142.5 | 454.7 | 94.4 | 20.8 | 211.6 | 1.48 | 520.9 | 5.52…",
         "target_exists": true
       }
     ],
@@ -23539,15 +23653,6 @@
         "title": "Storage Shortlist Compared",
         "category": "syntheses",
         "context": "| chera-1 | 148.7 | 563.2 | 120.6 | 21.4 | 141.1 | 0.95 | 576.9 | 4.7…",
-        "target_exists": true
-      }
-    ],
-    "lower-jhimruk": [
-      {
-        "slug": "storage-shortlist-compared",
-        "title": "Storage Shortlist Compared",
-        "category": "syntheses",
-        "context": "| lower-jhimruk | 142.5 | 454.7 | 94.4 | 20.8 | 211.6 | 1.48 | 520.9 | 5.52…",
         "target_exists": true
       }
     ],
