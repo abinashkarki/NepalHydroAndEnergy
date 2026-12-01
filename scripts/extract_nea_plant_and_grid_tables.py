@@ -35,6 +35,7 @@ PLANT_OUT = Path("data/plant_annual_generation.csv")
 GRID_OUT = Path("data/nea_grid_infrastructure_summary.csv")
 TIMESERIES = Path("data/nea_system_annual_timeseries.csv")
 VERIFIED_ON = "2026-11-24"
+PLANT_VERIFIED_ON = "2026-12-01"
 HOURS = 8760  # implied PLF uses a 365-day year
 
 PDFS = {
@@ -81,18 +82,41 @@ NEA_PLANTS = [
 THERMAL = {"Duhabi Multifuel", "Hetauda Diesel"}
 
 # Subsidiary plant generation stated in the Business Development Directorate narrative.
-# (plant, slug, fiscal_year_ad, GWh text, slug, page, capacity kW text, capacity page, design text, design page, note)
+# (plant, slug, fiscal_year_ad, GWh text, report slug, page, verification needle, capacity kW text,
+#  capacity page, design text, design page, note). Where two reports disagree the later report is kept.
+UT_NEEDLE_26 = "2,058.37 GWh and 1,945.83 GWh"
 SUBSIDIARY_ROWS = [
-    ("Upper Tamakoshi", "upper-tamakoshi", "2025/26", "2,388.02", R26, 111, "456000", 188, "2,281", 110,
+    ("Upper Tamakoshi", "upper-tamakoshi", "2025/26", "2,388.02", R26, 111, "2,388.02 GWh", "456000", 188, "2,281", 110,
      "Energy generated and delivered to NEA in FY 2082/83 (Business Development Directorate narrative)"),
-    ("Upper Tamakoshi", "upper-tamakoshi", "2024/25", "1,529.07", R25, 92, "456000", 157, "", None,
-     "FY 2024/25 report states 1,529.07 GWh generated; the FY 2025/26 report (PDF p.111) gives 1,527.77 GWh delivered for FY 2081/82"),
+    ("Upper Tamakoshi", "upper-tamakoshi", "2024/25", "1,527.77", R26, 111, "1,527.77, 2,058.37 GWh", "456000", 188, "2,281", 110,
+     "Delivered energy for FY 2081/82 per the later FY 2025/26 report; the FY 2024/25 report (PDF p.92) states 1,529.07 GWh generated (flood-shutdown year)"),
+    ("Upper Tamakoshi", "upper-tamakoshi", "2023/24", "2,058.37", R26, 111, UT_NEEDLE_26, "456000", 188, "2,281", 110,
+     "Delivered energy for FY 2080/81 per the later FY 2025/26 report; the FY 2024/25 report (PDF p.92) prints 2,058.36 GWh"),
+    ("Upper Tamakoshi", "upper-tamakoshi", "2022/23", "1,945.83", R26, 111, UT_NEEDLE_26, "456000", 188, "2,281", 110,
+     "Delivered energy for FY 2079/80; the FY 2024/25 report (PDF p.92) prints the same 1,945.83 GWh"),
+]
+
+# Hand-curated rows from wiki source pages whose underlying documents are not on disk (no PDF to verify against).
+# (plant, slug, class, MW, fiscal_year_ad, GWh, design GWh, source slug, locator, confidence, note)
+SOURCE_PAGE_ROWS = [
+    ("Chilime", "chilime", "nea-subsidiary", "22", "2018/19", "153.7", "132.9", "chilime-annual-report-fy2078-79",
+     "Source page table 'Generation overperformance' (FY 2075/76 row); underlying CHCL report page not recorded", "medium",
+     "Contracted energy 132.9 GWh/yr as printed on the source page; FY 2075/76 BS"),
+    ("Chilime", "chilime", "nea-subsidiary", "22", "2019/20", "146.3", "132.9", "chilime-annual-report-fy2078-79",
+     "Source page table 'Generation overperformance' (FY 2076/77 row); underlying CHCL report page not recorded", "medium",
+     "Contracted energy 132.9 GWh/yr as printed on the source page; FY 2076/77 BS"),
+    ("Chilime", "chilime", "nea-subsidiary", "22", "2021/22", "156.06", "132.9", "chilime-annual-report-fy2078-79",
+     "Source page table 'Dual-tier billing architecture' (total volume, FY 2078/79); underlying CHCL report page not recorded", "medium",
+     "Regular 133.24 + Excess 22.82 GWh; FY 2078/79 BS; design/contract figure is the 132.9 GWh stated for FY 2075/76-2076/77"),
+    ("Chameliya", "chameliya-hydropower", "nea", "30", "2023/24", "133.968", "184.2", "nea-generation-directorate-2081",
+     "Source page 'NEA Generation Directorate Data - FY 2080/81'; figure 133,968 MWh as cited on the chameliya-hydropower entity page; PDF page not recorded", "low",
+     "Source page lacks report title/page metadata (see its Limitations); FY 2080/81 BS"),
 ]
 
 PLANT_COLUMNS = [
     "plant_name", "project_slug", "ownership_class", "installed_capacity_mw", "fiscal_year_ad",
     "actual_generation_gwh", "contracted_or_design_gwh", "implied_plf_pct", "source_slug",
-    "source_locator", "verified_on", "notes",
+    "source_locator", "verified_on", "confidence", "notes",
 ]
 GRID_COLUMNS = [
     "metric", "voltage_class", "fiscal_year_bs", "fiscal_year_ad", "value", "unit", "count",
@@ -176,6 +200,9 @@ def build_plants(repo: Path) -> tuple[list[dict], dict]:
                 notes.append("table prints '-' (no generation) for every month")
             if name in THERMAL:
                 notes.append("thermal plant not in normal operation")
+            if name == "Puwa Khola" and fy == "2024/25":
+                notes.append("FY 2025/26 report fact-sheet (+11.29% to 37.89 GWh) implies about 34.05 GWh for FY 2081/82 vs 34.61 here; "
+                             "table value kept because the FY 2025/26 report prints no FY 2081/82 plant table")
             if name == "Gandak" and design_val:
                 notes.append("p.187 summary table prints 71.0 GWh design generation")
             if name == "Sunkoshi" and design_val:
@@ -193,14 +220,15 @@ def build_plants(repo: Path) -> tuple[list[dict], dict]:
                 "implied_plf_pct": plf(gwh, mw),
                 "source_slug": slug,
                 "source_locator": loc,
-                "verified_on": VERIFIED_ON,
+                "verified_on": PLANT_VERIFIED_ON,
+                "confidence": "high",
                 "notes": "; ".join(notes),
             })
         if abs(plant_sum - grand_total) > 0.01:
             raise SystemExit(f"{fy}: plant sum {plant_sum:.2f} != Grand Total {grand_total:.2f}")
         totals[fy] = {"nea_plants": plant_sum, "subsidiary_plants": 0.0, "ipp_plants": 0.0}
-    for name, pslug, fy, gwh_text, slug, page, cap_text, cap_page, design, design_page, note in SUBSIDIARY_ROWS:
-        require(repo, slug, page, f"{gwh_text} GWh")
+    for name, pslug, fy, gwh_text, slug, page, needle, cap_text, cap_page, design, design_page, note in SUBSIDIARY_ROWS:
+        require(repo, slug, page, needle)
         require(repo, slug, cap_page, cap_text)
         loc = f"PDF p.{page} Business Development Directorate narrative; capacity p.{cap_page} (Appendix 7)"
         if design:
@@ -208,7 +236,8 @@ def build_plants(repo: Path) -> tuple[list[dict], dict]:
             loc += f"; design energy p.{design_page}"
         gwh = num(gwh_text)
         mw = num(cap_text) / 1000.0
-        totals[fy]["subsidiary_plants"] += gwh
+        if fy in totals:
+            totals[fy]["subsidiary_plants"] += gwh
         rows.append({
             "plant_name": name,
             "project_slug": pslug,
@@ -220,7 +249,26 @@ def build_plants(repo: Path) -> tuple[list[dict], dict]:
             "implied_plf_pct": plf(gwh, mw),
             "source_slug": slug,
             "source_locator": loc,
-            "verified_on": VERIFIED_ON,
+            "verified_on": PLANT_VERIFIED_ON,
+            "confidence": "high",
+            "notes": note,
+        })
+    for name, pslug, cls, mw_text, fy, gwh_text, design, slug, loc, conf, note in SOURCE_PAGE_ROWS:
+        if not (ROOT / "wiki/pages/sources" / f"{slug}.md").exists():
+            raise SystemExit(f"source page missing: {slug}")
+        rows.append({
+            "plant_name": name,
+            "project_slug": pslug,
+            "ownership_class": cls,
+            "installed_capacity_mw": mw_text,
+            "fiscal_year_ad": fy,
+            "actual_generation_gwh": fmt(num(gwh_text), 3),
+            "contracted_or_design_gwh": design,
+            "implied_plf_pct": plf(num(gwh_text), num(mw_text)),
+            "source_slug": slug,
+            "source_locator": loc,
+            "verified_on": PLANT_VERIFIED_ON,
+            "confidence": conf,
             "notes": note,
         })
     for row in rows:

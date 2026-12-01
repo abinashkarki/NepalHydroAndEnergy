@@ -1,7 +1,7 @@
 {
   "generated": "auto",
-  "total_targets": 369,
-  "total_refs": 3058,
+  "total_targets": 371,
+  "total_refs": 3076,
   "backlinks": {
     "buildability": [
       {
@@ -2982,6 +2982,13 @@
         "category": "concepts",
         "context": "…ale and cost discipline unavailable to most developers. See sahas-urja.",
         "target_exists": true
+      },
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2024/25–2025/26",
+        "category": "data",
+        "context": "| sahas-urja | 25 Feb 2015 | 520.2 | 4.80 / 8.40 | plant-specific |",
+        "target_exists": true
       }
     ],
     "data-layer-hydropower-operating": [
@@ -3686,7 +3693,7 @@
         "slug": "data-plant-annual-generation",
         "title": "Plant Annual Generation FY 2024/25–2025/26",
         "category": "data",
-        "context": "…e above design. Source: nea-annual-report-fy2024-25 and nea-annual-report-fy2025-26, via the CSV on this page.</figcaption>",
+        "context": "…Y 2022/23 (1,945.83 GWh) and FY 2023/24 (2,058.37 GWh) from nea-annual-report-fy2025-26 PDF p.111; Chilime FY 2018/19, 2019/20 and 2021/22 from [[c…",
         "target_exists": true
       },
       {
@@ -6304,6 +6311,13 @@
         "category": "data",
         "context": "…reports or rating rationales. The ICRA-based compilation in sahas-urja-benchmark-icra-2026 is a secondary research summary and has not been used here.",
         "target_exists": true
+      },
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2024/25–2025/26",
+        "category": "data",
+        "context": "…search compilations (ppa-data-retrieval-icra-care-2026, sahas-urja-benchmark-icra-2026, chilime-annual-report-fy2078-79, [[khimti-i-project-re…",
+        "target_exists": true
       }
     ],
     "peak-water": [
@@ -7113,6 +7127,13 @@
         "title": "Upper Trishuli 3B",
         "category": "entities",
         "context": "ppa-data-retrieval-icra-care-2026",
+        "target_exists": true
+      },
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2024/25–2025/26",
+        "category": "data",
+        "context": "**PPA rows** cite research compilations (ppa-data-retrieval-icra-care-2026, sahas-urja-benchmark-icra-2026, [[chilime-annual-repor…",
         "target_exists": true
       }
     ],
@@ -10920,6 +10941,13 @@
         "category": "syntheses",
         "context": "rasuwagadhi — the destroyed project, with its 2025 damage-recovery hist…",
         "target_exists": true
+      },
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2024/25–2025/26",
+        "category": "data",
+        "context": "| rasuwagadhi | Nov 2011 | not stated | 4.80 / 8.40 | plant-specific |",
+        "target_exists": true
       }
     ],
     "hetauda-dhalkebar-inaruwa-backbone": [
@@ -12660,6 +12688,13 @@
         "category": "syntheses",
         "context": "chilime — the buried plant within the Chilime group structure",
         "target_exists": true
+      },
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2024/25–2025/26",
+        "category": "data",
+        "context": "| chilime | 25 Jun 1997 | 132.9 | Regular 8.17 / Excess 4.08 (not sea…",
+        "target_exists": true
       }
     ],
     "upper-trishuli-3b": [
@@ -13287,7 +13322,7 @@
         "slug": "data-plant-annual-generation",
         "title": "Plant Annual Generation FY 2024/25–2025/26",
         "category": "data",
-        "context": "| Upper Tamakoshi | upper-tamakoshi | nea-subsidiary | 456 | 1,529.07 | 2,388.02 | 2,281 | 59.8…",
+        "context": "| Upper Tamakoshi | upper-tamakoshi | nea-subsidiary | 456 | 1,527.77 | 2,388.02 | 2,281 | 59.8…",
         "target_exists": true
       }
     ],
@@ -15463,6 +15498,13 @@
         "category": "data",
         "context": "| DoED crosswalk dispositions | 31 | 9 | 2026-07-13 | doed-hydropower-registry | — | [doed_crosswalk_dispositions.csv](../../../data/doed_…",
         "target_exists": true
+      },
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2024/25–2025/26",
+        "category": "data",
+        "context": "…rom the column of the DoED operating-plants register (doed-hydropower-registry) in Bikram Sambat. The AD year is converted only where the…",
+        "target_exists": true
       }
     ],
     "doed-solar-power-plants-table": [
@@ -16298,6 +16340,13 @@
         "category": "entities",
         "context": "\"NEA Generation Directorate Data — FY 2080/81\"",
         "target_exists": true
+      },
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2024/25–2025/26",
+        "category": "data",
+        "context": "…rt-fy2078-79]]; and Chameliya FY 2023/24 (133.968 GWh) from nea-generation-directorate-2081. A column marks the last two sources…",
+        "target_exists": true
       }
     ],
     "kathmandu-post-chameliya": [
@@ -16941,6 +16990,13 @@
         "category": "data",
         "context": "| PPA standard rates | 25 | 20 | 2026-11-24 | data-ppa-standard-rates | — | [ppa_standard_rates.csv](../../../data/ppa_standard_r…",
         "target_exists": true
+      },
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2024/25–2025/26",
+        "category": "data",
+        "context": "**Standard rates** from data-ppa-standard-rates are used only for Sanjen, whose regime is stated on its ent…",
+        "target_exists": true
       }
     ],
     "powergrid-gorakhpur-butwal-fy2024-25": [
@@ -17359,6 +17415,13 @@
         "category": "concepts",
         "context": "highest in the NEA fleet. Khimti-I (60 MW, Nepal's first",
         "target_exists": true
+      },
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2024/25–2025/26",
+        "category": "data",
+        "context": "| khimti-i | 15 Jan 1996 | 350 | USD-denominated, CPI-escalated | plan…",
+        "target_exists": true
       }
     ],
     "tamakoshi-v": [
@@ -17495,6 +17558,13 @@
         "category": "concepts",
         "context": "likhu-2",
         "target_exists": true
+      },
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2024/25–2025/26",
+        "category": "data",
+        "context": "| likhu-2 | not stated | 242.37 | 4.80 / 8.40 | plant-specific |",
+        "target_exists": true
       }
     ],
     "likhu-4": [
@@ -17540,6 +17610,13 @@
         "title": "Likhu Cascade",
         "category": "entities",
         "context": "| likhu-khola-a | 29.04 | Operating | Solukhumbu |",
+        "target_exists": true
+      },
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2024/25–2025/26",
+        "category": "data",
+        "context": "| likhu-khola-a | not stated | 135.68 (take-or-pay part) | not stated | pla…",
         "target_exists": true
       }
     ],
@@ -17834,6 +17911,13 @@
         "title": "Likhu-4",
         "category": "entities",
         "context": "Likhu Cascade Research Compilation",
+        "target_exists": true
+      },
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2024/25–2025/26",
+        "category": "data",
+        "context": "…e-annual-report-fy2078-79]], khimti-i-project-research, likhu-cascade-research-compilation). These are secondary summaries of rating rationales and co…",
         "target_exists": true
       }
     ],
@@ -18519,6 +18603,13 @@
         "category": "entities",
         "context": "…epal DoED/MoE registry tier. On the same Mai Khola in Ilam, mai (22 MW) is an operating plant, while super-mai (7.8 MW)…",
         "target_exists": true
+      },
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2024/25–2025/26",
+        "category": "data",
+        "context": "| mai | 2010 | not stated | 4.80 / 8.40 | plant-specific |",
+        "target_exists": true
       }
     ],
     "super-mai": [
@@ -18545,6 +18636,13 @@
         "title": "Super Nyadi Hydropower Project",
         "category": "entities",
         "context": "…stry tier — distinct from \"Upper\". On the same Nyadi river, nyadi-khola (30 MW) is a separate under-construction project. Super Nya…",
+        "target_exists": true
+      },
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2024/25–2025/26",
+        "category": "data",
+        "context": "| nyadi-khola | 2015 | not stated | 4.80 / 8.40 | plant-specific |",
         "target_exists": true
       }
     ],
@@ -20330,6 +20428,13 @@
         "category": "data",
         "context": "…ed_energy_performance.svg) | SVG | q-design-discharge | chilime-annual-report-fy2078-79, care-ratings-sanima-mai, ukhl-annual-report | A sm…",
         "target_exists": true
+      },
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2024/25–2025/26",
+        "category": "data",
+        "context": "…6]] PDF p.111; Chilime FY 2018/19, 2019/20 and 2021/22 from chilime-annual-report-fy2078-79; and Chameliya FY 2023/24 (133.968 GWh) from [[nea-generati…",
+        "target_exists": true
       }
     ],
     "intervention-sebon-data-transparency": [
@@ -21069,7 +21174,7 @@
         "slug": "data-open-data-catalog",
         "title": "Open Data Catalog",
         "category": "data",
-        "context": "| Plant annual generation | 44 | 12 | 2026-11-24 | data-plant-annual-generation | — | [plant_annual_generation.csv](../../../data/plant_ann…",
+        "context": "| Plant annual generation | 50 | 13 | 2026-12-01 | data-plant-annual-generation | — | [plant_annual_generation.csv](../../../data/plant_ann…",
         "target_exists": true
       }
     ],
@@ -21618,7 +21723,14 @@
         "slug": "data-open-data-catalog",
         "title": "Open Data Catalog",
         "category": "data",
-        "context": "| Electricity system data gaps | 10 | 7 | 2026-11-04 | data-electricity-system-evidence-gaps | — | [electricity_system_data_gaps.csv](../../../data/elec…",
+        "context": "| Electricity system data gaps | 15 | 7 | 2026-11-04 | data-electricity-system-evidence-gaps | — | [electricity_system_data_gaps.csv](../../../data/elec…",
+        "target_exists": true
+      },
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2024/25–2025/26",
+        "category": "data",
+        "context": "…d plants are not in either report on disk and are logged in data-electricity-system-evidence-gaps.",
         "target_exists": true
       }
     ],
@@ -22108,6 +22220,24 @@
         "title": "Open Data Catalog",
         "category": "data",
         "context": "start-here",
+        "target_exists": true
+      }
+    ],
+    "sanjen": [
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2024/25–2025/26",
+        "category": "data",
+        "context": "| sanjen | not stated | not stated | 4.80 / 8.40 | standard-rate-ass…",
+        "target_exists": true
+      }
+    ],
+    "khimti-i-project-research": [
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2024/25–2025/26",
+        "category": "data",
+        "context": "…benchmark-icra-2026]], chilime-annual-report-fy2078-79, khimti-i-project-research, likhu-cascade-research-compilation). These are seconda…",
         "target_exists": true
       }
     ],

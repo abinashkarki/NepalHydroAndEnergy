@@ -2,11 +2,11 @@
 title: Plant Annual Generation FY 2024/25–2025/26
 type: data
 created: 2026-11-24
-updated: 2026-11-24
-reviewed: 2026-11-24
-review_due: 2027-02-24
+updated: 2026-12-01
+reviewed: 2026-12-01
+review_due: 2027-03-01
 figure_type: table
-sources: [nea-annual-report-fy2025-26, nea-annual-report-fy2024-25]
+sources: [nea-annual-report-fy2025-26, nea-annual-report-fy2024-25, chilime-annual-report-fy2078-79, nea-generation-directorate-2081, doed-hydropower-registry, ppa-data-retrieval-icra-care-2026, sahas-urja-benchmark-icra-2026, khimti-i-project-research, likhu-cascade-research-compilation, ukhl-financials-generation-fy2079-82]
 tags: [generation, plant-level, nea, upper-tamakoshi, plant-load-factor, csv]
 excerpt: Annual generation by plant for NEA's 21 owned plants and Upper Tamakoshi in FY 2024/25 and FY 2025/26, reconciled against NEA's aggregate supply. IPP purchases are not itemised by plant in the reports.
 caveat: Plant-level data covers NEA-owned plants and Upper Tamakoshi only; 10,825 GWh of IPP purchase and 1,438 GWh of other subsidiary purchase in FY 2025/26 cannot be allocated to plants from the reports.
@@ -20,11 +20,13 @@ page_quality: record
 
 This page records annual generation for each NEA-owned plant and for Upper Tamakoshi, an NEA subsidiary, for FY 2024/25 and FY 2025/26. NEA-owned plant figures come from the Generation Directorate's monthly generation tables. Upper Tamakoshi figures come from the Business Development Directorate narrative. The NEA annual reports do not publish generation for individual IPP plants or for the other subsidiary plants, so those volumes appear only as residuals in the reconciliation below.
 
+Extra years and plants beyond the two reconciled years: Upper Tamakoshi FY 2022/23 (1,945.83 GWh) and FY 2023/24 (2,058.37 GWh) from [[nea-annual-report-fy2025-26]] PDF p.111; Chilime FY 2018/19, 2019/20 and 2021/22 from [[chilime-annual-report-fy2078-79]]; and Chameliya FY 2023/24 (133.968 GWh) from [[nea-generation-directorate-2081]]. A `confidence` column marks the last two sources `medium` and `low` because their original report pages are not on disk. For Upper Tamakoshi FY 2024/25 the CSV keeps the later report's 1,527.77 GWh delivered; the FY 2024/25 report printed 1,529.07 GWh generated. FY 2022/23 and FY 2023/24 for the NEA-owned plants are not in either report on disk and are logged in [[data-electricity-system-evidence-gaps]].
+
 ## What This Shows
 
 | Plant | Wiki page | Class | MW | FY 2024/25 GWh | FY 2025/26 GWh | Design GWh | FY 2025/26 PLF % |
 |---|---|---|---|---|---|---|---|
-| Upper Tamakoshi | [[upper-tamakoshi]] | nea-subsidiary | 456 | 1,529.07 | 2,388.02 | 2,281 | 59.8 |
+| Upper Tamakoshi | [[upper-tamakoshi]] | nea-subsidiary | 456 | 1,527.77 | 2,388.02 | 2,281 | 59.8 |
 | Kaligandaki A | [[kali-gandaki-a]] | nea | 144 | 863.48 | 870.02 | 842 | 69.0 |
 | Middle Marsyangdi | [[madhya-marsyangdi]] | nea | 70 | 427.91 | 451.58 | 398 | 73.6 |
 | Marsyangdi | [[marsyangdi]] | nea | 69 | 451.79 | 466.86 | 462.5 | 77.2 |
@@ -54,7 +56,7 @@ The aggregate figures come from [[data-nea-system-annual-timeseries]]. All value
 | FY | Bucket | Plants itemised | NEA aggregate | Unallocated residual |
 |---|---|---|---|---|
 | 2024/25 | NEA own generation | 2,902.40 | 2,953 | 50.60 |
-| 2024/25 | NEA subsidiary purchase | 1,529.07 | 2,400 | 870.93 |
+| 2024/25 | NEA subsidiary purchase | 1,527.77 | 2,400 | 872.23 |
 | 2024/25 | IPP purchase | 0 | 8,606 | 8,606 |
 | 2025/26 | NEA own generation | 2,763.73 | 2,803 | 39.27 |
 | 2025/26 | NEA subsidiary purchase | 2,388.02 | 3,826 | 1,437.98 |
@@ -92,9 +94,50 @@ The subsidiary residual covers the five other operating subsidiary plants listed
 
 - **Design energy is given for FY 2025/26 rows only.** It is a fixed plant parameter taken from the FY 2025/26 fact-sheets, so it is not repeated on the FY 2024/25 rows.
 - **Two design figures disagree within the report.** The Generation Directorate summary table on p.187 prints 71.0 GWh for Gandak and 62.7 GWh for Sunkoshi. The fact-sheets give 106.38 and 70 GWh, and the CSV uses the fact-sheet values.
-- **Upper Tamakoshi FY 2024/25 has two figures.** The FY 2024/25 report gives 1,529.07 GWh generated. The FY 2025/26 report gives 1,527.77 GWh delivered to NEA for the same year. The CSV keeps the first figure and records the second in its notes.
+- **Upper Tamakoshi FY 2024/25 has two figures.** The FY 2024/25 report gives 1,529.07 GWh generated. The FY 2025/26 report gives 1,527.77 GWh delivered to NEA for the same year. The CSV now keeps the later report's 1,527.77 GWh and records the earlier 1,529.07 GWh in its notes.
 - **Zero values.** Panauti FY 2025/26 and both thermal plants are recorded as 0 because the table prints "-" in every month.
 - **No IPP plant data.** The Urja Khabar audit note in `data/raw/research/` contains only aggregate performance bands, with no plant-level values, so it adds no rows.
+
+## PPA, COD and curtailment companion tables
+
+Three further CSVs extend the generation table with the commercial and schedule facts needed for plant performance tables. They are deliberately sparse. A row exists only when a repo source states the value, and standard NPR 4.80 / 8.40 rates are applied by rule only where a source says the plant sits under that regime.
+
+- [plant_ppa_terms.csv](../../../data/plant_ppa_terms.csv): PPA date, contract energy, wet and dry rates, rate basis (`plant-specific` or `standard-rate-assumed`), and escalation wording. 10 plants.
+- [plant_cod_history.csv](../../../data/plant_cod_history.csv): actual commercial operation date and, where a source states it, the original target. 51 plants.
+- [plant_curtailment_notes.csv](../../../data/plant_curtailment_notes.csv): spill and curtailment notes by plant or system and fiscal year. One row.
+
+### PPA terms by plant
+
+| Plant | PPA date | Contract GWh | Wet / dry NPR per kWh | Basis |
+|---|---|---:|---|---|
+| [[upper-tamakoshi]] | not stated | 2,281 | 3.74 / 6.96 | plant-specific |
+| [[chilime]] | 25 Jun 1997 | 132.9 | Regular 8.17 / Excess 4.08 (not seasonal) | plant-specific |
+| [[khimti-i]] | 15 Jan 1996 | 350 | USD-denominated, CPI-escalated | plant-specific |
+| [[sahas-urja]] | 25 Feb 2015 | 520.2 | 4.80 / 8.40 | plant-specific |
+| [[likhu-2]] | not stated | 242.37 | 4.80 / 8.40 | plant-specific |
+| [[likhu-khola-a]] | not stated | 135.68 (take-or-pay part) | not stated | plant-specific |
+| [[rasuwagadhi]] | Nov 2011 | not stated | 4.80 / 8.40 | plant-specific |
+| [[mai]] | 2010 | not stated | 4.80 / 8.40 | plant-specific |
+| [[nyadi-khola]] | 2015 | not stated | 4.80 / 8.40 | plant-specific |
+| [[sanjen]] | not stated | not stated | 4.80 / 8.40 | standard-rate-assumed |
+
+> [!finding]
+> [[chameliya-hydropower]] is the only operating plant with both an original COD target (June 2011) and an actual COD (10 February 2018) in the repo sources: a slip of about 6.6 years, calculated here from those two dates. The entity page also calls it "nearly a decade" late, which does not match its own dates.
+
+### Method and coverage
+
+- **Actual COD** comes from the `COD` column of the DoED operating-plants register ([[doed-hydropower-registry]]) in Bikram Sambat. The AD year is converted only where the month makes it unambiguous (Baisakh to Mangsir and Magh to Chaitra), and left blank for Poush. The register's COD for Chilime (2065 BS) disagrees with the plant's commissioning in 2003; the row says so. Trishuli's register date is a placeholder and is excluded, and Kulekhani is excluded because the cascade has one specs record.
+- **Original COD target** is blank for every plant except Chameliya because the DoED operating register does not publish it.
+- **PPA rows** cite research compilations ([[ppa-data-retrieval-icra-care-2026]], [[sahas-urja-benchmark-icra-2026]], [[chilime-annual-report-fy2078-79]], [[khimti-i-project-research]], [[likhu-cascade-research-compilation]]). These are secondary summaries of rating rationales and company reports, so confidence is `medium` unless the source page prints the figure with a date.
+- **Standard rates** from [[data-ppa-standard-rates]] are used only for Sanjen, whose regime is stated on its entity page. Rates are not filled for plants whose PPA date or regime is unsourced.
+- **Curtailment.** NEA's FY 2024/25 and FY 2025/26 reports warn about generation curtailment in the chairman's message but give no volumes by plant or system. The single row records Upper Tamakoshi's 88-day flood shutdown, a forced outage rather than grid curtailment.
+
+### Limitations of the companion tables
+
+- 43 of 53 operating plants have no sourced PPA record. Most private plants report only that they sell to NEA, not the date or contract energy.
+- Contract energy for Upper Tamakoshi equals NEA's design energy, as the entity page treats them as the same.
+- DoED's COD is a registry field and may differ from first-power or commercial-operation dates in company filings.
+- No plant-level spill, curtailment or deemed-energy payments are public in the corpus. See [[data-electricity-system-evidence-gaps]].
 
 ## Linked Data
 
