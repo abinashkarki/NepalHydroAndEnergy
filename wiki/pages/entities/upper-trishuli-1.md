@@ -108,12 +108,13 @@ The page uses registry and IPSDP timing context and does not independently verif
 
 - Naxa / DoED-linked public hydropower project dataset
 
-## Sources
-
-- [[moewri-ipsdp-exec-summary-2025]]
 ## Related
 
 - [[gandaki-basin]]
 - [[stranded-generation]]
 - [[data-ipsdp-milestone-ladder-2022-2040]]
 - [[data-layer-priority-watchlist]]
+
+## Sources
+
+- [[moewri-ipsdp-exec-summary-2025]]

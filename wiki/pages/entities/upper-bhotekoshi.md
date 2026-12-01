@@ -77,12 +77,13 @@ The page confirms operating status and map role but does not provide a full outa
 
 - Naxa / DoED-linked public hydropower project dataset
 
-## Sources
-
-- [[nea-annual-report-fy2024-25]]
 ## Related
 
 - [[koshi-basin]]
 - [[run-of-river-hydropower]]
 - [[stranded-generation]]
 - [[data-layer-priority-watchlist]]
+
+## Sources
+
+- [[nea-annual-report-fy2024-25]]

@@ -64,11 +64,6 @@ The Trishuli River is a tributary of the Narayani/Gandaki system (see [[gandaki-
 
 The cascade table combines projects at different evidence levels and status stages, so it should be treated as a corridor orientation page rather than a reconciled hydrology, licensing, or cumulative-impact assessment.
 
-## Sources
-
-- [[nea-annual-report-fy2024-25]]
-- [[kathmandupost-bhotekoshi-flood-hydropower-damage-2026]]
-- [[kathmandupost-bhotekoshi-flood-sitrep-ndrrma-2026]]
 ## Related
 
 - [[upper-trishuli-3a]]
@@ -80,3 +75,9 @@ The cascade table combines projects at different evidence levels and status stag
 - [[gandaki-basin]]
 - [[chilime-trishuli-220kv-transmission-line]]
 - [[bhotekoshi-trishuli-flood-2026]]
+
+## Sources
+
+- [[nea-annual-report-fy2024-25]]
+- [[kathmandupost-bhotekoshi-flood-hydropower-damage-2026]]
+- [[kathmandupost-bhotekoshi-flood-sitrep-ndrrma-2026]]

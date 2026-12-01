@@ -32,16 +32,7 @@ Khungri is a **50 MW LoI-awarded solar project in Rolpa district**, selected in 
 
 ## Specifications
 
-| Item | Value |
-|---|---|
-| **Capacity** | 50 MW |
-| **District** | Rolpa |
-| **Substation / grid-node anchor** | Khungri |
-| **Bidder** | Rapti Urja Pvt. Ltd. |
-| **Developer type** | IPP |
-| **Awarded tariff** | NPR 5.21/kWh |
-| **Procurement stage** | LoI-awarded / pre-PPA |
-| **Location precision** | District / substation anchor, not parcel coordinate |
+The table below is generated from `data/solar_project_specs.csv`; it carries every field that was in the earlier hand-written table (capacity, district, substation, bidder, developer type, tariff, stage and location precision).
 
 <!-- generated:specs:start -->
 
@@ -142,3 +133,7 @@ If Khungri delivers successfully, it will show that the 960 MW tender can conver
 - [[nea-solar]] — programme parent
 - [[bidur-trishuli-solar-25mwp]] — precedent, if unintentional
 - [[data-solar-fleet-inventory]]
+
+## Sources
+
+- [[nea-solar-loi-2024]]

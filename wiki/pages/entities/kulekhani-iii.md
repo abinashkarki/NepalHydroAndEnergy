@@ -193,11 +193,6 @@ stage — and that Nepal has built exactly one such system.
 
 Kulekhani III's output is second-order dependent on upstream reservoir and cascade dispatch, so target achievement should not be read as standalone hydrological strength. The page does not independently verify unit availability, rehabilitation needs, Khani Khola contribution, or future performance under lower reservoir-fill years.
 
-## Sources
-
-- [[nea-annual-report-fy2024-25]]
-- [[sangroula-ntnu-kulekhani-bathymetry]]
-
 ## Related
 
 - [[kulekhani-cascade]] — full cascade overview (106 MW total)
@@ -206,3 +201,8 @@ Kulekhani III's output is second-order dependent on upstream reservoir and casca
 - [[storage-deficit]] — the storage gap this cascade represents
 - [[firm-power]] — what dispatchable reservoir generation provides
 - [[seasonal-mismatch]] — the system problem this cascade partially addresses
+
+## Sources
+
+- [[nea-annual-report-fy2024-25]]
+- [[sangroula-ntnu-kulekhani-bathymetry]]

@@ -80,42 +80,6 @@ treated as the final word when a newer filing differs.
 | Registry status | Operating; DoED operating record (DoED table updated 2026-07-02, exact name match) | Project registry overlay |
 | Expansion | Rolwaling diversion milestone and contribution require current project-company verification | Monitoring gap |
 
-## Recent Updates
-
-| Date | Update | Source |
-|---|---|---|
-| 16 Jul 2026 | FY 2082/83 delivered energy of 2,388.02 GWh reported, up from 1,527.77 GWh in FY 2081/82 | [NEA Annual Report FY 2025/26](https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf) |
-| 13 May 2026 | FY 2082/83 third-quarter financial report published | [UTKHPL project updates](https://utkhpl.org.np/) |
-| 6 Apr 2026 | Sixteenth and seventeenth annual reports published | [UTKHPL annual reports](https://utkhpl.org.np/annual-reports/) |
-| 10 Jul 2025 | All Rolwaling Khola (RKHEP) works suspended; the 456 MW plant itself remains operating | [NEA Annual Report FY 2025/26](https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf) |
-
-## Blockers & Risks
-
-| Blocker | Prevents | Current handling |
-|---|---|---|
-| Financial recovery and insurance/debt reconciliation remain filing-dependent | A stable forward financial assessment | Update from company and rating disclosures, not secondary summaries |
-| Rolwaling diversion schedule, cost and incremental energy lack a current milestone record in the wiki | Reliable expansion forecast | Keep the milestone explicitly unverified until a primary update is ingested |
-
-> [!warning] **Evidence boundary.** The detailed generation and financial
-> sections below were assembled from audited accounts, rating material and
-> research compilations with different reporting cut-offs. Where those figures
-> conflict with the April–May 2026 company filings, the newer primary filing
-> should control and the discrepancy should be logged rather than silently
-> averaged.
-
-<!-- generated:hazards:start -->
-
-### Hazard exposure
-
-| Date | Hazard | Impact | Confidence | Source |
-|---|---|---|---|---|
-| 2026-11-25 (BS 2083-08-09) | GLOF lake upstream (downstream on the river network; derived, HydroRIVERS) | ICIMOD-listed potentially dangerous lake Tsho Rolpa (Koshi/Tama Koshi, rank I); indicative river-network proximity, not a flood-routing result | high | [[icimod-glacial-lake-inventory-2020]] |
-| 2024-09-27 (BS 2081-06-11) | Flood | Desander ponds, box culverts and surface control rooms damaged and a 220 kV evacuation tower destroyed; generation suspended for 88 days. Physical damage NPR 1.79 billion plus NPR 1.43 billion business-interruption loss. (outage 88 days; damage NPR 1790 m) | medium | [ShareSansar (30 Sep 2024) lists the plant among damaged projects; figures from wiki source ukhl-financials-generation-fy2079-82 (UKHL financials compilation)](https://www.sharesansar.com/index.php/newsdetail/floods-and-landslides-damage-20-hydropower-plants-disrupt-power-supply-in-nepal-2024-09-30) |
-
-_Sources: the 2026 flood impact register and the infrastructure hazard register. Glacial-lake links are derived by tracing the river network downstream of each ICIMOD-listed lake (HydroRIVERS, 150 km) and are indicative only._
-
-<!-- generated:hazards:end -->
-
 ## Specifications
 
 | Parameter | Value |
@@ -181,6 +145,42 @@ Commissioned in 2021 after roughly seven years of construction, Upper Tamakoshi 
 _Connection points last checked 2026-12-02. Only connections stated in a cited source are shown._
 
 <!-- generated:grid:end -->
+
+## Recent Updates
+
+| Date | Update | Source |
+|---|---|---|
+| 16 Jul 2026 | FY 2082/83 delivered energy of 2,388.02 GWh reported, up from 1,527.77 GWh in FY 2081/82 | [NEA Annual Report FY 2025/26](https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf) |
+| 13 May 2026 | FY 2082/83 third-quarter financial report published | [UTKHPL project updates](https://utkhpl.org.np/) |
+| 6 Apr 2026 | Sixteenth and seventeenth annual reports published | [UTKHPL annual reports](https://utkhpl.org.np/annual-reports/) |
+| 10 Jul 2025 | All Rolwaling Khola (RKHEP) works suspended; the 456 MW plant itself remains operating | [NEA Annual Report FY 2025/26](https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf) |
+
+## Blockers & Risks
+
+| Blocker | Prevents | Current handling |
+|---|---|---|
+| Financial recovery and insurance/debt reconciliation remain filing-dependent | A stable forward financial assessment | Update from company and rating disclosures, not secondary summaries |
+| Rolwaling diversion schedule, cost and incremental energy lack a current milestone record in the wiki | Reliable expansion forecast | Keep the milestone explicitly unverified until a primary update is ingested |
+
+> [!warning] **Evidence boundary.** The detailed generation and financial
+> sections below were assembled from audited accounts, rating material and
+> research compilations with different reporting cut-offs. Where those figures
+> conflict with the April–May 2026 company filings, the newer primary filing
+> should control and the discrepancy should be logged rather than silently
+> averaged.
+
+<!-- generated:hazards:start -->
+
+### Hazard exposure
+
+| Date | Hazard | Impact | Confidence | Source |
+|---|---|---|---|---|
+| 2026-11-25 (BS 2083-08-09) | GLOF lake upstream (downstream on the river network; derived, HydroRIVERS) | ICIMOD-listed potentially dangerous lake Tsho Rolpa (Koshi/Tama Koshi, rank I); indicative river-network proximity, not a flood-routing result | high | [[icimod-glacial-lake-inventory-2020]] |
+| 2024-09-27 (BS 2081-06-11) | Flood | Desander ponds, box culverts and surface control rooms damaged and a 220 kV evacuation tower destroyed; generation suspended for 88 days. Physical damage NPR 1.79 billion plus NPR 1.43 billion business-interruption loss. (outage 88 days; damage NPR 1790 m) | medium | [ShareSansar (30 Sep 2024) lists the plant among damaged projects; figures from wiki source ukhl-financials-generation-fy2079-82 (UKHL financials compilation)](https://www.sharesansar.com/index.php/newsdetail/floods-and-landslides-damage-20-hydropower-plants-disrupt-power-supply-in-nepal-2024-09-30) |
+
+_Sources: the 2026 flood impact register and the infrastructure hazard register. Glacial-lake links are derived by tracing the river network downstream of each ICIMOD-listed lake (HydroRIVERS, 150 km) and are indicative only._
+
+<!-- generated:hazards:end -->
 
 ## Generation Performance (FY 2079/80 – 2082/83)
 

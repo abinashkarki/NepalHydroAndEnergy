@@ -48,9 +48,6 @@ The Likhu Khola is a hydropower-rich tributary in the [[koshi-basin]], straddlin
 
 The upper Likhu projects (1, 2, Likhu Khola A) cluster in the Solukhumbu highlands, while Likhu-4, Lower Likhu, and Nupche Likhu sit further downstream in Ramechhap. The Likhu is a tributary of the Sun Koshi, and its projects share transmission corridors with the broader Khimti-Tamakoshi system via [[khimti-dhalkebar-corridor]].
 
-## Sources
-
-- [[likhu-cascade-research-compilation]]
 ## Limitations & Controversies
 
 The current page is strongest on aggregate registry context and corridor-level narrative. It does not independently verify individual plant construction status, commissioning dates, current generation, or financing terms beyond the existing source set. Plant-level details should be checked against the respective entity pages and their source links before detailed use. The aggregate capacity figure includes projects at varying stages of development.
@@ -63,3 +60,7 @@ The current page is strongest on aggregate registry context and corridor-level n
 - [[likhu-khola-a]]
 - [[lower-likhu]]
 - [[koshi-basin]]
+
+## Sources
+
+- [[likhu-cascade-research-compilation]]

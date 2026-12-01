@@ -79,9 +79,6 @@ The second question is finance and sequencing. Betan's institutional-investor mo
 - Current reporting: [Fiscal Nepal on generation licence, July 2025](https://www.fiscalnepal.com/2025/07/13/21301/)
 - Current reporting: [The Rising Nepal on IBN investment approval, November 2025](https://risingnepaldaily.com/news/71448)
 
-## Sources
-
-- [[moewri-ipsdp-exec-summary-2025]]
 ## Related
 
 - [[karnali-basin]]
@@ -91,3 +88,7 @@ The second question is finance and sequencing. Betan's institutional-investor mo
 - [[data-ipsdp-milestone-ladder-2022-2040]]
 - [[data-layer-priority-watchlist]]
 - [[data-layer-top-10-capacity-projects]]
+
+## Sources
+
+- [[moewri-ipsdp-exec-summary-2025]]
