@@ -1,7 +1,7 @@
 {
   "generated": "auto",
-  "total_targets": 385,
-  "total_refs": 3115,
+  "total_targets": 394,
+  "total_refs": 3146,
   "backlinks": {
     "buildability": [
       {
@@ -1866,6 +1866,122 @@
         "target_exists": true
       }
     ],
+    "data-nepse-hydro-performance": [
+      {
+        "slug": "api-power-disclosures",
+        "title": "Api Power Company Limited Disclosures (FY 2081/82-2082/83)",
+        "category": "sources",
+        "context": "Source for the Api Power rows of data-nepse-hydro-performance and data-listed-hydro-companies.",
+        "target_exists": true
+      },
+      {
+        "slug": "butwal-power-disclosures",
+        "title": "Butwal Power Company Disclosures (FY 2081/82)",
+        "category": "sources",
+        "context": "Source for the Butwal Power rows of data-nepse-hydro-performance and data-listed-hydro-companies.",
+        "target_exists": true
+      },
+      {
+        "slug": "sahas-urja-disclosures",
+        "title": "Sahas Urja Limited Disclosures (Q4 FY 2082/83)",
+        "category": "sources",
+        "context": "Source for the Sahas Urja rows of data-nepse-hydro-performance and data-listed-hydro-companies.",
+        "target_exists": true
+      },
+      {
+        "slug": "sanima-mai-disclosures",
+        "title": "Sanima Mai Hydropower Disclosures (Q4 FY 2082/83)",
+        "category": "sources",
+        "context": "Source for the Sanima Mai rows of data-nepse-hydro-performance and data-listed-hydro-companies.",
+        "target_exists": true
+      },
+      {
+        "slug": "data-listed-hydro-companies",
+        "title": "Listed Hydropower Companies, Offering Promises and Credit Ratings",
+        "category": "data",
+        "context": "…nce.csv) | 13 | Delivered energy and financial results; see data-nepse-hydro-performance |",
+        "target_exists": true
+      },
+      {
+        "slug": "data-open-data-catalog",
+        "title": "Open Data Catalog",
+        "category": "data",
+        "context": "…EPSE-listed hydropower performance | 13 | 27 | 2026-12-01 | data-nepse-hydro-performance | — | [nepse_hydro_performance.csv](../../../data/nepse_hyd…",
+        "target_exists": true
+      }
+    ],
+    "data-listed-hydro-companies": [
+      {
+        "slug": "api-power-disclosures",
+        "title": "Api Power Company Limited Disclosures (FY 2081/82-2082/83)",
+        "category": "sources",
+        "context": "…the Api Power rows of data-nepse-hydro-performance and data-listed-hydro-companies.",
+        "target_exists": true
+      },
+      {
+        "slug": "butwal-power-disclosures",
+        "title": "Butwal Power Company Disclosures (FY 2081/82)",
+        "category": "sources",
+        "context": "…e Butwal Power rows of data-nepse-hydro-performance and data-listed-hydro-companies.",
+        "target_exists": true
+      },
+      {
+        "slug": "icra-nepal-hydropower-ratings-2026",
+        "title": "ICRA Nepal and CARE Ratings Nepal Hydropower Rating Rationales (2015-2026)",
+        "category": "sources",
+        "context": "…e offering, which is the basis of the projection columns in data-listed-hydro-companies.",
+        "target_exists": true
+      },
+      {
+        "slug": "nepse-listed-hydropower-discovery-2026",
+        "title": "NEPSE Hydro Power Sector Listing (Discovery Snapshot, 2026-12-01)",
+        "category": "sources",
+        "context": "Provides the company-name and ticker spine for data-listed-hydro-companies and the ticker backfill in data-major-developers.",
+        "target_exists": true
+      },
+      {
+        "slug": "sahas-urja-disclosures",
+        "title": "Sahas Urja Limited Disclosures (Q4 FY 2082/83)",
+        "category": "sources",
+        "context": "…the Sahas Urja rows of data-nepse-hydro-performance and data-listed-hydro-companies.",
+        "target_exists": true
+      },
+      {
+        "slug": "sanima-mai-disclosures",
+        "title": "Sanima Mai Hydropower Disclosures (Q4 FY 2082/83)",
+        "category": "sources",
+        "context": "…the Sanima Mai rows of data-nepse-hydro-performance and data-listed-hydro-companies.",
+        "target_exists": true
+      },
+      {
+        "slug": "sebon-hydropower-offering-records",
+        "title": "SEBON Hydropower Offering Records (Selected Issuers, 2018–2025)",
+        "category": "sources",
+        "context": "…in ipo_promises.csv; see data-listed-hydro-companies.",
+        "target_exists": true
+      },
+      {
+        "slug": "data-nepse-hydro-performance",
+        "title": "Listed Hydropower Performance (Starter)",
+        "category": "data",
+        "context": "…l Hydro, Khanikhola, Himalayan Power Partner) are listed in data-listed-hydro-companies but have no performance rows yet.",
+        "target_exists": true
+      },
+      {
+        "slug": "data-major-developers",
+        "title": "Major Hydropower Developers Registry",
+        "category": "data",
+        "context": "…state entities. The listing is a secondary-tier source; see data-listed-hydro-companies and nepse-listed-hydropower-discovery-2026. [[sebon-hyd…",
+        "target_exists": true
+      },
+      {
+        "slug": "data-open-data-catalog",
+        "title": "Open Data Catalog",
+        "category": "data",
+        "context": "…NEPSE-listed hydropower companies | 112 | 19 | 2026-12-01 | data-listed-hydro-companies | — | [listed_hydro_companies.csv](../../../data/listed_hyd…",
+        "target_exists": true
+      }
+    ],
     "arun-3": [
       {
         "slug": "arun-3-project-status-2025",
@@ -3038,6 +3154,13 @@
         "category": "concepts",
         "context": "…ale and cost discipline unavailable to most developers. See sahas-urja.",
         "target_exists": true
+      },
+      {
+        "slug": "data-nepse-hydro-performance",
+        "title": "Listed Hydropower Performance (Starter)",
+        "category": "data",
+        "context": "| Sahas Urja, sahas-urja | 2082/83 | — | 2,844.53 | 1,359.16 | 29.72 | unaudited-qua…",
+        "target_exists": true
       }
     ],
     "data-layer-hydropower-operating": [
@@ -3721,7 +3844,7 @@
         "slug": "data-nepse-hydro-performance",
         "title": "Listed Hydropower Performance (Starter)",
         "category": "data",
-        "context": "…gy** is NEA's published figure for energy delivered to NEA (nea-annual-report-fy2025-26, PDF p.111 for Upper Tamakoshi and PDF p.117 for Middle Bho…",
+        "context": "…vered energy** is NEA's figure for energy delivered to NEA (nea-annual-report-fy2025-26, PDF p.111 for Upper Tamakoshi and PDF p.117 for Middle Bho…",
         "target_exists": true
       },
       {
@@ -6387,13 +6510,6 @@
         "title": "Lower Solu Hydropower Project",
         "category": "entities",
         "context": "sahas-urja-benchmark-icra-2026",
-        "target_exists": true
-      },
-      {
-        "slug": "data-nepse-hydro-performance",
-        "title": "Listed Hydropower Performance (Starter)",
-        "category": "data",
-        "context": "…reports or rating rationales. The ICRA-based compilation in sahas-urja-benchmark-icra-2026 is a secondary research summary and has not been used here.",
         "target_exists": true
       }
     ],
@@ -11046,6 +11162,13 @@
         "category": "syntheses",
         "context": "rasuwagadhi — the destroyed project, with its 2025 damage-recovery hist…",
         "target_exists": true
+      },
+      {
+        "slug": "data-listed-hydro-companies",
+        "title": "Listed Hydropower Companies, Offering Promises and Credit Ratings",
+        "category": "data",
+        "context": "…ntered operation in January 2025 and 2024 respectively, per rasuwagadhi and sanjen.",
+        "target_exists": true
       }
     ],
     "data-plant-annual-generation": [
@@ -12416,6 +12539,64 @@
         "target_exists": true
       }
     ],
+    "data-major-developers": [
+      {
+        "slug": "nepse-listed-hydropower-discovery-2026",
+        "title": "NEPSE Hydro Power Sector Listing (Discovery Snapshot, 2026-12-01)",
+        "category": "sources",
+        "context": "…data-listed-hydro-companies and the ticker backfill in data-major-developers.",
+        "target_exists": true
+      },
+      {
+        "slug": "doed",
+        "title": "Department of Electricity Development (DoED)",
+        "category": "entities",
+        "context": "…ilt from these lists. It also feeds the promoter ranking in data-major-developers.",
+        "target_exists": true
+      },
+      {
+        "slug": "ippan",
+        "title": "Independent Power Producers' Association, Nepal (IPPAN)",
+        "category": "entities",
+        "context": "nea · erc · data-major-developers · data-energy-institutions",
+        "target_exists": true
+      },
+      {
+        "slug": "start-here",
+        "title": "Nepal Energy Wiki",
+        "category": "syntheses",
+        "context": "…titutions and developers** | data-energy-institutions · data-major-developers · erc · doed · nea |",
+        "target_exists": true
+      },
+      {
+        "slug": "data-listed-hydro-companies",
+        "title": "Listed Hydropower Companies, Offering Promises and Credit Ratings",
+        "category": "data",
+        "context": "data-major-developers",
+        "target_exists": true
+      },
+      {
+        "slug": "data-nepse-hydro-performance",
+        "title": "Listed Hydropower Performance (Starter)",
+        "category": "data",
+        "context": "data-major-developers",
+        "target_exists": true
+      },
+      {
+        "slug": "data-energy-institutions",
+        "title": "Nepal Energy Institutions Registry",
+        "category": "data",
+        "context": "data-major-developers — promoter-level capacity registry",
+        "target_exists": true
+      },
+      {
+        "slug": "data-open-data-catalog",
+        "title": "Open Data Catalog",
+        "category": "data",
+        "context": "| Major developers (NEPSE) | 30 | 17 | 2026-11-24 | data-major-developers | — | [major_developers_nepse.csv](../../../data/major_deve…",
+        "target_exists": true
+      }
+    ],
     "pancheshwar": [
       {
         "slug": "pancheshwar-official-project-record",
@@ -13097,6 +13278,13 @@
         "target_exists": true
       },
       {
+        "slug": "data-listed-hydro-companies",
+        "title": "Listed Hydropower Companies, Offering Promises and Credit Ratings",
+        "category": "data",
+        "context": "ipo-hydropower-bailout",
+        "target_exists": true
+      },
+      {
         "slug": "intervention-sebon-data-transparency",
         "title": "Decision Dossier — Hydropower Securities Disclosure",
         "category": "interventions",
@@ -13120,10 +13308,17 @@
         "target_exists": true
       },
       {
+        "slug": "data-listed-hydro-companies",
+        "title": "Listed Hydropower Companies, Offering Promises and Credit Ratings",
+        "category": "data",
+        "context": "**Offerings.** SEBON's prospectus archive (sebon-hydropower-offering-records) was crawled in full (524 records, 2018 onward). Prospectus…",
+        "target_exists": true
+      },
+      {
         "slug": "data-major-developers",
         "title": "Major Hydropower Developers Registry",
         "category": "data",
-        "context": "…ON listing record was checked against these promoter names. sebon-hydropower-offering-records covers selected offerings only.",
+        "context": "…companies]] and nepse-listed-hydropower-discovery-2026. sebon-hydropower-offering-records covers selected offerings only.",
         "target_exists": true
       },
       {
@@ -13485,7 +13680,7 @@
         "slug": "data-nepse-hydro-performance",
         "title": "Listed Hydropower Performance (Starter)",
         "category": "data",
-        "context": "| Upper Tamakoshi Hydropower Ltd, upper-tamakoshi (456 MW) | 2079/80 | 2,281 | 1,945.83 | 85.3% | — |",
+        "context": "| Upper Tamakoshi Hydropower, upper-tamakoshi | 2079/80 | 85.3% | — | — | — | regulator |",
         "target_exists": true
       },
       {
@@ -16733,50 +16928,6 @@
         "target_exists": true
       }
     ],
-    "data-major-developers": [
-      {
-        "slug": "doed",
-        "title": "Department of Electricity Development (DoED)",
-        "category": "entities",
-        "context": "…ilt from these lists. It also feeds the promoter ranking in data-major-developers.",
-        "target_exists": true
-      },
-      {
-        "slug": "ippan",
-        "title": "Independent Power Producers' Association, Nepal (IPPAN)",
-        "category": "entities",
-        "context": "nea · erc · data-major-developers · data-energy-institutions",
-        "target_exists": true
-      },
-      {
-        "slug": "start-here",
-        "title": "Nepal Energy Wiki",
-        "category": "syntheses",
-        "context": "…titutions and developers** | data-energy-institutions · data-major-developers · erc · doed · nea |",
-        "target_exists": true
-      },
-      {
-        "slug": "data-nepse-hydro-performance",
-        "title": "Listed Hydropower Performance (Starter)",
-        "category": "data",
-        "context": "data-major-developers",
-        "target_exists": true
-      },
-      {
-        "slug": "data-energy-institutions",
-        "title": "Nepal Energy Institutions Registry",
-        "category": "data",
-        "context": "data-major-developers — promoter-level capacity registry",
-        "target_exists": true
-      },
-      {
-        "slug": "data-open-data-catalog",
-        "title": "Open Data Catalog",
-        "category": "data",
-        "context": "| Major developers (NEPSE) | 30 | 17 | 2026-11-24 | data-major-developers | — | [major_developers_nepse.csv](../../../data/major_deve…",
-        "target_exists": true
-      }
-    ],
     "nepal-energy-institution-websites-2026": [
       {
         "slug": "doed",
@@ -18212,6 +18363,13 @@
         "category": "entities",
         "context": "…epal DoED/MoE registry tier. On the same Mai Khola in Ilam, mai (22 MW) is an operating plant, while super-mai (7.8 MW)…",
         "target_exists": true
+      },
+      {
+        "slug": "data-nepse-hydro-performance",
+        "title": "Listed Hydropower Performance (Starter)",
+        "category": "data",
+        "context": "| Sanima Mai, mai | 2082/83 | — | 512.74 | 293.45 | 7.85 | unaudited-quarterl…",
+        "target_exists": true
       }
     ],
     "lower-modi-khola": [
@@ -19098,7 +19256,7 @@
         "slug": "data-nepse-hydro-performance",
         "title": "Listed Hydropower Performance (Starter)",
         "category": "data",
-        "context": "| Madhya Bhotekoshi Jalavidhyut Co., madhya-bhotekoshi (102 MW) | 2082/83 (from COD, 6 Oct 2025) | not printed | >…",
+        "context": "| Madhya Bhotekoshi Jalavidhyut, madhya-bhotekoshi | 2082/83 (from COD) | > 103.2% of deemed target | — | — |…",
         "target_exists": true
       }
     ],
@@ -19213,13 +19371,6 @@
         "title": "Hydro Insurance",
         "category": "concepts",
         "context": "…FY 2080/81 | NPR 8.679 billion | NPR 99.3 million | 1.14% | utkhpl-disclosures-2026 |",
-        "target_exists": true
-      },
-      {
-        "slug": "data-nepse-hydro-performance",
-        "title": "Listed Hydropower Performance (Starter)",
-        "category": "data",
-        "context": "…evenue.** FY 2080/81 comes from UTKHPL's annual statements (utkhpl-disclosures-2026). FY 2082/83 is NEA's rounded statement (\"approximately 10.…",
         "target_exists": true
       }
     ],
@@ -21382,6 +21533,13 @@
         "target_exists": true
       },
       {
+        "slug": "data-listed-hydro-companies",
+        "title": "Listed Hydropower Companies, Offering Promises and Credit Ratings",
+        "category": "data",
+        "context": "data-open-data-catalog",
+        "target_exists": true
+      },
+      {
         "slug": "data-nepse-hydro-performance",
         "title": "Listed Hydropower Performance (Starter)",
         "category": "data",
@@ -22006,7 +22164,7 @@
         "slug": "data-open-data-catalog",
         "title": "Open Data Catalog",
         "category": "data",
-        "context": "| Electricity system data gaps | 24 | 7 | 2026-11-04 | data-electricity-system-evidence-gaps | — | [electricity_system_data_gaps.csv](../../../data/elec…",
+        "context": "| Electricity system data gaps | 28 | 7 | 2026-11-04 | data-electricity-system-evidence-gaps | — | [electricity_system_data_gaps.csv](../../../data/elec…",
         "target_exists": true
       },
       {
@@ -22211,6 +22369,47 @@
         "title": "Layer: Major Transmission Network",
         "category": "data",
         "context": "solu-tingla-mirchaiya-132",
+        "target_exists": true
+      }
+    ],
+    "sanjen": [
+      {
+        "slug": "data-listed-hydro-companies",
+        "title": "Listed Hydropower Companies, Offering Promises and Credit Ratings",
+        "category": "data",
+        "context": "…January 2025 and 2024 respectively, per rasuwagadhi and sanjen.",
+        "target_exists": true
+      }
+    ],
+    "nepse-listed-hydropower-discovery-2026": [
+      {
+        "slug": "data-listed-hydro-companies",
+        "title": "Listed Hydropower Companies, Offering Promises and Credit Ratings",
+        "category": "data",
+        "context": "…come from MeroLagani's Hydro Power table and company pages (nepse-listed-hydropower-discovery-2026), tier . Capital is listed shares × NPR 100. Lis…",
+        "target_exists": true
+      },
+      {
+        "slug": "data-major-developers",
+        "title": "Major Hydropower Developers Registry",
+        "category": "data",
+        "context": "…ondary-tier source; see data-listed-hydro-companies and nepse-listed-hydropower-discovery-2026. sebon-hydropower-offering-records covers selected offe…",
+        "target_exists": true
+      }
+    ],
+    "icra-nepal-hydropower-ratings-2026": [
+      {
+        "slug": "data-listed-hydro-companies",
+        "title": "Listed Hydropower Companies, Offering Promises and Credit Ratings",
+        "category": "data",
+        "context": "…archive was crawled and every pilot-company PDF downloaded (icra-nepal-hydropower-ratings-2026). Each key observation is at most 30 words and was checked…",
+        "target_exists": true
+      },
+      {
+        "slug": "data-nepse-hydro-performance",
+        "title": "Listed Hydropower Performance (Starter)",
+        "category": "data",
+        "context": "…pal rated it D on 27 May 2026 for delayed debt service (see icra-nepal-hydropower-ratings-2026).",
         "target_exists": true
       }
     ],
@@ -22488,21 +22687,57 @@
         "target_exists": true
       }
     ],
+    "upper-chameliya": [
+      {
+        "slug": "data-nepse-hydro-performance",
+        "title": "Listed Hydropower Performance (Starter)",
+        "category": "data",
+        "context": "| Api Power, upper-chameliya (40 MW plant) | 2082/83 | 75.97% of contract energy | 1,766…",
+        "target_exists": true
+      }
+    ],
+    "api-power-disclosures": [
+      {
+        "slug": "data-nepse-hydro-performance",
+        "title": "Listed Hydropower Performance (Starter)",
+        "category": "data",
+        "context": "…tract-versus-delivered tables in its audited annual report (api-power-disclosures, PDF p.50). Delivered vs contract is delivered ÷ contract (…",
+        "target_exists": true
+      }
+    ],
+    "butwal-power-disclosures": [
+      {
+        "slug": "data-nepse-hydro-performance",
+        "title": "Listed Hydropower Performance (Starter)",
+        "category": "data",
+        "context": "…ome from audited annual reports (api-power-disclosures, butwal-power-disclosures) or unaudited fourth-quarter reports ([[sanima-mai-disclosu…",
+        "target_exists": true
+      }
+    ],
+    "sanima-mai-disclosures": [
+      {
+        "slug": "data-nepse-hydro-performance",
+        "title": "Listed Hydropower Performance (Starter)",
+        "category": "data",
+        "context": "…l-power-disclosures]]) or unaudited fourth-quarter reports (sanima-mai-disclosures, sahas-urja-disclosures). Comparatives printed in a lat…",
+        "target_exists": true
+      }
+    ],
+    "sahas-urja-disclosures": [
+      {
+        "slug": "data-nepse-hydro-performance",
+        "title": "Listed Hydropower Performance (Starter)",
+        "category": "data",
+        "context": "…audited fourth-quarter reports (sanima-mai-disclosures, sahas-urja-disclosures). Comparatives printed in a later report keep the tier of t…",
+        "target_exists": true
+      }
+    ],
     "storage-shortlist-compared": [
       {
         "slug": "data-open-data-catalog",
         "title": "Open Data Catalog",
         "category": "data",
         "context": "| Storage plant comparison | 18 | 21 | 2026-12-01 | storage-shortlist-compared | — | [storage_comparison.csv](../../../data/storage_compar…",
-        "target_exists": true
-      }
-    ],
-    "data-nepse-hydro-performance": [
-      {
-        "slug": "data-open-data-catalog",
-        "title": "Open Data Catalog",
-        "category": "data",
-        "context": "…NEPSE-listed hydropower performance | 5 | 19 | 2026-11-25 | data-nepse-hydro-performance | — | [nepse_hydro_performance.csv](../../../data/nepse_hyd…",
         "target_exists": true
       }
     ],
