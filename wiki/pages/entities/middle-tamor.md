@@ -37,7 +37,8 @@ page_quality: brief
 
 | Parameter | Value |
 |-----------|-------|
-| Capacity | 54 MW |
+| Capacity | 73 MW |
+| Legacy map capacity | 54 MW (Naxa registry snapshot, retained on the map; superseded here by the curated project-specs value; current DoED record 73 MW) |
 | Status | Operating |
 | DoED register | Operating record no. 198; commercial operation 2081-01-23 BS (about AD 2024) |
 | Registry licence | Generation |
@@ -69,7 +70,7 @@ page_quality: brief
 | Evacuation | Basantapur–Dhungesanghu 220 kV line (127 towers, first circuit strung by April 2024) |
 | Substation | Dhungesanghu substation commissioned July 6, 2025 |
 
-> [!warning] **Capacity and date notes.** The specifications table above (generated) shows 54 MW; the NEA operating-IPP annex, the NEA licence table and `data/project_specs.csv` all give 73 MW, so 54 MW is a stale registry figure. The date 2073.09.26 BS appears in NEA's FY 2025/26 annex in its PPA-date column; the row above calls it the licence date, and the wiki has not checked which is right.
+> [!warning] **Capacity and date notes.** The specifications table above shows 73 MW, from the NEA operating-IPP annex, the NEA licence table, `data/project_specs.csv` and the DoED record; the 54 MW figure is the older Naxa map snapshot, listed in its own row and kept on the map by the capacity-authority decision (`data/capacity_authority_decisions.csv`, dual-value). The date 2073.09.26 BS appears in NEA's FY 2025/26 annex in its PPA-date column; the row above calls it the licence date, and the wiki has not checked which is right.
 
 ### Design and financing
 
@@ -133,7 +134,7 @@ It is also a test case for the listed-company layer. TAMOR is a listed company w
 
 - **No generation data.** The effect of the contingency evacuation on delivered energy is unknown; the plant's contract is 429 GWh a year.
 - **Evacuation status unresolved.** NEA's text on line and substation commissioning, NEA's description of the substation as 132/33 kV, and CARE's continuing flag are not reconciled.
-- **Stale registry fields.** The generated capacity (54 MW) and the hand specs table's status row are out of date.
+- **Stale registry fields.** The 54 MW legacy map capacity is superseded by 73 MW (NEA, DoED, project specs); the hand specs table's status row was out of date and has been corrected.
 - **Date labels.** 2073.09.26 BS is labelled differently in NEA's annex (PPA date) and on this page (licence date).
 - **Mid-2020 distress snapshot.** The ministry statistic that named the plant as stranded is six years old and covers a pre-commissioning state.
 - **CARE rating value not recorded.** The March 2026 release is cited for evacuation risk, but the rating itself is not in the wiki's ratings table.

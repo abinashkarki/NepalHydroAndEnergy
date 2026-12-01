@@ -118,6 +118,7 @@ BASIN_BY_RIVER: list[tuple[str, str]] = [
     ("mahakali",     "mahakali-basin"),
 ]
 
+CAPACITY_LEGACY_LABEL = "Legacy map capacity"
 SPEC_START = "<!-- generated:specs:start -->"
 SPEC_END = "<!-- generated:specs:end -->"
 SOURCES_START = "<!-- generated:sources:start -->"
@@ -455,14 +456,34 @@ def _render_sectioned_specs(slug: str, specs_lookup: dict[str, dict[str, str]]) 
     return "\n\n".join(blocks) if blocks else None
 
 
+def capacity_rows(props: dict, csv_row: dict[str, str]) -> list[tuple[str, str]]:
+    """Capacity rows for a spec table, following the repo's capacity-authority convention.
+
+    The map's ``capacity_mw`` is the legacy Naxa snapshot (see
+    data/capacity_authority_decisions.csv). The curated project-specs capacity
+    is the wiki's authority: it is shown as "Capacity" and, where it differs
+    from the legacy snapshot, the snapshot (and the current DoED record, when
+    the dual-value decision published one) is kept in a second row.
+    """
+    legacy = fmt_capacity(props.get("capacity_mw") or props.get("installed_mw"))
+    curated = fmt_capacity(csv_row.get("capacity_mw"))
+    if not curated or not legacy or curated == legacy:
+        cap = curated or legacy
+        return [("Capacity", cap)] if cap else []
+    note = f"{legacy} (Naxa registry snapshot, retained on the map; superseded here by the curated project-specs value"
+    official = fmt_capacity(props.get("current_official_capacity_mw"))
+    if official:
+        note += f"; current DoED record {official}"
+    return [("Capacity", curated), (CAPACITY_LEGACY_LABEL, note + ")")]
+
+
 def render_spec_block(entry: dict, specs_lookup: dict[str, dict[str, str]] | None = None) -> str:
     p = entry["props"]
     rows: list[tuple[str, str]] = []
-    cap = fmt_capacity(p.get("capacity_mw") or p.get("installed_mw"))
-    if cap: rows.append(("Capacity", cap))
-    # Status: use CSV curated status if available, otherwise derive from license_type
     slug = slugify(clean_project_name(entry["name"]))
     csv_row = (specs_lookup or {}).get(slug, {})
+    rows.extend(capacity_rows(p, csv_row))
+    # Status: use CSV curated status if available, otherwise derive from license_type
     csv_status = csv_row.get("status", "").strip()
     if csv_status:
         rows.append(("Status", status_human(csv_status)))
@@ -794,11 +815,71 @@ def refresh_spec_block(md_path: Path, entry: dict, specs_lookup: dict[str, dict[
     return False
 
 
+CAPACITY_ROW_RE = re.compile(r"^\| Capacity \|.*\|[ \t]*\n(?:\| " + re.escape(CAPACITY_LEGACY_LABEL) + r" \|.*\|[ \t]*\n)?", re.MULTILINE)
+
+
+def refresh_capacity_rows(md_path: Path, props: dict, csv_row: dict[str, str]) -> bool:
+    """Rewrite only the Capacity (and legacy-capacity) rows inside the page's generated specs block."""
+    text = md_path.read_text(encoding="utf-8")
+    if SPEC_START not in text or SPEC_END not in text:
+        return False
+    start = text.index(SPEC_START)
+    end = text.index(SPEC_END, start)
+    block = text[start:end]
+    rows = capacity_rows(props, csv_row)
+    if not rows or not CAPACITY_ROW_RE.search(block):
+        return False
+    new_rows = "".join(f"| {k} | {v} |\n" for k, v in rows)
+    new_block = CAPACITY_ROW_RE.sub(lambda m: new_rows, block, count=1)
+    if new_block == block:
+        return False
+    new_text = text[:start] + new_block + text[end:]
+    new_text = re.sub(r"^updated:\s*.+$", f"updated: {dt.date.today().isoformat()}", new_text, count=1, flags=re.MULTILINE)
+    md_path.write_text(new_text, encoding="utf-8")
+    return True
+
+
+def refresh_capacity_all(specs_lookup: dict[str, dict[str, str]], write: bool) -> list[str]:
+    """Apply capacity_rows to every auto-stub/specs-refresh page that has a map display point."""
+    path = ROOT / "data" / "processed" / "maps" / "hydropower_project_display_points.geojson"
+    data = json.loads(path.read_text(encoding="utf-8"))
+    changed = []
+    for ft in data["features"]:
+        props = ft.get("properties") or {}
+        name = props.get("project") or props.get("label_title") or ""
+        slug = slugify(clean_project_name(name))
+        if not (ENTITIES / f"{slug}.md").exists() and (ENTITIES / f"{slugify(name)}.md").exists():
+            slug = slugify(name)
+        md = ENTITIES / f"{slug}.md"
+        if not slug or not md.exists() or not is_auto_stub(md) or slug not in specs_lookup:
+            continue
+        try:
+            if abs(float(specs_lookup[slug]["capacity_mw"]) - float(props.get("capacity_mw"))) <= 0.05:
+                continue
+        except (KeyError, TypeError, ValueError):
+            continue
+        if write:
+            if refresh_capacity_rows(md, props, specs_lookup[slug]):
+                changed.append(slug)
+        else:
+            rows = capacity_rows(props, specs_lookup[slug])
+            current = re.search(r"^\| Capacity \| (.*) \|", md.read_text(encoding="utf-8"), re.MULTILINE)
+            if rows and current and current.group(1) != rows[0][1]:
+                changed.append(slug)
+    return changed
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--refresh-capacity", action="store_true", help="Rewrite only the Capacity rows in generated spec blocks of auto-stub/specs-refresh pages (curated specs value first, legacy map snapshot second)")
     ap.add_argument("--write", action="store_true", help="Actually write files (default: dry-run)")
     ap.add_argument("--refresh-specs", action="store_true", help="Also refresh generated spec blocks in existing auto-stubs")
     args = ap.parse_args()
+
+    if args.refresh_capacity:
+        changed = refresh_capacity_all(load_specs_csv(), args.write)
+        print(("rewrote" if args.write else "would rewrite") + f" Capacity rows on {len(changed)} pages: {', '.join(changed)}")
+        return
 
     manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
     bindings = json.loads(BINDINGS.read_text(encoding="utf-8"))

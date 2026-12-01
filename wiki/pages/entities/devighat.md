@@ -36,6 +36,7 @@ Devighat is a 15 MW NEA-owned run-of-river plant on the Trishuli in Nuwakot, com
 | Parameter | Value |
 |-----------|-------|
 | Capacity | 15 MW |
+| Legacy map capacity | 14.1 MW (Naxa registry snapshot, retained on the map; superseded here by the curated project-specs value) |
 | Status | Operating |
 | River | Trishuli ([[gandaki-basin]]) |
 | District | Nuwakot |

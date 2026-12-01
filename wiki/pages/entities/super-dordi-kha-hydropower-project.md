@@ -17,7 +17,7 @@ page_quality: record
 **Super Dordi Kha is a 54 MW run-of-river plant on the Dordi river in Lamjung, owned by the listed Peoples Hydropower Company (NEPSE: PHCL), that began commercial operation on 22 May 2023 and, according to CARE Ratings Nepal in December 2025, still evacuates its power through a contingency arrangement that keeps its load factor well below the envisaged level.** It is the largest of the Dordi river plants and is built under a BOOT concession with a PPA of NPR 4.80 wet and 8.40 dry per kWh, contracted at 328.47 GWh a year. No generation figure for any year is in the wiki, so the size of the shortfall is unknown. The page is improved but not rated analysis: there is no performance record to analyse, only a flagged constraint.
 
 > [!note] **Disambiguation**
-> "Super" is the official Nepal DoED/MoE registry tier — distinct from "Upper". On the same Dordi river, [[upper-dordi-a]] (25 MW) and [[dordi-khola]] (27 MW) are separate projects. Super Dordi Kha (54 MW in NEA's annex; 49.6 MW in the DoED register) is the largest plant on the Dordi. These are distinct assets with different promoters and PPAs.
+> "Super" is the official Nepal DoED/MoE registry tier — distinct from "Upper". On the same Dordi river, [[upper-dordi-a]] (25 MW) and [[dordi-khola]] (27 MW) are separate projects. Super Dordi Kha (54 MW in both NEA's annex and the DoED operating register; 49.6 MW in the older Naxa map snapshot) is the largest plant on the Dordi. These are distinct assets with different promoters and PPAs.
 
 <!-- generated:status:start -->
 
@@ -38,7 +38,8 @@ page_quality: record
 
 | Parameter | Value |
 |-----------|-------|
-| Capacity | 49.6 MW |
+| Capacity | 54 MW |
+| Legacy map capacity | 49.6 MW (Naxa registry snapshot, retained on the map; superseded here by the curated project-specs value) |
 | Status | Operating |
 | DoED register | Operating record no. 115; commercial operation 2080-02-08 BS (about AD 2023) |
 | Registry licence | Generation |
@@ -115,7 +116,7 @@ It is the largest of three plants on the Dordi, which together put about 106 MW 
 
 ## Limitations & Controversies
 
-- **Capacity conflict.** NEA's annex and the specs give 54 MW; the DoED register and the generated table above give 49.6 MW. The page's lead and the disambiguation note now say 54 MW with the conflict stated.
+- **Capacity: legacy map value.** NEA's annex, the DoED operating register (record 115, 54.0 MW) and the project specs give 54 MW. The 49.6 MW figure is the older Naxa map snapshot, which the capacity-authority review (`data/capacity_authority_decisions.csv`) kept on the map because the difference is under its 10 MW threshold. This page's specifications table shows 54 MW and lists 49.6 MW as the legacy map capacity.
 - **No generation data.** The effect of the contingency evacuation on energy is not measured.
 - **Contingency route undefined.** Neither the arrangement nor its end date is in the sources.
 - **Single rating source.** The constraint is documented in one CARE release (December 2025). The PDF is not in the repository.
