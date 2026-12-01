@@ -391,7 +391,7 @@
       "domain": "hydropower",
       "path": "data/project_milestones.csv",
       "format": "csv",
-      "rows": 83,
+      "rows": 90,
       "columns": 11,
       "column_names": [
         "project_slug",
@@ -408,7 +408,7 @@
       ],
       "schema_path": "",
       "companion_page_slug": "hydropower-system",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-02",
       "last_verified_basis": "row verification dates",
       "license": "MIT (repository compilation); upstream public-source terms apply",
       "summary": "Licence, PPA, financial-close, construction and COD milestones for pipeline hydro and storage plants, with original-target flags and derived slip."

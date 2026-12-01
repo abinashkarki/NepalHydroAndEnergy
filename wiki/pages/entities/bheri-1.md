@@ -28,7 +28,7 @@ The DoED registry snapshot of 2 July 2026 carries record 8997, a generation-lice
 
 **Provenance**
 
-- Project specs: DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), generation application rec 8997 (270 MW, Gezhouba Group Power Investment Nepal); legacy map/page capacity 440 MW retained, official value differs; as of 2026-12-01
+- Project specs: DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), generation-licence application rec 8997 (270 MW, Gezhouba Group Power Investment Nepal); capacity_mw follows the DoED record under the capacity-authority convention (data/capacity_authority_decisions.csv, publish_dual_value); the legacy Naxa map value of 440 MW is retained on the map and shown as the legacy map capacity; no source explains the difference; as of 2026-12-02
 - DoED registry overlay: Generation-licence application; DoED table updated 2026-07-02; exact name match (high confidence)
 
 <!-- generated:status:end -->

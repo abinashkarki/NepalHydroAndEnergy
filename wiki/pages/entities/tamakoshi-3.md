@@ -32,7 +32,7 @@ The IPSDP milestone ladder groups Tamakoshi 3 in the 2036-2040 window ([[moewri-
 
 **Provenance**
 
-- Project specs: DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), survey licence rec 1271 (Tamakoshi 3 PRoR, 650 MW, issued 2081-02-18 BS); PROR from the registry project name; page names TBI Holding Co. Ltd. as earlier promoter; as of 2026-12-01
+- Project specs: DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), survey licence rec 1271 (Tamakoshi 3 PRoR, 650 MW, issued 2081-02-18 BS); PROR from the registry project name; developer name follows the DoED registry (T. Three Hydro Company Private Limited); the older map snapshot and earlier wiki pages named TBI Holding Co. Ltd., and no source documents the link between the two; as of 2026-12-02
 
 <!-- generated:status:end -->
 
