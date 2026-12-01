@@ -93,7 +93,7 @@ The catalog only describes files. It does not add any new figures, and it makes 
 | Energy institutions | 15 | 16 | 2026-11-25 | [[data-energy-institutions]] | — | [energy_institutions.csv](../../../data/energy_institutions.csv) |
 | Major developers (NEPSE) | 30 | 17 | 2026-11-24 | [[data-major-developers]] | — | [major_developers_nepse.csv](../../../data/major_developers_nepse.csv) |
 | NEPSE-listed hydropower companies | 112 | 19 | 2026-12-01 | [[data-listed-hydro-companies]] | — | [listed_hydro_companies.csv](../../../data/listed_hydro_companies.csv) |
-| Hydropower IPO and rights-issue promises | 29 | 16 | 2026-12-02 | [[data-listed-hydro-companies]] | — | [ipo_promises.csv](../../../data/ipo_promises.csv) |
+| Hydropower IPO and rights-issue promises | 29 | 20 | 2026-12-02 | [[data-listed-hydro-companies]] | — | [ipo_promises.csv](../../../data/ipo_promises.csv) |
 | Hydropower credit ratings | 14 | 11 | 2026-12-01 | [[data-listed-hydro-companies]] | — | [hydro_credit_ratings.csv](../../../data/hydro_credit_ratings.csv) |
 | NEPSE-listed hydropower performance | 33 | 27 | 2026-12-02 | [[data-nepse-hydro-performance]] | — | [nepse_hydro_performance.csv](../../../data/nepse_hydro_performance.csv) |
 

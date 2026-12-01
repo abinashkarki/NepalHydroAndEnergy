@@ -1,7 +1,7 @@
 {
   "generated": "auto",
   "total_targets": 417,
-  "total_refs": 3785,
+  "total_refs": 3787,
   "backlinks": {
     "buildability": [
       {
@@ -3230,6 +3230,13 @@
         "title": "Chilime Hydropower Company Disclosures (FY 2080/81-2082/83)",
         "category": "sources",
         "context": "…on the company site, so FY 2082/83 comes from a mirror (see nepse-q4-fy2082-83-filing-mirrors).",
+        "target_exists": true
+      },
+      {
+        "slug": "listed-hydropower-promised-vs-delivered",
+        "title": "Promised vs. Delivered: Nepal's Listed Hydropower",
+        "category": "syntheses",
+        "context": "…flood ( : unaudited, mirrored from the Q4 filing; nepse-q4-fy2082-83-filing-mirrors). The FY 2081/82 loss was NPR 429.54 m in the comparative c…",
         "target_exists": true
       },
       {
@@ -23819,7 +23826,7 @@
         "slug": "listed-hydropower-promised-vs-delivered",
         "title": "Promised vs. Delivered: Nepal's Listed Hydropower",
         "category": "syntheses",
-        "context": "…ted (part year; nea-annual-report-fy2025-26, PDF p.117; madhya-bhotekoshi).",
+        "context": "…ted (part year; nea-annual-report-fy2025-26, PDF p.117; madhya-bhotekoshi). Design energy in the project specs is 542.2 GWh a year ([…",
         "target_exists": true
       },
       {
@@ -23924,7 +23931,7 @@
         "slug": "listed-hydropower-promised-vs-delivered",
         "title": "Promised vs. Delivered: Nepal's Listed Hydropower",
         "category": "syntheses",
-        "context": "utkhpl-disclosures-2026",
+        "context": "…debt of NPR 79,979.70 m and then NPR 72,396.81 m (audited; utkhpl-disclosures-2026). A loss of about NPR 2,570 m for FY 2081/82 comes from a r…",
         "target_exists": true
       }
     ],
@@ -26046,6 +26053,22 @@
         "target_exists": true
       }
     ],
+    "chilime-disclosures": [
+      {
+        "slug": "listed-hydropower-promised-vs-delivered",
+        "title": "Promised vs. Delivered: Nepal's Listed Hydropower",
+        "category": "syntheses",
+        "context": "…sses in Sanjen, Rasuwagadhi and Middle Bhotekoshi (audited; chilime-disclosures). The gap is NPR 318 m (computed), about 47% of standalone…",
+        "target_exists": true
+      },
+      {
+        "slug": "data-nepse-hydro-performance",
+        "title": "Listed Hydropower Performance (Starter)",
+        "category": "data",
+        "context": "…cause of its share of losses in the three subsidiaries. See chilime-disclosures.",
+        "target_exists": true
+      }
+    ],
     "sanima-mai-disclosures": [
       {
         "slug": "listed-hydropower-promised-vs-delivered",
@@ -27266,15 +27289,6 @@
         "title": "Nepal Peak Load Curve FY 2024/25",
         "category": "data",
         "context": "The daily shape on the FY peak day shows why main-load-dispatch-centre",
-        "target_exists": true
-      }
-    ],
-    "chilime-disclosures": [
-      {
-        "slug": "data-nepse-hydro-performance",
-        "title": "Listed Hydropower Performance (Starter)",
-        "category": "data",
-        "context": "…cause of its share of losses in the three subsidiaries. See chilime-disclosures.",
         "target_exists": true
       }
     ],

@@ -19,6 +19,7 @@ IPO_COLUMNS = [
     "company_slug", "offering_type", "issue_open_date", "units", "price_npr", "amount_npr_m", "allotment_note",
     "projected_cod", "projected_annual_energy_gwh", "projected_revenue_or_return_note", "prospectus_url",
     "source_locator", "confidence_tier", "verified_on", "sebon_record_date", "projection_source_url",
+    "projected_cost_npr_m", "initial_cost_npr_m", "projected_eps_by_fy", "promised_cod_date",
 ]
 RATING_COLUMNS = [
     "company_slug", "agency", "instrument", "rating", "outlook", "rating_date", "observation_topic",
@@ -104,6 +105,13 @@ class ListedHydroLayerTests(unittest.TestCase):
                 self.assertTrue(r["prospectus_url"], label)
             if r["sebon_record_date"]:
                 self.assertRegex(r["sebon_record_date"], ISO, label)
+            for col in ("projected_cost_npr_m", "initial_cost_npr_m"):
+                if r[col]:
+                    self.assertGreater(float(r[col]), 0, label)
+            if r["projected_eps_by_fy"]:
+                self.assertRegex(r["projected_eps_by_fy"], r"^\d{4}/\d{2,3}:-?\d+(\.\d+)?(;\d{4}/\d{2,3}:-?\d+(\.\d+)?)*$", label)
+            if r["promised_cod_date"]:
+                self.assertRegex(r["promised_cod_date"], r"^\d{4}-\d{2}(-15)?$", label)
 
     def test_ratings_schema_quotes_and_keys(self) -> None:
         self.assertEqual(self.cols_r, RATING_COLUMNS)
