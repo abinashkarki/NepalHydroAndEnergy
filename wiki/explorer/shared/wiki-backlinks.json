@@ -1,7 +1,7 @@
 {
   "generated": "auto",
   "total_targets": 400,
-  "total_refs": 3310,
+  "total_refs": 3329,
   "backlinks": {
     "buildability": [
       {
@@ -2057,7 +2057,7 @@
         "slug": "kimathanka-arun",
         "title": "Kimathanka Arun HEP",
         "category": "entities",
-        "context": "…e display set and part of the same Arun corridor that makes arun-3 nationally important.",
+        "context": "…t in the 2036-2040 window, behind the near-term Arun anchor arun-3 and the more advanced upper-arun.",
         "target_exists": true
       },
       {
@@ -2085,7 +2085,7 @@
         "slug": "upper-arun",
         "title": "Upper Arun Hydroelectric Project",
         "category": "entities",
-        "context": "It belongs with arun-3 and nepal-transmission-landscape-2025 because",
+        "context": "…r depends on the wider Arun and eastern corridor build-out (arun-3, nepal-transmission-landscape-2025).",
         "target_exists": true
       },
       {
@@ -3428,6 +3428,13 @@
         "target_exists": true
       },
       {
+        "slug": "kimathanka-arun",
+        "title": "Kimathanka Arun HEP",
+        "category": "entities",
+        "context": "…at an advanced stage of approval, alongside Phukot Karnali (nea-annual-report-fy2025-26). The IPSDP ladder gives a planning window of 2036-2040, no…",
+        "target_exists": true
+      },
+      {
         "slug": "kulekhani-i",
         "title": "Kulekhani I",
         "category": "entities",
@@ -3659,6 +3666,13 @@
         "target_exists": true
       },
       {
+        "slug": "tamakoshi-3",
+        "title": "Tamakoshi 3",
+        "category": "entities",
+        "context": "…Tingla-New Khimti-Tamakoshi 3-Sunkoshi Hub-Dhalkebar line (nea-annual-report-fy2025-26, khimti-dhalkebar-corridor). That shows the grid planne…",
+        "target_exists": true
+      },
+      {
         "slug": "tamakoshi-v",
         "title": "Tamakoshi V",
         "category": "entities",
@@ -3684,6 +3698,13 @@
         "title": "Trishuli",
         "category": "entities",
         "context": "…suli P/S-Balaju, double circuit, 58 km | Stated in source | nea-annual-report-fy2025-26 (Appendix, Existing High Voltage Transmission Lines, 66 kV…",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-arun",
+        "title": "Upper Arun Hydroelectric Project",
+        "category": "entities",
+        "context": "…feasibility study in 2021 raised the design to 1,063.36 MW (nea-annual-report-fy2025-26). The FY 2019/20 NEA book still described it as study-stage…",
         "target_exists": true
       },
       {
@@ -6867,6 +6888,13 @@
         "target_exists": true
       },
       {
+        "slug": "upper-arun",
+        "title": "Upper Arun Hydroelectric Project",
+        "category": "entities",
+        "context": "koshi-basin",
+        "target_exists": true
+      },
+      {
         "slug": "upper-balephi-a",
         "title": "Upper Balephi A",
         "category": "entities",
@@ -8533,7 +8561,7 @@
         "slug": "bheri-1",
         "title": "Bheri-1 HEP",
         "category": "entities",
-        "context": "moewri-ipsdp-exec-summary-2025",
+        "context": "…arnali STO, tamakoshi-3 and other later-stage projects (moewri-ipsdp-exec-summary-2025).",
         "target_exists": true
       },
       {
@@ -8547,7 +8575,7 @@
         "slug": "kimathanka-arun",
         "title": "Kimathanka Arun HEP",
         "category": "entities",
-        "context": "moewri-ipsdp-exec-summary-2025",
+        "context": "…gives a planning window of 2036-2040, not a developer COD (moewri-ipsdp-exec-summary-2025).",
         "target_exists": true
       },
       {
@@ -8603,12 +8631,19 @@
         "slug": "tamakoshi-3",
         "title": "Tamakoshi 3",
         "category": "entities",
-        "context": "moewri-ipsdp-exec-summary-2025",
+        "context": "…ilestone ladder groups Tamakoshi 3 in the 2036-2040 window (moewri-ipsdp-exec-summary-2025). No construction start is confirmed in the wiki evidence s…",
         "target_exists": true
       },
       {
         "slug": "tamor-storage",
         "title": "Tamor Storage",
+        "category": "entities",
+        "context": "moewri-ipsdp-exec-summary-2025",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-arun",
+        "title": "Upper Arun Hydroelectric Project",
         "category": "entities",
         "context": "moewri-ipsdp-exec-summary-2025",
         "target_exists": true
@@ -8805,6 +8840,13 @@
         "target_exists": true
       },
       {
+        "slug": "kimathanka-arun",
+        "title": "Kimathanka Arun HEP",
+        "category": "entities",
+        "context": "…eholders include the energy ministry, the finance ministry, nea and HIDCL.",
+        "target_exists": true
+      },
+      {
         "slug": "kulekhani-cascade",
         "title": "Kulekhani Cascade",
         "category": "entities",
@@ -8948,7 +8990,7 @@
         "slug": "upper-arun",
         "title": "Upper Arun Hydroelectric Project",
         "category": "entities",
-        "context": "nea",
+        "context": "…developed by Upper Arun Hydro-Electric Limited (UAHEL), an nea subsidiary, and is designed to deliver dry-season peaking e…",
         "target_exists": true
       },
       {
@@ -9313,6 +9355,13 @@
         "target_exists": true
       },
       {
+        "slug": "kali-gandaki-kowan",
+        "title": "Kali Gandaki Kowan",
+        "category": "entities",
+        "context": "…er melt. Existing projects in the gandaki-basin include kali-gandaki-a (144 MW, operating), the main local precedent for building…",
+        "target_exists": true
+      },
+      {
         "slug": "kulekhani-cascade",
         "title": "Kulekhani Cascade",
         "category": "entities",
@@ -9438,6 +9487,13 @@
         "title": "UAHEL Upper Arun Hydroelectric Project Page",
         "category": "sources",
         "context": "Provides the current project-parameter basis for upper-arun, replacing the earlier entity-page limitation that no publi…",
+        "target_exists": true
+      },
+      {
+        "slug": "kimathanka-arun",
+        "title": "Kimathanka Arun HEP",
+        "category": "entities",
+        "context": "…the near-term Arun anchor arun-3 and the more advanced upper-arun.",
         "target_exists": true
       }
     ],
@@ -9615,6 +9671,13 @@
         "title": "Trishuli",
         "category": "entities",
         "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-arun",
+        "title": "Upper Arun Hydroelectric Project",
+        "category": "entities",
+        "context": "jica-ipsdp-main-report-vol2",
         "target_exists": true
       },
       {
@@ -11879,6 +11942,13 @@
         "target_exists": true
       },
       {
+        "slug": "upper-arun",
+        "title": "Upper Arun Hydroelectric Project",
+        "category": "entities",
+        "context": "…aking capacity. That is the kind of firm winter output that seasonal-mismatch says the system lacks, though the claim rests on design fig…",
+        "target_exists": true
+      },
+      {
         "slug": "upper-marsyangdi-a",
         "title": "Upper Marsyangdi A",
         "category": "entities",
@@ -12199,7 +12269,7 @@
         "slug": "kali-gandaki-kowan",
         "title": "Kali Gandaki Kowan",
         "category": "entities",
-        "context": "…ion slots toward the Butwal and Kathmandu load centers. See claim-transmission-immediate-blocker.",
+        "context": "…alley is served by the dana-kushma-butwal-corridor, and claim-transmission-immediate-blocker explains why transmission capacity at this scale is a bindi…",
         "target_exists": true
       },
       {
@@ -13904,7 +13974,7 @@
         "slug": "tamakoshi-3",
         "title": "Tamakoshi 3",
         "category": "entities",
-        "context": "…sits in the same high-head eastern hydropower geography as upper-tamakoshi.",
+        "context": "…it would deepen the concentration of large projects around upper-tamakoshi.",
         "target_exists": true
       },
       {
@@ -15727,7 +15797,7 @@
         "slug": "upper-arun",
         "title": "Upper Arun Hydroelectric Project",
         "category": "entities",
-        "context": "nea-transmission-annual-book-2077",
+        "context": "…, feasibility optimisation and draft engineering under way (nea-transmission-annual-book-2077).",
         "target_exists": true
       },
       {
@@ -15830,6 +15900,13 @@
         "target_exists": true
       },
       {
+        "slug": "bheri-1",
+        "title": "Bheri-1 HEP",
+        "category": "entities",
+        "context": "…ity decision keeps both and publishes them as a dual value (doed-hydropower-registry).",
+        "target_exists": true
+      },
+      {
         "slug": "chainpur-seti",
         "title": "Chainpur Seti",
         "category": "entities",
@@ -15865,6 +15942,13 @@
         "target_exists": true
       },
       {
+        "slug": "kali-gandaki-kowan",
+        "title": "Kali Gandaki Kowan",
+        "category": "entities",
+        "context": "…cation for 403.7 MW (record 1487) is recorded as cancelled (doed-hydropower-registry). A licence that is about ten years old with no evidence of…",
+        "target_exists": true
+      },
+      {
         "slug": "karuwa-seti",
         "title": "Karuwa Seti",
         "category": "entities",
@@ -15883,6 +15967,13 @@
         "title": "Khimti II",
         "category": "entities",
         "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "kimathanka-arun",
+        "title": "Kimathanka Arun HEP",
+        "category": "entities",
+        "context": "…ality threshold in (doed-hydropower-registry).",
         "target_exists": true
       },
       {
@@ -16096,6 +16187,13 @@
         "target_exists": true
       },
       {
+        "slug": "tamakoshi-3",
+        "title": "Tamakoshi 3",
+        "category": "entities",
+        "context": "…e is not shown, so the current legal status is unconfirmed (doed-hydropower-registry).",
+        "target_exists": true
+      },
+      {
         "slug": "tamakoshi-v",
         "title": "Tamakoshi V",
         "category": "entities",
@@ -16114,6 +16212,13 @@
         "title": "Trishuli",
         "category": "entities",
         "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-arun",
+        "title": "Upper Arun Hydroelectric Project",
+        "category": "entities",
+        "context": "…alid to 2118 BS. The number of extensions is not published (doed-hydropower-registry).",
         "target_exists": true
       },
       {
@@ -16350,14 +16455,14 @@
         "slug": "bheri-1",
         "title": "Bheri-1 HEP",
         "category": "entities",
-        "context": "…t is not on the priority watchlist, but it is pinned by the data-layer-top-10-capacity-projects layer because it is one of the ten largest capacity records…",
+        "context": "data-layer-top-10-capacity-projects",
         "target_exists": true
       },
       {
         "slug": "kimathanka-arun",
         "title": "Kimathanka Arun HEP",
         "category": "entities",
-        "context": "…stage project on the Arun in Sankhuwasabha. It is pinned in data-layer-top-10-capacity-projects because it is the eighth-largest marker in the display set…",
+        "context": "data-layer-top-10-capacity-projects",
         "target_exists": true
       },
       {
@@ -16371,7 +16476,7 @@
         "slug": "tamakoshi-3",
         "title": "Tamakoshi 3",
         "category": "entities",
-        "context": "…stage project on the Tama Koshi in Dolakha. It is pinned in data-layer-top-10-capacity-projects because it is the sixth-largest capacity marker in the disp…",
+        "context": "…e earlier top-10 capacity layer names TBI Holding Co. Ltd. (data-layer-top-10-capacity-projects).",
         "target_exists": true
       },
       {
@@ -16396,12 +16501,35 @@
         "target_exists": true
       }
     ],
+    "tamakoshi-3": [
+      {
+        "slug": "bheri-1",
+        "title": "Bheri-1 HEP",
+        "category": "entities",
+        "context": "…anning window, shared with Betan Karnali, Mugu Karnali STO, tamakoshi-3 and other later-stage projects ([[moewri-ipsdp-exec-summary…",
+        "target_exists": true
+      },
+      {
+        "slug": "khimti-cascade",
+        "title": "Khimti Cascade",
+        "category": "entities",
+        "context": "…[upper-tamakoshi]] (456 MW), tamakoshi-v (99.8 MW), and tamakoshi-3 (287 MW).",
+        "target_exists": true
+      },
+      {
+        "slug": "tamakoshi-v",
+        "title": "Tamakoshi V",
+        "category": "entities",
+        "context": "| tamakoshi-3 | 650 MW | TBI Holding Co. Ltd. | — | Survey |",
+        "target_exists": true
+      }
+    ],
     "claim-mw-not-equal-value": [
       {
         "slug": "bheri-1",
         "title": "Bheri-1 HEP",
         "category": "entities",
-        "context": "This is exactly the kind of project that tests claim-mw-not-equal-value. A 440 MW survey marker can look decisive on a map, but the…",
+        "context": "It also tests claim-mw-not-equal-value. A 440 MW marker can look decisive on a map, but the source…",
         "target_exists": true
       },
       {
@@ -16657,7 +16785,7 @@
         "slug": "upper-arun",
         "title": "Upper Arun Hydroelectric Project",
         "category": "entities",
-        "context": "It belongs with arun-3 and nepal-transmission-landscape-2025 because",
+        "context": "…the wider Arun and eastern corridor build-out (arun-3, nepal-transmission-landscape-2025).",
         "target_exists": true
       },
       {
@@ -18351,6 +18479,13 @@
         "target_exists": true
       },
       {
+        "slug": "kimathanka-arun",
+        "title": "Kimathanka Arun HEP",
+        "category": "entities",
+        "context": "nepal-energy-institution-websites-2026",
+        "target_exists": true
+      },
+      {
         "slug": "moewri",
         "title": "Ministry of Energy, Water Resources and Irrigation (MoEWRI)",
         "category": "entities",
@@ -18756,6 +18891,13 @@
         "target_exists": true
       },
       {
+        "slug": "kali-gandaki-kowan",
+        "title": "Kali Gandaki Kowan",
+        "category": "entities",
+        "context": "…t needs a dedicated connection. The valley is served by the dana-kushma-butwal-corridor, and claim-transmission-immediate-blocker explains why…",
+        "target_exists": true
+      },
+      {
         "slug": "mca-central-400",
         "title": "MCA Central 400 kV Corridor (Lapsiphedi–Ratmate–Hetauda–Damauli–Butwal)",
         "category": "entities",
@@ -18906,6 +19048,13 @@
         "title": "Middle Tamor",
         "category": "entities",
         "context": "failure risks that the Likhu Cascade's khimti-dhalkebar-corridor also",
+        "target_exists": true
+      },
+      {
+        "slug": "tamakoshi-3",
+        "title": "Tamakoshi 3",
+        "category": "entities",
+        "context": "…nkoshi Hub-Dhalkebar line (nea-annual-report-fy2025-26, khimti-dhalkebar-corridor). That shows the grid planners route a line through the Tam…",
         "target_exists": true
       },
       {
@@ -19087,7 +19236,7 @@
         "slug": "kali-gandaki-kowan",
         "title": "Kali Gandaki Kowan",
         "category": "entities",
-        "context": "kali-gandaki-a-adb-evaluation",
+        "context": "…ing), the main local precedent for building in this valley (kali-gandaki-a-adb-evaluation).",
         "target_exists": true
       }
     ],
@@ -19194,22 +19343,6 @@
         "title": "Khimti Cascade",
         "category": "entities",
         "context": "…ignificant projects including upper-tamakoshi (456 MW), tamakoshi-v (99.8 MW), and tamakoshi-3 (287 MW).",
-        "target_exists": true
-      }
-    ],
-    "tamakoshi-3": [
-      {
-        "slug": "khimti-cascade",
-        "title": "Khimti Cascade",
-        "category": "entities",
-        "context": "…[upper-tamakoshi]] (456 MW), tamakoshi-v (99.8 MW), and tamakoshi-3 (287 MW).",
-        "target_exists": true
-      },
-      {
-        "slug": "tamakoshi-v",
-        "title": "Tamakoshi V",
-        "category": "entities",
-        "context": "| tamakoshi-3 | 650 MW | TBI Holding Co. Ltd. | — | Survey |",
         "target_exists": true
       }
     ],

@@ -3,20 +3,37 @@ title: Kimathanka Arun HEP
 type: entity
 created: 2026-04-20
 updated: 2026-12-02
-sources: [moewri-ipsdp-exec-summary-2025]
+sources: [moewri-ipsdp-exec-summary-2025, doed-hydropower-registry, nea-annual-report-fy2025-26, nepal-energy-institution-websites-2026]
 tags: [project, top-capacity, survey, koshi, sankhuwasabha]
 images: []
 generator: manual
-page_quality: brief
+page_quality: analysis
 ---
 
 # Kimathanka Arun HEP
 
-Kimathanka Arun HEP is a 450 MW survey-stage project on the Arun in Sankhuwasabha. It is pinned in [[data-layer-top-10-capacity-projects]] because it is the eighth-largest marker in the display set and part of the same Arun corridor that makes [[arun-3]] nationally important.
-
 ## Summary
 
-**Kimathanka Arun HEP is a 450 MW survey-stage project in the upper Arun/Koshi corridor.** The page tracks it as a later-horizon top-10 capacity marker linked to the same eastern basin logic as Arun-3.
+**Kimathanka Arun is a 450 MW (454 MW in the DoED application) state-promoted project on the upper Arun in Sankhuwasabha; it has a completed feasibility study and an environmental assessment in advanced review, but no generation licence, financing or construction start.** It is promoted by Vidhyut Utpadan Company Limited (VUCL), a company whose shareholders include the energy ministry, the finance ministry, [[nea]] and HIDCL.
+
+It is a later-horizon project: the IPSDP places it in the 2036-2040 window, behind the near-term Arun anchor [[arun-3]] and the more advanced [[upper-arun]].
+
+## Status & Provenance
+
+DoED lists a generation-licence application (record 8701, 454 MW, applied 6 Asar 2079 BS, 20 June 2022) as the only active Kimathanka Arun record; it is not yet a licence. The wiki keeps the legacy 450 MW figure because the difference from 454 MW is below the materiality threshold in `data/capacity_authority_decisions.csv` ([[doed-hydropower-registry]]).
+
+<!-- generated:status:start -->
+
+### Data (generated)
+
+**Status:** Survey / study · **Plant class:** Hydro · pipeline
+
+**Provenance**
+
+- Project specs: DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), generation application rec 8701 (454 MW, applied 2079-03-06 BS); legacy map/page capacity 450 MW retained; as of 2026-12-01
+- DoED registry overlay: Generation-licence application; DoED table updated 2026-07-02; exact name match (high confidence)
+
+<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -34,29 +51,6 @@ Kimathanka Arun HEP is a 450 MW survey-stage project on the Arun in Sankhuwasabh
 
 <!-- generated:specs:end -->
 
-## Significance
-
-Kimathanka Arun matters because it extends the Arun corridor story upstream. [[arun-3]] is the near-term, India-developed 900 MW anchor; Kimathanka Arun is a later-horizon state-promoted project that would add another large block in the same eastern basin.
-
-That makes it important for transmission and sequencing. A 450 MW project in upper Arun geography is not just a generation question; it depends on road access, evacuation planning, environmental constraints, and how the broader Arun cascade is prioritized.
-
-## Status And Timing
-
-The current layer treats Kimathanka Arun as survey-stage. The IPSDP milestone ladder groups **Kimathanka Arun** in the **2036-2040** project window. There is no confirmed construction start in the current wiki evidence set.
-
-<!-- generated:status:start -->
-
-### Data (generated)
-
-**Status:** Survey / study · **Plant class:** Hydro · pipeline
-
-**Provenance**
-
-- Project specs: DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), generation application rec 8701 (454 MW, applied 2079-03-06 BS); legacy map/page capacity 450 MW retained; as of 2026-12-01
-- DoED registry overlay: Generation-licence application; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
-
 <!-- generated:owner:start -->
 
 ### Ownership
@@ -70,23 +64,41 @@ Other plants owned by this company:
 
 <!-- generated:owner:end -->
 
+## Performance / Timeline
+
+`data/project_milestones.csv`, `data/project_cost_revisions.csv` and `data/project_events.csv` hold no rows for this project, so there is no original-versus-current COD or cost to report. The dated facts available are: the generation application on 20 June 2022; completion of a feasibility and engineering study by NEA Engineering Company Ltd.; and NEA's FY 2025/26 statement that the Kimathanka Arun (454 MW) environmental impact assessment is at an advanced stage of approval, alongside Phukot Karnali ([[nea-annual-report-fy2025-26]]). The IPSDP ladder gives a planning window of 2036-2040, not a developer COD ([[moewri-ipsdp-exec-summary-2025]]).
+
+## Blockers & Risks
+
+- **Licence.** Only an application is on record. No survey or generation licence is recorded for the project in the sources used here.
+- **Approvals.** The EIA approval is reported as advanced but not granted.
+- **Money.** No financier, cost estimate or PPA is recorded. VUCL also promotes [[mugu-karnali-storage]] and [[phukot-karnali]]; the sources say nothing about how it would sequence or fund the three.
+- **Evacuation.** No evacuation plan for this project is in the evidence set. Its upper-Arun location depends on road access and on how the wider Arun corridor is built out, as with [[arun-3]].
+
+## Significance
+
+Kimathanka Arun extends the Arun corridor story upstream. [[arun-3]] is the near-term, India-developed 900 MW anchor and [[upper-arun]] is the NEA-subsidiary peaking project; Kimathanka Arun is a later, state-promoted block in the same eastern basin. A 450 MW project in upper Arun geography is not just a generation question: it depends on road access, evacuation planning, environmental constraints and the order in which the Arun cascade is built.
+
 ## Limitations & Controversies
 
-The marker is a river-aligned project reference derived from a registry point. Use it for corridor and top-10 comparison, not final site analysis.
+**Capacity.** 450 MW (legacy map and page) versus 454 MW (DoED application and NEA report). The difference is small, and both are shown for traceability.
 
-The current wiki evidence does not confirm construction start, final design, financing, environmental and social approvals, evacuation arrangements, or COD timing. IPSDP places the project in a later 2036-2040 window, so it should not be treated as near-term supply.
+**Marker precision.** The map marker is a river-aligned reference derived from a registry point; use it for corridor and top-10 comparison, not for site analysis.
 
-## Registry note
+**Evidence set.** The current evidence does not confirm construction start, final design, financing, social approvals, evacuation arrangements or COD timing. IPSDP places the project in a 2036-2040 window, so it should not be treated as near-term supply.
 
-- Naxa / DoED-linked public hydropower project dataset
-
-## Sources
-
-- [[moewri-ipsdp-exec-summary-2025]]
 ## Related
 
 - [[koshi-basin]]
 - [[buildability]]
 - [[arun-3]]
+- [[upper-arun]]
 - [[data-ipsdp-milestone-ladder-2022-2040]]
 - [[data-layer-top-10-capacity-projects]]
+
+## Sources
+
+- [[moewri-ipsdp-exec-summary-2025]]
+- [[doed-hydropower-registry]]
+- [[nea-annual-report-fy2025-26]]
+- [[nepal-energy-institution-websites-2026]]
