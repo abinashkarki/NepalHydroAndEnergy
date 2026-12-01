@@ -11,9 +11,13 @@ COLUMNS = [
     "fiscal_year_ad", "contracted_or_design_gwh", "actual_generation_gwh", "delivery_vs_contract_pct",
     "electricity_revenue_npr_m", "net_profit_npr_m", "total_debt_npr_m", "source_slug", "source_url",
     "source_locator", "confidence", "verified_on", "notes",
+    "confidence_tier", "eps_npr", "book_value_per_share_npr", "interest_coverage", "accumulated_profit_loss_npr_m",
+    "dividend_cash_pct", "bonus_share_pct", "right_share_ratio",
 ]
+TIERS = {"audited", "regulator", "unaudited-quarterly", "rating-rationale", "secondary"}
 NUMERIC = ["installed_mw", "contracted_or_design_gwh", "actual_generation_gwh", "delivery_vs_contract_pct",
-           "electricity_revenue_npr_m", "net_profit_npr_m", "total_debt_npr_m"]
+           "electricity_revenue_npr_m", "net_profit_npr_m", "total_debt_npr_m", "eps_npr", "book_value_per_share_npr",
+           "interest_coverage", "accumulated_profit_loss_npr_m", "dividend_cash_pct", "bonus_share_pct"]
 
 
 class NepseHydroPerformanceTests(unittest.TestCase):
@@ -30,11 +34,15 @@ class NepseHydroPerformanceTests(unittest.TestCase):
         for row in rows:
             label = f"{row['company_slug']} {row['fiscal_year_bs']}"
             self.assertIn(row["source_slug"], source_pages, label)
-            self.assertIn(row["project_slug"], project_pages, label)
+            if row["project_slug"]:
+                self.assertIn(row["project_slug"], project_pages, label)
             self.assertTrue(row["source_url"].startswith("https://"), label)
             self.assertRegex(row["source_locator"], r"PDF p\.\d+", label)
             self.assertRegex(row["fiscal_year_bs"], r"^20\d\d/\d\d$", label)
             self.assertIn(row["confidence"], {"high", "medium", "low"}, label)
+            self.assertIn(row["confidence_tier"], TIERS, label)
+            if row["confidence_tier"] == "audited":
+                self.assertEqual(row["confidence"], "high", label)
             for col in NUMERIC:
                 if row[col]:
                     float(row[col])
