@@ -1,0 +1,85 @@
+plant_class,kind,key,filled,total,pct,detail
+hydro-operating,class_average,,,68,58.6,11 expected fields
+hydro-operating,field_rate,grid_connection_stated,18,68,26.5,
+hydro-operating,field_rate,generation_history,22,68,32.4,
+hydro-operating,field_rate,gross_head_m,27,68,39.7,
+hydro-operating,field_rate,design_discharge_m3s,30,68,44.1,
+hydro-operating,field_rate,annual_design_energy_gwh,33,68,48.5,
+hydro-operating,field_rate,turbine_type,36,68,52.9,
+hydro-operating,field_rate,num_units,37,68,54.4,
+hydro-operating,field_rate,ppa_row,47,68,69.1,
+hydro-operating,field_rate,cod_history,52,68,76.5,
+hydro-operating,field_rate,cod_year,68,68,100.0,
+hydro-operating,field_rate,developer,68,68,100.0,
+hydro-operating,weakest_page,barahi-hydropower,2,11,18.2,"missing: generation_history, ppa_row, cod_history, grid_connection_stated, gross_head_m, design_discharge_m3s, num_units, turbine_type, annual_design_energy_gwh"
+hydro-operating,weakest_page,super-mai,2,11,18.2,"missing: generation_history, ppa_row, cod_history, grid_connection_stated, gross_head_m, design_discharge_m3s, num_units, turbine_type, annual_design_energy_gwh"
+hydro-operating,weakest_page,super-mai-a,2,11,18.2,"missing: generation_history, ppa_row, cod_history, grid_connection_stated, gross_head_m, design_discharge_m3s, num_units, turbine_type, annual_design_energy_gwh"
+hydro-operating,weakest_page,bagmati-nadi,4,11,36.4,"missing: generation_history, grid_connection_stated, gross_head_m, design_discharge_m3s, num_units, turbine_type, annual_design_energy_gwh"
+hydro-operating,weakest_page,dordi-khola,4,11,36.4,"missing: generation_history, grid_connection_stated, gross_head_m, design_discharge_m3s, num_units, turbine_type, annual_design_energy_gwh"
+hydro-operating,weakest_page,kabeli-3,4,11,36.4,"missing: generation_history, grid_connection_stated, gross_head_m, design_discharge_m3s, num_units, turbine_type, annual_design_energy_gwh"
+hydro-operating,weakest_page,karuwa-seti,4,11,36.4,"missing: generation_history, grid_connection_stated, gross_head_m, design_discharge_m3s, num_units, turbine_type, annual_design_energy_gwh"
+hydro-operating,weakest_page,lower-hewa,4,11,36.4,"missing: generation_history, grid_connection_stated, gross_head_m, design_discharge_m3s, num_units, turbine_type, annual_design_energy_gwh"
+hydro-operating,weakest_page,lower-likhu,4,11,36.4,"missing: generation_history, grid_connection_stated, gross_head_m, design_discharge_m3s, num_units, turbine_type, annual_design_energy_gwh"
+hydro-operating,weakest_page,lower-modi-khola,4,11,36.4,"missing: generation_history, grid_connection_stated, gross_head_m, design_discharge_m3s, num_units, turbine_type, annual_design_energy_gwh"
+hydro-pipeline,class_average,,,46,28.1,11 expected fields
+hydro-pipeline,field_rate,total_cost_usd_m,2,46,4.3,
+hydro-pipeline,field_rate,cod_target,3,46,6.5,
+hydro-pipeline,field_rate,gross_head_m,6,46,13.0,
+hydro-pipeline,field_rate,turbine_type,6,46,13.0,
+hydro-pipeline,field_rate,num_units,8,46,17.4,
+hydro-pipeline,field_rate,annual_design_energy_gwh,9,46,19.6,
+hydro-pipeline,field_rate,design_discharge_m3s,9,46,19.6,
+hydro-pipeline,field_rate,cost_revision,10,46,21.7,
+hydro-pipeline,field_rate,milestones,14,46,30.4,
+hydro-pipeline,field_rate,licence_expiry,32,46,69.6,
+hydro-pipeline,field_rate,developer,43,46,93.5,
+hydro-pipeline,weakest_page,balephi,0,11,0.0,"missing: milestones, cost_revision, developer, licence_expiry, total_cost_usd_m, cod_target, gross_head_m, design_discharge_m3s, num_units, turbine_type, annual_design_energy_gwh"
+hydro-pipeline,weakest_page,bheri-2,0,11,0.0,"missing: milestones, cost_revision, developer, licence_expiry, total_cost_usd_m, cod_target, gross_head_m, design_discharge_m3s, num_units, turbine_type, annual_design_energy_gwh"
+hydro-pipeline,weakest_page,bheri-4,0,11,0.0,"missing: milestones, cost_revision, developer, licence_expiry, total_cost_usd_m, cod_target, gross_head_m, design_discharge_m3s, num_units, turbine_type, annual_design_energy_gwh"
+hydro-pipeline,weakest_page,bheri-1,1,11,9.1,"missing: milestones, cost_revision, licence_expiry, total_cost_usd_m, cod_target, gross_head_m, design_discharge_m3s, num_units, turbine_type, annual_design_energy_gwh"
+hydro-pipeline,weakest_page,humla-karnali-1,1,11,9.1,"missing: milestones, cost_revision, licence_expiry, total_cost_usd_m, cod_target, gross_head_m, design_discharge_m3s, num_units, turbine_type, annual_design_energy_gwh"
+hydro-pipeline,weakest_page,humla-karnali-2,1,11,9.1,"missing: milestones, cost_revision, licence_expiry, total_cost_usd_m, cod_target, gross_head_m, design_discharge_m3s, num_units, turbine_type, annual_design_energy_gwh"
+hydro-pipeline,weakest_page,kimathanka-arun,1,11,9.1,"missing: milestones, cost_revision, licence_expiry, total_cost_usd_m, cod_target, gross_head_m, design_discharge_m3s, num_units, turbine_type, annual_design_energy_gwh"
+hydro-pipeline,weakest_page,rasuwa-bhotekoshi,1,11,9.1,"missing: milestones, cost_revision, licence_expiry, total_cost_usd_m, cod_target, gross_head_m, design_discharge_m3s, num_units, turbine_type, annual_design_energy_gwh"
+hydro-pipeline,weakest_page,super-trishuli,1,11,9.1,"missing: milestones, cost_revision, licence_expiry, total_cost_usd_m, cod_target, gross_head_m, design_discharge_m3s, num_units, turbine_type, annual_design_energy_gwh"
+hydro-pipeline,weakest_page,surke-dudhkoshi,1,11,9.1,"missing: milestones, cost_revision, licence_expiry, total_cost_usd_m, cod_target, gross_head_m, design_discharge_m3s, num_units, turbine_type, annual_design_energy_gwh"
+storage-candidate,class_average,,,18,73.8,14 expected fields
+storage-candidate,field_rate,developer,7,18,38.9,
+storage-candidate,field_rate,inundation_area_km2,9,18,50.0,
+storage-candidate,field_rate,households_displaced,10,18,55.6,
+storage-candidate,field_rate,dry_energy_gwh,11,18,61.1,
+storage-candidate,field_rate,milestones,12,18,66.7,
+storage-candidate,field_rate,total_cost_usd_m,12,18,66.7,
+storage-candidate,field_rate,cost_revision,14,18,77.8,
+storage-candidate,field_rate,annual_energy_gwh,15,18,83.3,
+storage-candidate,field_rate,effective_storage_mcm,15,18,83.3,
+storage-candidate,field_rate,cost_basis,16,18,88.9,
+storage-candidate,field_rate,dam_height_m,16,18,88.9,
+storage-candidate,field_rate,downstream_system,16,18,88.9,
+storage-candidate,field_rate,ipsdp_rank_or_category,16,18,88.9,
+storage-candidate,field_rate,study_stage,17,18,94.4,
+storage-candidate,weakest_page,lantang-khola-reservoir,0,14,0.0,"missing: annual_energy_gwh, dry_energy_gwh, effective_storage_mcm, total_cost_usd_m, cost_basis, inundation_area_km2, households_displaced, ipsdp_rank_or_category, downstream_system, study_stage, developer, milestones, cost_revision, dam_height_m"
+storage-candidate,weakest_page,tamor-storage,2,14,14.3,"missing: annual_energy_gwh, dry_energy_gwh, effective_storage_mcm, total_cost_usd_m, cost_basis, inundation_area_km2, households_displaced, ipsdp_rank_or_category, downstream_system, milestones, cost_revision, dam_height_m"
+storage-candidate,weakest_page,karnali-chisapani,6,14,42.9,"missing: annual_energy_gwh, dry_energy_gwh, total_cost_usd_m, inundation_area_km2, households_displaced, developer, milestones, cost_revision"
+storage-candidate,weakest_page,pancheshwar,9,14,64.3,"missing: dry_energy_gwh, total_cost_usd_m, inundation_area_km2, households_displaced, milestones"
+storage-candidate,weakest_page,west-seti,9,14,64.3,"missing: dry_energy_gwh, total_cost_usd_m, inundation_area_km2, households_displaced, cost_revision"
+storage-candidate,weakest_page,budhigandaki,11,14,78.6,"missing: dry_energy_gwh, inundation_area_km2, households_displaced"
+storage-candidate,weakest_page,mugu-karnali-storage,11,14,78.6,"missing: total_cost_usd_m, inundation_area_km2, households_displaced"
+storage-candidate,weakest_page,tanahu-hydropower,11,14,78.6,"missing: dry_energy_gwh, inundation_area_km2, households_displaced"
+storage-candidate,weakest_page,dudhkoshi-storage,12,14,85.7,"missing: effective_storage_mcm, inundation_area_km2"
+storage-candidate,weakest_page,kokhajor-1,12,14,85.7,"missing: developer, milestones"
+storage-operating,class_average,,,1,76.9,13 expected fields
+storage-operating,field_rate,cod_history,0,1,0.0,
+storage-operating,field_rate,gross_head_m,0,1,0.0,
+storage-operating,field_rate,ppa_row,0,1,0.0,
+storage-operating,field_rate,annual_design_energy_gwh,1,1,100.0,
+storage-operating,field_rate,cod_year,1,1,100.0,
+storage-operating,field_rate,design_discharge_m3s,1,1,100.0,
+storage-operating,field_rate,developer,1,1,100.0,
+storage-operating,field_rate,effective_storage_mcm,1,1,100.0,
+storage-operating,field_rate,generation_history,1,1,100.0,
+storage-operating,field_rate,grid_connection_stated,1,1,100.0,
+storage-operating,field_rate,num_units,1,1,100.0,
+storage-operating,field_rate,total_storage_mcm,1,1,100.0,
+storage-operating,field_rate,turbine_type,1,1,100.0,
+storage-operating,weakest_page,kulekhani-i,10,13,76.9,"missing: ppa_row, cod_history, gross_head_m"

@@ -42,6 +42,7 @@ PY_TESTS := \
 	tests.test_build_doed_project_status_overlay \
 	tests.test_build_tributary_maps_capacity_authority \
 	tests.test_build_internal_dashboard \
+	tests.test_spec_completeness_by_class \
 	tests.test_static_site \
 	tests.test_substation_specs \
 	tests.test_geocode_infrastructure_assets \

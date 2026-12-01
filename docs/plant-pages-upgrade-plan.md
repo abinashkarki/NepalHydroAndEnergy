@@ -25,6 +25,17 @@ Plus a listed-company layer that compares what IPO prospectuses promised with wh
 | Project pages with no specs row | 44 | 106 | 0 | no structured data |
 | Listed companies | — | — | — | 2 companies / 5 company-years; tickers blank in all 30 rows of `major_developers_nepse.csv` |
 
+### Completeness by plant class (2026-12-02)
+
+Produced by `python scripts/report_spec_completeness.py --all` (expected-field sets in `EXPECTED_FIELDS` at the top of the script; full tables in `data/processed/tables/spec_completeness_by_class.csv`). Re-run later to compare.
+
+| Class | Pages | Expected fields | Average | Weakest fields (fill rate) |
+|---|---:|---:|---:|---|
+| hydro-operating | 68 | 11 | 58.6% | grid connection (stated) 26%, generation history 32%, gross head 40% |
+| hydro-pipeline | 46 | 11 | 28.1% | total cost 4%, COD target 7%, gross head / turbine type 13% |
+| storage-candidate | 18 | 14 | 73.8% | developer 39%, inundation area 50%, households displaced 56% |
+| storage-operating | 1 | 13 | 76.9% | COD history, gross head, PPA row all missing |
+
 Known defects: `mai` and `sanima-mai` look like duplicates; Kulekhani I/II/III have no specs rows, but `kulekhani-cascade` does; 32/87 specs rows have blank `project_type`; solar pages use a different spec template outside the `generated:specs` markers; section names vary ("See also" / "See Also" / "Related"); AGENTS.md says 25 projects, but the CSV has 87.
 
 ## Ground rules (apply to every phase)

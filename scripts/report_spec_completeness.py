@@ -79,6 +79,71 @@ REGISTRY_FIELDS = {
 CSV_PATH = Path("data/project_specs.csv")
 CSV_OUT = Path("data/processed/tables/spec_completeness_report.csv")
 MD_OUT = Path("data/processed/tables/spec_completeness_report.md")
+CLASS_CSV_OUT = Path("data/processed/tables/spec_completeness_by_class.csv")
+DATA_DIR = Path("data")
+
+# ---------------------------------------------------------------------------
+# Per-plant-class expectations
+# ---------------------------------------------------------------------------
+# Each class lists the fields a page of that class is expected to carry. A field
+# is a short spec string:
+#   spec:<col>                 non-blank column in project_specs.csv
+#   table:<file>[:<col>=<val>] any row for the slug in data/<file>.csv, optionally
+#                              requiring <col> == <val>
+#   col:<file>:<col>           non-blank <col> in the slug's row of data/<file>.csv
+# "a|b" means either alternative satisfies the field. The umbrella class is excluded.
+
+_ENGINEERING = {
+    "gross_head_m": "spec:gross_head_m",
+    "design_discharge_m3s": "spec:design_discharge_m3s",
+    "num_units": "spec:num_units",
+    "turbine_type": "spec:turbine_type",
+    "annual_design_energy_gwh": "spec:annual_design_energy_gwh",
+}
+
+_OPERATING = {
+    "generation_history": "table:plant_annual_generation.csv|col:nepse_hydro_performance.csv:actual_generation_gwh",
+    "ppa_row": "table:plant_ppa_terms.csv",
+    "cod_history": "table:plant_cod_history.csv",
+    "grid_connection_stated": "table:plant_grid_connections.csv:basis=stated",
+    **_ENGINEERING,
+    "developer": "spec:developer",
+    "cod_year": "spec:cod_year",
+}
+
+EXPECTED_FIELDS: dict[str, dict[str, str]] = {
+    "hydro-operating": dict(_OPERATING),
+    "hydro-pipeline": {
+        "milestones": "table:project_milestones.csv",
+        "cost_revision": "table:project_cost_revisions.csv",
+        "developer": "spec:developer",
+        "licence_expiry": "spec:licence_expiry_bs|table:project_milestones.csv:milestone=licence_expiry",
+        "total_cost_usd_m": "spec:total_cost_usd_m",
+        "cod_target": "spec:cod_year|spec:original_cod_year",
+        **_ENGINEERING,
+    },
+    "storage-candidate": {
+        "annual_energy_gwh": "col:storage_comparison.csv:annual_energy_gwh",
+        "dry_energy_gwh": "col:storage_comparison.csv:dry_energy_gwh",
+        "effective_storage_mcm": "col:storage_comparison.csv:effective_storage_mcm",
+        "total_cost_usd_m": "col:storage_comparison.csv:total_cost_usd_m",
+        "cost_basis": "col:storage_comparison.csv:cost_basis",
+        "inundation_area_km2": "col:storage_comparison.csv:inundation_area_km2",
+        "households_displaced": "col:storage_comparison.csv:households_displaced",
+        "ipsdp_rank_or_category": "col:storage_comparison.csv:ipsdp_rank_or_category",
+        "downstream_system": "col:storage_comparison.csv:downstream_system",
+        "study_stage": "col:storage_comparison.csv:study_stage",
+        "developer": "spec:developer",
+        "milestones": "table:project_milestones.csv",
+        "cost_revision": "table:project_cost_revisions.csv",
+        "dam_height_m": "spec:dam_height_m",
+    },
+    "storage-operating": {
+        **_OPERATING,
+        "total_storage_mcm": "spec:total_storage_mcm",
+        "effective_storage_mcm": "spec:effective_storage_mcm",
+    },
+}
 
 # ---------------------------------------------------------------------------
 # Core logic
@@ -132,6 +197,165 @@ def completeness(project: dict) -> dict:
     result["capacity_mw"] = project.get("capacity_mw", "")
     result["status"] = project.get("status", "")
     return result
+
+
+# ---------------------------------------------------------------------------
+# Per-class scoring
+# ---------------------------------------------------------------------------
+
+
+def load_side_tables(data_dir: Path = DATA_DIR) -> dict[str, dict[str, list[dict]]]:
+    """Load every data/<file>.csv referenced by EXPECTED_FIELDS, grouped by project slug."""
+    names: set[str] = set()
+    for fields in EXPECTED_FIELDS.values():
+        for spec in fields.values():
+            for alt in spec.split("|"):
+                kind, _, rest = alt.partition(":")
+                if kind in ("table", "col"):
+                    names.add(rest.split(":")[0])
+    tables: dict[str, dict[str, list[dict]]] = {}
+    for name in sorted(names):
+        by_slug: dict[str, list[dict]] = {}
+        path = data_dir / name
+        if path.exists():
+            with open(path, newline="", encoding="utf-8") as f:
+                for row in csv.DictReader(f):
+                    by_slug.setdefault(row.get("project_slug", ""), []).append(row)
+        tables[name] = by_slug
+    return tables
+
+
+def _alt_satisfied(alt: str, project: dict, tables: dict[str, dict[str, list[dict]]]) -> bool:
+    kind, _, rest = alt.partition(":")
+    slug = project["slug"]
+    if kind == "spec":
+        return is_populated(project.get(rest))
+    if kind == "table":
+        name, _, cond = rest.partition(":")
+        rows = tables.get(name, {}).get(slug, [])
+        if cond:
+            col, _, val = cond.partition("=")
+            rows = [r for r in rows if (r.get(col) or "").strip() == val]
+        return bool(rows)
+    if kind == "col":
+        name, _, col = rest.partition(":")
+        return any(is_populated(r.get(col)) for r in tables.get(name, {}).get(slug, []))
+    raise ValueError(f"unknown field spec: {alt}")
+
+
+def class_completeness(
+    project: dict,
+    tables: dict[str, dict[str, list[dict]]],
+    expected: dict[str, dict[str, str]] = EXPECTED_FIELDS,
+) -> dict | None:
+    """Score one project against its plant_class field set; None for unscored classes."""
+    plant_class = (project.get("plant_class") or "").strip()
+    fields = expected.get(plant_class)
+    if fields is None:
+        return None
+    present = [
+        name for name, spec in fields.items()
+        if any(_alt_satisfied(alt, project, tables) for alt in spec.split("|"))
+    ]
+    missing = [name for name in fields if name not in present]
+    total = len(fields)
+    return {
+        "slug": project["slug"],
+        "plant_class": plant_class,
+        "capacity_mw": project.get("capacity_mw", ""),
+        "filled": len(present),
+        "total": total,
+        "pct": round(len(present) / total * 100, 1) if total else 0.0,
+        "present": present,
+        "missing": missing,
+    }
+
+
+def summarize_by_class(
+    projects: list[dict],
+    tables: dict[str, dict[str, list[dict]]],
+    expected: dict[str, dict[str, str]] = EXPECTED_FIELDS,
+    weakest_n: int = 10,
+) -> dict[str, dict]:
+    """Per-class averages, weakest pages and per-field fill rates."""
+    scored = [r for r in (class_completeness(p, tables, expected) for p in projects) if r]
+    out: dict[str, dict] = {}
+    for plant_class, fields in expected.items():
+        rows = [r for r in scored if r["plant_class"] == plant_class]
+        n = len(rows)
+        field_rates = []
+        for name in fields:
+            filled = sum(1 for r in rows if name in r["present"])
+            field_rates.append({
+                "field": name,
+                "filled": filled,
+                "total": n,
+                "pct": round(filled / n * 100, 1) if n else 0.0,
+            })
+        field_rates.sort(key=lambda x: (x["pct"], x["field"]))
+        out[plant_class] = {
+            "pages": n,
+            "expected_fields": len(fields),
+            "average_pct": round(sum(r["pct"] for r in rows) / n, 1) if n else 0.0,
+            "weakest": sorted(rows, key=lambda r: (r["pct"], r["slug"]))[:weakest_n],
+            "field_rates": field_rates,
+        }
+    return out
+
+
+def write_class_csv(summary: dict[str, dict], out_path: Path) -> None:
+    """Write spec_completeness_by_class.csv (long format: one row per kind/key)."""
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    fieldnames = ["plant_class", "kind", "key", "filled", "total", "pct", "detail"]
+    with open(out_path, "w", newline="", encoding="utf-8") as f:
+        writer = csv.DictWriter(f, fieldnames=fieldnames, lineterminator="\n")
+        writer.writeheader()
+        for plant_class, s in summary.items():
+            writer.writerow({"plant_class": plant_class, "kind": "class_average", "key": "",
+                             "filled": "", "total": s["pages"], "pct": s["average_pct"],
+                             "detail": f"{s['expected_fields']} expected fields"})
+            for fr in s["field_rates"]:
+                writer.writerow({"plant_class": plant_class, "kind": "field_rate", "key": fr["field"],
+                                 "filled": fr["filled"], "total": fr["total"], "pct": fr["pct"], "detail": ""})
+            for r in s["weakest"]:
+                writer.writerow({"plant_class": plant_class, "kind": "weakest_page", "key": r["slug"],
+                                 "filled": r["filled"], "total": r["total"], "pct": r["pct"],
+                                 "detail": "missing: " + ", ".join(r["missing"])})
+    print(f"  CSV written → {out_path}")
+
+
+def class_markdown_lines(summary: dict[str, dict]) -> list[str]:
+    """Markdown sections for the per-class report."""
+    lines = ["## Completeness by plant class", "",
+             "| Class | Pages | Expected fields | Average |",
+             "|-------|------:|----------------:|--------:|"]
+    for plant_class, s in summary.items():
+        lines.append(f"| {plant_class} | {s['pages']} | {s['expected_fields']} | {s['average_pct']}% |")
+    lines.append("")
+    for plant_class, s in summary.items():
+        lines.append(f"### {plant_class}")
+        lines.append("")
+        lines.append("| Field | Filled | Total | Fill rate |")
+        lines.append("|-------|-------:|------:|----------:|")
+        for fr in s["field_rates"]:
+            lines.append(f"| `{fr['field']}` | {fr['filled']} | {fr['total']} | {fr['pct']}% |")
+        lines.append("")
+        lines.append(f"Weakest {len(s['weakest'])} pages:")
+        lines.append("")
+        lines.append("| Page | MW | Score | Missing |")
+        lines.append("|------|---:|------:|---------|")
+        for r in s["weakest"]:
+            lines.append(f"| {r['slug']} | {r['capacity_mw']} | {r['pct']}% | {', '.join(r['missing'])} |")
+        lines.append("")
+    return lines
+
+
+def print_class_summary(summary: dict[str, dict]) -> None:
+    print("  Completeness by plant class:")
+    for plant_class, s in summary.items():
+        weak = ", ".join(f["field"] for f in s["field_rates"][:3])
+        print(f"    {plant_class:<18} {s['pages']:>3} pages  avg {s['average_pct']:>5.1f}%  weakest fields: {weak}")
+    print()
 
 
 # ---------------------------------------------------------------------------
@@ -231,7 +455,7 @@ def write_csv(results: list[dict], out_path: Path) -> None:
         + ["total_filled", "total_possible", "completeness_pct", "tier"]
     )
     with open(out_path, "w", newline="", encoding="utf-8") as f:
-        writer = csv.DictWriter(f, fieldnames=fieldnames, extrasaction="ignore")
+        writer = csv.DictWriter(f, fieldnames=fieldnames, extrasaction="ignore", lineterminator="\n")
         writer.writeheader()
         writer.writerows(results)
     print(f"  CSV written → {out_path}")
@@ -289,7 +513,12 @@ def write_markdown(results: list[dict], out_path: Path) -> None:
     print(f"  Markdown written → {out_path}")
 
 
-def write_markdown_full(results: list[dict], projects: list[dict], out_path: Path) -> None:
+def write_markdown_full(
+    results: list[dict],
+    projects: list[dict],
+    out_path: Path,
+    class_summary: dict[str, dict] | None = None,
+) -> None:
     """Write complete markdown report with field-level details."""
     out_path.parent.mkdir(parents=True, exist_ok=True)
 
@@ -342,8 +571,11 @@ def write_markdown_full(results: list[dict], projects: list[dict], out_path: Pat
         lines.append(f"| `{f}` | {sec} | {c} | {total_proj} |")
     lines.append("")
 
-    with open(out_path, "w", encoding="utf-8") as f:
-        f.write("\n".join(lines))
+    if class_summary:
+        lines.extend(class_markdown_lines(class_summary))
+
+    with open(out_path, "w", encoding="utf-8", newline="\n") as f:
+        f.write("\n".join(lines).rstrip("\n") + "\n")
 
     print(f"  Markdown written → {out_path}")
 
@@ -363,11 +595,15 @@ def main() -> None:
 
     print_summary(projects)
 
+    class_summary = summarize_by_class(projects, load_side_tables())
+    print_class_summary(class_summary)
+
     if do_csv:
         write_csv(results, CSV_OUT)
+        write_class_csv(class_summary, CLASS_CSV_OUT)
 
     if do_md:
-        write_markdown_full(results, projects, MD_OUT)
+        write_markdown_full(results, projects, MD_OUT, class_summary)
 
 
 if __name__ == "__main__":
