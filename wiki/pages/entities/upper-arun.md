@@ -62,7 +62,7 @@ The target schedule has already moved. The IPSDP once carried Upper Arun as a 33
 
 **Provenance**
 
-- Project specs: NEA Annual Report FY 2025/26 (Upper Arun section, PDF pp.131-134); as of 2026-11-24
+- Project specs: NEA Annual Report FY 2025/26 (Upper Arun section, PDF pp.131-134); annual_design_energy_gwh=4855 per NEA FY2025/26 salient features (dry 1307 + wet 3548; excludes 18 GWh), replacing 4518 (UAHEL figure, kept as a noted alternative); lead_financier per NEA FY2025/26 PDF pp.131-134: funding reaffirmed from domestic resources after earlier preparation under a World Bank-led framework; as of 2026-12-02
 
 <!-- generated:status:end -->
 
@@ -116,7 +116,7 @@ _Events last verified 2026-11-25._
 
 ## Blockers & Risks
 
-- **Financing.** The project specs record a "World Bank-led multilateral consortium (under preparation)" as lead financier. NEA's FY 2025/26 report says the project was initially planned under a World Bank-led framework, and that UAHEL, NEA and the government then reaffirmed funding from domestic resources. An in-principle approval for a financial model using domestic banks is reported, with Ministry of Finance principal consent on 2082/09/28 BS (12 January 2026). Financial close has not been reported.
+- **Financing.** NEA's FY 2025/26 report says the project was initially planned under a World Bank-led framework, and that UAHEL, NEA and the government then reaffirmed funding from domestic resources. An in-principle approval for a financial model using domestic banks is reported, with Ministry of Finance principal consent on 2082/09/28 BS (12 January 2026). Financial close has not been reported.
 - **PPA.** NEA reports negotiations on the PPA are "progressing steadily"; no signed PPA is recorded.
 - **Access and logistics.** The site is remote, the road is incomplete beyond the Gola front, and construction power depends on an unstable 11 kV line, with a 33 kV line tendered through NEA.
 - **Evacuation.** The plan is a 5.8 km 400 kV double-circuit line to Haitar substation in Sankhuwasabha ([[uahel-upper-arun-project]]), and the transmission line is one of the four main packages. How power moves onward from Haitar depends on the wider Arun and eastern corridor build-out ([[arun-3]], [[nepal-transmission-landscape-2025]]).
@@ -132,7 +132,7 @@ Upper Arun is the largest peaking project in the pipeline and the clearest test 
 
 ## Limitations & Controversies
 
-**Conflicting parameters.** UAHEL's page and the NEA annual report disagree. Average annual energy is 4,518 GWh (UAHEL, and the specs CSV) against 4,855 GWh (NEA, with 1,307 GWh dry and 3,548 GWh wet). The dry-share and load-factor fields in the specs CSV are consistent with 4,855 GWh, not 4,518 GWh, so those two derived values do not match the energy figure shown beside them. Eco-flow capacity is 2.36 MW (UAHEL) or 3.36 MW (NEA), and minimum peaking is 697 MW for six hours (UAHEL) or 831 MW for five hours (NEA). Treat all of these as design values until a lender-grade report is public.
+**Conflicting parameters.** UAHEL's page and the NEA annual report disagree. Average annual energy is 4,518 GWh (UAHEL) against 4,855 GWh (NEA, with 1,307 GWh dry and 3,548 GWh wet). The specification table uses NEA's 4,855 GWh, which is the figure its dry-share and load-factor values are based on. Eco-flow capacity is 2.36 MW (UAHEL) or 3.36 MW (NEA), and minimum peaking is 697 MW for six hours (UAHEL) or 831 MW for five hours (NEA). Treat all of these as design values until a lender-grade report is public.
 
 **Preparation-stage schedule.** UAHEL publishes a target construction start in 2026 and completion in December 2032, but those are project targets, not evidence of financial close, PPA execution or main-works construction.
 
