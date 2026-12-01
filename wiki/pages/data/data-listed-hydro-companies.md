@@ -5,7 +5,7 @@ created: 2026-12-01
 updated: 2026-12-01
 reviewed: 2026-12-01
 review_due: 2027-03-01
-sources: [nepse-listed-hydropower-discovery-2026, sebon-hydropower-offering-records, icra-nepal-hydropower-ratings-2026, api-power-disclosures, butwal-power-disclosures, sanima-mai-disclosures, sahas-urja-disclosures]
+sources: [chilime-disclosures, nepse-q4-fy2082-83-filing-mirrors, nepse-listed-hydropower-discovery-2026, sebon-hydropower-offering-records, icra-nepal-hydropower-ratings-2026, api-power-disclosures, butwal-power-disclosures, sanima-mai-disclosures, sahas-urja-disclosures]
 tags: [nepse, hydropower, ipo, rights-issue, credit-rating, sebon, csv]
 excerpt: "Three CSVs that start the listed-company layer: a census of 112 NEPSE Hydro Power companies, 29 offering records for 14 of the pilot 15 with the projections their prospectuses or rating reports stated, and 14 ICRA Nepal and CARE rating observations."
 caveat: The census and tickers rest on a secondary aggregator because NEPSE's own list could not be fetched. Projections are quoted from prospectus indicator tables or ICRA IPO-grading reports, and only some offerings could be retrieved.
@@ -49,7 +49,9 @@ This page describes the data behind the listed-company layer of the plant pages.
 
 - NEPSE primary records (symbol, listing date, promoter share); the exchange site is script-rendered.
 - Projected annual energy (GWh) in every prospectus: the `projected_annual_energy_gwh` column is blank because the energy section was not extracted from the Devanagari text.
-- Offering rows for Butwal Power; financials for nine pilot companies; ratings for nine.
+- Offering rows for Butwal Power; audited financials for nine pilot companies (mirrored unaudited rows only, see [[data-nepse-hydro-performance]]); ratings for nine (searches of ICRA Nepal and CARE Ratings Nepal found no current issuer or loan rating for Chilime, Butwal Power, Sanjen, Rasuwagadhi, Middle Bhotekoshi, Sanima Mai, Ridi or Barun; Himalayan Power Partner has only a 2020 CARE rating reported by press, not retrieved from CARE).
+- Listing dates are still empty; websites are filled for ten pilot companies (secondary tier).
+- Projected annual energy is now filled for Upper Tamakoshi (2,281 GWh), Rasuwagadhi (613.87 GWh), Middle Bhotekoshi (542 GWh), Arun Valley's Likhu Khola (173.80 GWh) and Ridi's Lower Balephi (105.306 GWh), from SEBON prospectuses; ICRA's grading reports state plant factors but not GWh.
 - Governance flags (qualified audit opinions, delayed AGMs) and dated market capitalisation.
 
 ## Limitations

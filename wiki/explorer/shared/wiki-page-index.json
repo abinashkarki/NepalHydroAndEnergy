@@ -46,6 +46,10 @@
         "title": "Chilime Hydropower Company Limited Annual Report FY 2078/79"
       },
       {
+        "slug": "chilime-disclosures",
+        "title": "Chilime Hydropower Company Disclosures (FY 2080/81-2082/83)"
+      },
+      {
         "slug": "clickmandu-financial-reporting",
         "title": "Clickmandu \u2014 Sahas Urja Financial Reporting"
       },
@@ -296,6 +300,10 @@
       {
         "slug": "nepse-listed-hydropower-discovery-2026",
         "title": "NEPSE Hydro Power Sector Listing (Discovery Snapshot, 2026-12-01)"
+      },
+      {
+        "slug": "nepse-q4-fy2082-83-filing-mirrors",
+        "title": "NEPSE Final-Quarter Filings FY 2082/83, via NEPSE Trading Mirrors"
       },
       {
         "slug": "pancheshwar-official-project-record",
@@ -1971,6 +1979,7 @@
     "butwal-power-disclosures",
     "care-ratings-sanima-mai",
     "chilime-annual-report-fy2078-79",
+    "chilime-disclosures",
     "clickmandu-financial-reporting",
     "customs-foreign-trade-statistics-2080-83",
     "doed-hydropower-registry",
@@ -2034,6 +2043,7 @@
     "nepal-ndc-3-2025",
     "nepal-transmission-landscape-2025",
     "nepse-listed-hydropower-discovery-2026",
+    "nepse-q4-fy2082-83-filing-mirrors",
     "pancheshwar-official-project-record",
     "powergrid-gorakhpur-butwal-fy2024-25",
     "ppa-data-retrieval-icra-care-2026",
@@ -2459,6 +2469,7 @@
     "butwal-power-disclosures": "sources",
     "care-ratings-sanima-mai": "sources",
     "chilime-annual-report-fy2078-79": "sources",
+    "chilime-disclosures": "sources",
     "clickmandu-financial-reporting": "sources",
     "customs-foreign-trade-statistics-2080-83": "sources",
     "doed-hydropower-registry": "sources",
@@ -2522,6 +2533,7 @@
     "nepal-ndc-3-2025": "sources",
     "nepal-transmission-landscape-2025": "sources",
     "nepse-listed-hydropower-discovery-2026": "sources",
+    "nepse-q4-fy2082-83-filing-mirrors": "sources",
     "pancheshwar-official-project-record": "sources",
     "powergrid-gorakhpur-butwal-fy2024-25": "sources",
     "ppa-data-retrieval-icra-care-2026": "sources",
@@ -2947,6 +2959,7 @@
     "butwal-power-disclosures": "Butwal Power Company Disclosures (FY 2081/82)",
     "care-ratings-sanima-mai": "CARE Ratings Nepal \u2014 Sanima Mai Hydropower Credit Assessments",
     "chilime-annual-report-fy2078-79": "Chilime Hydropower Company Limited Annual Report FY 2078/79",
+    "chilime-disclosures": "Chilime Hydropower Company Disclosures (FY 2080/81-2082/83)",
     "clickmandu-financial-reporting": "Clickmandu \u2014 Sahas Urja Financial Reporting",
     "customs-foreign-trade-statistics-2080-83": "Department of Customs Foreign Trade Statistics, FY 2080/81\u20132082/83",
     "doed-hydropower-registry": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
@@ -3010,6 +3023,7 @@
     "nepal-ndc-3-2025": "Nepal Nationally Determined Contribution 3.0 (2025)",
     "nepal-transmission-landscape-2025": "Nepal Transmission System \u2014 400 kV Landscape & Cross-Border Plan (2025)",
     "nepse-listed-hydropower-discovery-2026": "NEPSE Hydro Power Sector Listing (Discovery Snapshot, 2026-12-01)",
+    "nepse-q4-fy2082-83-filing-mirrors": "NEPSE Final-Quarter Filings FY 2082/83, via NEPSE Trading Mirrors",
     "pancheshwar-official-project-record": "Pancheshwar Official Project Records \u2014 Nepal and India",
     "powergrid-gorakhpur-butwal-fy2024-25": "POWERGRID FY 2024/25 \u2014 Gorakhpur\u2013New Butwal Joint Venture Record",
     "ppa-data-retrieval-icra-care-2026": "Investigative Report: PPA Data Retrieval from ICRA & CARE Ratings Nepal",
@@ -3423,5 +3437,5 @@
     "intervention-sebon-data-transparency": "Decision Dossier \u2014 Hydropower Securities Disclosure",
     "intervention-transmission-completion": "Decision Dossier \u2014 Hetauda\u2013Dhalkebar Completion and Community Resolution"
   },
-  "totalPages": 486
+  "totalPages": 488
 }

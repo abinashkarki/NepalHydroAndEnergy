@@ -876,7 +876,7 @@
       ],
       "schema_path": "",
       "companion_page_slug": "data-listed-hydro-companies",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-02",
       "last_verified_basis": "row verification dates",
       "license": "MIT (repository compilation); upstream public-source terms apply",
       "summary": "Offering size, price and prospectus- or rating-stated projections for the pilot listed hydropower companies."
@@ -2050,7 +2050,7 @@
       "domain": "institutions-finance",
       "path": "data/nepse_hydro_performance.csv",
       "format": "csv",
-      "rows": 13,
+      "rows": 33,
       "columns": 27,
       "column_names": [
         "company_slug",
@@ -2083,7 +2083,7 @@
       ],
       "schema_path": "",
       "companion_page_slug": "data-nepse-hydro-performance",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-02",
       "last_verified_basis": "row verification dates",
       "license": "MIT (repository compilation); upstream public-source terms apply",
       "summary": "Audited generation and financial results for a starter cohort of listed hydropower companies."
