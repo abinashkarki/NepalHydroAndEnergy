@@ -820,7 +820,7 @@ def is_plant_page(slug: str, text: str, spec_slugs: set[str], solar_slugs: set[s
 
 
 def validate_plant_page_headings() -> None:
-    """WARNING only (becomes an error in Phase 6): plant pages should use canonical headings."""
+    """Plant pages must use canonical H2 headings in canonical order (enforced since v1.4)."""
     spec_slugs = {(r.get("slug") or "").strip() for r in (read_specs_csv() or [])}
     solar_slugs: set[str] = set()
     for row in read_solar_specs_csv() or []:
@@ -837,8 +837,8 @@ def validate_plant_page_headings() -> None:
             findings.append(f"{page.name}: {issue}")
     if findings:
         shown = findings if os.environ.get("WIKI_VERBOSE") == "1" else findings[:15]
-        warn(f"{len(findings)} non-canonical plant-page headings across {checked} plant pages "
-             "(warning only until Phase 6; set WIKI_VERBOSE=1 for all):\n  " + "\n  ".join(shown))
+        fail(f"{len(findings)} non-canonical plant-page headings across {checked} plant pages "
+             "(see docs/plant-page-writing-guide.md; set WIKI_VERBOSE=1 for all):\n  " + "\n  ".join(shown))
 
 
 def validate_status_consistency() -> None:

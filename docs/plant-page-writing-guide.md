@@ -14,7 +14,7 @@ How to upgrade a plant page from `record`/`brief` to `analysis`. Read with `docs
 
 Summary → Status & Provenance → Specifications → Performance / Timeline → Blockers & Risks → Significance → Limitations & Controversies → Related → Sources
 
-Hand sections may sit inside these (e.g. "### Why output fell in FY 2081/82" under Performance / Timeline). `scripts/validate_repo.py` warns on out-of-order headings; the target is zero warnings on the pages you touch.
+Hand sections may sit inside these (e.g. "### Why output fell in FY 2081/82" under Performance / Timeline). `scripts/validate_repo.py` fails the build on non-canonical or out-of-order headings on plant pages.
 
 ## What an `analysis` page contains
 
