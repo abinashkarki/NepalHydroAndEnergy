@@ -146,6 +146,10 @@
         "title": "JICA IPSDP Final Report Annexes (Vol. 2)"
       },
       {
+        "slug": "jica-storage-master-plan-vol2",
+        "title": "JICA/NEA Nationwide Master Plan Study on Storage-type Hydroelectric Power Development (Vol. 2)"
+      },
+      {
         "slug": "kali-gandaki-a-adb-evaluation",
         "title": "Kali Gandaki A \u2014 ADB Performance Evaluation & Wikipedia"
       },
@@ -1496,6 +1500,10 @@
         "title": "Storage and System Flexibility"
       },
       {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared"
+      },
+      {
         "slug": "transmission-and-cross-border-trade",
         "title": "Transmission and Cross-Border Electricity Trade"
       },
@@ -1948,6 +1956,7 @@
     "indian-embassy-motihari-amlekhgunj-pipeline-2019",
     "irena-remap-nepal",
     "jica-ipsdp-main-report-vol2",
+    "jica-storage-master-plan-vol2",
     "kali-gandaki-a-adb-evaluation",
     "kathmandu-post-chameliya",
     "kathmandupost-bhotekoshi-flood-barrier-lake-2026",
@@ -2284,6 +2293,7 @@
     "start-here",
     "state-of-the-system",
     "storage-and-flexibility",
+    "storage-shortlist-compared",
     "transmission-and-cross-border-trade",
     "twenty-year-strategy",
     "unresolved-questions",
@@ -2424,6 +2434,7 @@
     "indian-embassy-motihari-amlekhgunj-pipeline-2019": "sources",
     "irena-remap-nepal": "sources",
     "jica-ipsdp-main-report-vol2": "sources",
+    "jica-storage-master-plan-vol2": "sources",
     "kali-gandaki-a-adb-evaluation": "sources",
     "kathmandu-post-chameliya": "sources",
     "kathmandupost-bhotekoshi-flood-barrier-lake-2026": "sources",
@@ -2760,6 +2771,7 @@
     "start-here": "syntheses",
     "state-of-the-system": "syntheses",
     "storage-and-flexibility": "syntheses",
+    "storage-shortlist-compared": "syntheses",
     "transmission-and-cross-border-trade": "syntheses",
     "twenty-year-strategy": "syntheses",
     "unresolved-questions": "syntheses",
@@ -2900,6 +2912,7 @@
     "indian-embassy-motihari-amlekhgunj-pipeline-2019": "Embassy of India Release on the Motihari\u2013Amlekhgunj Pipeline (2019)",
     "irena-remap-nepal": "IRENA Renewable Readiness Assessment and REmap Nepal",
     "jica-ipsdp-main-report-vol2": "JICA IPSDP Final Report Annexes (Vol. 2)",
+    "jica-storage-master-plan-vol2": "JICA/NEA Nationwide Master Plan Study on Storage-type Hydroelectric Power Development (Vol. 2)",
     "kali-gandaki-a-adb-evaluation": "Kali Gandaki A \u2014 ADB Performance Evaluation & Wikipedia",
     "kathmandu-post-chameliya": "Kathmandu Post \u2014 Chameliya Hydropower Coverage",
     "kathmandupost-bhotekoshi-flood-barrier-lake-2026": "Kathmandu Post \u2014 New barrier lake in Nepal raises fresh flood threat, China warns (2026)",
@@ -3236,6 +3249,7 @@
     "start-here": "Nepal Energy Wiki",
     "state-of-the-system": "State of Nepal's Electricity System",
     "storage-and-flexibility": "Storage and System Flexibility",
+    "storage-shortlist-compared": "Storage Shortlist Compared",
     "transmission-and-cross-border-trade": "Transmission and Cross-Border Electricity Trade",
     "twenty-year-strategy": "Twenty-Year Strategy",
     "unresolved-questions": "Unresolved Questions",
@@ -3339,5 +3353,5 @@
     "intervention-sebon-data-transparency": "Decision Dossier \u2014 Hydropower Securities Disclosure",
     "intervention-transmission-completion": "Decision Dossier \u2014 Hetauda\u2013Dhalkebar Completion and Community Resolution"
   },
-  "totalPages": 474
+  "totalPages": 476
 }

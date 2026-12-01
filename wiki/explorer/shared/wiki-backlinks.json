@@ -1,7 +1,7 @@
 {
   "generated": "auto",
-  "total_targets": 369,
-  "total_refs": 3058,
+  "total_targets": 378,
+  "total_refs": 3083,
   "backlinks": {
     "buildability": [
       {
@@ -641,6 +641,13 @@
         "title": "Solar's Role in the Winter Deficit",
         "category": "syntheses",
         "context": "*Realistic 2035 contribution:** tanahu-hydropower (140 MW, COD 2026/27 window — under construction, about 78%…",
+        "target_exists": true
+      },
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| tanahu-hydropower | 140 | 502.58 | n/a | n/a | 166.82 | 1.19 | 597.38 | n/a |…",
         "target_exists": true
       },
       {
@@ -1628,6 +1635,13 @@
         "target_exists": true
       },
       {
+        "slug": "jica-storage-master-plan-vol2",
+        "title": "JICA/NEA Nationwide Master Plan Study on Storage-type Hydroelectric Power Development (Vol. 2)",
+        "category": "sources",
+        "context": "design now led by NEA (dudhkoshi-storage).",
+        "target_exists": true
+      },
+      {
         "slug": "icimod-ndrrma-thame-glof-2024",
         "title": "Thame Valley GLOF 2024 — Causes, Impacts and Future Risks",
         "category": "sources",
@@ -1765,6 +1779,13 @@
         "title": "Solar's Role in the Winter Deficit",
         "category": "syntheses",
         "context": "…n the NEA FY 2025/26 report, up from ~67% a year earlier) + dudhkoshi-storage (670 MW, COD ambitious ~2035). (budhigandaki 1,200 MW e…",
+        "target_exists": true
+      },
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| dudhkoshi-storage | 670 | 3423 | 1298 | 37.9 | n/a | n/a | 2465 | 1.90 | n/a…",
         "target_exists": true
       },
       {
@@ -2704,6 +2725,13 @@
         "title": "Solar's Role in the Winter Deficit",
         "category": "syntheses",
         "context": "…er) + dudhkoshi-storage (670 MW, COD ambitious ~2035). (budhigandaki 1,200 MW excluded from pre-2036 scenarios — main EPC contra…",
+        "target_exists": true
+      },
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| budhigandaki | 1200 | 3338 | n/a | n/a | 2226.0 | 1.85 | 2770 | n/a | n/…",
         "target_exists": true
       },
       {
@@ -8372,6 +8400,13 @@
         "target_exists": true
       },
       {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "moewri-ipsdp-exec-summary-2025",
+        "target_exists": true
+      },
+      {
         "slug": "data-ipsdp-milestone-ladder-2022-2040",
         "title": "IPSDP Milestone Ladder 2022-2040",
         "category": "data",
@@ -8845,6 +8880,13 @@
         "target_exists": true
       },
       {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| kulekhani-cascade | 106 | 279.8 | n/a | n/a | 73.3 | 0.69 | n/a | n/a | n/a |…",
+        "target_exists": true
+      },
+      {
         "slug": "claim-floating-pv-leverage",
         "title": "Floating PV Is a Leverage Play, Not a Core Supply Pillar",
         "category": "claims",
@@ -9028,6 +9070,218 @@
         "title": "UAHEL Upper Arun Hydroelectric Project Page",
         "category": "sources",
         "context": "Provides the current project-parameter basis for upper-arun, replacing the earlier entity-page limitation that no publi…",
+        "target_exists": true
+      }
+    ],
+    "jica-ipsdp-main-report-vol2": [
+      {
+        "slug": "jica-storage-master-plan-vol2",
+        "title": "JICA/NEA Nationwide Master Plan Study on Storage-type Hydroelectric Power Development (Vol. 2)",
+        "category": "sources",
+        "context": "The same ten projects are the MP2014 selection that jica-ipsdp-main-report-vol2 later",
+        "target_exists": true
+      },
+      {
+        "slug": "moewri-ipsdp-exec-summary-2025",
+        "title": "MoEWRI IPSDP Executive Summary",
+        "category": "sources",
+        "context": "…o sensitivity analyses live in the main report volumes (see jica-ipsdp-main-report-vol2).",
+        "target_exists": true
+      },
+      {
+        "slug": "andhi-khola",
+        "title": "Andhi Khola",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "arun-3",
+        "title": "Arun 3",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "bagmati-nadi",
+        "title": "Bagmati Nadi",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "balephi",
+        "title": "Balephi",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "budhigandaki",
+        "title": "Budhigandaki Hydroelectric Project",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "chera-1",
+        "title": "Chera-1",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "dudhkoshi-storage",
+        "title": "Dudhkoshi Storage Hydroelectric Project",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "humla-karnali-1",
+        "title": "Humla Karnali 1 HPP",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "karnali-chisapani",
+        "title": "Karnali Chisapani Project",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "khimti-i",
+        "title": "Khimti -I",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "khimti-cascade",
+        "title": "Khimti Cascade",
+        "category": "entities",
+        "context": "jica-ipsdp-main-report-vol2",
+        "target_exists": true
+      },
+      {
+        "slug": "kokhajor-1",
+        "title": "Kokhajor-1",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "likhu-4",
+        "title": "Likhu-4",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "lower-badigad",
+        "title": "Lower Badigad",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "lower-jhimruk",
+        "title": "Lower Jhimruk",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "madi",
+        "title": "Madi",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "marsyangdi",
+        "title": "Marsyangdi",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "nalsyau-gad",
+        "title": "Nalsyau Gad",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "naumure-w-rapti",
+        "title": "Naumure (W. Rapti)",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "phukot-karnali",
+        "title": "Phukot Karnali",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "sun-koshi-no-3",
+        "title": "Sun Koshi No.3",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "tamakoshi-v",
+        "title": "Tamakoshi V",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "trishuli",
+        "title": "Trishuli",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-karnali",
+        "title": "Upper Karnali",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-myagdi",
+        "title": "Upper Myagdi",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "west-seti",
+        "title": "West Seti Hydroelectric Project",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "…gad, Chera-1, Kokhajor-1 and Lower Jhimruk rated C on both (jica-ipsdp-main-report-vol2, Table 4.1-4). tanahu-hydropower is the only reservoir…",
+        "target_exists": true
+      },
+      {
+        "slug": "figure-index",
+        "title": "Figure Index",
+        "category": "data",
+        "context": "…data-storage-comparison]] | wb-water-sector-diagnostic, jica-ipsdp-main-report-vol2 | JICA storage-need estimates are electricity-system planni…",
         "target_exists": true
       }
     ],
@@ -10185,204 +10439,6 @@
         "target_exists": true
       }
     ],
-    "jica-ipsdp-main-report-vol2": [
-      {
-        "slug": "moewri-ipsdp-exec-summary-2025",
-        "title": "MoEWRI IPSDP Executive Summary",
-        "category": "sources",
-        "context": "…o sensitivity analyses live in the main report volumes (see jica-ipsdp-main-report-vol2).",
-        "target_exists": true
-      },
-      {
-        "slug": "andhi-khola",
-        "title": "Andhi Khola",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "arun-3",
-        "title": "Arun 3",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "bagmati-nadi",
-        "title": "Bagmati Nadi",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "balephi",
-        "title": "Balephi",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "budhigandaki",
-        "title": "Budhigandaki Hydroelectric Project",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "chera-1",
-        "title": "Chera-1",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "dudhkoshi-storage",
-        "title": "Dudhkoshi Storage Hydroelectric Project",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "humla-karnali-1",
-        "title": "Humla Karnali 1 HPP",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "karnali-chisapani",
-        "title": "Karnali Chisapani Project",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "khimti-i",
-        "title": "Khimti -I",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "khimti-cascade",
-        "title": "Khimti Cascade",
-        "category": "entities",
-        "context": "jica-ipsdp-main-report-vol2",
-        "target_exists": true
-      },
-      {
-        "slug": "kokhajor-1",
-        "title": "Kokhajor-1",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "likhu-4",
-        "title": "Likhu-4",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "lower-badigad",
-        "title": "Lower Badigad",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "lower-jhimruk",
-        "title": "Lower Jhimruk",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "madi",
-        "title": "Madi",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "marsyangdi",
-        "title": "Marsyangdi",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "nalsyau-gad",
-        "title": "Nalsyau Gad",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "naumure-w-rapti",
-        "title": "Naumure (W. Rapti)",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "phukot-karnali",
-        "title": "Phukot Karnali",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "sun-koshi-no-3",
-        "title": "Sun Koshi No.3",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "tamakoshi-v",
-        "title": "Tamakoshi V",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "trishuli",
-        "title": "Trishuli",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "upper-karnali",
-        "title": "Upper Karnali",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "upper-myagdi",
-        "title": "Upper Myagdi",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "west-seti",
-        "title": "West Seti Hydroelectric Project",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "figure-index",
-        "title": "Figure Index",
-        "category": "data",
-        "context": "…data-storage-comparison]] | wb-water-sector-diagnostic, jica-ipsdp-main-report-vol2 | JICA storage-need estimates are electricity-system planni…",
-        "target_exists": true
-      }
-    ],
     "data-ipsdp-milestone-ladder-2022-2040": [
       {
         "slug": "moewri-ipsdp-exec-summary-2025",
@@ -10593,6 +10649,13 @@
         "title": "Hybrid Siting Logic",
         "category": "concepts",
         "context": "| mugu-karnali-storage | ~9,000 | 900 | **~720 MWp** | Proposed |",
+        "target_exists": true
+      },
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| mugu-karnali-storage | 1902 | 6291.8 | 2415 | 38.4 | 2238.95 | 1.18 | n/a | n/a…",
         "target_exists": true
       },
       {
@@ -12294,6 +12357,13 @@
         "title": "Project Roadmap",
         "category": "concepts",
         "context": "…ce evidence for major projects, including west-seti and pancheshwar.",
+        "target_exists": true
+      },
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| pancheshwar | 6720 | 12333 | n/a | n/a | 6560 | 0.98 | n/a | n/a | n/a…",
         "target_exists": true
       },
       {
@@ -17292,6 +17362,13 @@
         "category": "entities",
         "context": "karnali-chisapani — the other mega-project in the same governance class",
         "target_exists": true
+      },
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| karnali-chisapani | 10800 | n/a | n/a | n/a | 16200 | 1.50 | n/a | n/a | n/a…",
+        "target_exists": true
       }
     ],
     "wb-ganges-strategic-basin-assessment": [
@@ -17869,6 +17946,13 @@
         "category": "entities",
         "context": "…ith or complements other West Rapti storage options such as naumure-w-rapti.",
         "target_exists": true
+      },
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| naumure-w-rapti | 245 | 1157.5 | 309.9 | 26.8 | 580.0 | 2.37 | 954.5 | 3.08…",
+        "target_exists": true
       }
     ],
     "udipur-damauli-bharatpur-220": [
@@ -17992,6 +18076,13 @@
         "category": "entities",
         "context": "…i]] (900 MW, stalled), phukot-karnali (426 MW, survey), nalsyau-gad (410 MW, survey), karnali-chisapani (10,800 MW, concept…",
         "target_exists": true
+      },
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| nalsyau-gad | 410 | 1406.1 | 581.8 | 41.4 | 296.3 | 0.72 | 966.9 | 1.66…",
+        "target_exists": true
       }
     ],
     "west-seti": [
@@ -18021,6 +18112,13 @@
         "title": "Project Roadmap",
         "category": "concepts",
         "context": "…cing and performance evidence for major projects, including west-seti and pancheshwar.",
+        "target_exists": true
+      },
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| west-seti | 750 | 2876 | n/a | n/a | 843.0 | 1.12 | n/a | n/a | n/a |…",
         "target_exists": true
       },
       {
@@ -20445,6 +20543,13 @@
         "target_exists": true
       },
       {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "17 storage plants from hydropower-system specs. Full source locators, notes and verification dates a…",
+        "target_exists": true
+      },
+      {
         "slug": "data-open-data-catalog",
         "title": "Open Data Catalog",
         "category": "data",
@@ -20493,6 +20598,13 @@
         "title": "State of Nepal's Electricity System",
         "category": "syntheses",
         "context": "…why wet-season surplus and dry-season weakness can coexist. storage-and-flexibility covers the limited tools available to shift energy across s…",
+        "target_exists": true
+      },
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "storage-and-flexibility",
         "target_exists": true
       },
       {
@@ -21449,6 +21561,78 @@
         "target_exists": true
       }
     ],
+    "lower-badigad": [
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| lower-badigad | 380.3 | 1366.0 | 354.7 | 26.0 | 505.5 | 1.33 | 1209.8 | 3…",
+        "target_exists": true
+      }
+    ],
+    "sun-koshi-no-3": [
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| sun-koshi-no-3 | 536 | 1883.6 | 335.9 | 17.8 | 555.0 | 1.04 | 1690.5 | 5.0…",
+        "target_exists": true
+      }
+    ],
+    "madi": [
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| madi | 199.8 | 621.1 | 170.7 | 27.5 | 235.1 | 1.18 | 637.3 | 3.7…",
+        "target_exists": true
+      }
+    ],
+    "andhi-khola": [
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| andhi-khola | 180 | 648.7 | 137.1 | 21.1 | 238.7 | 1.33 | 665.8 | 4.86…",
+        "target_exists": true
+      }
+    ],
+    "chera-1": [
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| chera-1 | 148.7 | 563.2 | 120.6 | 21.4 | 141.1 | 0.95 | 576.9 | 4.7…",
+        "target_exists": true
+      }
+    ],
+    "lower-jhimruk": [
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| lower-jhimruk | 142.5 | 454.7 | 94.4 | 20.8 | 211.6 | 1.48 | 520.9 | 5.52…",
+        "target_exists": true
+      }
+    ],
+    "kokhajor-1": [
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| kokhajor-1 | 111.5 | 278.9 | 94.1 | 33.7 | 166.1 | 1.49 | 476.5 | 5.06…",
+        "target_exists": true
+      }
+    ],
+    "jica-storage-master-plan-vol2": [
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "jica-storage-master-plan-vol2",
+        "target_exists": true
+      }
+    ],
     "data-mountain-hydro-comparison": [
       {
         "slug": "unresolved-questions",
@@ -21618,7 +21802,7 @@
         "slug": "data-open-data-catalog",
         "title": "Open Data Catalog",
         "category": "data",
-        "context": "| Electricity system data gaps | 10 | 7 | 2026-11-04 | data-electricity-system-evidence-gaps | — | [electricity_system_data_gaps.csv](../../../data/elec…",
+        "context": "| Electricity system data gaps | 16 | 7 | 2026-11-04 | data-electricity-system-evidence-gaps | — | [electricity_system_data_gaps.csv](../../../data/elec…",
         "target_exists": true
       }
     ],
@@ -22090,6 +22274,15 @@
         "title": "Nepal Peak Load Curve FY 2024/25",
         "category": "data",
         "context": "The daily shape on the FY peak day shows why main-load-dispatch-centre",
+        "target_exists": true
+      }
+    ],
+    "storage-shortlist-compared": [
+      {
+        "slug": "data-open-data-catalog",
+        "title": "Open Data Catalog",
+        "category": "data",
+        "context": "| Storage plant comparison | 17 | 21 | 2026-12-01 | storage-shortlist-compared | — | [storage_comparison.csv](../../../data/storage_compar…",
         "target_exists": true
       }
     ],
