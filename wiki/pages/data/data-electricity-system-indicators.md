@@ -39,7 +39,7 @@ This compact, source-linked register collects headline distribution, demand and 
 | Kulekhani cascade generation | 279.8 GWh | 92.4 GWh |
 
 > [!finding]
-> Kulekhani cascade generation in FY 2025/26 was 92.4 GWh, about one third of the FY 2024/25 figure, with installed cascade capacity unchanged at 106 MW. The figure comes from the Generation Directorate's monthly table.
+> Kulekhani cascade generation in FY 2025/26 was 92.4 GWh, about one third of the FY 2024/25 figure, with installed cascade capacity unchanged at 106 MW. The figure comes from the Generation Directorate's monthly table. The fall is partly explained (reservoir not full in 2025, a 55-day automation shutdown, probable rationing); see [[kulekhani-i]].
 
 ## Coverage / Method
 
