@@ -77,6 +77,14 @@ No timeline exists. The project has never progressed beyond basin-level reconnai
 | Earliest conceivable COD | 2040s (optimistic) |
 
 
+## Significance
+
+If ever realized, Karnali Chisapani would transform Nepal's energy position from regional exporter to Asian power producer. It would provide massive [[storage-deficit]] relief, flood control for downstream India, and irrigation regulation for the Ghaghara system.
+
+But the project also illustrates the valley-shape paradox from the [[wb-ganges-strategic-basin-assessment]]: despite the enormous dam, steep valley walls constrain effective storage to roughly half the total volume. The dead storage is a permanent reminder that topography, not ambition, sets the ceiling.
+
+More broadly, Karnali Chisapani is the limiting case for Nepal's hydropower strategy. If [[pancheshwar]] tests whether bilateral governance can deliver a 6,480 MW project, Karnali Chisapani tests whether the governance architecture at all can reach an order of magnitude beyond that. The answer, so far, is no.
+
 ## Limitations & Controversies
 
 **Scale far exceeds Nepal's fiscal capacity.** At an estimated USD 10–15 billion (roughly one-third of annual GDP), the project requires co-investment at a scale Nepal has never attempted. Even a fractional commitment would strain sovereign balance sheets.
@@ -135,14 +143,6 @@ To move from concept to credible candidate, Karnali Chisapani would need:
 - A **displacement and resettlement framework** that accounts for the project's unprecedented footprint
 - A **power purchase framework** with India that covers export from a plant of this scale — the existing cross-border PPAs (Arun-3, Upper Karnali) are for projects under 1,000 MW; 10,800 MW is a different order of commercial commitment
 - A **transmission corridor plan** — the existing Dhalkebar-Muzaffarpur 400 kV cross-border line is rated for ~1,000 MW; Karnali Chisapani would need a dedicated high-capacity interconnector, possibly HVDC
-
-## Significance
-
-If ever realized, Karnali Chisapani would transform Nepal's energy position from regional exporter to Asian power producer. It would provide massive [[storage-deficit]] relief, flood control for downstream India, and irrigation regulation for the Ghaghara system.
-
-But the project also illustrates the valley-shape paradox from the [[wb-ganges-strategic-basin-assessment]]: despite the enormous dam, steep valley walls constrain effective storage to roughly half the total volume. The dead storage is a permanent reminder that topography, not ambition, sets the ceiling.
-
-More broadly, Karnali Chisapani is the limiting case for Nepal's hydropower strategy. If [[pancheshwar]] tests whether bilateral governance can deliver a 6,480 MW project, Karnali Chisapani tests whether the governance architecture at all can reach an order of magnitude beyond that. The answer, so far, is no.
 
 ## Related
 

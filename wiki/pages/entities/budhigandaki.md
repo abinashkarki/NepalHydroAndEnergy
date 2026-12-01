@@ -154,6 +154,13 @@ major-works procurement.
 | Exact design figures differ across public records | Stable public specification baseline | Current approved DPR/salient-features document |
 
 
+## Significance
+
+If built, Budhigandaki would not just add generation — it would **change the economic character of Nepal's electricity system**. It addresses [[storage-deficit]], [[seasonal-mismatch]], and [[firm-power]] simultaneously. The revenue difference from shifting monsoon water to dry-season generation at higher prices makes storage an economic optimization instrument, not just infrastructure.
+
+> [!warning]
+> The project's repeated delays exemplify why [[buildability]] and governance matter as much as engineering. Nepal has no shortage of storage concepts — it has a shortage of executed storage.
+
 ## Limitations & Controversies
 
 - **Evidence coverage.** The current official site is strong for headline
@@ -172,13 +179,6 @@ major-works procurement.
 - **Procurement is not construction.** A letter of intent or bid-opening
   notice shows administrative progress but does not establish notice to
   proceed, mobilisation or physical completion.
-
-## Significance
-
-If built, Budhigandaki would not just add generation — it would **change the economic character of Nepal's electricity system**. It addresses [[storage-deficit]], [[seasonal-mismatch]], and [[firm-power]] simultaneously. The revenue difference from shifting monsoon water to dry-season generation at higher prices makes storage an economic optimization instrument, not just infrastructure.
-
-> [!warning]
-> The project's repeated delays exemplify why [[buildability]] and governance matter as much as engineering. Nepal has no shortage of storage concepts — it has a shortage of executed storage.
 
 ## Map Assets
 

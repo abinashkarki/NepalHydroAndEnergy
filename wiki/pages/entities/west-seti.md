@@ -68,6 +68,10 @@ West Seti, alongside [[budhigandaki]]'s history of Chinese-then-domestic pivots,
 No construction timeline. NHPC is conducting EIA public hearings and updating the detailed project report as of late 2025. An associated project — SR-6 (450 MW) — has been proposed. Neither has a committed construction start. See [[buildability]].
 
 
+## Significance
+
+West Seti, alongside [[budhigandaki]]'s history of Chinese-then-domestic pivots, represents a pattern: **Chinese entities engage with Nepal's large storage projects but do not complete them**. India then steps in (NHPC for West Seti, domestic for Budhigandaki) — but progress remains slow. The net result is **decades lost** on storage projects that would directly address [[storage-deficit]].
+
 ## Limitations & Controversies
 
 **Four decades of modality changes with zero construction.** Conceived in the 1980s, held by SMEC for 17 years, awarded to CTG (2012), abandoned (2018), transferred to NHPC (2022), and still in EIA hearings as of late 2025. Each handoff resets the timeline.
@@ -134,10 +138,6 @@ CTG's withdrawal was not purely technical. The project illustrates the limits of
 | licence | active | Survey licence validity | Listed survey-licence validity ended 2083-07-02 BS (2026-10-19) with no recorded extension in the DoED snapshot. | 2026-12-01 | [DoED survey licence register](https://doed.gov.np/pages/hydromorethan1) |
 
 <!-- generated:blockers:end -->
-
-## Significance
-
-West Seti, alongside [[budhigandaki]]'s history of Chinese-then-domestic pivots, represents a pattern: **Chinese entities engage with Nepal's large storage projects but do not complete them**. India then steps in (NHPC for West Seti, domestic for Budhigandaki) — but progress remains slow. The net result is **decades lost** on storage projects that would directly address [[storage-deficit]].
 
 ## Related
 
