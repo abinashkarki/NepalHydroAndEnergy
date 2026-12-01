@@ -24,7 +24,7 @@
       "domain": "hydropower",
       "path": "data/project_specs.csv",
       "format": "csv",
-      "rows": 127,
+      "rows": 137,
       "columns": 49,
       "column_names": [
         "slug",
@@ -79,7 +79,7 @@
       ],
       "schema_path": "wiki/specs-schema.json",
       "companion_page_slug": "hydropower-system",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-02",
       "last_verified_basis": "row verification dates",
       "license": "MIT (repository compilation); upstream public-source terms apply",
       "summary": "Hand-curated technical, status and cost specs for tracked hydropower projects; feeds map popups and wiki spec tables."
