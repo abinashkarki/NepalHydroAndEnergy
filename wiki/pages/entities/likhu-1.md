@@ -12,6 +12,8 @@ page_quality: analysis
 
 # Likhu -1
 
+## Summary
+
 **Likhu-1 is the largest plant in the Likhu cascade (77 MW, Pan Himalaya Energy Ltd) and began commercial operation on 1 April 2024, about nine years after its PPA; in its first 109 operating days it ran at a plant load factor of 35.68%, and in the first half of FY 2024/25 it delivered about 91% of contracted energy.** The cost was reported at NPR 15,604 million (about NPR 203 million per MW) on 80:20 debt to equity, and CARE Ratings Nepal upgraded its bank facilities from BB to BB+ in March 2025. Its output depends on the New Khimti substation and the Khimti-Dhalkebar 220 kV line, which the four Likhu plants share with each other and with Upper Tamakoshi. All performance figures come from CARE rating releases as compiled in one research document, so none is audited and no full-year figure exists yet.
 
 <!-- generated:status:start -->
@@ -28,10 +30,6 @@ page_quality: analysis
 <!-- generated:status:end -->
 
 <!-- generated:specs:start -->
-
-## Summary
-
-**Likhu-1 is a 77 MW operating run-of-river hydropower project on the Likhu Khola in Solukhumbu, Okhaldhunga, and Ramechhap districts.** It is the largest plant in the 213 MW Likhu Cascade and the first MV Dugar–Mogha Energy project to reach operational scale in this basin. The page tracks it as a cascade leader with an 80/20 take-or-pay PPA structure, using the current CARE Nepal credit-rating source set.
 
 ## Specifications
 
@@ -75,15 +73,14 @@ _Connection points last checked 2026-12-02. Only connections stated in a cited s
 | COD | April 2024 |
 | Developer | Pan Himalaya Energy Ltd (PHEL) |
 | Primary equity | MV Dugar Group + Mogha Energy DMCC (UAE) |
-| Design discharge | 26.4 m³/s |
-| Headrace tunnel | 6.57 km (low-pressure) |
-| Intake structure | 5.25 m weir |
-| Turbines | Horizontal Francis (Andritz Hydro) |
+| Gross head | 534.25 m |
+| Turbines | 3 Pelton units of 25.67 MW (Andritz Hydro) |
+| Design energy | 363.11 GWh a year (contracted energy 355.52 GWh at a 52.71% load factor) |
 | PPA structure | 80% take-or-pay, 20% take-and-pay |
 | CARE Nepal rating | CARE-NP BB+ (March 2025, upgraded from BB) |
 | Evacuation | New Khimti substation → Khimti–Dhalkebar 220 kV |
 
-> [!warning] **Correction to the table above.** The project specs record that the 26.4 m³/s discharge, 6.57 km headrace tunnel, 5.25 m weir and horizontal Francis turbines belong to Likhu-2, not Likhu-1 (correction of 25 November 2026 in `data/project_specs.csv`). The specs record Likhu-1 as three Andritz Pelton units of 25.67 MW on a 534.25 m gross head, with design energy of 363.11 GWh (contracted energy 355.52 GWh at a 52.71% load factor). Read those rows from the specs, not from this hand table.
+> [!note] **Table correction (2 Dec 2026).** An earlier version of this table carried Likhu-2's design discharge (26.4 m³/s), headrace tunnel (6.57 km), weir and Francis turbines. Those rows were removed; the project specs (`data/project_specs.csv`) hold no discharge, tunnel or weir figure for Likhu-1, and the values above are the specs record (gross head, units and turbine from the power-technology.com Likhu 1 profile; contracted energy from CARE Ratings Nepal).
 
 > [!note] **Registry status resolved (24 Nov 2026).** The DoED operating-plants register (snapshot 2 July 2026) lists this plant as operating (record 145). Older registry fields that carried it as under construction are retired.
 
@@ -97,7 +94,7 @@ The compilation reports a final cost of NPR 15,604 million, up from the original
 
 ### Transmission dependency
 
-All four cascade plants evacuate through local 132 kV lines to the Likhu A switchyard and then about 30 km to NEA's New Khimti substation, which feeds the Khimti-Dhalkebar 220 kV line ([[likhu-cascade-research-compilation]]). NEA's FY 2025/26 appendix lists four 220/132 kV transformer units at New Khimti (three of 66.67 MVA and one of 100 MVA, about 300 MVA in all) with no increase in FY 2082/83. The research compilation says a 200 MVA auto-transformer was charged in late 2023, lifting capacity from 100 to 300 MVA. NEA's project narrative, however, still describes the upgrade of the existing 100 MVA transformer to 200 MVA as in progress in July 2026, with commissioning expected in July or August 2026, and a separate 400 kV upgrade at New Khimti is also under way ([[nea-annual-report-fy2025-26]], Transmission Directorate). The three sources cannot all describe the same event, and the year the capacity actually rose is not established here.
+All four cascade plants evacuate through local 132 kV lines to the Likhu A switchyard and then about 30 km to NEA's New Khimti substation, which feeds the Khimti-Dhalkebar 220 kV line ([[likhu-cascade-research-compilation]]). NEA's FY 2025/26 report ([[nea-annual-report-fy2025-26]]) gives three pieces of evidence. (1) Its substation appendix (PDF p.221) lists four 220/132 kV units at New Khimti, three of 66.67 MVA and one of 100 MVA, about 300 MVA in all, with no increase in FY 2082/83. (2) The Transmission Directorate narrative (PDF p.43, printed p.32) says the 45 km New Khimti-Lamosangu line was reconductored with HTLS conductor, "completed and operational since December 2023", and that the existing 220/132 kV, 100 MVA transformer is being upgraded to a 200 MVA auto-transformer; "as of July 2026" works are "in an advanced stage", with transformer manufacturing progressing and core/coil inspection nearing completion. (3) The transformer plan table (PDF p.223) lists a 200 MVA bank (single-phase, 3 x 66.67 MVA) at New Khimti for 2026/27. NEA therefore does not say that a 200 MVA transformer was charged in late 2023; the only late-2023 item it names is the HTLS reconductoring of the Lamosangu line. The research compilation's late-2023 date may be a conflation of the two, but the wiki cannot confirm that, and the 300 MVA in the appendix does not date any increase. The year the capacity relevant to the Likhu plants rose is not established here.
 
 <!-- generated:timeline:start -->
 
@@ -141,7 +138,7 @@ CARE attributes the low first-period figure to stabilisation after start-up and 
 
 ## Significance
 
-Likhu-1 is the biggest single contributor to the 213 MW Likhu cascade and the clearest case of a plant whose first-year result depended on a grid node it did not control. The Likhu plants entered service between 2021 and 2024 into a single shared evacuation path; whatever the exact transformer history, the evidence in the sources is that early operation was constrained and that performance improved once the node was relieved. That makes Likhu-1 a test of [[stranded-generation]] and of the argument in [[buildability]] that generation and transmission must be planned together.
+Likhu-1 is the biggest single contributor to the four-plant Likhu cascade and the clearest case of a plant whose first-year result depended on a grid node it did not control. The Likhu plants entered service between 2021 and 2024 into a single shared evacuation path; whatever the exact transformer history, the evidence in the sources is that early operation was constrained and that performance improved once the node was relieved. That makes Likhu-1 a test of [[stranded-generation]] and of the argument in [[buildability]] that generation and transmission must be planned together.
 
 It also illustrates the leverage typical of Nepal's private run-of-river plants: 80% debt at floating bank rates, a PPA tariff fixed in the 2010s, and a rating (BB+) two notches below investment grade. The rating upgrade shows lenders responding to operating evidence, not to the PPA alone.
 
@@ -153,8 +150,8 @@ The cascade also adds a hydrological coupling that no PPA prices. Tailwater from
 - **Unequal yardsticks.** The FY 2023/24 load factor and the FY 2024/25 first-half contracted-energy share are not directly comparable.
 - **Cause not apportioned.** The loss in the first 109 days is attributed jointly to stabilisation and the NEA transformer; no document splits them.
 - **Transformer timeline conflicts.** See the transmission dependency section: the compilation, NEA's capacity table and NEA's project narrative differ on when New Khimti's capacity rose.
-- **Hand table out of date.** Several rows in the hand specifications table belong to Likhu-2 (see the correction note).
-- **Capacity totals.** The cascade total of 213.44 MW uses 55 MW for Likhu-2 and 29.04 MW for Likhu Khola A; NEA's annex lists Likhu-2 at 52.465 MW and the specs list Likhu Khola A at 51 MW.
+- **Hand table corrected.** Rows that belonged to Likhu-2 were removed from the hand specifications table (see the correction note).
+- **Capacity totals.** The compilation's 213 MW cascade total mixed capacity bases (55 MW for Likhu-2, as in the specs, with 29.04 MW for Likhu Khola A, as in NEA's annex). On one basis the cascade is 235.4 MW on the project-specs (DoED register) capacities of 77, 55, 52.4 and 51 MW, or 210.9 MW on the NEA operating-IPP annex capacities of 77, 52.465, 52.4 and 29.04 MW.
 
 ## Related
 

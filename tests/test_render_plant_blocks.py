@@ -186,6 +186,32 @@ class BlockGoldenTests(unittest.TestCase):
         empty = rpb.make_context("nobody", PAGE.replace("tags: [project, operating]", "tags: [misc]"), self.data)
         self.assertIsNone(rpb.render_status(empty))
 
+    def test_status_out_of_service(self) -> None:
+        d = self.data
+        d.hazard_events["other"] = [{"event_id": "h2", "event_date": "2026-08-26",
+                                     "affected_asset_name": "Corridor (see data/flood_2026_08_impact_register.csv)"}]
+        out = rpb.render_status(ctx_for(d, status="out-of-service"))
+        self.assertIn("**Status:** Out of service", out)
+        self.assertIn("Out of service since 2026-08-26", out)
+        self.assertIn("Headworks buried.", out)
+        self.assertIn("Latest source dated 2026-08-30", out)
+
+    def test_status_out_of_service_without_register_row(self) -> None:
+        d = self.data
+        d.flood = {}
+        out = rpb.render_status(ctx_for(d, status="out-of-service"))
+        self.assertIn("**Status:** Out of service", out)
+        self.assertIn("reason and date not recorded", out)
+
+    def test_out_of_service_classification(self) -> None:
+        from plant_classify import derive_plant_class, derive_status, status_label
+        self.assertEqual(status_label("out-of-service"), "Out of service")
+        row = {"status": "out-of-service", "project_type": "RoR"}
+        self.assertEqual(derive_status([], row, None), "out-of-service")
+        self.assertEqual(derive_plant_class("x", ["project"], row, None), "hydro-operating")
+        row["status"] = "destroyed"
+        self.assertEqual(derive_status([], row, None), "out-of-service")
+
     def test_timeline(self) -> None:
         check_golden(self, "timeline", rpb.render_timeline(ctx_for(self.data)))
 

@@ -17,6 +17,8 @@ page_quality: brief
 
 # Likhu-4
 
+## Summary
+
 **Likhu-4 is a 52.4 MW run-of-river plant on the Likhu Khola in Ramechhap, owned by the listed Green Ventures Ltd (NEPSE: GVL), that began commercial operation on 7 November 2021, about 1.1 years after NEA's required date of October 2020.** It was first licensed as a 120 MW export plant and cut to 52.4 MW for the domestic grid after a dispute over cross-border wheeling charges. A wall of its desanding basin collapsed in May 2021, shortly before testing. It is the only Likhu plant developed outside the MV Dugar group. The wiki holds no generation figure for it, so this page documents its history, cost and credit position but cannot judge delivery against contract.
 
 <!-- generated:status:start -->
@@ -33,10 +35,6 @@ page_quality: brief
 <!-- generated:status:end -->
 
 <!-- generated:specs:start -->
-
-## Summary
-
-**Likhu-4 is a 52.4 MW operating run-of-river hydropower project on the Likhu Khola in Ramechhap district.** It was originally designed as a 120 MW export-oriented plant and was completely redesigned and downscaled after a cross-border transmission wheeling-charge dispute. The page tracks it as a regulatory case study and stranded-generation recovery example using the current CARE Nepal and JICA source set.
 
 ## Specifications
 
@@ -126,7 +124,7 @@ In May 2021, on the eve of production testing, a wall of the desanding basin col
 | Construction-quality legacy | May 2021 basin collapse | Press reports |
 | No generation record | No delivered-energy figure for any year | Gap |
 
-Earlier text on this page asserted that Likhu-4 benefited from a "late-2023 200 MVA transformer upgrade". The date of the New Khimti capacity increase is disputed between sources (see [[likhu-1]] and [[likhu-2]]), so that statement is not repeated here.
+Earlier text on this page asserted that Likhu-4 benefited from a "late-2023 200 MVA transformer upgrade". NEA's FY 2025/26 report does not support it: it dates only the Lamosangu line's HTLS reconductoring to December 2023 (PDF p.43) and shows the 100 to 200 MVA New Khimti transformer upgrade still in progress in July 2026, with about 300 MVA in the appendix (PDF p.221). See [[likhu-1]] for the citations. The statement is not repeated here.
 
 ## Significance
 

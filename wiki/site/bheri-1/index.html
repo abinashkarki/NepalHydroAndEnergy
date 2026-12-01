@@ -56,7 +56,7 @@
 <p><strong>Status:</strong> Survey / study · <strong>Plant class:</strong> Hydro · pipeline</p>
 <p><strong>Provenance</strong></p>
 <ul>
-<li>Project specs: DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), generation application rec 8997 (270 MW, Gezhouba Group Power Investment Nepal); legacy map/page capacity 440 MW retained, official value differs; as of 2026-12-01</li>
+<li>Project specs: DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), generation-licence application rec 8997 (270 MW, Gezhouba Group Power Investment Nepal); capacity_mw follows the DoED record under the capacity-authority convention (data/capacity_authority_decisions.csv, publish_dual_value); the legacy Naxa map value of 440 MW is retained on the map and shown as the legacy map capacity; no source explains the difference; as of 2026-12-02</li>
 <li>DoED registry overlay: Generation-licence application; DoED table updated 2026-07-02; exact name match (high confidence)</li>
 </ul>
 
@@ -73,7 +73,11 @@
 </thead>
 <tbody><tr>
 <td>Capacity</td>
-<td>440 MW</td>
+<td>270 MW</td>
+</tr>
+<tr>
+<td>Legacy map capacity</td>
+<td>440 MW (Naxa registry snapshot, retained on the map; superseded here by the curated project-specs value; current DoED record 270 MW)</td>
 </tr>
 <tr>
 <td>Status</td>
@@ -138,7 +142,7 @@
 <p>Bheri-1 matters as a capacity-ranking marker, not because the evidence shows it is near construction. Its analytical role is to keep the Bheri sub-basin visible inside the larger Karnali discussion: the top-10 layer is otherwise dominated by Karnali mainstem, Arun/Koshi and Tama Koshi projects, and Bheri-1 is the large Bheri-side entry.</p>
 <p>It also tests <a href="/wiki/claim-mw-not-equal-value/">Installed MW, Energy, Seasonality, and Firm Power Are Routinely Conflated</a>. A 440 MW marker can look decisive on a map, but the sourced application is for 270 MW, and the useful question is whether the project has a credible development path, transmission route, financing and offtake. The evidence is much stronger on registry identity than on those delivery steps.</p>
 <h2>Limitations &amp; Controversies</h2>
-<p><strong>Capacity conflict.</strong> 440 MW (legacy map and top-10 layer) against 270 MW (DoED application 8997). The gap is logged in <code>data/capacity_authority_decisions.csv</code> and <code>data/electricity_system_data_gaps.csv</code>; no source here explains it.</p>
+<p><strong>Capacity conflict.</strong> 440 MW (legacy map and top-10 layer) against 270 MW (DoED application 8997). Following the capacity-authority convention, the project specs and the table above use the DoED 270 MW and list 440 MW as the legacy map capacity. The gap is logged in <code>data/capacity_authority_decisions.csv</code> and <code>data/electricity_system_data_gaps.csv</code>; no source here explains it.</p>
 <p><strong>Location.</strong> The top-10 layer labels Bheri-1 a low-confidence registry reference, even though the point sits close to the mapped Bheri reach. It shows that a large Bheri candidate exists in the inventory, not where the works would be.</p>
 <p><strong>Delivery.</strong> Until design maturity, sponsor status, licence status, evacuation, impact assessment and offtake are documented, treat Bheri-1 as a later-horizon planning candidate. The map data comes from the Naxa / DoED-linked public hydropower dataset.</p>
 <h2>Related</h2>

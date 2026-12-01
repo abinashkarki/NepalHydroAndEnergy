@@ -148,7 +148,7 @@ The research compilation describes the World Bank-financed Khimti-Dhalkebar 220 
 | Risk | Evidence |
 |---|---|
 | Unclear post-2020 commercial terms | PPA term ended 11 July 2020; the current tariff, whether a successor PPA exists, and what the NEA equity transfer became are not in any source ([[khimti-i-project-research]]) |
-| Shared evacuation node | New Khimti serves Upper Tamakoshi, the four Likhu plants (213 MW) and Madhya Bhotekoshi; NEA describes the Khimti-Barhabise-Lapsiphedi 400 kV project as built to evacuate them ([[nea-annual-report-fy2025-26]]) and the New Khimti transformer capacity history is disputed ([[likhu-1]]) |
+| Shared evacuation node | New Khimti serves Upper Tamakoshi, the four Likhu plants (see [[likhu-cascade]] for capacity bases) and Madhya Bhotekoshi; NEA describes the Khimti-Barhabise-Lapsiphedi 400 kV project as built to evacuate them ([[nea-annual-report-fy2025-26]]) and the date of the New Khimti transformer capacity increase is not established: NEA FY 2025/26 shows about 300 MVA installed and the 100 to 200 MVA upgrade still in progress in July 2026 ([[likhu-1]]) |
 | Ageing plant | In service since 2000; no overhaul or rehabilitation record in the wiki. The sediment-handling design (stone trap, gravel trap, multi-chamber desanders) is praised as best practice in [[sediment-as-design-constraint]] |
 
 ## Significance

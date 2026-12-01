@@ -12,7 +12,11 @@ page_quality: brief
 
 # Likhu Khola 'A'
 
-29.04 MW · operating · on the Likhu Khola · in Solukhumbu district. The **smallest plant in the Likhu Cascade** (213.44 MW combined across 4 plants) and the first MV Dugar project to commission.
+## Summary
+
+**Likhu Khola A is a 29.04 MW (NEA annex; the DoED register and project specs list 51 MW) operating run-of-river hydropower project on the Likhu Khola in Solukhumbu district.** It is the smallest plant in the Likhu Cascade and the first MV Dugar–Mogha Energy project to commission, in February 2022. The page tracks it as a cascade-financial benchmark with a two-tier PPA structure, using the current CARE Nepal credit-rating source set.
+
+29.04 MW · operating · on the Likhu Khola · in Solukhumbu district. The **smallest plant in the Likhu Cascade** (the four plants total 235.4 MW on the DoED capacities in the project specs, 210.9 MW on NEA's annex capacities) and the first MV Dugar project to commission.
 
 <!-- generated:status:start -->
 
@@ -28,10 +32,6 @@ page_quality: brief
 <!-- generated:status:end -->
 
 <!-- generated:specs:start -->
-
-## Summary
-
-**Likhu Khola A is a 29.04 MW operating run-of-river hydropower project on the Likhu Khola in Solukhumbu district.** It is the smallest plant in the Likhu Cascade and the first MV Dugar–Mogha Energy project to commission, in February 2022. The page tracks it as a cascade-financial benchmark with a two-tier PPA structure, using the current CARE Nepal credit-rating source set.
 
 ## Specifications
 
@@ -163,8 +163,8 @@ vulnerabilities:
 - **Single corridor dependency:** all four cascade plants evacuate through the
   New Khimti substation into the Khimti–Dhalkebar 220 kV line. The same 100 MVA
   transformer that bottlenecked [[likhu-2]] at 60% PLF in FY 2023/24 constrained
-  the entire cascade. The late-2023 upgrade to 300 MVA resolved the immediate
-  crisis, but a single substation failure returns all four plants to
+  the entire cascade. The research compilation reports a late-2023 upgrade to 300 MVA that resolved the immediate
+  crisis (NEA FY 2025/26 does not confirm that date; see [[likhu-1]]), but a single substation failure returns all four plants to
   stranded-generation status. See [[buildability]] and [[stranded-generation]].
 
 ## Limitations & Controversies

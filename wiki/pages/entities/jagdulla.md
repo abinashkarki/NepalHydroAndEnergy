@@ -33,7 +33,8 @@ page_quality: record
 
 | Parameter | Value |
 |-----------|-------|
-| Capacity | 106 MW (DoED generation licence; the legacy local registry carried a 307 MW survey record) |
+| Capacity | 106 MW |
+| Legacy map capacity | 307 MW (Naxa registry snapshot, retained on the map; superseded here by the curated project-specs value; current DoED record 106 MW) |
 | Status | Under construction |
 | Status basis | NEA FY 2025/26 appendix, under-construction (financial closure concluded) list, p. 183 |
 | Registry licence | Survey |

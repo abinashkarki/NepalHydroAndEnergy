@@ -43,7 +43,7 @@ The catalog only describes files. It does not add any new figures, and it makes 
 | Project milestone events | 61 | 12 | 2026-12-01 | [[hydropower-system]] | — | [project_events.csv](../../../data/project_events.csv) |
 | Project blockers | 44 | 12 | 2026-12-01 | [[unresolved-questions]] | — | [project_blockers.csv](../../../data/project_blockers.csv) |
 | Storage plant comparison | 18 | 21 | 2026-12-01 | [[storage-shortlist-compared]] | — | [storage_comparison.csv](../../../data/storage_comparison.csv) |
-| Pipeline milestone ladder | 83 | 11 | 2026-12-01 | [[hydropower-system]] | — | [project_milestones.csv](../../../data/project_milestones.csv) |
+| Pipeline milestone ladder | 90 | 11 | 2026-12-02 | [[hydropower-system]] | — | [project_milestones.csv](../../../data/project_milestones.csv) |
 | Project cost revision series | 33 | 11 | 2026-12-01 | [[hydropower-system]] | — | [project_cost_revisions.csv](../../../data/project_cost_revisions.csv) |
 | Non-dam storage pipeline | 10 | 20 | 2026-11-24 | [[data-non-dam-storage-pipeline]] | — | [storage_non_dam_specs.csv](../../../data/storage_non_dam_specs.csv) |
 | DoED hydropower licence registry | 3,995 | 25 | 2026-07-02 | [[doed-hydropower-registry]] | — | [doed_hydropower_registry.csv](../../../data/processed/tables/doed_hydropower_registry.csv) |

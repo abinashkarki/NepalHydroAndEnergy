@@ -16,7 +16,7 @@ page_quality: analysis
 
 **Tamakoshi 3 is a 650 MW peaking run-of-river (PRoR, per the registry project name) project on the Tama Koshi in Dolakha that holds only a survey licence, and that licence's listed validity ended on 31 May 2026.** The project has no construction start, financing or offtake in the evidence collected here. It matters mainly because NEA's grid plans already name it as a node on a planned 400 kV line, and because it would deepen the concentration of large projects around [[upper-tamakoshi]].
 
-The registry lists the developer as T. Three Hydro Company Private Limited; earlier wiki pages named TBI Holding Co. Ltd. as promoter, and the link between the two companies is not documented in the sources used here.
+The DoED registry lists the developer as T. Three Hydro Company Private Limited, which this page now uses; the older map snapshot and earlier wiki pages named TBI Holding Co. Ltd. as promoter, and the link between the two companies is not documented in the sources used here.
 
 ## Status & Provenance
 
@@ -32,7 +32,7 @@ The IPSDP milestone ladder groups Tamakoshi 3 in the 2036-2040 window ([[moewri-
 
 **Provenance**
 
-- Project specs: DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), survey licence rec 1271 (Tamakoshi 3 PRoR, 650 MW, issued 2081-02-18 BS); PROR from the registry project name; page names TBI Holding Co. Ltd. as earlier promoter; as of 2026-12-01
+- Project specs: DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), survey licence rec 1271 (Tamakoshi 3 PRoR, 650 MW, issued 2081-02-18 BS); PROR from the registry project name; developer name follows the DoED registry (T. Three Hydro Company Private Limited); the older map snapshot and earlier wiki pages named TBI Holding Co. Ltd., and no source documents the link between the two; as of 2026-12-02
 
 <!-- generated:status:end -->
 
@@ -48,7 +48,7 @@ The IPSDP milestone ladder groups Tamakoshi 3 in the 2036-2040 window ([[moewri-
 | River | Tama Koshi (eastern [[koshi-basin]]) |
 | District | Dolakha |
 | Province | Bagmati Pradesh |
-| Promoter | TBI Holding Co. Ltd. |
+| Promoter | T. Three Hydro Company Private Limited (DoED registry; the older map snapshot names TBI Holding Co. Ltd.) |
 
 <!-- generated:specs:end -->
 

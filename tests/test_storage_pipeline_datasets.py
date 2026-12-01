@@ -18,7 +18,7 @@ MS_COLS = ["project_slug", "milestone", "date_bs", "date_ad", "is_original_targe
            "verified_on", "slip_years_derived", "notes"]
 CR_COLS = ["project_slug", "estimate_date", "date_basis", "amount", "amount_unit", "currency", "scope_note", "source_slug",
            "source_locator", "confidence", "verified_on"]
-MILESTONES = {"survey_licence", "generation_licence_application", "generation_licence", "licence_expiry", "pda", "financial_close_deadline",
+MILESTONES = {"survey_licence", "survey_application", "ded_expression_of_interest", "generation_licence_application", "generation_licence", "licence_expiry", "pda", "financial_close_deadline",
               "financial_close", "loan_closing", "construction_start", "cod_target", "cod_actual"}
 CONF = {"high", "medium", "low"}
 ISO = re.compile(r"^\d{4}-\d{2}-\d{2}$")

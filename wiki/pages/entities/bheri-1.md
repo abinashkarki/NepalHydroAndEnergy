@@ -28,7 +28,7 @@ The DoED registry snapshot of 2 July 2026 carries record 8997, a generation-lice
 
 **Provenance**
 
-- Project specs: DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), generation application rec 8997 (270 MW, Gezhouba Group Power Investment Nepal); legacy map/page capacity 440 MW retained, official value differs; as of 2026-12-01
+- Project specs: DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), generation-licence application rec 8997 (270 MW, Gezhouba Group Power Investment Nepal); capacity_mw follows the DoED record under the capacity-authority convention (data/capacity_authority_decisions.csv, publish_dual_value); the legacy Naxa map value of 440 MW is retained on the map and shown as the legacy map capacity; no source explains the difference; as of 2026-12-02
 - DoED registry overlay: Generation-licence application; DoED table updated 2026-07-02; exact name match (high confidence)
 
 <!-- generated:status:end -->
@@ -39,7 +39,8 @@ The DoED registry snapshot of 2 July 2026 carries record 8997, a generation-lice
 
 | Parameter | Value |
 |-----------|-------|
-| Capacity | 440 MW |
+| Capacity | 270 MW |
+| Legacy map capacity | 440 MW (Naxa registry snapshot, retained on the map; superseded here by the curated project-specs value; current DoED record 270 MW) |
 | Status | Survey / study |
 | Registry licence | Survey |
 | River | Bheri ([[karnali-basin]]) |
@@ -79,7 +80,7 @@ It also tests [[claim-mw-not-equal-value]]. A 440 MW marker can look decisive on
 
 ## Limitations & Controversies
 
-**Capacity conflict.** 440 MW (legacy map and top-10 layer) against 270 MW (DoED application 8997). The gap is logged in `data/capacity_authority_decisions.csv` and `data/electricity_system_data_gaps.csv`; no source here explains it.
+**Capacity conflict.** 440 MW (legacy map and top-10 layer) against 270 MW (DoED application 8997). Following the capacity-authority convention, the project specs and the table above use the DoED 270 MW and list 440 MW as the legacy map capacity. The gap is logged in `data/capacity_authority_decisions.csv` and `data/electricity_system_data_gaps.csv`; no source here explains it.
 
 **Location.** The top-10 layer labels Bheri-1 a low-confidence registry reference, even though the point sits close to the mapped Bheri reach. It shows that a large Bheri candidate exists in the inventory, not where the works would be.
 

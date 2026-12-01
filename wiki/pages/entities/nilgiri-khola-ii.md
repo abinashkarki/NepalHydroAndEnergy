@@ -104,7 +104,7 @@ The plant is one of the Gandaki-basin additions of 2024 and, with N1, brings the
 - **Single source.** The performance claim rests on one ICRA review (August 2025). The PDF is not in the repository and no rating value, generation figure or penalty amount is recorded in the wiki's ratings table.
 - **No generation data.** The shortfall against contract energy cannot be quantified and the plant is not graded as analysis for that reason.
 - **Rate assumed.** The tariff is assumed from the standard posted-rate schedule (confidence low).
-- **Naming and location.** NEA's annex calls the plant "Nilgiri Khola-2 Cascade" in Myagdi and lists the 38 MW plant also in Myagdi, while the sibling page [[nilgiri-khola]] places N1 in Mustang. District is unresolved.
+- **Naming and location.** NEA's annex calls the plant "Nilgiri Khola-2 Cascade" in Myagdi and lists the 38 MW plant also in Myagdi, and the DoED register gives the location of both as Narchyang (Myagdi). The older Naxa map snapshot placed N1 in Mustang; that was wrong and [[nilgiri-khola]] now says Myagdi.
 - **Registry-backed record.** Capacity, river, promoter and commercial-operation date come from the DoED operating-plants register (snapshot 2 July 2026). The legacy local map registry has no matching point for every DoED record, so map placement may be absent or approximate.
 
 ## Related

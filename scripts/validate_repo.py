@@ -394,7 +394,7 @@ MONITORING_SCHEMA_PATH = ROOT / "wiki" / "monitoring-schema.json"
 MONITORING_DATA_DIR = ROOT / "data"
 
 STATUS_ENUM = [
-    "operating", "under-construction", "survey", "pre-construction",
+    "operating", "out-of-service", "under-construction", "survey", "pre-construction",
     "stalled", "cancelled", "conceptual",
 ]
 
@@ -418,6 +418,7 @@ PLANT_HEADING_SYNONYMS = {
 
 STATUS_TABLE_RE = re.compile(r"\|\s*Status\s*\|\s*(.+?)\s*\|")
 STATUS_TO_ENUM: dict[str, str] = {
+    "out of service": "out-of-service", "out-of-service": "out-of-service", "destroyed": "out-of-service",
     "operating": "operating", "operational": "operating", "commissioned": "operating",
     "generating": "operating",
     "under construction": "under-construction",
@@ -839,6 +840,31 @@ def validate_plant_page_headings() -> None:
         shown = findings if os.environ.get("WIKI_VERBOSE") == "1" else findings[:15]
         fail(f"{len(findings)} non-canonical plant-page headings across {checked} plant pages "
              "(see docs/plant-page-writing-guide.md; set WIKI_VERBOSE=1 for all):\n  " + "\n  ".join(shown))
+
+
+SPECS_BLOCK_RE = re.compile(r"<!-- generated:specs:start -->(.*?)<!-- generated:specs:end -->", re.DOTALL)
+
+
+def stray_specs_block_headings(text: str) -> list[str]:
+    """H2 headings inside a generated:specs block other than "## Specifications".
+
+    gen_wiki_stubs only writes "## Specifications" there; any other H2 (a pasted
+    "## Summary", for instance) is hand prose that the next refresh would delete.
+    """
+    found: list[str] = []
+    for m in SPECS_BLOCK_RE.finditer(text):
+        found += [h for h in re.findall(r"^## (.+?)\s*$", m.group(1), re.MULTILINE) if h != "Specifications"]
+    return found
+
+
+def validate_specs_block_purity() -> None:
+    bad = []
+    for path in sorted((WIKI_PAGES / "entities").glob("*.md")):
+        stray = stray_specs_block_headings(path.read_text(encoding="utf-8"))
+        if stray:
+            bad.append(f"{path.stem}: {', '.join(stray)}")
+    if bad:
+        fail("hand-written sections inside generated:specs blocks (move them outside the markers):\n  " + "\n  ".join(bad[:30]))
 
 
 def validate_status_consistency() -> None:
@@ -1487,6 +1513,7 @@ def main() -> None:
     validate_source_blocks()
     validate_required_sections()
     validate_status_consistency()
+    validate_specs_block_purity()
     validate_plant_page_headings()
     validate_claim_integrity(slugs)
     print(f"OK: {len(slugs)} wiki pages, caches valid, map manifest valid, tracked hygiene clean")
