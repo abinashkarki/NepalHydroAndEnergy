@@ -1,0 +1,2 @@
+project_slug,fiscal_year,metric,value,unit,source_slug,source_locator,verified_on,confidence,notes
+upper-tamakoshi,2081/82,flood_shutdown_days,88,days,ukhl-financials-generation-fy2079-82,"Source page 'Key data extracted' (Generation bullet: 1,529.07 GWh in FY 2081/82 with 88-day flood shutdown)",2026-12-01,medium,"Forced outage after the September 2024 flood, not a grid curtailment; recorded because it explains the generation dip. NEA FY2024/25 and FY2025/26 reports quantify no plant-level spill or curtailment"

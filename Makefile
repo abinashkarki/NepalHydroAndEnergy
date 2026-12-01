@@ -57,7 +57,8 @@ PY_TESTS := \
 	tests.test_render_plant_blocks \
 	tests.test_bs_date \
 	tests.test_storage_pipeline_datasets \
-	tests.test_build_storage_comparison
+	tests.test_build_storage_comparison \
+	tests.test_plant_performance_data
 
 test:
 	$(PYTHON) -m unittest $(PY_TESTS)
