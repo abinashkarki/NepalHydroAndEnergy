@@ -210,6 +210,22 @@
         "title": "NDRRMA Rasuwa Glacial Flood Situation Report 1 (2025)"
       },
       {
+        "slug": "nea-annual-report-fy2019-20",
+        "title": "NEA Annual Report FY 2019/20"
+      },
+      {
+        "slug": "nea-annual-report-fy2020-21",
+        "title": "NEA Annual Report FY 2020/21"
+      },
+      {
+        "slug": "nea-annual-report-fy2022-23",
+        "title": "NEA Annual Report FY 2022/23"
+      },
+      {
+        "slug": "nea-annual-report-fy2023-24",
+        "title": "NEA Annual Report FY 2023/24"
+      },
+      {
         "slug": "nea-annual-report-fy2024-25",
         "title": "NEA Annual Report FY 2024/25"
       },
@@ -1841,7 +1857,7 @@
       },
       {
         "slug": "data-plant-annual-generation",
-        "title": "Plant Annual Generation FY 2024/25\u20132025/26"
+        "title": "Plant Annual Generation FY 2017/18\u20132025/26"
       },
       {
         "slug": "data-potential-pyramid",
@@ -1964,6 +1980,10 @@
     "myrepublica-pac-chameliya",
     "national-water-plan-nepal",
     "ndrrma-rasuwa-glacial-flood-sitrep-2025",
+    "nea-annual-report-fy2019-20",
+    "nea-annual-report-fy2020-21",
+    "nea-annual-report-fy2022-23",
+    "nea-annual-report-fy2023-24",
     "nea-annual-report-fy2024-25",
     "nea-annual-report-fy2025-26",
     "nea-engineering-annual-report-2081-82",
@@ -2440,6 +2460,10 @@
     "myrepublica-pac-chameliya": "sources",
     "national-water-plan-nepal": "sources",
     "ndrrma-rasuwa-glacial-flood-sitrep-2025": "sources",
+    "nea-annual-report-fy2019-20": "sources",
+    "nea-annual-report-fy2020-21": "sources",
+    "nea-annual-report-fy2022-23": "sources",
+    "nea-annual-report-fy2023-24": "sources",
     "nea-annual-report-fy2024-25": "sources",
     "nea-annual-report-fy2025-26": "sources",
     "nea-engineering-annual-report-2081-82": "sources",
@@ -2916,6 +2940,10 @@
     "myrepublica-pac-chameliya": "My Republica \u2014 PAC Chameliya Investigation",
     "national-water-plan-nepal": "National Water Plan, Nepal",
     "ndrrma-rasuwa-glacial-flood-sitrep-2025": "NDRRMA Rasuwa Glacial Flood Situation Report 1 (2025)",
+    "nea-annual-report-fy2019-20": "NEA Annual Report FY 2019/20",
+    "nea-annual-report-fy2020-21": "NEA Annual Report FY 2020/21",
+    "nea-annual-report-fy2022-23": "NEA Annual Report FY 2022/23",
+    "nea-annual-report-fy2023-24": "NEA Annual Report FY 2023/24",
     "nea-annual-report-fy2024-25": "NEA Annual Report FY 2024/25",
     "nea-annual-report-fy2025-26": "NEA Annual Report FY 2025/26",
     "nea-engineering-annual-report-2081-82": "NEA Engineering Company Annual Report FY 2081/82",
@@ -3321,7 +3349,7 @@
     "data-non-dam-storage-pipeline": "Non-Dam Storage Pipeline (BESS and Pumped Hydro)",
     "data-open-data-catalog": "Open Data Catalog",
     "data-pipeline-readme": "Data Pipeline Readme",
-    "data-plant-annual-generation": "Plant Annual Generation FY 2024/25\u20132025/26",
+    "data-plant-annual-generation": "Plant Annual Generation FY 2017/18\u20132025/26",
     "data-potential-pyramid": "Hydropower Potential Pyramid",
     "data-ppa-standard-rates": "NEA Standard PPA Rate Schedule",
     "data-rooftop-shs-deployment": "Rooftop and Solar Home System Deployment",
@@ -3339,5 +3367,5 @@
     "intervention-sebon-data-transparency": "Decision Dossier \u2014 Hydropower Securities Disclosure",
     "intervention-transmission-completion": "Decision Dossier \u2014 Hetauda\u2013Dhalkebar Completion and Community Resolution"
   },
-  "totalPages": 474
+  "totalPages": 478
 }

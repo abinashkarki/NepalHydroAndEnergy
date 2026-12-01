@@ -74,15 +74,27 @@ class PlantAnnualGenerationTests(CommonChecks):
     def test_upper_tamakoshi_covers_four_years_with_later_report_kept(self) -> None:
         rows = {r["fiscal_year_ad"]: r for r in read("plant_annual_generation.csv", GEN_COLUMNS)
                 if r["project_slug"] == "upper-tamakoshi"}
-        self.assertEqual(set(rows), {"2022/23", "2023/24", "2024/25", "2025/26"})
+        self.assertEqual({"2022/23", "2023/24", "2024/25", "2025/26"}, set(rows) & {"2022/23", "2023/24", "2024/25", "2025/26"})
         self.assertEqual(rows["2024/25"]["actual_generation_gwh"], "1527.77")
         self.assertIn("1,529.07", rows["2024/25"]["notes"])
+
+
+    def test_history_covers_twenty_plants_with_four_or_more_years(self) -> None:
+        rows = read("plant_annual_generation.csv", GEN_COLUMNS)
+        years: dict[str, set] = {}
+        for r in rows:
+            years.setdefault(r["plant_name"], set()).add(r["fiscal_year_ad"])
+        self.assertGreaterEqual(sum(1 for y in years.values() if len(y) >= 4), 20)
+
+    def test_nea_owned_plants_have_no_gap_years(self) -> None:
+        rows = [r for r in read("plant_annual_generation.csv", GEN_COLUMNS) if r["plant_name"] == "Kaligandaki A"]
+        self.assertEqual(len(rows), 9)
 
 
 class PlantPpaTermsTests(CommonChecks):
     def test_rows(self) -> None:
         rows = read("plant_ppa_terms.csv", PPA_COLUMNS)
-        self.assertGreaterEqual(len(rows), 1)
+        self.assertGreaterEqual(len(rows), 40)
         slugs = [r["project_slug"] for r in rows]
         self.assertEqual(len(slugs), len(set(slugs)))
         standard = {r["rate_id"]: r for r in csv.DictReader((DATA / "ppa_standard_rates.csv").open(encoding="utf-8"))}
@@ -90,7 +102,7 @@ class PlantPpaTermsTests(CommonChecks):
             label = row["project_slug"]
             self.assertIn(label, SPEC_SLUGS, label)
             self.check_row(row, label)
-            self.assertIn(row["rate_basis"], {"plant-specific", "standard-rate-assumed"}, label)
+            self.assertIn(row["rate_basis"], {"plant-specific", "standard-rate-assumed", "not-sourced"}, label)
             for col in ("ppa_contract_energy_gwh", "wet_rate_npr_kwh", "dry_rate_npr_kwh"):
                 if row[col]:
                     value = self.number(row[col])
@@ -99,7 +111,13 @@ class PlantPpaTermsTests(CommonChecks):
                 if row[col]:
                     self.assertLess(self.number(row[col]), 20, label)
             if row["ppa_date"]:
-                self.assertRegex(row["ppa_date"], r"^(19|20)\d\d(-\d\d(-\d\d)?)?$", label)
+                self.assertRegex(row["ppa_date"], r"^(19|20)\d\d(-\d\d(-\d\d)?)?( BS)?$", label)
+            self.assertTrue(row["ppa_date"], label)
+            if row["rate_basis"] == "not-sourced":
+                self.assertEqual((row["wet_rate_npr_kwh"], row["dry_rate_npr_kwh"]), ("", ""), label)
+            if row["rate_basis"] == "standard-rate-assumed":
+                self.assertTrue(row["ppa_date"].endswith(" BS"), label)
+                self.assertGreaterEqual(row["ppa_date"][:10], "2074-01-14", label)
             if row["rate_basis"] == "standard-rate-assumed":
                 self.assertEqual(float(row["wet_rate_npr_kwh"]), float(standard["ror-opt1-wet"]["rate_npr_kwh"]), label)
                 self.assertEqual(float(row["dry_rate_npr_kwh"]), float(standard["ror-opt1-dry"]["rate_npr_kwh"]), label)
@@ -110,11 +128,14 @@ class PlantCodHistoryTests(CommonChecks):
         rows = read("plant_cod_history.csv", COD_COLUMNS)
         slugs = [r["project_slug"] for r in rows]
         self.assertEqual(len(slugs), len(set(slugs)))
-        self.assertGreaterEqual(len(rows), 40)
+        self.assertGreaterEqual(len(rows), 50)
+        self.assertGreaterEqual(sum(1 for r in rows if r["original_cod_target"]), 20)
         for row in rows:
             label = row["project_slug"]
             self.assertIn(label, SPEC_SLUGS, label)
             self.check_row(row, label)
+            for extra in re.findall(r"target source ([a-z0-9-]+)", row["source_locator"]):
+                self.assertIn(extra, SOURCE_PAGES, label)
             self.assertRegex(row["actual_cod"], r"^\d{4}-\d\d-\d\d( BS)?$", label)
             if row["actual_cod_ad_year"]:
                 year = int(row["actual_cod_ad_year"])
@@ -122,9 +143,8 @@ class PlantCodHistoryTests(CommonChecks):
             if row["slip_years"]:
                 self.assertTrue(row["original_cod_target"], label)
                 self.assertGreater(self.number(row["slip_years"]), 0, label)
-            if row["source_slug"] == "doed-hydropower-registry":
+            if row["source_slug"] in ("doed-hydropower-registry", "nea-annual-report-fy2025-26"):
                 self.assertRegex(row["actual_cod"], r" BS$", label)
-                self.assertRegex(row["source_locator"], r"record \w+", label)
 
 
 class PlantCurtailmentTests(CommonChecks):

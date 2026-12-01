@@ -82,7 +82,7 @@
       "domain": "hydropower",
       "path": "data/plant_annual_generation.csv",
       "format": "csv",
-      "rows": 50,
+      "rows": 181,
       "columns": 13,
       "column_names": [
         "plant_name",
@@ -112,7 +112,7 @@
       "domain": "hydropower",
       "path": "data/plant_ppa_terms.csv",
       "format": "csv",
-      "rows": 10,
+      "rows": 47,
       "columns": 12,
       "column_names": [
         "project_slug",
@@ -141,7 +141,7 @@
       "domain": "hydropower",
       "path": "data/plant_cod_history.csv",
       "format": "csv",
-      "rows": 51,
+      "rows": 52,
       "columns": 10,
       "column_names": [
         "project_slug",

@@ -32,9 +32,9 @@ The catalog only describes files. It does not add any new figures, and it makes 
 | Dataset | Rows | Cols | Last verified | Companion page | Schema | Download |
 |---|---:|---:|---|---|---|---|
 | Hydropower project technical specs | 87 | 41 | 2026-11-25 | [[hydropower-system]] | [schema](../../../wiki/specs-schema.json) | [project_specs.csv](../../../data/project_specs.csv) |
-| Plant annual generation | 50 | 13 | 2026-12-01 | [[data-plant-annual-generation]] | — | [plant_annual_generation.csv](../../../data/plant_annual_generation.csv) |
-| Plant PPA terms | 10 | 12 | 2026-12-01 | [[data-plant-annual-generation]] | — | [plant_ppa_terms.csv](../../../data/plant_ppa_terms.csv) |
-| Plant COD history | 51 | 10 | 2026-12-01 | [[data-plant-annual-generation]] | — | [plant_cod_history.csv](../../../data/plant_cod_history.csv) |
+| Plant annual generation | 181 | 13 | 2026-12-01 | [[data-plant-annual-generation]] | — | [plant_annual_generation.csv](../../../data/plant_annual_generation.csv) |
+| Plant PPA terms | 47 | 12 | 2026-12-01 | [[data-plant-annual-generation]] | — | [plant_ppa_terms.csv](../../../data/plant_ppa_terms.csv) |
+| Plant COD history | 52 | 10 | 2026-12-01 | [[data-plant-annual-generation]] | — | [plant_cod_history.csv](../../../data/plant_cod_history.csv) |
 | Plant curtailment and outage notes | 1 | 10 | 2026-12-01 | [[data-plant-annual-generation]] | — | [plant_curtailment_notes.csv](../../../data/plant_curtailment_notes.csv) |
 | Capacity authority decisions | 122 | 5 | 2026-05-13 | [[data-pipeline-readme]] | — | [capacity_authority_decisions.csv](../../../data/capacity_authority_decisions.csv) |
 | DoED crosswalk dispositions | 31 | 9 | 2026-07-13 | [[doed-hydropower-registry]] | — | [doed_crosswalk_dispositions.csv](../../../data/doed_crosswalk_dispositions.csv) |

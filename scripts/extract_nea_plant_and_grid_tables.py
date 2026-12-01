@@ -42,10 +42,39 @@ PDFS = {
     "nea-annual-report-fy2025-26": Path("data/raw/nea_annual_reports/nea_annual_report_2025_26.pdf"),
     "nea-annual-report-fy2024-25": Path("data/raw/projects_storage/nea_annual_report_2024_2025.pdf"),
     "nea-transmission-annual-book-2077": Path("data/raw/corridor_tracing/nea/nea_transmission_annual_book_2077.pdf"),
+    "nea-annual-report-fy2023-24": Path("data/raw/nea_annual_reports/fy2023_24/nea_annual_report_fy2023_24.pdf"),
+    "nea-annual-report-fy2022-23": Path("data/raw/nea_annual_reports/fy2022_23/nea_annual_report_fy2022_23.pdf"),
+    "nea-annual-report-fy2020-21": Path("data/raw/nea_annual_reports/fy2020_21/nea_annual_report_fy2020_21.pdf"),
+    "nea-annual-report-fy2019-20": Path("data/raw/nea_annual_reports/fy2019_20/nea_annual_report_fy2019_20.pdf"),
 }
 R26 = "nea-annual-report-fy2025-26"
 R25 = "nea-annual-report-fy2024-25"
 BOOK = "nea-transmission-annual-book-2077"
+R24 = "nea-annual-report-fy2023-24"
+R22 = "nea-annual-report-fy2022-23"
+R21 = "nea-annual-report-fy2020-21"
+R20 = "nea-annual-report-fy2019-20"
+
+# Historical "Generation Related Statistics and Performance Factors" tables, newest report first so that
+# the later report wins where two reports print the same year. (report slug, PDF page, [BS fiscal years of the
+# three actual-generation columns]).
+HISTORY_TABLES = [
+    (R24, 200, ["2078/79", "2079/80", "2080/81"]),
+    (R21, 44, ["2075/76", "2076/77", "2077/78"]),
+    (R20, 43, ["2074/75", "2075/76", "2076/77"]),
+]
+# Table cells that are internally inconsistent in the source and are left out (logged in the data-gap register).
+HISTORY_EXCLUDE = {
+    ("Kulekhani II", "2078/79"): "FY 2023/24 report prints 432,832.50 MWh, about 4x the 104,600 MWh design and 3.5x the plant's printed record year",
+}
+HISTORY_LABELS = {
+    "Kaligandaki A": r"Kaligandaki", "Middle Marsyangdi": r"Mid-?Marsyangdi", "Marsyangdi": r"Marsyandi",
+    "Upper Trishuli 3A": r"Upper Trishuli 3A", "Kulekhani I": r"Kulekhani I(?!I)", "Kulekhani II": r"Kulekhani II(?!I)",
+    "Chameliya": r"Chameliya", "Trishuli": r"Trishuli", "Gandak": r"Gandak", "Modi Khola": r"Modi", "Devighat": r"Devighat",
+    "Kulekhani III": r"Kulekhani III", "Sunkoshi": r"Sunkoshi", "Puwa Khola": r"Puwa", "Chatara": r"Chatara",
+    "Panauti": r"Panauti", "Seti (Pokhara)": r"Seti", "Fewa": r"Fewa", "Sundarijal": r"Sundarijal",
+}
+_TOK = r"(-|[\d,]+(?:\.\d+)?)"
 
 # fiscal_year_ad -> (report slug, monthly-generation page, capacity-list page)
 GEN_YEARS = {
@@ -91,7 +120,7 @@ SUBSIDIARY_ROWS = [
     ("Upper Tamakoshi", "upper-tamakoshi", "2024/25", "1,527.77", R26, 111, "1,527.77, 2,058.37 GWh", "456000", 188, "2,281", 110,
      "Delivered energy for FY 2081/82 per the later FY 2025/26 report; the FY 2024/25 report (PDF p.92) states 1,529.07 GWh generated (flood-shutdown year)"),
     ("Upper Tamakoshi", "upper-tamakoshi", "2023/24", "2,058.37", R26, 111, UT_NEEDLE_26, "456000", 188, "2,281", 110,
-     "Delivered energy for FY 2080/81 per the later FY 2025/26 report; the FY 2024/25 report (PDF p.92) prints 2,058.36 GWh"),
+     "Delivered energy for FY 2080/81 per the later FY 2025/26 report; the FY 2024/25 report (PDF p.92) and FY 2023/24 report (PDF p.137) print 2,058.36 GWh and the FY 2023/24 report p.15 prints 2,058.63 GWh"),
     ("Upper Tamakoshi", "upper-tamakoshi", "2022/23", "1,945.83", R26, 111, UT_NEEDLE_26, "456000", 188, "2,281", 110,
      "Delivered energy for FY 2079/80; the FY 2024/25 report (PDF p.92) prints the same 1,945.83 GWh"),
 ]
@@ -108,9 +137,6 @@ SOURCE_PAGE_ROWS = [
     ("Chilime", "chilime", "nea-subsidiary", "22", "2021/22", "156.06", "132.9", "chilime-annual-report-fy2078-79",
      "Source page table 'Dual-tier billing architecture' (total volume, FY 2078/79); underlying CHCL report page not recorded", "medium",
      "Regular 133.24 + Excess 22.82 GWh; FY 2078/79 BS; design/contract figure is the 132.9 GWh stated for FY 2075/76-2076/77"),
-    ("Chameliya", "chameliya-hydropower", "nea", "30", "2023/24", "133.968", "184.2", "nea-generation-directorate-2081",
-     "Source page 'NEA Generation Directorate Data - FY 2080/81'; figure 133,968 MWh as cited on the chameliya-hydropower entity page; PDF page not recorded", "low",
-     "Source page lacks report title/page metadata (see its Limitations); FY 2080/81 BS"),
 ]
 
 PLANT_COLUMNS = [
@@ -174,6 +200,58 @@ def fmt(value: float | None, places: int = 2) -> str:
 
 def plf(gwh: float, mw: float) -> str:
     return fmt(gwh * 1000 / (mw * HOURS) * 100, 1) if mw else ""
+
+
+def history_rows(repo: Path) -> list[dict]:
+    """Per-plant annual generation for FY 2074/75-2080/81 from the Generation Directorate statistics tables."""
+    meta = {r["plant_name"]: r for r in map(lambda t: {"plant_name": t[0], "project_slug": t[3]}, NEA_PLANTS)}
+    seen: dict[tuple[str, str], dict] = {}
+    for slug, page, years in HISTORY_TABLES:
+        text = page_text(repo, slug, page)
+        for plant, label in HISTORY_LABELS.items():
+            pat = (r"^\s*\d+\s+" + label + r"[\s'\u2018\u2019A]*?\s+([\d.]+)\s+" + _TOK + r"\s+" + _TOK
+                   + r"\s+" + _TOK + r"\s+" + _TOK)
+            m = re.search(pat, text, re.M)
+            if not m:
+                raise SystemExit(f"history row not found: {plant} on {slug} p.{page}")
+            mw = float(m.group(1))
+            design = num(m.group(2)) / 1000.0
+            for bs, cell in zip(years, m.groups()[2:5]):
+                key = (plant, bs)
+                gwh = None if cell == "-" else num(cell) / 1000.0
+                if gwh is None or key in HISTORY_EXCLUDE and slug == R24:
+                    continue
+                if key in seen:
+                    prior = seen[key]
+                    if abs(float(prior["actual_generation_gwh"]) - gwh) > 0.005:
+                        prior["notes"] += f"; {slug} p.{page} prints {fmt(gwh, 2)} GWh"
+                    else:
+                        prior["notes"] = (prior["notes"] + "; " if prior["notes"] else "") + f"same value in {slug} p.{page}"
+                    continue
+                notes = []
+                if gwh == 0:
+                    notes.append("table prints 0.00 MWh")
+                seen[key] = {
+                    "plant_name": plant,
+                    "project_slug": meta[plant]["project_slug"],
+                    "ownership_class": "nea",
+                    "installed_capacity_mw": fmt(mw, 3),
+                    "fiscal_year_ad": bs_to_ad(bs),
+                    "actual_generation_gwh": fmt(gwh, 2),
+                    "contracted_or_design_gwh": fmt(design, 2),
+                    "implied_plf_pct": plf(gwh, mw),
+                    "source_slug": slug,
+                    "source_locator": (f"PDF p.{page} Generation Directorate 'Generation Related Statistics and Performance "
+                                       f"Factors' table, Actual Generation (MWh) FY {bs}; design generation column same row"),
+                    "verified_on": PLANT_VERIFIED_ON,
+                    "confidence": "high",
+                    "notes": "; ".join(notes),
+                }
+    for (plant, bs), why in HISTORY_EXCLUDE.items():
+        seen.setdefault((plant, bs), None)
+        if seen[(plant, bs)] is None:
+            del seen[(plant, bs)]
+    return list(seen.values())
 
 
 def build_plants(repo: Path) -> tuple[list[dict], dict]:
@@ -253,6 +331,17 @@ def build_plants(repo: Path) -> tuple[list[dict], dict]:
             "confidence": "high",
             "notes": note,
         })
+    require(repo, R22, 103, "generated a total of 152.28 GWh")
+    require(repo, R22, 103, "Installed Capacity : 22.1 MW")
+    require(repo, R22, 103, "Annual Energy : 155.7 GWh")
+    rows.append({
+        "plant_name": "Chilime", "project_slug": "chilime", "ownership_class": "nea-subsidiary",
+        "installed_capacity_mw": "22.1", "fiscal_year_ad": "2022/23", "actual_generation_gwh": "152.28",
+        "contracted_or_design_gwh": "155.7", "implied_plf_pct": plf(152.28, 22.1), "source_slug": R22,
+        "source_locator": "PDF p.103 NEA subsidiaries section, Chilime narrative (generation) and project features (capacity, annual energy)",
+        "verified_on": PLANT_VERIFIED_ON, "confidence": "high",
+        "notes": "FY 2079/80; energy generated by Chilime with revenue NPR 1,127 million; 155.7 GWh is the project-feature annual energy, not the 132.9 GWh contracted energy used on other Chilime rows",
+    })
     for name, pslug, cls, mw_text, fy, gwh_text, design, slug, loc, conf, note in SOURCE_PAGE_ROWS:
         if not (ROOT / "wiki/pages/sources" / f"{slug}.md").exists():
             raise SystemExit(f"source page missing: {slug}")
@@ -271,6 +360,8 @@ def build_plants(repo: Path) -> tuple[list[dict], dict]:
             "confidence": conf,
             "notes": note,
         })
+    existing = {(r["plant_name"], r["fiscal_year_ad"]) for r in rows}
+    rows.extend(r for r in history_rows(repo) if (r["plant_name"], r["fiscal_year_ad"]) not in existing)
     for row in rows:
         if row["project_slug"] and not (ROOT / "wiki/pages/entities" / f"{row['project_slug']}.md").exists():
             raise SystemExit(f"project_slug has no entity page: {row['project_slug']}")
