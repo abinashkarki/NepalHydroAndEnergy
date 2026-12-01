@@ -142,7 +142,7 @@ Priority within this phase: by installed MW, then plants that were hit in 2026.
 
 ## Progress
 
-- [ ] Phase 0: Hygiene and schema
+- [x] Phase 0: Hygiene and schema
 - [ ] Phase 1: Unified template and generated blocks
 - [ ] Phase 2: Operating performance and PPA
 - [ ] Phase 3: Listed-company layer (pilot 15 → all)

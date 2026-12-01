@@ -398,6 +398,24 @@ STATUS_ENUM = [
     "stalled", "cancelled", "conceptual",
 ]
 
+# Columns appended in plant-pages Phase 0 (kept at the end so older readers still work).
+PLANT_SPEC_COLUMNS = (
+    "plant_class", "owner_company_slug", "nepse_ticker", "grid_substation_slug",
+    "ppa_date", "ppa_contract_energy_gwh", "licence_expiry_bs", "original_cod_year",
+)
+
+# Canonical section order for plant entity pages (plan row 0.5).
+PLANT_CANONICAL_HEADINGS = (
+    "Summary", "Status & Provenance", "Specifications", "Performance / Timeline",
+    "Blockers & Risks", "Significance", "Limitations & Controversies", "Related", "Sources",
+)
+# Non-canonical synonyms and the canonical heading each should become.
+PLANT_HEADING_SYNONYMS = {
+    "See also": "Related", "See Also": "Related",
+    "Why It Matters": "Significance", "Why it matters": "Significance",
+    "Active Blockers": "Blockers & Risks",
+}
+
 STATUS_TABLE_RE = re.compile(r"\|\s*Status\s*\|\s*(.+?)\s*\|")
 STATUS_TO_ENUM: dict[str, str] = {
     "operating": "operating", "operational": "operating", "commissioned": "operating",
@@ -763,6 +781,66 @@ def validate_required_sections() -> None:
              + f"\n  ---\n  ({total} total warnings; set WIKI_VERBOSE=1 to list individual pages)")
 
 
+def plant_heading_issues(text: str) -> list[str]:
+    """Return non-canonical heading findings for one plant entity page.
+
+    Flags (a) known synonyms of canonical headings and (b) canonical headings
+    that appear out of the canonical relative order. Topical headings that are
+    not canonical names are left alone. Headings inside generated markers are
+    ignored.
+    """
+    issues: list[str] = []
+    inside = False
+    seen: list[str] = []
+    for line in text.splitlines():
+        if re.match(r"<!-- generated:.*:start -->", line):
+            inside = True
+        elif re.match(r"<!-- generated:.*:end -->", line):
+            inside = False
+        match = re.match(r"^## (.*?)\s*$", line)
+        if not match or inside:
+            continue
+        heading = match.group(1)
+        if heading in PLANT_HEADING_SYNONYMS:
+            issues.append(f"'{heading}' should be '{PLANT_HEADING_SYNONYMS[heading]}'")
+        elif heading in PLANT_CANONICAL_HEADINGS:
+            seen.append(heading)
+    ranks = [PLANT_CANONICAL_HEADINGS.index(h) for h in seen]
+    for prev, cur, name in zip(ranks, ranks[1:], seen[1:]):
+        if cur < prev:
+            issues.append(f"'{name}' appears after '{PLANT_CANONICAL_HEADINGS[prev]}' (canonical order: "
+                          + " -> ".join(PLANT_CANONICAL_HEADINGS) + ")")
+            break
+    return issues
+
+
+def is_plant_page(slug: str, text: str, spec_slugs: set[str], solar_slugs: set[str]) -> bool:
+    tags = extract_frontmatter_list(text, "tags")
+    return slug in spec_slugs or slug in solar_slugs or "project" in tags or "solar" in tags
+
+
+def validate_plant_page_headings() -> None:
+    """WARNING only (becomes an error in Phase 6): plant pages should use canonical headings."""
+    spec_slugs = {(r.get("slug") or "").strip() for r in (read_specs_csv() or [])}
+    solar_slugs: set[str] = set()
+    for row in read_solar_specs_csv() or []:
+        solar_slugs.add((row.get("slug") or "").strip())
+        solar_slugs.add((row.get("project_group_slug") or "").strip())
+    findings: list[str] = []
+    checked = 0
+    for page in sorted((WIKI_PAGES / "entities").glob("*.md")):
+        text = page.read_text(encoding="utf-8")
+        if not is_plant_page(page.stem, text, spec_slugs, solar_slugs):
+            continue
+        checked += 1
+        for issue in plant_heading_issues(text):
+            findings.append(f"{page.name}: {issue}")
+    if findings:
+        shown = findings if os.environ.get("WIKI_VERBOSE") == "1" else findings[:15]
+        warn(f"{len(findings)} non-canonical plant-page headings across {checked} plant pages "
+             "(warning only until Phase 6; set WIKI_VERBOSE=1 for all):\n  " + "\n  ".join(shown))
+
+
 def validate_status_consistency() -> None:
     rows = read_specs_csv()
     if not rows:
@@ -816,10 +894,24 @@ def validate_specs_csv(slugs: set[str]) -> None:
     if "slug" not in fieldnames:
         fail("data/project_specs.csv missing required 'slug' column")
     # Check required schema columns
-    required_cols = {"slug", "gross_head_m", "annual_design_energy_gwh", "project_type"}
+    required_cols = {"slug", "gross_head_m", "annual_design_energy_gwh", "project_type"} | set(PLANT_SPEC_COLUMNS)
     missing = required_cols - fieldnames
     if missing:
         fail(f"data/project_specs.csv missing columns: {', '.join(sorted(missing))}")
+    # Controlled vocabularies come from the schema so CSV and schema cannot drift.
+    schema_props = load_json(SCHEMA_PATH).get("properties", {})
+    enum_errors: list[str] = []
+    for column in ("project_type", "plant_class"):
+        allowed = set(schema_props.get(column, {}).get("enum", []))
+        for row in rows:
+            value = (row.get(column) or "").strip()
+            if value and allowed and value not in allowed:
+                enum_errors.append(f"{row.get('slug', '')}: {column}='{value}'")
+    for row in rows:
+        if not (row.get("plant_class") or "").strip():
+            enum_errors.append(f"{row.get('slug', '')}: plant_class is blank (derive it from status + project_type)")
+    if enum_errors:
+        fail("project_specs.csv violates schema enums:\n  " + "\n  ".join(enum_errors[:30]))
     # Collect referenced slugs and check against wiki pages
     spec_slugs = {row.get("slug", "").strip() for row in rows if row.get("slug", "").strip()}
     orphaned = spec_slugs - slugs
@@ -1395,6 +1487,7 @@ def main() -> None:
     validate_source_blocks()
     validate_required_sections()
     validate_status_consistency()
+    validate_plant_page_headings()
     validate_claim_integrity(slugs)
     print(f"OK: {len(slugs)} wiki pages, caches valid, map manifest valid, tracked hygiene clean")
 

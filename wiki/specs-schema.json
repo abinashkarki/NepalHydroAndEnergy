@@ -69,7 +69,7 @@
     },
     "project_type": {
       "type": "string",
-      "enum": ["RoR", "PROR", "Peaking RoR", "RoR With Pondage", "Storage", "Pumped-storage", "Storage / Pumped-storage", "Storage / Multipurpose"],
+      "enum": ["RoR", "PROR", "RoR With Pondage", "Semi-reservoir", "Storage", "Storage-fed cascade", "Pumped-storage", "Storage / Pumped-storage", "Storage / Multipurpose"],
       "description": "Project type classification."
     },
     "catchment_area_km2": {"type": "number", "description": "Catchment area in km²."},
@@ -93,6 +93,19 @@
     "construction_start_year": {"type": "integer", "description": "Year construction started or is expected to start."},
     "cod_year": {"type": "integer", "description": "Year of commercial operation date (actual or target)."},
     "completion_pct": {"type": "number", "description": "Construction completion percentage (0–100)."},
+
+    "plant_class": {
+      "type": "string",
+      "enum": ["hydro-operating", "hydro-pipeline", "storage-candidate", "storage-operating", "umbrella"],
+      "description": "Derived plant class from status + project_type + page tags: operating hydro; pipeline hydro (anything not yet operating); storage candidate (storage or pumped-storage not yet operating); operating storage; or umbrella page grouping several plants (e.g. kulekhani-cascade)."
+    },
+    "owner_company_slug": {"type": "string", "description": "Slugified owner company name derived from the developer column; blank where developer names several parties. Reconciled to listed-company slugs in Phase 3."},
+    "nepse_ticker": {"type": "string", "description": "NEPSE ticker of the owner company, only where sourced."},
+    "grid_substation_slug": {"type": "string", "description": "Slug of the evacuating substation, only where sourced."},
+    "ppa_date": {"type": "string", "format": "date", "description": "PPA signing date (AD, ISO), only where sourced."},
+    "ppa_contract_energy_gwh": {"type": "number", "description": "PPA contract energy in GWh/yr, only where sourced."},
+    "licence_expiry_bs": {"type": "string", "description": "Generation-licence expiry date in BS (YYYY-MM-DD), only where sourced."},
+    "original_cod_year": {"type": "integer", "description": "Originally planned or licensed commercial operation year (AD), for comparison with cod_year. Only where sourced."},
 
     "page_quality": {
       "type": "string",

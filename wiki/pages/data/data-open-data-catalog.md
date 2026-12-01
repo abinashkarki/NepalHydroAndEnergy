@@ -31,7 +31,7 @@ The catalog only describes files. It does not add any new figures, and it makes 
 
 | Dataset | Rows | Cols | Last verified | Companion page | Schema | Download |
 |---|---:|---:|---|---|---|---|
-| Hydropower project technical specs | 87 | 41 | 2026-11-25 | [[hydropower-system]] | [schema](../../../wiki/specs-schema.json) | [project_specs.csv](../../../data/project_specs.csv) |
+| Hydropower project technical specs | 90 | 49 | 2026-12-01 | [[hydropower-system]] | [schema](../../../wiki/specs-schema.json) | [project_specs.csv](../../../data/project_specs.csv) |
 | Plant annual generation | 44 | 12 | 2026-11-24 | [[data-plant-annual-generation]] | — | [plant_annual_generation.csv](../../../data/plant_annual_generation.csv) |
 | Capacity authority decisions | 122 | 5 | 2026-05-13 | [[data-pipeline-readme]] | — | [capacity_authority_decisions.csv](../../../data/capacity_authority_decisions.csv) |
 | DoED crosswalk dispositions | 31 | 9 | 2026-07-13 | [[doed-hydropower-registry]] | — | [doed_crosswalk_dispositions.csv](../../../data/doed_crosswalk_dispositions.csv) |
