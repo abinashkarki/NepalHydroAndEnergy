@@ -1504,6 +1504,10 @@
         "title": "IPSDP 2025 vs Wiki Claims"
       },
       {
+        "slug": "listed-hydropower-promised-vs-delivered",
+        "title": "Promised vs. Delivered: Nepal's Listed Hydropower"
+      },
+      {
         "slug": "master-thesis",
         "title": "Master Thesis"
       },
@@ -2334,6 +2338,7 @@
     "hydropower-system",
     "institutions-finance-and-project-delivery",
     "ipsdp-2025-vs-wiki-claims",
+    "listed-hydropower-promised-vs-delivered",
     "master-thesis",
     "provider-comparison",
     "solar-in-the-master-narrative",
@@ -2822,6 +2827,7 @@
     "hydropower-system": "syntheses",
     "institutions-finance-and-project-delivery": "syntheses",
     "ipsdp-2025-vs-wiki-claims": "syntheses",
+    "listed-hydropower-promised-vs-delivered": "syntheses",
     "master-thesis": "syntheses",
     "provider-comparison": "syntheses",
     "solar-in-the-master-narrative": "syntheses",
@@ -3310,6 +3316,7 @@
     "hydropower-system": "Nepal's Hydropower System",
     "institutions-finance-and-project-delivery": "Institutions, Finance and Project Delivery",
     "ipsdp-2025-vs-wiki-claims": "IPSDP 2025 vs Wiki Claims",
+    "listed-hydropower-promised-vs-delivered": "Promised vs. Delivered: Nepal's Listed Hydropower",
     "master-thesis": "Master Thesis",
     "provider-comparison": "Evidence Review Notes",
     "solar-in-the-master-narrative": "Solar in the Master Narrative",
@@ -3423,5 +3430,5 @@
     "intervention-sebon-data-transparency": "Decision Dossier \u2014 Hydropower Securities Disclosure",
     "intervention-transmission-completion": "Decision Dossier \u2014 Hetauda\u2013Dhalkebar Completion and Community Resolution"
   },
-  "totalPages": 486
+  "totalPages": 487
 }
