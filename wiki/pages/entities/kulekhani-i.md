@@ -237,5 +237,15 @@ Following the flood damage, Japan-supported disaster prevention projects added a
 ## Sources
 
 - [[nea-annual-report-fy2024-25|NEA Annual Report FY 2024/25]]
+- [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
+- [[nea-annual-report-fy2023-24|NEA Annual Report FY 2023/24]]
+- [[nea-annual-report-fy2022-23|NEA Annual Report FY 2022/23]]
+- [[nea-annual-report-fy2020-21|NEA Annual Report FY 2020/21]]
+- [[nea-annual-report-fy2019-20|NEA Annual Report FY 2019/20]]
+- [[kathmandupost-kulekhani-reservoir-fails-to-fill-2025|Kathmandu Post — Kulekhani reservoir fails to fill (2025)]]
+- [[kathmandupost-kulekhani-automation-2025|Kathmandu Post — Kulekhani units now run fully automated (2025)]]
+- [[kathmandupost-bhotekoshi-floods-kulekhani-continuous-2026|Kathmandu Post — Bhotekoshi floods push Kulekhani into continuous generation (2026)]]
+- [[sangroula-ntnu-kulekhani-bathymetry|Sangroula/NTNU Kulekhani Reservoir Bathymetry and Sedimentation Studies]]
+- [[jica-ipsdp-main-report-vol2|JICA IPSDP Final Report Annexes (Vol. 2)]]
 
 <!-- generated:sources:end -->

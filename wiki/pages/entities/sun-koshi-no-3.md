@@ -20,11 +20,9 @@ images:
 
 **Sun Koshi No.3 has the largest reservoir area of the ten JICA promising storage sites and active NEA design work, but its 2014 numbers make it a weak dry-season plant for its size.** The JICA/NEA 2014 design (536 MW, 555 MCM effective storage) returns only 17.8% of its energy in the dry season, the lowest of nine sites, at about USD 5.0 million per dry-season GWh and with about 1,600 households displaced. NEA is now working on a larger 683 MW design with a re-regulation dam, but the repo holds no cost, energy or resettlement figure for it. The survey licence expires on 2026-12-10.
 
-## Status & Provenance
-
 <!-- generated:status:start -->
 
-### Data (generated)
+## Status & Provenance
 
 **Status:** Survey / study · **Plant class:** Storage · candidate
 
@@ -182,5 +180,10 @@ The licence date is a separate, near-term test: if the 2026-12-10 expiry passes 
 
 - [[jica-ipsdp-main-report-vol2|JICA IPSDP Final Report Annexes (Vol. 2)]]
 - [[moewri-ipsdp-exec-summary-2025|MoEWRI IPSDP Executive Summary]]
+- [[jica-storage-master-plan-vol2|JICA/NEA Nationwide Master Plan Study on Storage-type Hydroelectric Power Development (Vol. 2)]]
+- [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
+- [[nea-annual-report-fy2023-24|NEA Annual Report FY 2023/24]]
+- [[nea-annual-report-fy2024-25|NEA Annual Report FY 2024/25]]
+- [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
 
 <!-- generated:sources:end -->

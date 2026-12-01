@@ -186,12 +186,24 @@
         "title": "Kathmandu Post \u2014 Hundreds feared trapped in hydropower tunnels after Bhotekoshi flood (2026)"
       },
       {
+        "slug": "kathmandupost-bhotekoshi-floods-kulekhani-continuous-2026",
+        "title": "Kathmandu Post \u2014 Bhotekoshi floods push Kulekhani into continuous generation (2026)"
+      },
+      {
         "slug": "kathmandupost-export-approval-renewals-2026",
         "title": "Kathmandu Post \u2014 India renews export approvals for four Nepali hydropower projects (2026)"
       },
       {
         "slug": "kathmandupost-india-approves-additional-200mw-2025",
         "title": "Kathmandu Post \u2014 India approves purchase of additional 200 MW from Nepal (2025)"
+      },
+      {
+        "slug": "kathmandupost-kulekhani-automation-2025",
+        "title": "Kathmandu Post \u2014 Kulekhani units now run fully automated (2025)"
+      },
+      {
+        "slug": "kathmandupost-kulekhani-reservoir-fails-to-fill-2025",
+        "title": "Kathmandu Post \u2014 Kulekhani reservoir fails to fill (2025)"
       },
       {
         "slug": "kathmandupost-nvvn-200mw-five-year-deal-2023",
@@ -2006,8 +2018,11 @@
     "kathmandupost-bhotekoshi-flood-hydropower-damage-2026",
     "kathmandupost-bhotekoshi-flood-sitrep-ndrrma-2026",
     "kathmandupost-bhotekoshi-flood-tunnel-rescues-2026",
+    "kathmandupost-bhotekoshi-floods-kulekhani-continuous-2026",
     "kathmandupost-export-approval-renewals-2026",
     "kathmandupost-india-approves-additional-200mw-2025",
+    "kathmandupost-kulekhani-automation-2025",
+    "kathmandupost-kulekhani-reservoir-fails-to-fill-2025",
     "kathmandupost-nvvn-200mw-five-year-deal-2023",
     "khimti-i-project-research",
     "likhu-cascade-research-compilation",
@@ -2494,8 +2509,11 @@
     "kathmandupost-bhotekoshi-flood-hydropower-damage-2026": "sources",
     "kathmandupost-bhotekoshi-flood-sitrep-ndrrma-2026": "sources",
     "kathmandupost-bhotekoshi-flood-tunnel-rescues-2026": "sources",
+    "kathmandupost-bhotekoshi-floods-kulekhani-continuous-2026": "sources",
     "kathmandupost-export-approval-renewals-2026": "sources",
     "kathmandupost-india-approves-additional-200mw-2025": "sources",
+    "kathmandupost-kulekhani-automation-2025": "sources",
+    "kathmandupost-kulekhani-reservoir-fails-to-fill-2025": "sources",
     "kathmandupost-nvvn-200mw-five-year-deal-2023": "sources",
     "khimti-i-project-research": "sources",
     "likhu-cascade-research-compilation": "sources",
@@ -2982,8 +3000,11 @@
     "kathmandupost-bhotekoshi-flood-hydropower-damage-2026": "Kathmandu Post \u2014 Flood damage to Nepal's hydropower sector could run into billions (2026)",
     "kathmandupost-bhotekoshi-flood-sitrep-ndrrma-2026": "Kathmandu Post / NDRRMA \u2014 Death toll from Bhotekoshi flood reaches 734 (2026)",
     "kathmandupost-bhotekoshi-flood-tunnel-rescues-2026": "Kathmandu Post \u2014 Hundreds feared trapped in hydropower tunnels after Bhotekoshi flood (2026)",
+    "kathmandupost-bhotekoshi-floods-kulekhani-continuous-2026": "Kathmandu Post \u2014 Bhotekoshi floods push Kulekhani into continuous generation (2026)",
     "kathmandupost-export-approval-renewals-2026": "Kathmandu Post \u2014 India renews export approvals for four Nepali hydropower projects (2026)",
     "kathmandupost-india-approves-additional-200mw-2025": "Kathmandu Post \u2014 India approves purchase of additional 200 MW from Nepal (2025)",
+    "kathmandupost-kulekhani-automation-2025": "Kathmandu Post \u2014 Kulekhani units now run fully automated (2025)",
+    "kathmandupost-kulekhani-reservoir-fails-to-fill-2025": "Kathmandu Post \u2014 Kulekhani reservoir fails to fill (2025)",
     "kathmandupost-nvvn-200mw-five-year-deal-2023": "Kathmandu Post \u2014 Nepal to sell 200MW under 5-year deal (2023)",
     "khimti-i-project-research": "Khimti-I Project Research \u2014 PPA, Generation, Finance, Ownership",
     "likhu-cascade-research-compilation": "Likhu Cascade Research Compilation",
@@ -3423,5 +3444,5 @@
     "intervention-sebon-data-transparency": "Decision Dossier \u2014 Hydropower Securities Disclosure",
     "intervention-transmission-completion": "Decision Dossier \u2014 Hetauda\u2013Dhalkebar Completion and Community Resolution"
   },
-  "totalPages": 486
+  "totalPages": 489
 }
