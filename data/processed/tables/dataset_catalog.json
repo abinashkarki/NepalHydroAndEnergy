@@ -882,7 +882,7 @@
       "path": "data/ipo_promises.csv",
       "format": "csv",
       "rows": 29,
-      "columns": 16,
+      "columns": 20,
       "column_names": [
         "company_slug",
         "offering_type",
@@ -899,7 +899,11 @@
         "confidence_tier",
         "verified_on",
         "sebon_record_date",
-        "projection_source_url"
+        "projection_source_url",
+        "projected_cost_npr_m",
+        "initial_cost_npr_m",
+        "projected_eps_by_fy",
+        "promised_cod_date"
       ],
       "schema_path": "",
       "companion_page_slug": "data-listed-hydro-companies",
