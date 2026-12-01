@@ -2,7 +2,7 @@
 title: Barahi Hydropower
 type: entity
 created: 2026-05-02
-updated: 2026-07-19
+updated: 2026-12-01
 reviewed: 2026-11-04
 review_due: 2027-02-04
 as_of: 2026-07-19
@@ -27,7 +27,7 @@ The page must not be cited as an audited demonstration of the [[nea-triple-autho
 
 | Question | Current status |
 |---|---|
-| Project identity, capacity and operating status | Not established by a primary registry or company record linked here |
+| Project identity, capacity and operating status | DoED operating record 140 lists Theule Khola HPP (1.5 MW, Baglung) under Barahi Hydropower Pvt Ltd, COD 2075-03-24 BS; whether this is the entity in the research lead is not confirmed by the secondary source |
 | Reported penalty deduction | Recorded only in a secondary research compilation |
 | Audited financial statement | Not present in the current corpus |
 | Fiscal year and report date | Not established |

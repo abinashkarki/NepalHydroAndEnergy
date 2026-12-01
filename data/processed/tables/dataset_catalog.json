@@ -24,7 +24,7 @@
       "domain": "hydropower",
       "path": "data/project_specs.csv",
       "format": "csv",
-      "rows": 90,
+      "rows": 127,
       "columns": 49,
       "column_names": [
         "slug",

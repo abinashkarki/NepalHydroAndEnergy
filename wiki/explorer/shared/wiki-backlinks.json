@@ -18547,7 +18547,7 @@
         "slug": "super-mai-a",
         "title": "Super Mai-A HPP",
         "category": "entities",
-        "context": "…Khola in Ilam, mai (22 MW) is an operating plant, while super-mai (7.8 MW) and Super Mai-A (9.6 MW) are smaller under-constru…",
+        "context": "…Khola in Ilam, mai (22 MW) is an operating plant, while super-mai (7.8 MW) and Super Mai-A (9.6 MW) are smaller operating pla…",
         "target_exists": true
       }
     ],
@@ -18556,7 +18556,7 @@
         "slug": "super-mai",
         "title": "Super Mai Hydropower Project",
         "category": "entities",
-        "context": "…(22 MW) is an operating plant, while Super Mai (7.8 MW) and super-mai-a (9.6 MW) are smaller under-construction projects. These are…",
+        "context": "…(22 MW) is an operating plant, while Super Mai (7.8 MW) and super-mai-a (9.6 MW) are smaller operating plants. These are separate a…",
         "target_exists": true
       }
     ],
@@ -20469,7 +20469,7 @@
         "slug": "data-open-data-catalog",
         "title": "Open Data Catalog",
         "category": "data",
-        "context": "…Hydropower project technical specs | 90 | 49 | 2026-12-01 | hydropower-system | schema | [project_spec…",
+        "context": "…ydropower project technical specs | 127 | 49 | 2026-12-01 | hydropower-system | schema | [project_spec…",
         "target_exists": true
       }
     ],
