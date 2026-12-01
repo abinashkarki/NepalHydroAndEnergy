@@ -28,8 +28,37 @@ validate:
 	$(PYTHON) scripts/build_explorer_tables.py --check
 	git diff --check
 
+PY_TESTS := \
+	scripts.test_wiki_search_index \
+	scripts.test_explorer_search_runtime \
+	scripts.test_extract_pdf_images \
+	scripts.test_explorer_performance \
+	scripts.test_claim_integrity \
+	scripts.test_source_used_by \
+	tests.test_apply_doed_project_status_overlay \
+	tests.test_benchmark_hydromap_coverage \
+	tests.test_build_doed_hydropower_registry \
+	tests.test_build_doed_missing_operating_projects \
+	tests.test_build_doed_project_status_overlay \
+	tests.test_build_tributary_maps_capacity_authority \
+	tests.test_build_internal_dashboard \
+	tests.test_static_site \
+	tests.test_substation_specs \
+	tests.test_geocode_infrastructure_assets \
+	tests.test_rpgcl_georef \
+	tests.test_hazard_register \
+	tests.test_build_doed_nonhydro_registry \
+	tests.test_enrich_solar_specs \
+	tests.test_build_dataset_catalog \
+	tests.test_siting_readiness \
+	tests.test_nepse_hydro_performance \
+	tests.test_refresh_official_registries \
+	tests.test_validate_plant_headings \
+	tests.test_render_plant_blocks \
+	tests.test_bs_date
+
 test:
-	$(PYTHON) -m unittest scripts.test_wiki_search_index scripts.test_explorer_search_runtime scripts.test_extract_pdf_images scripts.test_explorer_performance scripts.test_claim_integrity scripts.test_source_used_by tests.test_apply_doed_project_status_overlay tests.test_benchmark_hydromap_coverage tests.test_build_doed_hydropower_registry tests.test_build_doed_missing_operating_projects tests.test_build_doed_project_status_overlay tests.test_build_tributary_maps_capacity_authority tests.test_build_internal_dashboard tests.test_static_site tests.test_substation_specs tests.test_geocode_infrastructure_assets tests.test_rpgcl_georef tests.test_hazard_register tests.test_build_doed_nonhydro_registry tests.test_enrich_solar_specs tests.test_build_dataset_catalog tests.test_siting_readiness tests.test_nepse_hydro_performance tests.test_refresh_official_registries tests.test_validate_plant_headings tests.test_render_plant_blocks
+	$(PYTHON) -m unittest $(PY_TESTS)
 	node tests/test_wiki_search_intents.js
 	node tests/test_wiki_reader_metadata.js
 	node tests/test_lalupate_stage_one.js
