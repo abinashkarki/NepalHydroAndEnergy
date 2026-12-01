@@ -3,7 +3,7 @@ title: Madhya Marsyangdi
 type: entity
 created: 2026-04-20
 updated: 2026-12-02
-sources: [nea-annual-report-fy2024-25, doed-hydropower-registry, nea-annual-report-fy2025-26]
+sources: [nea-annual-report-fy2024-25, doed-hydropower-registry, nea-annual-report-fy2025-26, nea-annual-report-fy2019-20, nea-annual-report-fy2020-21, nea-annual-report-fy2023-24]
 tags: [project, operating, gandaki]
 images:
   - src: madhya-marsyangdi/middle-marshyandi-hydro-electricity-dam-udipur.jpg
@@ -17,16 +17,14 @@ images:
     license: CC BY-SA 3.0
     source_url: "https://commons.wikimedia.org/wiki/File%3AMMHE_Dam_Bridge.jpg"
 generator: manual
-page_quality: brief
+page_quality: analysis
 ---
 
 # Madhya Marsyangdi
 
-Madhya Marsyangdi (Middle Marsyangdi) is a 70 MW operating hydropower project on the Marsyangdi River — one of Nepal's established generation assets with a multi-decade operational track record.
-
 ## Summary
 
-**Madhya Marsyangdi is a 70 MW peaking run-of-river hydropower project operating on the Marsyangdi River in Lamjung district, Gandaki Province.** Commissioned in December 2008, it is the middle anchor of the ~170 MW Marsyangdi cascade and recorded 107.6% of design generation in FY 2081/82. The page tracks it as an operating-plant performance benchmark using the current NEA annual report source set.
+**Madhya Marsyangdi (Middle Marsyangdi) is a 70 MW peaking run-of-river plant on the Marsyangdi river in Lamjung, owned by NEA, that has delivered more than its 398 GWh design energy in every one of the nine fiscal years on record, from 100.2% to 118.4%, and reached 451.58 GWh (113.5%) in FY 2025/26.** That record is the strongest in the wiki's fleet table and suggests the design figure is conservative for a glacier-fed river. NEA's own generation targets are higher than design (about 441-443 GWh), and the plant met 97% of target in FY 2024/25 and 101.9% in FY 2025/26. Its risks are the ordinary ones of an 18-year-old plant: overhauls, desander and spillway repairs, and a single-circuit 132 kV evacuation line.
 
 <!-- generated:status:start -->
 
@@ -41,17 +39,9 @@ Madhya Marsyangdi (Middle Marsyangdi) is a 70 MW operating hydropower project on
 
 <!-- generated:status:end -->
 
-## Marsyangdi Cascade
+### Marsyangdi valley context
 
-Madhya Marsyangdi sits in the middle of one of Nepal's most productive hydropower corridors. The Marsyangdi River, a tributary of the Trishuli/Narayani system in the Gandaki basin, hosts a cascade of projects: Upper Marsyangdi A (50 MW), Madhya Marsyangdi (70 MW), and Marsyangdi Besi (50 MW, under construction). This ~170 MW cumulative capacity makes the Marsyangdi cascade a significant block of the national generation portfolio.
-
-## Operating History
-
-As an operating plant, Madhya Marsyangdi provides a different lens from the pre-COD and under-construction projects that dominate the pipeline: actual generation data, real maintenance costs, and historical PLF performance under the standard PPA framework. Operating projects reveal whether the financial models in IPO prospectuses materialize in practice — and at what cost.
-
-## Transmission
-
-The Marsyangdi valley's generation feeds into the national grid via the Marsyangdi corridor infrastructure, connecting to the east-west backbone. The Upper Marsyangdi 220 kV line provides the key evacuation route for this cascade.
+Madhya Marsyangdi sits between [[upper-marsyangdi-a]] (50 MW, operating) upstream and the 69 MW [[marsyangdi]] plant downstream near Tanahun. The valley also has Marsyangdi Besi (50 MW, recorded as pre-construction in the specs). Its water comes from a river fed by glaciers and snow, and its flow is stored for up to five hours of peaking a day. The 22 km Bhulbhule-Middle Marsyangdi single-circuit 132 kV line and the 80 km double-circuit Marsyangdi-Middle Marsyangdi line carry its output ([[nea-annual-report-fy2025-26]], transmission appendix). The earlier page also referred to the Upper Marsyangdi 220 kV line as the key evacuation route; that is not what NEA's appendix lists for this plant.
 
 <!-- generated:specs:start -->
 
@@ -101,20 +91,15 @@ _Connection points last checked 2026-12-02. Only connections stated in a cited s
 
 <!-- generated:grid:end -->
 
-## Specifications (NEA FY 2081/82)
+### Specifications (NEA FY 2081/82)
 
-Middle Marsyangdi (MMHPS) is a **70 MW peaking run-of-river** plant in
-Lamjung District, Gandaki Province — the middle anchor of the 170 MW
-Marsyangdi cascade. Commissioned in December 2008, it diverts flow from
-the Marsyangdi River originating in glacier-fed Tilicho Lake and can
-reserve flow for **up to five hours of peaking**, even during low
-discharge.
+Middle Marsyangdi (MMHPS) is a **70 MW peaking run-of-river** plant in Lamjung District, Gandaki Province. It diverts flow from the Marsyangdi River, which originates in glacier-fed Tilicho Lake, and can reserve flow for **up to five hours of peaking**, even during low discharge.
 
 | Parameter | Value |
 |-----------|-------|
 | Type | Peaking run-of-river (PROR) |
 | Units | Francis |
-| Commissioning | December 2008 |
+| Commissioning | 2008 |
 | Peaking capacity | 5 hours |
 | Design generation | 398 GWh/yr |
 | FY 2081/82 generation | 427.9 GWh |
@@ -123,70 +108,7 @@ discharge.
 | Cumulative lifetime generation | 7,091.1 GWh |
 | District | Lamjung, Gandaki Province |
 
-In FY 2081/82, MMHPS completed overhaul of Unit 2, restored desander
-basins in-house, rebuilt spillway chute no. 1 with M60 concrete and
-steel lining, and installed a digital governor panel, 110V battery bank,
-and RTU for real-time Load Dispatch Centre communication.
-
-## The Marsyangdi Cascade — 170 MW in One Valley
-
-MMHPS sits between **Upper Marsyangdi A** (50 MW, operating, upstream)
-and **Marsyangdi Besi** (50 MW, under construction, downstream) — a
-cumulative **170 MW** in the Marsyangdi valley of the Gandaki basin.
-This is one of Nepal's most concentrated generation corridors. The
-Marsyangdi River, a glacier-fed tributary of the Narayani system,
-provides more reliable base flow than the monsoon-dominated rain-fed
-tributaries where most private IPPs are located.
-
-The cascade's cumulative water use is increasingly significant as
-Marsyangdi Besi approaches commissioning. Environmental flow
-requirements and sediment management decisions at Upper Marsyangdi A
-directly affect MMHPS and the downstream plant. The Marsyangdi corridor
-connects to the national grid via the Upper Marsyangdi 220 kV
-transmission line, feeding the east-west backbone.
-
-## The Contrast That Matters — Design vs Actual
-
-MMHPS's **107.6% of design generation** (427.9 GWh against 398 GWh) is
-the highest performance ratio in the NEA large-plant fleet. Compare:
-
-| Plant | MW | Design (GWh) | FY 2081/82 (GWh) | % of Design |
-|---|---|---|---|---|
-| Middle Marsyangdi | 70 | 398 | 427.9 | **107.6%** |
-| Kali Gandaki A | 144 | 842 | 863.5 | 102.5% |
-| Marsyangdi | 69 | 462.5 | 451.8 | 97.0% |
-| Chameliya | 30 | 184.2 | 142.4 | 77.3% |
-| Upper Trishuli 3A | 60 | 489.8 | 356.0 | 72.7% |
-
-The divergence at the bottom of the table is [[q-design-discharge]] in
-action: the plants that underperform by 20–30% are the ones whose design
-hydrology assumptions were too aggressive. MMHPS's opposite result
-suggests the Tilicho-fed Marsyangdi basin has more reliable baseflow
-than the monsoonal rain-fed catchments where design overestimation is
-endemic — or that the 2008-era design hydrological study was
-appropriately conservative.
-
-This is the structural pattern the [[chilime]] page documents at 22 MW:
-conservative Q-design (Q65+) in a snow/glacier-fed basin produces actual
-generation above contracted energy. MMHPS demonstrates the same mechanism
-at 70 MW — and at three times the scale. See [[q-design-discharge]] for
-the full generation performance comparison across the RoR fleet.
-
-## Renewal Cycle — A Younger Plant with a Different Problem
-
-At 16 years post-commissioning, MMHPS is entering the phase where
-routine overhauls begin to graduate toward major rehabilitation.
-The FY 2081/82 work scope — Unit 2 overhaul, desander basin restoration,
-spillway chute rebuild with M60 concrete and epoxy coating — is heavier
-maintenance than the plant would have required in its first decade.
-
-The digital governor panel and RTU installation signals a shift from
-mechanical to digital control, the modernization trajectory that aging
-plants like [[kali-gandaki-a]] are now facing at greater cost and
-outage risk. MMHPS's relatively young age means this transition can
-be done incrementally rather than as an emergency rehab — but it also
-means it is a test case for what that incremental path looks like.
-Every NEA plant eventually follows it.
+NEA says the plant was inaugurated on 14 December 2008 and began commercial operation a month later ([[nea-annual-report-fy2024-25]]); the DoED register gives a COD of 2065-07-16 BS (1 November 2008). The two do not agree, and the earlier text of "December 2008" matched neither. Cumulative generation reached 7,542.39 GWh by the end of FY 2082/83 ([[nea-annual-report-fy2025-26]]).
 
 <!-- generated:performance:start -->
 
@@ -211,18 +133,58 @@ Every NEA plant eventually follows it.
 
 <!-- generated:performance:end -->
 
-## Sources
+### Reading the record
 
-- [[nea-annual-report-fy2024-25]]
+**A consistent surplus over design.** The nine delivered-to-design ratios are 109.9%, 118.4%, 112.2%, 100.2%, 117.8%, 107.7%, 111.0%, 107.6% and 113.5%, an average of about 110.9% (our arithmetic). The lowest year (FY 2020/21, 100.2%) is also the lowest-output year at the plant, and it was the weakest year in the generation table for both [[kali-gandaki-a]] and [[marsyangdi]]. Three plants on different rivers dipping in the same year is consistent with a common cause such as low water or system-wide outages, though the sources do not say which. The most likely reading is that the 398 GWh design figure is a conservative estimate: it is a design number from the 2000s, and the river has delivered more than it in each year since at least FY 2017/18. The wiki has no hydrology study to confirm this. The comparison with [[chilime]], where conservative design flow in a snow-fed basin produces generation above contract, is suggestive but not proved ([[q-design-discharge]]).
+
+**NEA's targets are higher than design.** In FY 2024/25 the plant's 427.91 GWh was 97% of NEA's target ([[nea-annual-report-fy2024-25]]); in FY 2025/26 its 451.58 GWh was 101.92% of target and 5.53% above the previous year ([[nea-annual-report-fy2025-26]]). Backing out the targets gives about 441 GWh and 443 GWh, 11% above design (our arithmetic). Hitting design is therefore not what NEA expects of this plant.
+
+**Seasonal shape.** NEA's monthly table for FY 2082/83 shows output ranging from 52.12 GWh in Ashar (mid-June to mid-July) to 21.92 GWh in Falgun (mid-February to mid-March), about 2.4 to 1. Output from Poush to Chaitra is between 21.9 and 30.5 GWh a month, under 60% of the monsoon peak. Five hours of daily peaking moves energy within a day but does not narrow that spread ([[seasonal-mismatch]], [[claim-pror-not-storage]]).
+
+**Comparison within the fleet.** In FY 2024/25 NEA's report gave Middle Marsyangdi 107.6% of design against 102.5% for Kali Gandaki A, 97.0% for Marsyangdi, 77.3% for Chameliya and 72.7% for Upper Trishuli 3A, so it was the best of NEA's large plants against design that year ([[nea-annual-report-fy2024-25]]).
+
+**Maintenance.** In FY 2024/25 NEA completed the overhaul of Unit 2, restored the desander basins in house, rebuilt spillway chute no. 1 with M60 concrete and steel lining, and installed a digital governor panel, a 110 V battery bank and a remote terminal unit for the load dispatch centre. In FY 2025/26 it overhauled Unit 1, repaired baffle plates in desander basins 2 and 3, completed automation of the diesel generator and carried out right-bank protection downstream of the dam ([[nea-annual-report-fy2025-26]]).
+
+## Blockers & Risks
+
+| Risk | Evidence |
+|---|---|
+| Ageing equipment | Work scope has shifted from routine overhaul to desander, spillway and control-system replacement; NEA's FY 2024/25 report names Kulekhani I and II, Marsyangdi and Kali Gandaki A as plants with frequent tripping from obsolete relay logic and manual gate control; the automation project began in FY 2079/80 ([[nea-annual-report-fy2024-25]]). Middle Marsyangdi is not named, but it has the same kind of control equipment upgrade in its recent work. |
+| Sediment | Desander restoration and baffle-plate repair in two consecutive years point to abrasion and deposition; see [[sediment-as-design-constraint]]. |
+| Single evacuation line | The plant's own link to Bhulbhule is a single-circuit 132 kV line (22 km) |
+| Cascade water use | Plants upstream and downstream draw on the same river; the wiki has no operating-conflict record |
+
+## Significance
+
+Madhya Marsyangdi is the best-documented case in the wiki of a state-owned run-of-river plant that outperforms its design. With nine consecutive years above 100% of design, it counters the claim that all Nepali run-of-river plants fall short of their design energy: where the design hydrology was conservative and the basin is glacier-fed, output exceeds design ([[q-design-discharge]]). It is also a plant that must now be kept in service as it ages. NEA's annual reports show the plant generating 451.58 GWh, about 16% of the 2,763.73 GWh produced by all NEA plants that year (our arithmetic from NEA's department totals).
+
+Its surplus does not remove the seasonal problem. The plant still produces less than half its monsoon peak in the dry months, when Nepal's system is tightest ([[seasonal-mismatch]]).
+
 ## Limitations & Controversies
 
-The current page is strongest on NEA annual-report and cascade-level context. It does not independently verify long-term maintenance cost trends, remaining useful life estimates, environmental flow compliance, or sediment-management records beyond the existing source set. FY 2081/82 generation data is a single-year snapshot; multi-year performance trends would require additional verification. The renewal-cycle discussion is forward-looking and not yet grounded in completed rehabilitation data.
+- **Design figure is not a contract.** NEA's design energy is not a PPA quantity; the comparison is with the owner's own estimate. Ratios above 100% therefore do not show profit or contract over-delivery.
+- **Targets are not published as numbers.** The 441-443 GWh figures are backed out of percentages.
+- **Commissioning date conflict.** NEA says inaugurated 14 December 2008 with commercial operation a month later; DoED says 1 November 2008.
+- **Cascade list incomplete.** The earlier "170 MW cascade" counted Marsyangdi Besi as under construction; the specs record it as pre-construction, and the list omitted the 69 MW downstream Marsyangdi plant.
+- **Not an independent hydrology test.** The conservative-design reading is an inference.
+- **Maintenance cost unknown.** No source in the wiki gives overhaul or rehabilitation costs, or remaining life.
 
 ## Related
 
 - [[gandaki-basin]] — the Marsyangdi feeds the Narayani / Gandaki system
-- [[q-design-discharge]] — why MMHPS's 107.6% is a structural signal
+- [[q-design-discharge]] — why MMHPS's surplus over design is a structural signal
 - [[chilime]] — the same pattern at smaller scale (conservative Q + glacier-fed)
 - [[marsyangdi]] — downstream PROR plant (69 MW, commissioned 1989)
+- [[upper-marsyangdi-a]] — upstream plant
+- [[kali-gandaki-a]] — the other NEA plant with a long generation record
 - [[run-of-river-hydropower]]
-- [[seasonal-mismatch]] — even 107.6% doesn't fix the monsoon-drought cycle
+- [[seasonal-mismatch]] — even 113% of design doesn't fix the monsoon-drought cycle
+
+## Sources
+
+- [[nea-annual-report-fy2024-25]]
+- [[nea-annual-report-fy2025-26]]
+- [[nea-annual-report-fy2019-20]]
+- [[nea-annual-report-fy2020-21]]
+- [[nea-annual-report-fy2023-24]]
+- [[doed-hydropower-registry]]
