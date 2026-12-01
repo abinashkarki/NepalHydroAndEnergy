@@ -3,7 +3,7 @@ title: Likhu-4
 type: entity
 created: 2026-04-20
 updated: 2026-12-02
-sources: [likhu-cascade-research-compilation, jica-ipsdp-main-report-vol2, doed-hydropower-registry, nea-annual-report-fy2025-26]
+sources: [likhu-cascade-research-compilation, jica-ipsdp-main-report-vol2, doed-hydropower-registry, nea-annual-report-fy2025-26, nea-annual-report-fy2024-25]
 tags: [project, operating, private-ipp, ramechhap, koshi]
 images:
   - src: likhu-4/ipsdpv2-p277-img00.png
@@ -17,7 +17,7 @@ page_quality: brief
 
 # Likhu-4
 
-52.4 MW · operating · on the Likhu Khola · in Ramechhap district. Originally designed as a **120 MW export-oriented project**, completely redesigned and downscaled after a cross-border transmission dispute. Part of the **Likhu Cascade** (213 MW combined).
+**Likhu-4 is a 52.4 MW run-of-river plant on the Likhu Khola in Ramechhap, owned by the listed Green Ventures Ltd (NEPSE: GVL), that began commercial operation on 7 November 2021, about 1.1 years after NEA's required date of October 2020.** It was first licensed as a 120 MW export plant and cut to 52.4 MW for the domestic grid after a dispute over cross-border wheeling charges. A wall of its desanding basin collapsed in May 2021, shortly before testing. It is the only Likhu plant developed outside the MV Dugar group. The wiki holds no generation figure for it, so this page documents its history, cost and credit position but cannot judge delivery against contract.
 
 <!-- generated:status:start -->
 
@@ -73,7 +73,7 @@ _Connection points last checked 2026-12-02. Only connections stated in a cited s
 
 <!-- generated:grid:end -->
 
-## Specifications (CARE Nepal / DoED data)
+### Specifications (CARE Nepal / DoED data)
 
 | Parameter | Value |
 |-----------|-------|
@@ -88,115 +88,71 @@ _Connection points last checked 2026-12-02. Only connections stated in a cited s
 | Contractor (civil) | SSNR Projects (India) |
 | Evacuation | New Khimti substation → Khimti–Dhalkebar 220 kV |
 
-> [!note] **Registry status resolved (24 Nov 2026).** The specification table now follows the DoED
-> operating-plants register (snapshot 2 July 2026), which lists this plant as operating. Older legacy
-> registry fields carried it as under construction; that label is retired here.
+> [!note] **Registry status resolved (24 Nov 2026).** The DoED operating-plants register (snapshot 2 July 2026) lists this plant as operating (record 59). Older registry fields that carried it as under construction are retired.
 
-## From Export Megaproject to Domestic Afterthought — A Regulatory Case Study
+### Ownership and financing
 
-Likhu-4 was originally conceived as a **120 MW export-oriented** hydropower
-project, intended to wheel power directly to India across the Dhalkebar–
-Muzaffarpur cross-border interconnector. A dispute over **cross-border
-transmission wheeling charges** — the tariff India would charge for
-conveying Nepali-generated power across its grid to Indian buyers — caused
-Green Ventures Ltd (GVL) to abandon the export model entirely.
+Green Ventures began as a joint venture between Nepal's Triveni Group and India's Bhilwara Energy and became a public company in early 2019. Its equity is concentrated among the Sanghai and Agrawal business groups. Paid-up capital is NPR 3,437.5 million as of 1 December 2026 (NEPSE: GVL; secondary source, MeroLagani). The compilation reports a cost of about NPR 10,163 million for the downsized plant, which is about NPR 194 million per MW (our arithmetic), financed 75:25 by a consortium of Laxmi Bank, Global IME Bank, Nabil Bank, Sunrise Bank, Nepal SBI Bank, Sanima Bank and Prabhu Bank. Design parameters in the specs are a 26.7 m3/s discharge at Q40, a gross head of 221.27 m and a 655 km2 catchment. These figures come from CARE Ratings Nepal releases via [[likhu-cascade-research-compilation]] and are not audited.
 
-The project was **completely redesigned and downscaled to 52.4 MW** to
-cater exclusively to the domestic grid via a standard PPA with NEA. This
-represents a **57% capacity reduction** from original design — a
-regulatory-risk write-down that no developer voluntarily accepts unless
-the alternative (persisting with the export model) was financially
-non-viable.
+The PPA is dated 2067-10-19 BS (about 2 February 2011) and commercial operation came on 2078-07-21 BS ([[nea-annual-report-fy2025-26]] annex): ten years and nine months after the PPA, with the plant redesigned in between.
 
-The Likhu-4 redesign is Nepal's clearest documented example of
-cross-border transmission policy directly determining project scale. The
-wheeling dispute with India did not kill the project — a 52.4 MW plant
-was still viable. But it killed two-thirds of it. Every other proposed
-export project in Nepal's pipeline (Upper Karnali, West Seti, Arun-3
-free-power component, 28,500 MW target with 15,000 MW for export) faces
-the same wheeling charge risk, and Likhu-4 is the only completed project
-that has already absorbed it. See [[buildability]] and [[stranded-generation]].
+## Performance / Timeline
 
-## The Desanding Basin Collapse — Commissioning Catastrophe
+### Schedule
 
-In **May 2021**, on the eve of production testing, a wall of Likhu-4's
-**desanding basin suffered a catastrophic structural collapse**. The
-developer publicly blamed the Indian civil contractor, **SSNR Projects**,
-alleging construction defects.
+| Milestone | Date | Source |
+|---|---|---|
+| PPA signed | 2067-10-19 BS (about February 2011) | NEA annex |
+| Required commercial operation date | 2077-06-30 BS (about 16 October 2020) | [[nea-annual-report-fy2019-20]] under-construction annex, via the COD history |
+| Desanding basin wall collapse | May 2021 | myRepublica and Urja Khabar, via the compilation |
+| Commercial operation | 2078-07-21 BS (7 November 2021) | NEA annex; CARE |
 
-A desanding basin failure at a RoR plant on a Himalayan sediment-loaded
-river is among the most consequential possible civil-engineering failures.
-The basin is the first line of defence protecting the headrace tunnel and
-turbines from abrasive sediment. A structural collapse on the eve of
-commissioning meant the plant could not operate safely — sediment-laden
-water entering the headrace would destroy the Francis turbine runners
-within weeks.
+The slip against NEA's required date is 1.1 years. The May 2021 collapse came about six months before commissioning, so it plausibly explains about half of that slip, but no source apportions the delay between the collapse and other causes. The wiki has no required-date amendment or force-majeure record for this project.
 
-The incident delayed full commissioning and required emergency repairs.
-The event remains one of Nepal's best-documented examples of how
-construction-phase quality failures at the contractor interface convert
-directly into revenue loss — and how the limited-recourse SPV structure
-concentrates that loss on equity while debt continues to capitalise
-interest. The plant eventually commissioned in November 2021, but the
-delayed revenue and repair costs pushed GVL's capital structure deeper
-into leverage territory.
+### From export megaproject to domestic plant
 
-## Financial Position — Constrained by Legacy Costs
+Likhu-4 was licensed as a 120 MW plant to wheel power directly into India. After disputes with the government over cross-border transmission wheeling charges, Green Ventures dropped the export model and redesigned the project at 52.4 MW for a standard PPA with NEA ([[likhu-cascade-research-compilation]], citing NepalEnergyForum). The capacity reduction is 56% (120 to 52.4 MW; our arithmetic). Earlier text on this page also described it as "two-thirds" lost; 56% is the computed figure. The sources do not give the disputed charge, the sunk design cost or the dates of the redesign, so the compilation's claim that the dispute alone caused the change is not independently verified. The corridor the export plan relied on has since been used differently: the compilation reports that India's Central Electricity Authority approved wheeling of Likhu-2 and Likhu-4 power over the Dhalkebar-Muzaffarpur line into the Indian day-ahead market. That approval is reported secondhand and no export volume is recorded.
 
-Green Ventures currently carries a **CARE-NP BB** rating — two notches
-below investment grade and below both Likhu-2 (BBB-) and Likhu-1 (BB+).
-The rating is constrained by:
+### The desanding basin collapse
 
-1. **High capital costs** — the redesign from 120 MW to 52.4 MW did not
-   fully recapture sunk engineering and licensing expenditure from the
-   export-design phase
-2. **Commissioning delay** — the six-month delay from the desanding basin
-   collapse meant six months of capitalized interest without revenue
-3. **Independent developer structure** — unlike the Dugar-controlled
-   plants (Likhu-1, Likhu-2, Likhu Khola A) which benefit from shared
-   management and cross-SPV expertise, GVL operates as a standalone entity
+In May 2021, on the eve of production testing, a wall of the desanding basin collapsed. The developer publicly blamed its Indian civil contractor, SSNR Projects. The basin protects the headrace tunnel and turbines from sediment, so a structural failure there is serious on a sediment-heavy river ([[sediment-as-design-constraint]]). The sources are two press reports; no liability finding, repair cost or root-cause report is in the wiki. The plant commissioned about six months later.
 
-The BB rating, while below the cascade average, is not a default warning —
-it reflects the margin pressure of a project that absorbed extraordinary
-regulatory and construction-phase costs before generating a single kWh.
+## Blockers & Risks
 
-Unlike the Dugar-controlled cascade plants, Likhu-4 has **no UAE FDI
-component**. The equity is held by Triveni Group (Nepal) and Bhilwara
-Energy (India) — making Likhu-4 the only Likhu cascade plant with Indian
-equity exposure. Indian EPC contractor failures (SSNR) combined with
-Indian policy disputes (wheeling charges) affecting an Indian-invested
-project is a concentration pattern that would concern any project finance
-credit committee.
+| Risk | Evidence | Strength |
+|---|---|---|
+| Credit constraint | CARE-NP BB for issuer and bank facilities; the compilation links it to high capital cost and commissioning hurdles. The release in the compilation's reference list is titled as a reaffirmation "put on notice of withdrawal" (June 2023), so the rating may no longer be current | CARE release, via compilation; status uncertain |
+| Shared evacuation node | New Khimti substation and the Khimti-Dhalkebar 220 kV line, shared with the other three Likhu plants and Upper Tamakoshi ([[likhu-1]] covers the transformer-capacity conflict) | Stated in the compilation |
+| Construction-quality legacy | May 2021 basin collapse | Press reports |
+| No generation record | No delivered-energy figure for any year | Gap |
 
-## Transmission — Same Corridor, Different Story
+Earlier text on this page asserted that Likhu-4 benefited from a "late-2023 200 MVA transformer upgrade". The date of the New Khimti capacity increase is disputed between sources (see [[likhu-1]] and [[likhu-2]]), so that statement is not repeated here.
 
-Like the rest of the cascade, Likhu-4 evacuates through New Khimti.
-Following the late-2023 200 MVA transformer upgrade, Likhu-4 was among
-the first cascade plants to receive CEA export approval for
-Dhalkebar–Muzaffarpur wheeling into the Indian day-ahead market — a
-remarkable reversal for a project that abandoned export at the design
-stage. The transmission infrastructure that did not exist when the
-original 120 MW export model was conceived now exists, and Likhu-4
-benefits from it at 52.4 MW.
+## Significance
 
-This is not a vindication of the Indian wheeling-charge regime. It is
-evidence that cross-border transmission policy evolves faster than a
-RoR hydro project can be redesigned and built. A project conceived for
-one regulatory environment commissions into a different one. Likhu-4
-is the case study.
+Likhu-4 is the clearest completed example in the wiki of project scale being set by cross-border transmission policy rather than by hydrology. Other export-oriented projects in the pipeline, such as [[arun-3]], face the same wheeling and market-access questions. It is also a case of how a contractor failure in construction lands on equity: the plant's debt continued to accrue interest while it waited for repairs.
+
+Because it is a listed company with an IPO-era record and a plant that is commissioned but has no sourced generation, it is a candidate for the kind of promised-versus-delivered check set out in [[listed-hydropower-promised-vs-delivered]]. That check cannot be completed for Green Ventures from the current data.
 
 ## Limitations & Controversies
 
-The current page is strongest on regulatory-history and credit-rating context. It does not independently verify the desanding basin failure root cause, contractor liability adjudication, current month-by-month operating performance, or environmental/social compliance status beyond the existing source set. The redesign from 120 MW to 52.4 MW means some original-design data no longer reflects the built asset.
+- **No generation or tariff data.** The plant cannot be compared with contract energy.
+- **Rating currency.** The BB rating may have been withdrawn after June 2023.
+- **Press-based incident record.** The basin collapse and the contractor's responsibility rest on two press reports.
+- **Redesign causation.** The wheeling-charge dispute as the sole cause is the compilation's account.
+- **Compilation not independently verified.** Cost, financing and rating figures come from CARE releases summarised in one document; the PDFs are not in the repository.
 
 ## Related
 
+- [[likhu-1]] and [[likhu-2]] — sibling plants and the shared evacuation node
+- [[likhu-cascade]] — cascade overview
 - [[buildability]] — regulatory risk as a design-determining constraint
 - [[stranded-generation]] — when the grid cannot receive what the plant generates
 - [[q-design-discharge]] — Likhu-4's generation data in context
 - [[koshi-basin]] — basin context for the Likhu Khola system
 - [[khimti-dhalkebar-corridor]] — the 220 kV backbone the cascade depends on
-- [[arun-3]] — the India-developed export archetype Likhu-4's original design was modelled on
+- [[arun-3]] — the India-developed export archetype Likhu-4's original design resembled
+- [[listed-hydropower-promised-vs-delivered]]
 
 <!-- generated:sources:start -->
 
