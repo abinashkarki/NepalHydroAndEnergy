@@ -39,7 +39,7 @@ images:
 
 ## Summary
 
-**Kali Gandaki A is a 144 MW peaking run-of-river plant at Mirmi that has stayed within 3% of its design energy in every fiscal year from FY 2017/18 to FY 2025/26 and exceeded it in six of the nine, reaching 870.02 GWh in FY 2025/26.** Owned and operated by [[nea]] since 2002 and financed by ADB and JBIC, it is the oldest large plant on the grid and, with Marsyangdi and Middle Marsyangdi, one of the three NEA plants that run as daily peakers. The wiki's earlier claim that it averages about 30% below design (~592 GWh) does not survive comparison with NEA's own generation tables, which show roughly 100% of design. Its current risk is ageing equipment, not water: NEA reports frequent tripping at the plant and has contracted replacement of all three generators' stator bars.
+**Kali Gandaki A is a 144 MW peaking run-of-river plant at Mirmi that has delivered at least 97% of its design energy in every fiscal year from FY 2017/18 to FY 2025/26 and exceeded it in six of the nine, reaching 870.02 GWh in FY 2025/26.** Owned and operated by [[nea]] since 2002 and financed by ADB and JBIC, it is the oldest large plant on the grid and, with Marsyangdi and Middle Marsyangdi, one of the three NEA plants that run as daily peakers. The ADB's ~592 GWh average (a 2012 figure for the plant's early years) is not a current shortfall: NEA's own generation tables show roughly 100% of design. Its current risk is ageing equipment, not water: NEA reports frequent tripping at the plant and has contracted replacement of all three generators' stator bars.
 
 <!-- generated:status:start -->
 
