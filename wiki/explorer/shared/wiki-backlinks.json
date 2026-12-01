@@ -1,7 +1,7 @@
 {
   "generated": "auto",
-  "total_targets": 372,
-  "total_refs": 3068,
+  "total_targets": 374,
+  "total_refs": 3072,
   "backlinks": {
     "buildability": [
       {
@@ -3116,6 +3116,13 @@
         "target_exists": true
       },
       {
+        "slug": "chilime",
+        "title": "Chilime",
+        "category": "entities",
+        "context": "…/S-Trishuli P/S, single circuit, 39 km | Stated in source | nea-annual-report-fy2025-26 (Appendix, Existing High Voltage Transmission Lines, 66 kV…",
+        "target_exists": true
+      },
+      {
         "slug": "dordi-khola",
         "title": "Dordi Khola",
         "category": "entities",
@@ -3462,7 +3469,7 @@
         "slug": "upper-tamakoshi",
         "title": "Upper Tamakoshi",
         "category": "entities",
-        "context": "…2022/23 (2079/80 BS) | 2,281 | 1,945.83 | 85.3% | 48.7%* | nea-annual-report-fy2025-26 |",
+        "context": "…ngar-New Khimti, double circuit, 47 km | Stated in source | nea-annual-report-fy2025-26 (Upper Tamakoshi Hydropower Limited profile, printed p.101)…",
         "target_exists": true
       },
       {
@@ -4508,7 +4515,7 @@
         "slug": "data-open-data-catalog",
         "title": "Open Data Catalog",
         "category": "data",
-        "context": "| ICIMOD dangerous glacial lakes | 21 | 21 | 2026-11-25 | glof-risk | — | [glof_dangerous_lakes.csv](../../../data/glof_dangero…",
+        "context": "| ICIMOD dangerous glacial lakes | 21 | 23 | 2026-11-25 | glof-risk | — | [glof_dangerous_lakes.csv](../../../data/glof_dangero…",
         "target_exists": true
       },
       {
@@ -9947,7 +9954,7 @@
         "slug": "data-open-data-catalog",
         "title": "Open Data Catalog",
         "category": "data",
-        "context": "…August 2026 flood impact register | 18 | 13 | 2026-08-30 | bhotekoshi-trishuli-flood-2026 | — | [flood_2026_08_impact_register.csv](../../../data/flo…",
+        "context": "…August 2026 flood impact register | 18 | 14 | 2026-08-30 | bhotekoshi-trishuli-flood-2026 | — | [flood_2026_08_impact_register.csv](../../../data/flo…",
         "target_exists": true
       }
     ],
@@ -14541,6 +14548,13 @@
         "target_exists": true
       },
       {
+        "slug": "mai",
+        "title": "Mai",
+        "category": "entities",
+        "context": "…ed 2072 — damak-godak-phidim-132kv | Stated in source | nea-transmission-annual-book-2077 (Transmission Directorate, Damak-Godak section note, printe…",
+        "target_exists": true
+      },
+      {
         "slug": "marsyangdi",
         "title": "Marsyangdi",
         "category": "entities",
@@ -17924,6 +17938,15 @@
         "target_exists": true
       }
     ],
+    "damak-godak-phidim-132kv": [
+      {
+        "slug": "mai",
+        "title": "Mai",
+        "category": "entities",
+        "context": "…132 | Damak-Godak 132 kV, first section commissioned 2072 — damak-godak-phidim-132kv | Stated in source | nea-transmission-annual-book-2077…",
+        "target_exists": true
+      }
+    ],
     "care-ratings-sanima-mai": [
       {
         "slug": "mai",
@@ -18950,6 +18973,15 @@
         "title": "Plant Annual Generation FY 2024/25–2025/26",
         "category": "data",
         "context": "| Middle Marsyangdi | madhya-marsyangdi | nea | 70 | 427.91 | 451.58 | 398 | 73.6 |",
+        "target_exists": true
+      }
+    ],
+    "icimod-glacial-lake-inventory-2020": [
+      {
+        "slug": "upper-tamakoshi",
+        "title": "Upper Tamakoshi",
+        "category": "entities",
+        "context": "…iver-network proximity, not a flood-routing result | high | icimod-glacial-lake-inventory-2020 |",
         "target_exists": true
       }
     ],
