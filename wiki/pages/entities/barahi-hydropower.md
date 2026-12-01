@@ -69,13 +69,13 @@ Until those records are available, no amount, legal conclusion or institutional 
 
 The absence of a primary record in this corpus does not establish that the reported dispute did not occur. It means the wiki cannot presently identify the exact entity, reproduce the accounting treatment, test the contractual interpretation or report an outcome. If the underlying company and filing cannot be located, this page should remain a research lead rather than a project dossier.
 
-## Sources
-
-- [[sector-financial-analysis-triple-authority-2026]] — provenance-incomplete secondary research compilation; retained only as the origin of this research lead.
-
 ## Related
 
 - [[nea-triple-authority]]
 - [[ad-penalties]]
 - [[intervention-nea-structural-separation]]
 - [[sector-financial-analysis-triple-authority-2026]]
+
+## Sources
+
+- [[sector-financial-analysis-triple-authority-2026]] — provenance-incomplete secondary research compilation; retained only as the origin of this research lead.

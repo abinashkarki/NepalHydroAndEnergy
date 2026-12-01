@@ -164,9 +164,6 @@ _Sources: the 2026 flood impact register and the infrastructure hazard register.
 
 **Sediment management externality.** As the uppermost plant in the cascade, Upper Marsyangdi A's intake desander performance and headrace sediment passage directly affect turbine wear at Madhya Marsyangdi downstream. This operational interdependence is not priced or regulated across project boundaries.
 
-## Sources
-
-- [[nea-annual-report-fy2024-25]]
 ## Related
 
 - [[madhya-marsyangdi]] — the downstream 70 MW plant, operating at 107.6% of design
@@ -174,3 +171,7 @@ _Sources: the 2026 flood impact register and the infrastructure hazard register.
 - [[run-of-river-hydropower]]
 - [[chilime]] — the conservative-design overperformance pattern, at smaller scale
 - [[seasonal-mismatch]] — the structural limitation even well-performing RoR cannot fix
+
+## Sources
+
+- [[nea-annual-report-fy2024-25]]

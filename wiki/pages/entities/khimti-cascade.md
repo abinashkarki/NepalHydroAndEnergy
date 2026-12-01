@@ -57,9 +57,6 @@ The Khimti Khola is a tributary of the Tamakoshi River in the [[koshi-basin]]. T
 
 The page is a corridor overview rather than a complete project-by-project due-diligence record. Developer details, commissioning status, cost, hydrology, and evacuation risk vary across the individual projects and should be checked on the linked entity pages before analytical use.
 
-## Sources
-
-- [[jica-ipsdp-main-report-vol2]]
 ## Related
 
 - [[khimti-i]]
@@ -67,3 +64,7 @@ The page is a corridor overview rather than a complete project-by-project due-di
 - [[khimti-dhalkebar-corridor]]
 - [[koshi-basin]]
 - [[upper-tamakoshi]]
+
+## Sources
+
+- [[jica-ipsdp-main-report-vol2]]
