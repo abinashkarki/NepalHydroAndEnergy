@@ -2,7 +2,7 @@
 title: Khungri Solar Award (50 MW, Rolpa)
 type: entity
 created: 2026-04-23
-updated: 2026-12-01
+updated: 2026-12-02
 sources: [nea-solar-loi-2024]
 tags: [solar, khungri, rolpa, lumbini, tender, loi, ipp, substation, planned]
 generator: manual
@@ -101,7 +101,7 @@ Khungri is a **50 MW LoI-awarded solar project in Rolpa district**, selected in 
 
 - Interconnection substation (name as given in the solar record): Khungri
 
-_Source: `data/solar_project_specs.csv`; not matched to a row in the substation registry._
+_Source: the solar project registry record; not matched to a row in the substation registry._
 
 <!-- generated:grid:end -->
 

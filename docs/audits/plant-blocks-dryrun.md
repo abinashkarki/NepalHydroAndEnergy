@@ -8,13 +8,13 @@ Plant pages scanned: 149.
 
 | Block | Pages |
 |---|---:|
-| `status` | 148 |
+| `status` | 137 |
 | `owner` | 100 |
-| `grid` | 1 |
-| `performance` | 11 |
-| `timeline` | 30 |
-| `blockers` | 25 |
-| `hazards` | 11 |
+| `grid` | 21 |
+| `performance` | 10 |
+| `timeline` | 23 |
+| `blockers` | 17 |
+| `hazards` | 15 |
 | `specs` | 21 |
 
 ## Plant class distribution
@@ -35,42 +35,42 @@ Plant pages scanned: 149.
 |---|---|---|---|---|---|
 | [[andhi-khola]] | storage-candidate | status | — | — | — |
 | [[ankhu-khola]] | hydro-pipeline | status | — | — | — |
-| [[arun-3]] | hydro-pipeline | status, owner, timeline, blockers | — | — | — |
+| [[arun-3]] | hydro-pipeline | owner | — | — | — |
 | [[bagmati-nadi]] | hydro-operating | status, owner | — | — | — |
 | [[balephi]] | hydro-pipeline | status | — | — | — |
-| [[banke-block-2]] | solar | specs, status, owner | — | — | — |
+| [[banke-block-2]] | solar | — | — | specs, status, owner | — |
 | [[barahi-hydropower]] | — | — | — | — | — |
-| [[bel-chautara-solar]] | solar | specs, status, owner | — | — | — |
-| [[betan-karnali]] | hydro-pipeline | status, owner | — | — | — |
-| [[bheri-1]] | hydro-pipeline | status | — | — | — |
+| [[bel-chautara-solar]] | solar | — | — | specs, status, owner | — |
+| [[betan-karnali]] | hydro-pipeline | owner | — | — | — |
+| [[bheri-1]] | hydro-pipeline | — | — | — | — |
 | [[bheri-2]] | hydro-pipeline | status | — | — | — |
 | [[bheri-4]] | hydro-pipeline | status | — | — | — |
-| [[bishnu-priya-nawalparasi]] | solar | specs, status, owner | — | — | — |
+| [[bishnu-priya-nawalparasi]] | solar | — | — | specs, status, owner | — |
 | [[budhi-gandaki-kha]] | hydro-pipeline | status | — | — | — |
 | [[budhi-gandaki-prok-khola]] | hydro-pipeline | status | — | — | — |
-| [[budhigandaki]] | storage-candidate | status, owner, timeline, blockers | — | — | — |
-| [[butwal-solar-ridi-8-5mwp]] | solar | specs, status, owner | — | — | — |
+| [[budhigandaki]] | storage-candidate | owner | — | — | — |
+| [[butwal-solar-ridi-8-5mwp]] | solar | — | — | specs, status, owner | — |
 | [[chainpur-seti]] | hydro-pipeline | status, owner, timeline, blockers | — | — | — |
-| [[chameliya-hydropower]] | hydro-operating | status, owner, performance | — | — | — |
-| [[chandranigahpur-solar]] | solar | specs, status, owner | — | — | — |
+| [[chameliya-hydropower]] | hydro-operating | status, owner, grid, performance | — | — | — |
+| [[chandranigahpur-solar]] | solar | — | — | specs, status, owner | — |
 | [[chera-1]] | storage-candidate | status | — | — | — |
-| [[chilime]] | hydro-operating | status, owner, hazards | — | — | — |
-| [[ddb-saurya]] | solar | specs, status, owner | — | — | — |
-| [[dhalkebar-solar-1mw]] | solar | specs, status, owner | — | — | — |
-| [[dhalkebar-solar-3mw]] | solar | specs, status, owner | — | — | — |
-| [[dharamnagar-solar-ii]] | solar | specs, status, owner | — | — | — |
-| [[dharamnagar-solar]] | solar | specs, status, owner | — | — | — |
+| [[chilime]] | hydro-operating | — | — | status, owner, grid, hazards | — |
+| [[ddb-saurya]] | solar | — | — | specs, status, owner | — |
+| [[dhalkebar-solar-1mw]] | solar | — | — | specs, status, owner | — |
+| [[dhalkebar-solar-3mw]] | solar | — | — | specs, status, owner | — |
+| [[dharamnagar-solar-ii]] | solar | — | — | specs, status, owner | — |
+| [[dharamnagar-solar]] | solar | — | — | specs, status, owner | — |
 | [[dordi-khola]] | hydro-operating | status, owner | — | — | — |
-| [[dudhkoshi-storage]] | storage-candidate | status, owner, timeline, blockers | — | — | — |
+| [[dudhkoshi-storage]] | storage-candidate | owner | — | — | — |
 | [[durbang-myagdi-khola]] | hydro-pipeline | status | — | — | — |
 | [[humla-karnali-1]] | hydro-pipeline | status | — | — | — |
 | [[humla-karnali-2]] | hydro-pipeline | status | — | — | — |
 | [[jagdulla]] | hydro-pipeline | status, owner, timeline, blockers | — | — | — |
-| [[jira-bhawani-sedawa]] | solar | specs, status, owner | — | — | — |
+| [[jira-bhawani-sedawa]] | solar | — | — | specs, status, owner | — |
 | [[kabeli-3]] | hydro-operating | status, owner | — | — | — |
 | [[kabeli-a]] | hydro-pipeline | status | — | — | — |
 | [[kabeli-b-1]] | hydro-operating | status, owner, timeline, blockers | — | — | — |
-| [[kali-gandaki-a]] | hydro-operating | status, owner, performance | — | — | — |
+| [[kali-gandaki-a]] | hydro-operating | status, owner, grid, performance | — | — | — |
 | [[kali-gandaki-kowan]] | hydro-pipeline | status | — | — | — |
 | [[kali-gandaki-upper]] | hydro-pipeline | status | — | — | — |
 | [[karnali-chisapani]] | storage-candidate | status | — | — | — |
@@ -80,84 +80,84 @@ Plant pages scanned: 149.
 | [[khani-khola-dolakha]] | hydro-pipeline | status | — | — | — |
 | [[khare]] | hydro-pipeline | status | — | — | — |
 | [[khimti-cascade]] | umbrella | status | — | — | — |
-| [[khimti-i]] | hydro-operating | status, owner, timeline | — | — | — |
+| [[khimti-i]] | hydro-operating | status, owner, grid, timeline | — | — | — |
 | [[khimti-ii]] | hydro-pipeline | status, owner | — | — | — |
-| [[khungri-solar-hybrid-50mw]] | solar | specs, status, grid | — | — | — |
+| [[khungri-solar-hybrid-50mw]] | solar | — | — | specs, status, grid | — |
 | [[kimathanka-arun]] | hydro-pipeline | status | — | — | — |
 | [[kokhajor-1]] | storage-candidate | status | — | — | — |
 | [[kulekhani-cascade]] | umbrella | status, owner | — | — | — |
-| [[kulekhani-i]] | storage-operating | status, owner, performance | — | — | — |
-| [[kulekhani-ii]] | hydro-operating | status, owner, performance | — | — | — |
+| [[kulekhani-i]] | storage-operating | status, owner, grid, performance | — | — | — |
+| [[kulekhani-ii]] | hydro-operating | status, owner, grid, performance | — | — | — |
 | [[kulekhani-iii]] | hydro-operating | status, owner, performance | — | — | — |
 | [[lantang-khola-reservoir]] | hydro-pipeline | status | — | — | — |
 | [[lapche-khola]] | hydro-pipeline | status, owner, timeline, blockers | — | — | — |
-| [[likhu-1]] | hydro-operating | status, owner, timeline, blockers | — | — | — |
-| [[likhu-2]] | hydro-operating | status, owner, timeline, blockers | — | — | — |
-| [[likhu-4]] | hydro-operating | status, owner | — | — | — |
+| [[likhu-1]] | hydro-operating | status, owner, grid, timeline, blockers | — | — | — |
+| [[likhu-2]] | hydro-operating | status, owner, grid, timeline, blockers | — | — | — |
+| [[likhu-4]] | hydro-operating | status, owner, grid | — | — | — |
 | [[likhu-cascade]] | umbrella | status | — | — | — |
-| [[likhu-khola-a]] | hydro-operating | status, owner | — | — | — |
+| [[likhu-khola-a]] | hydro-operating | status, owner, grid | — | — | — |
 | [[lower-badigad]] | storage-candidate | status | — | — | — |
 | [[lower-hewa]] | hydro-operating | status, owner | — | — | — |
 | [[lower-jhimruk]] | storage-candidate | status | — | — | — |
 | [[lower-likhu]] | hydro-operating | status, owner | — | — | — |
 | [[lower-modi-khola]] | hydro-operating | status, owner | — | — | — |
 | [[lower-solu]] | hydro-operating | status, owner | — | — | — |
-| [[madhya-bhotekoshi]] | hydro-operating | status, owner, performance, timeline, blockers | — | — | — |
-| [[madhya-marsyangdi]] | hydro-operating | status, owner, performance | — | — | — |
+| [[madhya-bhotekoshi]] | hydro-operating | status, owner, grid, performance, timeline, blockers | — | — | — |
+| [[madhya-marsyangdi]] | hydro-operating | status, owner, grid, performance | — | — | — |
 | [[madi]] | storage-candidate | status | — | — | — |
 | [[madme-khola]] | hydro-operating | status, owner | — | — | — |
-| [[mai]] | hydro-operating | status, owner | — | — | — |
+| [[mai]] | hydro-operating | — | — | status, owner, grid | — |
 | [[marsyangdi-besi]] | hydro-pipeline | status | — | — | — |
-| [[marsyangdi]] | hydro-operating | status, owner, performance | — | — | — |
+| [[marsyangdi]] | hydro-operating | status, owner, grid, performance | — | — | — |
 | [[mathillo-thulo-khola-a]] | hydro-operating | status, owner | — | — | — |
 | [[mewa-khola-hydropower-project]] | hydro-operating | status, owner | — | — | — |
 | [[middle-tamor]] | hydro-operating | status, owner, timeline, blockers | — | — | — |
-| [[mithila-solar-dhanusha-10mwp]] | solar | specs, status, owner | — | — | — |
-| [[morang-utility-solar]] | solar | specs, status, owner | — | — | — |
+| [[mithila-solar-dhanusha-10mwp]] | solar | — | — | specs, status, owner | — |
+| [[morang-utility-solar]] | solar | — | — | specs, status, owner | — |
 | [[mristi-khola]] | hydro-operating | status, owner, blockers | — | — | — |
-| [[mugu-karnali-storage]] | storage-candidate | status, owner, timeline, blockers | — | — | — |
+| [[mugu-karnali-storage]] | storage-candidate | owner, hazards | — | — | — |
 | [[nalsyau-gad]] | storage-candidate | status | — | — | — |
 | [[naumure-w-rapti]] | storage-candidate | status | — | — | — |
 | [[nilgiri-khola-ii]] | hydro-operating | status, owner, timeline, blockers | — | — | — |
 | [[nilgiri-khola]] | hydro-operating | status, owner | — | — | — |
 | [[nyadi-khola]] | hydro-operating | status, owner | — | — | — |
-| [[pancheshwar]] | storage-candidate | status, owner, timeline, blockers | — | — | — |
-| [[phukot-karnali]] | hydro-pipeline | status, owner | — | — | — |
-| [[pratappur-solar]] | solar | specs, status, owner | — | — | — |
+| [[pancheshwar]] | storage-candidate | owner, timeline | — | — | — |
+| [[phukot-karnali]] | hydro-pipeline | owner | — | — | — |
+| [[pratappur-solar]] | solar | — | — | specs, status, owner | — |
 | [[rahughat-mangale]] | hydro-operating | status, owner | — | — | — |
 | [[rahughat]] | hydro-pipeline | status, owner, timeline, blockers | — | — | — |
-| [[ramgram-solar]] | solar | specs, status, owner | — | — | — |
-| [[raniyapur-block-1]] | solar | specs, status, owner | — | — | — |
+| [[ramgram-solar]] | solar | — | — | specs, status, owner | — |
+| [[raniyapur-block-1]] | solar | — | — | specs, status, owner | — |
 | [[rasuwa-bhotekoshi]] | hydro-pipeline | status, owner, hazards | — | — | — |
 | [[rasuwagadhi]] | hydro-operating | status, owner, timeline, blockers, hazards | — | — | — |
 | [[sagu-khola]] | hydro-operating | status, owner | — | — | — |
 | [[sahas-urja]] | hydro-operating | status, owner | — | — | — |
 | [[sanjen-khola]] | hydro-operating | status, owner, hazards | — | — | — |
-| [[sanjen]] | hydro-operating | status, owner, timeline, hazards | — | — | — |
+| [[sanjen]] | hydro-operating | status, owner, grid, timeline, hazards | — | — | — |
 | [[seti-khola-kaski]] | hydro-operating | status, owner | — | — | — |
-| [[shivasatakshi-jhapa]] | solar | specs, status, owner | — | — | — |
-| [[simara-solar]] | solar | specs, status, owner | — | — | — |
+| [[shivasatakshi-jhapa]] | solar | — | — | specs, status, owner | — |
+| [[simara-solar]] | solar | — | — | specs, status, owner | — |
 | [[singati-khola-hydropower-project]] | hydro-operating | status, owner | — | — | — |
-| [[solar-energy-lalitpur]] | solar | specs, status, owner | — | — | — |
-| [[solu]] | hydro-operating | status, owner, timeline | — | — | — |
-| [[som-radha-krishna]] | solar | specs, status, owner | — | — | — |
+| [[solar-energy-lalitpur]] | solar | — | — | specs, status, owner | — |
+| [[solu]] | hydro-operating | status, owner, grid, timeline | — | — | — |
+| [[som-radha-krishna]] | solar | — | — | specs, status, owner | — |
 | [[sun-koshi-no-3]] | storage-candidate | status | — | — | — |
 | [[super-dordi-kha-hydropower-project]] | hydro-operating | status, owner, timeline, blockers | — | — | — |
 | [[super-madi]] | hydro-operating | status, owner, timeline | — | — | — |
 | [[super-mai-a]] | hydro-pipeline | status | — | — | — |
 | [[super-mai]] | hydro-pipeline | status | — | — | — |
 | [[super-nyadi-hydropower-project]] | hydro-pipeline | status | — | — | — |
-| [[super-tamor]] | hydro-pipeline | status, owner | — | — | — |
+| [[super-tamor]] | hydro-pipeline | status, owner, hazards | — | — | — |
 | [[super-trishuli]] | hydro-pipeline | status, owner | — | — | — |
 | [[surke-dudhkoshi]] | hydro-pipeline | status | — | — | — |
 | [[tamakoshi-3]] | hydro-pipeline | status | — | — | — |
 | [[tamakoshi-v]] | hydro-pipeline | status, owner, timeline, blockers | — | — | — |
 | [[tamor-storage]] | storage-candidate | status | — | — | — |
-| [[tanahu-hydropower]] | storage-candidate | status, owner, timeline, blockers | — | — | — |
+| [[tanahu-hydropower]] | storage-candidate | owner | — | — | — |
 | [[thulo-khola]] | hydro-operating | status, owner | — | — | — |
 | [[trishuli-cascade]] | umbrella | status | — | — | — |
 | [[trishuli-galchhi]] | hydro-pipeline | status, hazards | — | — | — |
-| [[trishuli]] | hydro-operating | status, owner, performance, hazards | — | — | — |
+| [[trishuli]] | hydro-operating | status, owner, grid, performance, hazards | — | — | — |
 | [[upper-arun]] | hydro-pipeline | status, owner, timeline | — | — | — |
 | [[upper-balephi-a]] | hydro-operating | status, owner | — | — | — |
 | [[upper-bhotekoshi]] | hydro-operating | status, owner | — | — | — |
@@ -166,19 +166,19 @@ Plant pages scanned: 149.
 | [[upper-chameliya]] | hydro-operating | status, owner | — | — | — |
 | [[upper-dordi-a]] | hydro-operating | status, owner | — | — | — |
 | [[upper-kalangad]] | hydro-operating | status, owner | — | — | — |
-| [[upper-karnali]] | hydro-pipeline | status, owner, timeline, blockers | — | — | — |
+| [[upper-karnali]] | hydro-pipeline | owner | — | — | — |
 | [[upper-khudi]] | hydro-pipeline | status | — | — | — |
 | [[upper-lapche-khola]] | hydro-pipeline | status | — | — | — |
 | [[upper-madi]] | hydro-operating | status, owner | — | — | — |
-| [[upper-marsyangdi-a]] | hydro-operating | status, owner | — | — | — |
+| [[upper-marsyangdi-a]] | hydro-operating | status, owner, hazards | — | — | — |
 | [[upper-modi-a]] | hydro-pipeline | status, timeline, blockers | — | — | — |
 | [[upper-myagdi]] | hydro-pipeline | status | — | — | — |
 | [[upper-nyasim-khola]] | hydro-pipeline | status | — | — | — |
 | [[upper-rahughat]] | hydro-operating | status, owner | — | — | — |
-| [[upper-tamakoshi]] | hydro-operating | status, owner, performance, timeline, blockers, hazards | — | — | — |
-| [[upper-tamor]] | hydro-pipeline | status, owner, timeline, blockers | — | — | — |
+| [[upper-tamakoshi]] | hydro-operating | — | — | owner, grid, hazards | — |
+| [[upper-tamor]] | hydro-pipeline | status, owner, timeline, blockers, hazards | — | — | — |
 | [[upper-trishuli-1]] | hydro-pipeline | status, owner, timeline, hazards | — | — | — |
-| [[upper-trishuli-3a]] | hydro-operating | status, owner, performance, hazards | — | — | — |
-| [[upper-trishuli-3b]] | hydro-pipeline | status, owner, timeline, blockers, hazards | — | — | — |
+| [[upper-trishuli-3a]] | hydro-operating | status, owner, grid, performance, hazards | — | — | — |
+| [[upper-trishuli-3b]] | hydro-pipeline | status, owner, grid, timeline, blockers, hazards | — | — | — |
 | [[uttarganga-storage]] | hydro-pipeline | status | — | — | — |
 | [[west-seti]] | storage-candidate | status, owner | — | — | — |

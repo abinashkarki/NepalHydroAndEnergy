@@ -2,7 +2,7 @@
 title: Mai
 type: entity
 created: 2026-04-20
-updated: 2026-12-01
+updated: 2026-12-02
 sources: [doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, operating, ilam]
 images: []
@@ -61,11 +61,21 @@ page_quality: record
 ### Ownership
 
 - Owner / developer: Sanima Mai Hydropower Limited
-- Company slug: `sanima-mai-hydropower-limited`
-
-_Grouped by `owner_company_slug`._
 
 <!-- generated:owner:end -->
+
+<!-- generated:grid:start -->
+
+### Grid evacuation
+
+| Substation | kV | Line / corridor | Basis | Source |
+|---|---|---|---|---|
+| Damak | 132 | Damak-Godak 132 kV, first section commissioned 2072 — [[damak-godak-phidim-132kv]] | Stated in source | [[nea-transmission-annual-book-2077]] (Transmission Directorate, Damak-Godak section note, printed p.45) |
+| Godak | 132 | Damak-Godak 132 kV, first section commissioned 2072 — [[damak-godak-phidim-132kv]] | Stated in source | [[nea-transmission-annual-book-2077]] (Transmission Directorate, Damak-Godak section note, printed p.45) |
+
+_Connection points last checked 2026-12-02. Only connections stated in a cited source are shown._
+
+<!-- generated:grid:end -->
 
 ## Notes
 

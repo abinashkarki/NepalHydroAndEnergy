@@ -2,7 +2,7 @@
 title: Chilime
 type: entity
 created: 2026-04-20
-updated: 2026-12-01
+updated: 2026-12-02
 sources: [nea-transmission-annual-book-2077, nea-annual-report-fy2024-25, kathmandupost-bhotekoshi-flood-hydropower-damage-2026, kathmandupost-bhotekoshi-flood-tunnel-rescues-2026]
 tags: [project, operating, rasuwa]
 images:
@@ -105,11 +105,20 @@ page_quality: brief
 ### Ownership
 
 - Owner / developer: Chilime Hydropower Company Limited
-- Company slug: `chilime-hydropower-company-limited`
-
-_Grouped by `owner_company_slug`._
 
 <!-- generated:owner:end -->
+
+<!-- generated:grid:start -->
+
+### Grid evacuation
+
+| Substation | kV | Line / corridor | Basis | Source |
+|---|---|---|---|---|
+| Trishuli P/S | 66 | Chilime P/S-Trishuli P/S, single circuit, 39 km | Stated in source | [[nea-annual-report-fy2025-26]] (Appendix, Existing High Voltage Transmission Lines, 66 kV list no. 1, printed p.199) |
+
+_Connection points last checked 2026-12-02. Only connections stated in a cited source are shown._
+
+<!-- generated:grid:end -->
 
 ## August 2026 Flood Damage
 
@@ -125,9 +134,9 @@ The Chilime group's subsidiary structure concentrates this exposure: Rasuwagadhi
 
 | Date | Hazard | Impact | Confidence | Source |
 |---|---|---|---|---|
-| 2026-08-30 | Flood (Aug 2026 register) | **severe** — NEA spokesperson: project buried. Company executive director: tunnel filled with mud and impossible to enter; tunnel and powerhouse damaged; rescue attempting rock-climbing team access. | confirmed_official | [[kathmandupost-bhotekoshi-flood-hydropower-damage-2026]], [[kathmandupost-bhotekoshi-flood-tunnel-rescues-2026]] |
+| 2026-08-30 (BS 2083-05-14) | Flood (Aug 2026 register) | **severe** — NEA spokesperson: project buried. Company executive director: tunnel filled with mud and impossible to enter; tunnel and powerhouse damaged; rescue attempting rock-climbing team access. | confirmed_official | [[kathmandupost-bhotekoshi-flood-hydropower-damage-2026]], [[kathmandupost-bhotekoshi-flood-tunnel-rescues-2026]] |
 
-_Sources: `data/flood_2026_08_impact_register.csv`, `data/infrastructure_hazard_events.csv`; GLOF lakes appear only where `glof_dangerous_lakes.csv` names this plant explicitly._
+_Sources: the 2026 flood impact register and the infrastructure hazard register._
 
 <!-- generated:hazards:end -->
 

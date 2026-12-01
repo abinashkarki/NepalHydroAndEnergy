@@ -109,8 +109,8 @@ treated as the final word when a newer filing differs.
 
 | Date | Hazard | Impact | Confidence | Source |
 |---|---|---|---|---|
-| 2026-11-25 | GLOF lake upstream (downstream on the river network; derived, HydroRIVERS) | ICIMOD-listed potentially dangerous lake Tsho Rolpa (Koshi/Tama Koshi, rank I); indicative river-network proximity, not a flood-routing result | high | [[icimod-glacial-lake-inventory-2020]] |
-| 2024-09-27 | Flood | Desander ponds, box culverts and surface control rooms damaged and a 220 kV evacuation tower destroyed; generation suspended for 88 days. Physical damage NPR 1.79 billion plus NPR 1.43 billion business-interruption loss. (outage 88 days; damage NPR 1790 m) | medium | [ShareSansar (30 Sep 2024) lists the plant among damaged projects; figures from wiki source ukhl-financials-generation-fy2079-82 (UKHL financials compilation)](https://www.sharesansar.com/index.php/newsdetail/floods-and-landslides-damage-20-hydropower-plants-disrupt-power-supply-in-nepal-2024-09-30) |
+| 2026-11-25 (BS 2083-08-09) | GLOF lake upstream (downstream on the river network; derived, HydroRIVERS) | ICIMOD-listed potentially dangerous lake Tsho Rolpa (Koshi/Tama Koshi, rank I); indicative river-network proximity, not a flood-routing result | high | [[icimod-glacial-lake-inventory-2020]] |
+| 2024-09-27 (BS 2081-06-11) | Flood | Desander ponds, box culverts and surface control rooms damaged and a 220 kV evacuation tower destroyed; generation suspended for 88 days. Physical damage NPR 1.79 billion plus NPR 1.43 billion business-interruption loss. (outage 88 days; damage NPR 1790 m) | medium | [ShareSansar (30 Sep 2024) lists the plant among damaged projects; figures from wiki source ukhl-financials-generation-fy2079-82 (UKHL financials compilation)](https://www.sharesansar.com/index.php/newsdetail/floods-and-landslides-damage-20-hydropower-plants-disrupt-power-supply-in-nepal-2024-09-30) |
 
 _Sources: the 2026 flood impact register and the infrastructure hazard register. Glacial-lake links are derived by tracing the river network downstream of each ICIMOD-listed lake (HydroRIVERS, 150 km) and are indicative only._
 
@@ -166,9 +166,6 @@ Commissioned in 2021 after roughly seven years of construction, Upper Tamakoshi 
 ### Ownership
 
 - Owner / developer: Upper Tamakoshi Hydropower Limited (NEA subsidiary)
-- Company slug: `upper-tamakoshi-hydropower-limited`
-
-_Grouped by `owner_company_slug`._
 
 <!-- generated:owner:end -->
 
