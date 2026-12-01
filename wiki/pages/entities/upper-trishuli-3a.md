@@ -3,7 +3,7 @@ title: Upper Trishuli 3A
 type: entity
 created: 2026-04-20
 updated: 2026-12-02
-sources: [nea-transmission-annual-book-2077, nea-annual-report-fy2024-25, kathmandupost-bhotekoshi-flood-tunnel-rescues-2026, doed-hydropower-registry, nea-annual-report-fy2025-26, kathmandupost-bhotekoshi-flood-hydropower-damage-2026]
+sources: [nea-transmission-annual-book-2077, nea-annual-report-fy2020-21, nea-annual-report-fy2023-24, nea-annual-report-fy2024-25, kathmandupost-bhotekoshi-flood-tunnel-rescues-2026, doed-hydropower-registry, nea-annual-report-fy2025-26, kathmandupost-bhotekoshi-flood-hydropower-damage-2026]
 tags: [project, operating, gandaki, rasuwa, nuwakot]
 images:
   - src: upper-trishuli-3a/nea2077-p002-img01.png
@@ -17,21 +17,19 @@ images:
     license: gov-permissive
     source_url: "../../../data/raw/corridor_tracing/nea/nea_transmission_annual_book_2077.pdf"
 generator: specs-refresh
-page_quality: brief
+page_quality: analysis
 ---
 
 # Upper Trishuli 3A
 
 ## Summary
 
-Upper Trishuli 3A is a 60 MW operating NEA run-of-river plant on the Trishuli, with NEA generation data showing performance below its high design-energy assumption.
+**Upper Trishuli 3A is NEA's 60 MW run-of-river plant on the Trishuli, in service since 2019, and its best recent years (FY 2022/23 and FY 2023/24) delivered 89.3% and 87.2% of its 489.76 GWh design energy, with 80.0% (391.90 GWh) in FY 2025/26.** In several months its output reaches 99% of what two 30 MW units can produce, so the cap on its energy is the machines and their availability, not the river. The design energy needs a load factor of about 93%, which no year has come near. The plant was hit by the 8 July 2025 glacial-lake flood and was reported severely damaged, with workers trapped in its underground powerhouse, in the 26 August 2026 flood. The earlier page's explanation of the shortfall as a failed hydrology assumption does not fit the monthly data.
 
 <figure class="wiki-inline-figure">
   <img src="../assets/images/upper-trishuli-3a/nea2425-p023-img01.png" alt="Lifting of upper bracket during overhauling">
   <figcaption>Lifting of upper bracket during overhauling</figcaption>
 </figure>
-
-60 MW · operating · on the Trishuli · in Rasuwa and Nuwakot districts.
 
 <!-- generated:status:start -->
 
@@ -94,7 +92,7 @@ _Connection points last checked 2026-12-02. Only connections stated in a cited s
 
 <!-- generated:grid:end -->
 
-## Specifications (NEA FY 2081/82)
+### Specifications (NEA FY 2081/82)
 
 Upper Trishuli 3A is NEA's **second-largest plant by annual design energy**
 (489.76 GWh) despite only 60 MW of installed capacity — a reflection of the
@@ -128,69 +126,6 @@ replacements. SCADA systems and communication links were restored with
 sensor and PLC upgrades, and pre-monsoon civil works included concrete
 repairs and gabion spur construction near the tailrace.
 
-## The 73% Problem — Why Design Energy Fails Here
-
-At **72.7% of design generation**, Upper Trishuli 3A has the lowest
-design-performance ratio in NEA's large-plant fleet alongside Chameliya
-(77.3%). Compare:
-
-| Plant | MW | % of Design (FY 2081/82) | Type |
-|---|---|---|---|
-| Middle Marsyangdi | 70 | **107.6%** | PROR, glacier-fed |
-| Kali Gandaki A | 144 | 102.5% | PROR with pondage |
-| Marsyangdi | 69 | 97.0% | PROR |
-| Chameliya | 30 | 77.3% | PROR, major construction failure |
-| **Upper Trishuli 3A** | **60** | **72.7%** | **ROR, high-design-energy** |
-
-The 489.76 GWh design figure is aggressive for a 60 MW plant — it implies
-a plant load factor of ~93%, which would place it among the highest PLFs
-in the global hydro fleet. At 356 GWh actual, the PLF is ~68% — still
-respectable for a RoR plant but dramatically below the design assumption.
-
-This is the [[q-design-discharge]] problem at NEA scale. A plant built
-on 70% POE hydrology with a 93% PLF design has almost no margin for
-actual seasonal variability. The 17% year-over-year decline (FY 2080/81
-to 2081/82) suggests the hydrology assumption was tested and failed.
-
-## The Flood Event — Climate-Resilience in Real Time
-
-On the morning of **2081/03/24 at approximately 4:30 AM**, a sudden flood
-caused by intense rainfall in the upper catchment sent uncontrolled water
-and debris into the dam premises. Because there was no early warning
-system, several key structures were affected before operators could
-respond.
-
-**Damage summary:**
-- Diversion Radial Gate-1: ~1.5 m of lower gate skin plate detached;
-  control panel and hydraulic unit submerged
-- Gates 2, 3, and 4: structurally intact but currently inoperative due
-  to damaged hydraulic systems
-- Gate-2's pressure unit submerged; Gate-3's hydraulic cylinder broken
-- Stoplog gantry crane and lifting mechanism damaged
-- Control building, piers, staff quarters, and operating platforms
-  impacted by debris and silt deposition
-- Gate operating panels, motors, and sensors submerged
-
-No human casualties were reported. But the event is a real-world test of
-what Nepal's RoR fleet faces as rainfall intensity increases in the
-Himalayan catchment. The missing early warning system — flagged in the
-NEA's own incident report — is the operational gap that climate-resilient
-design would need to close across the fleet. See [[glof-risk]] and
-[[buildability]] for the broader infrastructure-resilience context.
-
-### August 2026 — workers trapped in the underground powerhouse
-
-The 26 August 2026 Bhote Koshi avalanche flood hit the plant again, this
-time far more severely: the Ministry of Energy described a special
-operation to reach the underground powerhouse after the cable-tunnel
-entrance was buried, with NEA's acting managing director citing 40–45
-people unaccounted and the Army drilling through debris with technical
-teams. See [[kathmandupost-bhotekoshi-flood-tunnel-rescues-2026]] and
-[[bhotekoshi-trishuli-flood-2026]]. The contrast with the 2025 event is
-instructive: headworks damage alone left operators able to respond, while
-a burial event severs the access path that rescue — and recovery — depend
-on.
-
 <!-- generated:performance:start -->
 
 ## Performance / Timeline
@@ -213,6 +148,19 @@ on.
 
 <!-- generated:performance:end -->
 
+### Reading the record
+
+The generated table above gives the full series. Three points need reading beyond it. FY 2018/19 (16.19 GWh) is pre-commissioning test generation, since the DoED COD is 2076-05-13 BS (about 30 August 2019). FY 2021/22 (172.75 GWh, 35.3% of design) is the lowest full year and its cause is not in the sources. FY 2024/25 (355.97 GWh) fell 17% from the year before and was the year of NEA's first in-house overhaul of both units. Cumulative generation reached 2,781.04 GWh by the end of FY 2082/83 ([[nea-annual-report-fy2025-26]]).
+
+**The output is capped by the machines.** Two 30 MW units can produce at most about 43.2 GWh in a 30-day month. In FY 2082/83 NEA's monthly table shows 41.72, 42.53, 42.89 and 42.39 GWh in Mangsir, Poush, Baishak and Jestha, which is 95-99% of that ceiling ([[nea-annual-report-fy2025-26]]; the percentages are our arithmetic). Dry months such as Magh and Falgun (34.3 and 30.1 GWh) are lower, but the monsoon months do not exceed the ceiling either. A design energy of 489.76 GWh from 60 MW needs an average load of 93%, so reaching it would require running at full capacity with almost no outage all year. No year has done that. The best, FY 2022/23, delivered 89.3%.
+
+**The earlier "failed hydrology" reading.** The previous text on this page took the 17% fall in FY 2024/25 as evidence that the plant's 70% probability-of-exceedance hydrology had been "tested and failed". Two things count against that. A 70% exceedance design basis is a dependable-flow assumption, not an aggressive one. And NEA's own report for that year lists the first in-house overhaul of both units, with draft tube gate, inlet valve and head cover repairs, radial-gate maintenance and SCADA restoration, which take capacity out of service ([[nea-annual-report-fy2024-25]]). The data cannot separate outages from low water; they show that the plant is limited by what the two units can deliver.
+
+**Targets.** NEA's FY 2024/25 report gives 78% of target for the plant; in FY 2025/26 the plant delivered 106.38% of target ([[nea-annual-report-fy2025-26]]), which implies a target of about 368 GWh (our arithmetic), well below design energy. NEA is planning around about 75% of design.
+
+**Unexplained years.** Output in FY 2020/21 and especially FY 2021/22 (172.75 GWh) is far below the later years. The wiki's sources do not say why. Possible causes such as a 2021 flood, an outage or a gate problem are not documented here and are not assumed.
+
+
 <!-- generated:hazards:start -->
 
 ## Blockers & Risks
@@ -228,30 +176,56 @@ _Sources: the 2026 flood impact register and the infrastructure hazard register.
 
 <!-- generated:hazards:end -->
 
-## Significance — NEA's Highest-Design-Energy RoR Asset
+### The July 2025 flood
 
-Upper Trishuli 3A's design energy (489.76 GWh from 60 MW) reflects
-what the Trishuli River basin can deliver: reliable, year-round baseflow
-from a catchment that drains the Langtang-Helambu massif. At 356 GWh
-actual, it still delivers more energy per MW than any other NEA RoR
-plant — a function of basin hydrology, not engineering superiority.
+NEA's FY 2024/25 report describes a sudden flood at about 4:30 a.m. on 24 Asar, "2081" in the printed text, caused by intense rainfall in the upper catchment, which sent uncontrolled water and debris into the dam premises with no early warning. It damaged the deck and control room. The damage listed was:
 
-But the plant also shows that no RoR asset, regardless of basin
-quality, can guarantee its design energy. The 489.76 GWh target is the
-high-end assumption; 356 GWh is reality. The gap between them is the
-structural reason Nepal's RoR-heavy fleet cannot close the
-[[seasonal-mismatch]] without storage — even in its best basins.
+- Diversion Radial Gate-1: about 1.5 m of the lower gate skin plate detached; control panel and hydraulic unit submerged
+- Gates 2, 3 and 4: structurally intact but inoperative because of damaged hydraulic systems (Gate-2's pressure unit submerged, Gate-3's hydraulic cylinder broken)
+- Stoplog gantry crane and lifting mechanism damaged
+- Control building, piers, staff quarters and operating platforms hit by debris and silt; gate operating panels, motors and sensors submerged
+
+No casualties were reported. The printed year (2081 BS, 8 July 2024) sits in the previous fiscal year, but the same NEA report calls the Bhotekoshi flood that damaged Trishuli 3A and Rasuwagadhi "recent", and NEA's later reports date the Rasuwa flash flood to 8 July 2025 (24 Asar 2082). The wiki therefore reads the date as 8 July 2025, an inference. It fits the monthly data: FY 2082/83 shows no generation in Shrawan (from mid-July 2025) and 19.2 GWh in Bhadra, then full output. NEA's FY 2025/26 report lists restoration of the hydraulic systems of all three headworks radial gates after the flash flood, and installation of flushing-gate hoists and automatic flushing for the desander and head pond. The lost output is roughly 65 GWh: about 42 GWh for Shrawan plus about 23 GWh of shortfall in Bhadra against a typical 42 GWh month (our arithmetic).
+
+### August 2026: workers trapped in the underground powerhouse
+
+The 26 August 2026 Bhote Koshi avalanche flood hit the plant again, far more severely: the Ministry of Energy described a special operation to reach the underground powerhouse after the cable-tunnel entrance was buried, with NEA's acting managing director citing 40-45 people unaccounted and the Army drilling through debris with technical teams. See [[kathmandupost-bhotekoshi-flood-tunnel-rescues-2026]] and [[bhotekoshi-trishuli-flood-2026]]. Headworks damage in 2025 left operators able to respond; a burial event severs the access path that rescue and recovery depend on. No source in the wiki gives the plant's condition, loss figures or restart plan after August 2026.
+
+| Risk | Evidence |
+|---|---|
+| Corridor flood hazard | Three events in 26 months on the Bhote Koshi-Trishuli corridor ([[bhotekoshi-trishuli-flood-2026]]) |
+| Early-warning gap | NEA's own incident report records no early warning in the 2025 event |
+| Machine ceiling | Output capped at 95-99% of 60 MW in many months, so outages cost energy directly |
+| Ageing of control systems | FY 2025/26 work on PLC reprogramming, gate hydraulics and flushing automation |
+
+
+## Significance
+
+Upper Trishuli 3A is NEA's second-largest plant by design energy (489.76 GWh from 60 MW), a reflection of the Trishuli's high and steady discharge. Its design energy per MW (8.2 GWh) is the highest of NEA's plants, but its delivered energy per MW is in the middle of the group: 391.90 GWh from 60 MW in FY 2025/26 is about 6.5 GWh per MW, against about 6.8 for Marsyangdi, 6.5 for Middle Marsyangdi and 6.0 for Kali Gandaki A (our arithmetic from the generation table). The river supports a high load factor; the machines limit it.
+
+The plant is also the wiki's example of how design energy figures can be set at a level that implies an unreachable load factor. A design number is not a promise, but it shapes how plant performance is read: Upper Trishuli 3A looks like a weak performer at 72.7-89.3% of design in its recent years, yet it delivers about as much energy per MW as its NEA peers. See [[q-design-discharge]] and [[claim-mw-not-equal-value]].
+
+It also anchors the Trishuli corridor's flood problem. An underground powerhouse and a long cable tunnel proved a trap in August 2026 ([[buildability]]), and the headworks were damaged in July 2025. Even in its best basin, a run-of-river plant cannot close the [[seasonal-mismatch]] without storage.
 
 ## Limitations & Controversies
 
-The page corrects stale registry status using NEA operating data, but its analysis is still bounded by the FY 2024/25 annual-report snapshot and does not include a full hydrology series, post-flood recovery data, or independent engineering review of the early-warning gap.
+- **Design energy basis.** NEA's design energy is its own estimate; the 70% POE basis is as NEA states it. The wiki has no independent hydrology series for the site.
+- **Flood date.** NEA's FY 2024/25 text prints 2081/03/24; the wiki reads it as 8 July 2025 from corroborating NEA statements and the monthly data. This is an inference and the original wording should be checked.
+- **FY 2021/22 and FY 2020/21 unexplained.** The sources give no cause for the weak years.
+- **Outage versus water.** Output data cannot separate unit outages from low flow.
+- **Post-August 2026 status unknown.** The generated hazard block records the flood register's "severe" tier from 30 August 2026; no later damage or generation figure is in the wiki.
+- **Earlier ranking claims.** The statement that the plant had "the lowest design-performance ratio in the NEA large-plant fleet" was true only for FY 2081/82 and the comparison table has been removed; Chameliya and others vary by year.
 
 ## Related
 
-- [[q-design-discharge]] — why 72.7% of design is a structural signal
-- [[seasonal-mismatch]] — the system problem even a well-sited RoR cannot fix
+- [[q-design-discharge]] — design energy versus delivered energy
+- [[seasonal-mismatch]] — the system problem even a well-sited run-of-river plant cannot fix
 - [[buildability]] — how flood events test infrastructure resilience
-- [[glof-risk]] — the broader hazard context for Himalayan RoR headworks
+- [[glof-risk]] — the broader hazard context for Himalayan run-of-river headworks
+- [[bhotekoshi-trishuli-flood-2026]] — the August 2026 flood
+- [[trishuli-cascade]] — corridor concentration risk
+- [[rasuwagadhi]] — the plant destroyed by the same floods
+- [[madhya-marsyangdi]] and [[marsyangdi]] — NEA peaking plants with longer, steadier records
 - [[gandaki-basin]] — basin context; the Trishuli feeds the Narayani
 - [[run-of-river-hydropower]]
 
