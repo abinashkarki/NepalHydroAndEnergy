@@ -2,7 +2,7 @@
 title: Mai
 type: entity
 created: 2026-04-20
-updated: 2026-11-24
+updated: 2026-12-01
 sources: [doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, operating, ilam]
 images: []
@@ -60,6 +60,8 @@ page_quality: record
 > where public sources are strong enough; the specification table is
 > maintained from the registry.
 
-## See also
+## Related
 
 - [[run-of-river-hydropower]]
+- [[care-ratings-sanima-mai|CARE Ratings Nepal: Sanima Mai Hydropower credit assessments]] (22 MW plant generation vs contract, FY 2076/77 to 2079/80)
+- [[q-design-discharge]]

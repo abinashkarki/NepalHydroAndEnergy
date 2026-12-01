@@ -108,7 +108,7 @@ transmission through.
 
 Sanima Middle Tamor Hydropower Ltd (formerly Tamor Sanima Energy Pvt. Ltd.) is
 the project SPV, backed by the Sanima Group — one of Nepal's largest private
-hydropower developers. Sanima's growing portfolio includes [[sanima-mai]]
+hydropower developers. Sanima's growing portfolio includes [[mai]]
 (22 MW), which has published Q40 design discharge data used in the
 [[q-design-discharge]] analysis.
 
@@ -140,7 +140,7 @@ The current page is strongest on licence and stranded-generation context from NE
 
 ## See also
 
-- [[sanima-mai]] — 22 MW Sanima Group operating asset with Q40 data
+- [[mai]] — 22 MW Sanima Group operating asset with Q40 data
 - [[q-design-discharge]] — design discharge methodology and Sanima Mai data
 - [[buildability]] — transmission planning failure as structural IPP risk
 - [[stranded-generation]] — the grid evacuation bottleneck problem
