@@ -2,7 +2,7 @@
 title: Upper Tamakoshi
 type: entity
 created: 2026-04-14
-updated: 2026-12-01
+updated: 2026-12-02
 reviewed: 2026-11-04
 review_due: 2027-02-04
 as_of: 2026-07-10
@@ -63,19 +63,6 @@ images:
 
 Nepal's **largest operating hydropower plant** at 456 MW. Located on the Tama Koshi River in Dolakha district. Commissioned in 2021.
 
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Hydro · operating
-
-**Provenance**
-
-- Project specs: NEA Annual Report FY 2025/26 (UTKHPL section, p.101); UKHLL filings; as of 2026-11-24
-- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
-
 ## Current Status and Performance Provenance
 
 **As of 10 July 2026:** operating. UTKHPL published combined annual
@@ -90,14 +77,17 @@ treated as the final word when a newer filing differs.
 | Delivery | Operating; 456 MW | Structured project registry and UTKHPL disclosures |
 | Financial reporting | Third-quarter FY 2082/83 report published | 13 May 2026 |
 | Annual reporting | FY 2079/80 and FY 2080/81 annual reports published | 6 Apr 2026 |
+| Registry status | Operating; DoED operating record (DoED table updated 2026-07-02, exact name match) | Project registry overlay |
 | Expansion | Rolwaling diversion milestone and contribution require current project-company verification | Monitoring gap |
 
 ## Recent Updates
 
 | Date | Update | Source |
 |---|---|---|
+| 16 Jul 2026 | FY 2082/83 delivered energy of 2,388.02 GWh reported, up from 1,527.77 GWh in FY 2081/82 | [NEA Annual Report FY 2025/26](https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf) |
 | 13 May 2026 | FY 2082/83 third-quarter financial report published | [UTKHPL project updates](https://utkhpl.org.np/) |
 | 6 Apr 2026 | Sixteenth and seventeenth annual reports published | [UTKHPL annual reports](https://utkhpl.org.np/annual-reports/) |
+| 10 Jul 2025 | All Rolwaling Khola (RKHEP) works suspended; the 456 MW plant itself remains operating | [NEA Annual Report FY 2025/26](https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf) |
 
 ## Blockers & Risks
 
@@ -112,6 +102,19 @@ treated as the final word when a newer filing differs.
 > conflict with the April–May 2026 company filings, the newer primary filing
 > should control and the discrepancy should be logged rather than silently
 > averaged.
+
+<!-- generated:hazards:start -->
+
+### Hazard exposure
+
+| Date | Hazard | Impact | Confidence | Source |
+|---|---|---|---|---|
+| 2026-11-25 | GLOF lake upstream (downstream on the river network; derived, HydroRIVERS) | ICIMOD-listed potentially dangerous lake Tsho Rolpa (Koshi/Tama Koshi, rank I); indicative river-network proximity, not a flood-routing result | high | [[icimod-glacial-lake-inventory-2020]] |
+| 2024-09-27 | Flood | Desander ponds, box culverts and surface control rooms damaged and a 220 kV evacuation tower destroyed; generation suspended for 88 days. Physical damage NPR 1.79 billion plus NPR 1.43 billion business-interruption loss. (outage 88 days; damage NPR 1790 m) | medium | [ShareSansar (30 Sep 2024) lists the plant among damaged projects; figures from wiki source ukhl-financials-generation-fy2079-82 (UKHL financials compilation)](https://www.sharesansar.com/index.php/newsdetail/floods-and-landslides-damage-20-hydropower-plants-disrupt-power-supply-in-nepal-2024-09-30) |
+
+_Sources: the 2026 flood impact register and the infrastructure hazard register. Glacial-lake links are derived by tracing the river network downstream of each ICIMOD-listed lake (HydroRIVERS, 150 km) and are indicative only._
+
+<!-- generated:hazards:end -->
 
 ## Specifications
 
@@ -169,7 +172,19 @@ _Grouped by `owner_company_slug`._
 
 <!-- generated:owner:end -->
 
-## Generation Performance (FY 2079/80 – 2081/82)
+<!-- generated:grid:start -->
+
+### Grid evacuation
+
+| Substation | kV | Line / corridor | Basis | Source |
+|---|---|---|---|---|
+| New Khimti | 220 | Gongar-New Khimti, double circuit, 47 km | Stated in source | [[nea-annual-report-fy2025-26]] (Upper Tamakoshi Hydropower Limited profile, printed p.101) |
+
+_Connection points last checked 2026-12-02. Only connections stated in a cited source are shown._
+
+<!-- generated:grid:end -->
+
+## Generation Performance (FY 2079/80 – 2082/83)
 
 Three years of actual dispatch data now confirm that Upper Tamakoshi's turbines and
 hydrology are broadly performing as designed — the financial crisis is a balance-sheet
@@ -180,8 +195,9 @@ problem, not an engineering one.
 | FY 2079/80 | 2,281 | **1,945.83** | **85.3%** | First stable operating year |
 | FY 2080/81 | 2,281 | **2,058.36** | **90.2%** | Peak production — best year to date |
 | FY 2081/82 | 2,281 | **1,529.07** | **67.0%** | 88-day forced shutdown (Sep 2024 flood) |
+| FY 2082/83 | 2,281 | **2,388.02** | **104.7%** | Full recovery after the 2024 flood; above design energy (implied PLF 59.8%) |
 
-Source: UKHLL audited accounts; NEA Annual Report FY 2081/82; ICRA Nepal credit assessments.
+Source: UKHLL audited accounts; NEA Annual Report FY 2081/82; ICRA Nepal credit assessments; FY 2082/83 from [[nea-annual-report-fy2025-26]] (UTKHPL section, printed p.101; design energy 2,281 GWh at printed p.100). The same report gives 2,058.37 GWh for FY 2080/81 and 1,527.77 GWh for FY 2081/82; both differ from the figures above by under 0.1%.
 
 > [!important] **Previous generation estimate corrected.**
 > Earlier versions of this page estimated FY 2079/80 generation at ~1,340 GWh (~59%
@@ -244,66 +260,6 @@ as a transmission asset rather than a generation asset.
 > basins. See [[glof-risk]] and [[buildability]].
 
 Full dual-desander operations were not restored until mid-2025.
-
-<!-- generated:performance:start -->
-
-## Performance / Timeline
-
-### Performance
-
-| Fiscal year | Design (GWh) | Delivered (GWh) | % of design | Implied PLF | Source |
-|---|---|---|---|---|---|
-| FY 2022/23 (2079/80 BS) | 2,281 | 1,945.83 | 85.3% | 48.7%* | [[nea-annual-report-fy2025-26]] |
-| FY 2023/24 (2080/81 BS) | 2,281 | 2,058.37 | 90.2% | 51.5%* | [[nea-annual-report-fy2025-26]] |
-| FY 2024/25 (2081/82 BS) | 2,281 | 1,527.77 | 67.0% | 38.2%* | [[nea-annual-report-fy2025-26]] |
-| FY 2025/26 (2082/83 BS) | 2,281 | 2,388.02 | 104.7% | 59.8%* | [[nea-annual-report-fy2025-26]] |
-
-- \* PLF computed from delivered GWh and installed MW over 8,760 h; source rows without a stated PLF.
-- Locators: FY 2022/23, 2024/25, 2025/26: NEA FY2025/26 report PDF p.111 (printed p.101), UTKHPL section: delivered energy by fiscal year; design energy 2,281 GWh at PDF p.110 (printed p.100) · FY 2023/24: NEA FY2025/26 report PDF p.111 (printed p.101), UTKHPL section: delivered energy by fiscal year; design energy 2,281 GWh at PDF p.110 (printed p.100); revenue: UTKHPL FY2079/80–2080/81 annual report statements via utkhpl-disclosures-2026
-
-_Sources: `data/plant_annual_generation.csv`, `data/nepse_hydro_performance.csv`._
-
-<!-- generated:performance:end -->
-
-<!-- generated:timeline:start -->
-
-### Timeline
-
-| Date | Event | Status after | Source | Confidence |
-|---|---|---|---|---|
-| 2026-07-16 | **FY 2082/83 delivered energy 2,388.02 GWh** (operations) — UTKHPP delivered 2,388.02 GWh to NEA in FY 2082/83, up from 1,527.77 GWh in FY 2081/82. | operating | [NEA Annual Report FY 2025/26 (A Year in Review)](https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf) | high |
-| 2026-05-13 | **FY 2082/83 third-quarter financial report published** (disclosure) — UTKHPL published its third-quarter financial report, providing a current company disclosure for operating and financial monitoring. | operating | [Upper Tamakoshi Hydropower Limited project updates](https://utkhpl.org.np/) | high |
-| 2026-04-06 | **FY 2079/80 and 2080/81 annual reports published** (disclosure) — UTKHPL published its sixteenth and seventeenth annual reports covering the two fiscal years. | operating | [Upper Tamakoshi Hydropower Limited annual reports](https://utkhpl.org.np/annual-reports/) | high |
-| 2025-07-10 | **Rolwaling Khola works suspended** (construction) — NEA reports all Rolwaling Khola (RKHEP) works have been suspended since 10 July 2025; the 456 MW plant itself remains operating. | operating | [NEA Annual Report FY 2025/26 (A Year in Review)](https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf) | high |
-
-_Events last verified 2026-11-25. Source: `data/project_events.csv`._
-
-<!-- generated:timeline:end -->
-
-<!-- generated:blockers:start -->
-
-### Tracked blockers
-
-| Category | Status | Blocked milestone | Detail | Last verified | Source |
-|---|---|---|---|---|---|
-| construction | active | Rolwaling diversion integration | The timing, cost and operating contribution of the Rolwaling diversion require a current primary project milestone record. | 2026-07-10 | [Upper Tamakoshi Hydropower Limited project updates](https://utkhpl.org.np/) |
-| finance | monitoring | Sustained balance-sheet recovery | Current filings are needed to track debt service, insurance recovery, generation loss and the effect of restoration works; the blocker is monitoring-grade rather than a claim that the plant is non-operational. | 2026-05-13 | [Upper Tamakoshi Hydropower Limited project updates](https://utkhpl.org.np/) |
-
-_Source: `data/project_blockers.csv`._
-
-<!-- generated:blockers:end -->
-
-<!-- generated:hazards:start -->
-
-### Hazard exposure
-
-| Date | Hazard | Impact | Confidence | Source |
-|---|---|---|---|---|
-| 2024-09-27 | Flood | Desander ponds, box culverts and surface control rooms damaged and a 220 kV evacuation tower destroyed; generation suspended for 88 days. Physical damage NPR 1.79 billion plus NPR 1.43 billion business-interruption loss. (outage 88 days; damage NPR 1790 m) | medium | [ShareSansar (30 Sep 2024) lists the plant among damaged projects; figures from wiki source ukhl-financials-generation-fy2079-82 (UKHL financials compilation)](https://www.sharesansar.com/index.php/newsdetail/floods-and-landslides-damage-20-hydropower-plants-disrupt-power-supply-in-nepal-2024-09-30) |
-
-_Sources: `data/flood_2026_08_impact_register.csv`, `data/infrastructure_hazard_events.csv`; GLOF lakes appear only where `glof_dangerous_lakes.csv` names this plant explicitly._
-
-<!-- generated:hazards:end -->
 
 ## Significance
 

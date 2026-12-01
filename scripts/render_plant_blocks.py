@@ -324,6 +324,8 @@ class Context:
     solar: dict
     plant_class: str
     status: str
+    hand_topics: dict = field(default_factory=dict)
+    skip: set = field(default_factory=set)
 
 
 FRONT_RE = re.compile(r"\A---\n(.*?)\n---", re.DOTALL)
@@ -333,7 +335,7 @@ def parse_front(text: str) -> dict[str, str]:
     m = FRONT_RE.match(text)
     front = m.group(1) if m else ""
     out: dict[str, str] = {}
-    for key in ("title", "generator", "tags"):
+    for key in ("title", "generator", "tags", "plant_blocks_skip"):
         mm = re.search(rf"^{key}:\s*(.+?)\s*$", front, re.MULTILINE)
         out[key] = mm.group(1).strip().strip('"').strip("'") if mm else ""
     return out
@@ -358,6 +360,51 @@ def hand_headings(text: str) -> set[str]:
     return {norm_heading(h) for h in H2_RE.findall(body)}
 
 
+# Hand-written H2 headings that cover the same ground as a generated block.
+TOPIC_HEADINGS: dict[str, re.Pattern[str]] = {
+    "status": re.compile(r"^(?:current )?status\b"),
+    "timeline": re.compile(r"^(?:recent updates|timeline|chronology|performance timeline)\b"),
+    "blockers": re.compile(r"^blockers\b"),
+    "performance": re.compile(r"^(?:generation |plant )?performance(?:\s+timeline)?\b(?!\s+(?:of|vs))"),
+}
+TABLE_RE = re.compile(r"^\s*\|.*\|\s*\n\s*\|[\s:|-]+\|", re.MULTILINE)
+
+
+@dataclass
+class HandSection:
+    h2: str          # normalised heading
+    start: int       # offset of the H2 line
+    end: int         # offset of the next H2 (or EOF), generated blocks included
+    has_table: bool
+
+
+def hand_sections(text: str) -> dict[str, HandSection]:
+    """Hand-written H2 sections that match a generated-block topic (first match wins)."""
+    masked = strip_generated_keep_len(text)
+    heads = list(re.finditer(r"^##\s+(.+?)\s*$", masked, re.MULTILINE))
+    out: dict[str, HandSection] = {}
+    for i, m in enumerate(heads):
+        end = heads[i + 1].start() if i + 1 < len(heads) else len(masked)
+        norm = norm_heading(m.group(1))
+        for topic, rx in TOPIC_HEADINGS.items():
+            if topic not in out and rx.match(norm):
+                out[topic] = HandSection(norm, m.start(), end, bool(TABLE_RE.search(masked[m.end():end])))
+    return out
+
+
+def parse_skip(raw: str) -> set[str]:
+    return {t for t in parse_tags(raw) if t in BLOCK_ORDER}
+
+
+def data_h3(ctx: "Context", topic: str) -> str | None:
+    """H3 for a block that lands inside a hand-written section (None when there is none)."""
+    sec = ctx.hand_topics.get(topic)
+    if not sec:
+        return None
+    shared = any(o != topic and ctx.hand_topics.get(o) and ctx.hand_topics[o].h2 == sec.h2 for o in ("performance", "timeline"))
+    return f"### {topic.capitalize()} data (generated)" if shared else "### Data (generated)"
+
+
 def make_context(slug: str, text: str, data: PlantData) -> Context:
     front = parse_front(text)
     tags = parse_tags(front["tags"])
@@ -365,10 +412,17 @@ def make_context(slug: str, text: str, data: PlantData) -> Context:
     solar = data.solar.get(slug, {})
     plant_class = pc.derive_plant_class(slug, tags, specs or None, solar or None)
     status = pc.derive_status(tags, specs or None, solar or None)
+    topics = hand_sections(text)
+    # A hand-written section on the same topic that already has a table wins:
+    # the generated block is skipped (and removed if present). A hand section
+    # without a table hosts the block as an H3 inside it.
+    skip = parse_skip(front["plant_blocks_skip"])
+    skip |= {t for t, sec in topics.items() if sec.has_table}
+    topics = {t: sec for t, sec in topics.items() if not sec.has_table}
     return Context(
         slug=slug, title=front["title"] or slug, tags=tags, generator=front["generator"],
         data=data, hand_h2=hand_headings(text), specs=specs, solar=solar,
-        plant_class=plant_class, status=status,
+        plant_class=plant_class, status=status, hand_topics=topics, skip=skip,
     )
 
 
@@ -448,7 +502,8 @@ def render_status(ctx: Context) -> str | None:
         prov.append(line)
     if not prov and ctx.status:
         prov.append("- Derived from page tags; no structured specs row or registry match for this page.")
-    lines = [heading(ctx, "Status & Provenance", "Status and provenance", group={"status provenance", "current status"}), ""]
+    head = data_h3(ctx, "status") or heading(ctx, "Status & Provenance", "Status and provenance", group={"status provenance", "current status"})
+    lines = [head, ""]
     lines.append(" · ".join(parts) if parts else "")
     if prov:
         lines += ["", "**Provenance**", ""] + prov
@@ -470,7 +525,7 @@ def render_timeline(ctx: Context) -> str | None:
         src = md_link(r.get("source_url", ""), r.get("source_title", ""))
         body.append([cell(r.get("event_date")), ev, cell(r.get("status_after")) or "—", src, cell(r.get("confidence")) or "—"])
     verified = max((r.get("verified_on", "") for r in rows), default="")
-    lines = [pt_head(ctx, "Timeline", lead=not has_performance(ctx)), ""]
+    lines = [data_h3(ctx, "timeline") or pt_head(ctx, "Timeline", lead=not has_performance(ctx)), ""]
     lines += table(["Date", "Event", "Status after", "Source", "Confidence"], body)
     if verified:
         lines += ["", f"_Events last verified {verified}. Source: `data/project_events.csv`._"]
@@ -492,7 +547,7 @@ def render_blockers(ctx: Context) -> str | None:
             cell(r.get("description")), cell(r.get("last_verified_date")) or "—",
             md_link(r.get("source_url", ""), r.get("source_title", "")),
         ])
-    lines = [heading(ctx, "Blockers & Risks", "Tracked blockers"), ""]
+    lines = [data_h3(ctx, "blockers") or heading(ctx, "Blockers & Risks", "Tracked blockers"), ""]
     lines += table(["Category", "Status", "Blocked milestone", "Detail", "Last verified", "Source"], body)
     lines += ["", "_Source: `data/project_blockers.csv`._"]
     return "\n".join(lines)
@@ -577,7 +632,7 @@ def render_performance(ctx: Context) -> str | None:
             (f"{plf:.1f}%{mark}" if plf is not None else "—"),
             link_source(r["source_slug"], d) or r["origin"],
         ])
-    lines = [pt_head(ctx, "Performance", lead=True), ""]
+    lines = [data_h3(ctx, "performance") or pt_head(ctx, "Performance", lead=True), ""]
     lines += table(["Fiscal year", "Design (GWh)", "Delivered (GWh)", "% of design", "Implied PLF", "Source"], body)
     foot = []
     if computed_plf:
@@ -643,7 +698,7 @@ def render_hazards(ctx: Context) -> str | None:
     blockers_present = ctx.slug in d.blockers
     if blockers_present:
         head = "### Hazard exposure"
-    elif norm_heading("Blockers & Risks") in ctx.hand_h2:
+    elif any(TOPIC_HEADINGS["blockers"].match(h) for h in ctx.hand_h2):
         head = "### Hazard exposure"
     else:
         head = "## Blockers & Risks\n\n### Hazard exposure"
@@ -926,7 +981,7 @@ def wrap(name: str, inner: str) -> str:
 
 
 def render_all(ctx: Context) -> dict[str, str | None]:
-    out: dict[str, str | None] = {n: RENDERERS[n](ctx) for n in BLOCK_ORDER}
+    out: dict[str, str | None] = {n: (None if n in ctx.skip else RENDERERS[n](ctx)) for n in BLOCK_ORDER}
     if ctx.solar:
         out[SOLAR_SPECS] = render_solar_specs(ctx, h2=(ctx.generator != "manual"))
     return out
@@ -977,7 +1032,29 @@ def anchor_end_of_specs(text: str) -> int | None:
     return None
 
 
+def hand_section_index(text: str, name: str) -> int | None:
+    """End of the hand-written section a block belongs in, or None.
+
+    Blocks of the same section keep canonical order: the index hops over any
+    earlier block that already sits at the end of the section.
+    """
+    topic = "blockers" if name == "hazards" else name
+    sec = hand_sections(text).get(topic)
+    if not sec:
+        return None
+    idx = section_end(text, sec.start + 1)
+    while True:
+        m = re.compile(r"\s*<!-- generated:(\w+):start -->").match(text, idx)
+        if not m or m.group(1) not in BLOCK_ORDER or BLOCK_ORDER.index(m.group(1)) >= BLOCK_ORDER.index(name):
+            return idx
+        sp = block_span(text, m.group(1))
+        idx = sp[1] if sp else idx + len(m.group(0))
+
+
 def insertion_index(text: str, name: str) -> int:
+    in_section = hand_section_index(text, name)
+    if in_section is not None:
+        return in_section
     present_before = []
     for earlier in BLOCK_ORDER[: BLOCK_ORDER.index(name)]:
         sp = block_span(text, earlier)

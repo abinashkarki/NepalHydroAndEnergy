@@ -341,7 +341,50 @@ class PageSurgeryTests(unittest.TestCase):
         page = PAGE.replace("## Significance", "## Blockers & Risks\n\nHand blockers.\n\n## Significance")
         new, _ = rpb.process_page(page, SLUG, self.data)
         self.assertEqual(len(re.findall(r"^## Blockers & Risks$", new, re.MULTILINE)), 1)
-        self.assertIn("### Tracked blockers", new)
+        # No table in the hand section: the generated block nests inside it as an H3.
+        self.assertIn("### Data (generated)", new)
+        self.assertLess(new.index("Hand blockers."), new.index(rpb.marker_start("blockers")))
+        self.assertLess(new.index(rpb.marker_start("hazards")), new.index("## Significance"))
+        self.assertGreater(new.index(rpb.marker_start("hazards")), new.index(rpb.marker_end("blockers")))
+        again, _ = rpb.process_page(new, SLUG, self.data)
+        self.assertEqual(new, again)
+
+    def test_hand_section_with_table_skips_generated_block(self) -> None:
+        page = PAGE.replace("## Significance", "## Blockers & Risks\n\n| A | B |\n|---|---|\n| x | y |\n\n"
+                            "## Recent Updates\n\n| Date | Update |\n|---|---|\n| 2026 | z |\n\n## Significance")
+        new, actions = rpb.process_page(page, SLUG, self.data)
+        self.assertNotIn(rpb.marker_start("blockers"), new)
+        self.assertNotIn(rpb.marker_start("timeline"), new)
+        self.assertIn(rpb.marker_start("performance"), new)
+        # Hazards still land at the end of the hand Blockers & Risks section.
+        self.assertIn("### Hazard exposure", new)
+        self.assertLess(new.index("| x | y |"), new.index(rpb.marker_start("hazards")))
+        self.assertLess(new.index(rpb.marker_start("hazards")), new.index("## Recent Updates"))
+        self.assertEqual(strip_blocks(new), strip_blocks(page))
+        # A stale generated block is removed once the hand table exists.
+        stale, _ = rpb.process_page(PAGE, SLUG, self.data)
+        stale = stale.replace("## Significance", "## Recent Updates\n\n| Date | Update |\n|---|---|\n| 2026 | z |\n\n## Significance")
+        gone, acts = rpb.process_page(stale, SLUG, self.data)
+        self.assertEqual(acts["timeline"], "removed")
+        self.assertNotIn("### Timeline", gone)
+
+    def test_plant_blocks_skip_frontmatter(self) -> None:
+        page = PAGE.replace("generator: manual", "generator: manual\nplant_blocks_skip: [status, hazards]")
+        new, _ = rpb.process_page(page, SLUG, self.data)
+        self.assertNotIn(rpb.marker_start("status"), new)
+        self.assertNotIn(rpb.marker_start("hazards"), new)
+        self.assertIn(rpb.marker_start("timeline"), new)
+
+    def test_shared_hand_section_without_table_orders_blocks(self) -> None:
+        page = PAGE.replace("## Significance", "## Performance / Timeline\n\nHand prose only.\n\n## Significance")
+        new, _ = rpb.process_page(page, SLUG, self.data)
+        self.assertEqual(len(re.findall(r"^## Performance / Timeline$", new, re.MULTILINE)), 1)
+        self.assertIn("### Performance data (generated)", new)
+        self.assertIn("### Timeline data (generated)", new)
+        self.assertLess(new.index(rpb.marker_start("performance")), new.index(rpb.marker_start("timeline")))
+        self.assertGreater(new.index(rpb.marker_start("performance")), new.index("Hand prose only."))
+        again, _ = rpb.process_page(new, SLUG, self.data)
+        self.assertEqual(new, again)
 
     def test_solar_auto_stub_migration(self) -> None:
         stub = """---
