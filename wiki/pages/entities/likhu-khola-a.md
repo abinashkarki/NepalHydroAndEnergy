@@ -163,8 +163,8 @@ vulnerabilities:
 - **Single corridor dependency:** all four cascade plants evacuate through the
   New Khimti substation into the Khimti–Dhalkebar 220 kV line. The same 100 MVA
   transformer that bottlenecked [[likhu-2]] at 60% PLF in FY 2023/24 constrained
-  the entire cascade. The late-2023 upgrade to 300 MVA resolved the immediate
-  crisis, but a single substation failure returns all four plants to
+  the entire cascade. The research compilation reports a late-2023 upgrade to 300 MVA that resolved the immediate
+  crisis (NEA FY 2025/26 does not confirm that date; see [[likhu-1]]), but a single substation failure returns all four plants to
   stranded-generation status. See [[buildability]] and [[stranded-generation]].
 
 ## Limitations & Controversies

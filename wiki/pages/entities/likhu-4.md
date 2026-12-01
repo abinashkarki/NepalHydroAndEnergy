@@ -124,7 +124,7 @@ In May 2021, on the eve of production testing, a wall of the desanding basin col
 | Construction-quality legacy | May 2021 basin collapse | Press reports |
 | No generation record | No delivered-energy figure for any year | Gap |
 
-Earlier text on this page asserted that Likhu-4 benefited from a "late-2023 200 MVA transformer upgrade". The date of the New Khimti capacity increase is disputed between sources (see [[likhu-1]] and [[likhu-2]]), so that statement is not repeated here.
+Earlier text on this page asserted that Likhu-4 benefited from a "late-2023 200 MVA transformer upgrade". NEA's FY 2025/26 report does not support it: it dates only the Lamosangu line's HTLS reconductoring to December 2023 (PDF p.43) and shows the 100 to 200 MVA New Khimti transformer upgrade still in progress in July 2026, with about 300 MVA in the appendix (PDF p.221). See [[likhu-1]] for the citations. The statement is not repeated here.
 
 ## Significance
 
