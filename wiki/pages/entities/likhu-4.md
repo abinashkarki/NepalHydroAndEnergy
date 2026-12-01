@@ -17,6 +17,8 @@ page_quality: brief
 
 # Likhu-4
 
+## Summary
+
 **Likhu-4 is a 52.4 MW run-of-river plant on the Likhu Khola in Ramechhap, owned by the listed Green Ventures Ltd (NEPSE: GVL), that began commercial operation on 7 November 2021, about 1.1 years after NEA's required date of October 2020.** It was first licensed as a 120 MW export plant and cut to 52.4 MW for the domestic grid after a dispute over cross-border wheeling charges. A wall of its desanding basin collapsed in May 2021, shortly before testing. It is the only Likhu plant developed outside the MV Dugar group. The wiki holds no generation figure for it, so this page documents its history, cost and credit position but cannot judge delivery against contract.
 
 <!-- generated:status:start -->
@@ -33,10 +35,6 @@ page_quality: brief
 <!-- generated:status:end -->
 
 <!-- generated:specs:start -->
-
-## Summary
-
-**Likhu-4 is a 52.4 MW operating run-of-river hydropower project on the Likhu Khola in Ramechhap district.** It was originally designed as a 120 MW export-oriented plant and was completely redesigned and downscaled after a cross-border transmission wheeling-charge dispute. The page tracks it as a regulatory case study and stranded-generation recovery example using the current CARE Nepal and JICA source set.
 
 ## Specifications
 

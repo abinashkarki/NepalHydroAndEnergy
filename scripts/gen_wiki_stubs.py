@@ -801,15 +801,43 @@ def is_auto_stub(md_path: Path) -> bool:
     return re.search(r"^generator:\s*(auto-stub|specs-refresh)\s*$", text[4:end], re.MULTILINE) is not None
 
 
+SPEC_HEADING_RE = re.compile(r"^## Specifications\s*$", re.MULTILINE)
+
+
+def hoist_stray_sections(text: str) -> str:
+    """Move any hand-written content found between the specs start marker and the
+    "## Specifications" heading out in front of the marker.
+
+    The generator only ever writes "## Specifications" (and its H3 tables) inside
+    the markers. Anything else there (e.g. a hand-written "## Summary") is
+    prose that was pasted inside the block; rewriting the block would silently
+    delete it, and leaving it in place makes the page render a second Summary
+    inside the specs block. Hoisting keeps the prose and the markers clean.
+    """
+    if SPEC_START not in text or SPEC_END not in text:
+        return text
+    start = text.index(SPEC_START)
+    end = text.index(SPEC_END, start)
+    block = text[start + len(SPEC_START):end]
+    m = SPEC_HEADING_RE.search(block)
+    if not m:
+        return text
+    stray = block[:m.start()].strip()
+    if not stray:
+        return text
+    return text[:start] + stray + "\n\n" + SPEC_START + "\n\n" + block[m.start():] + text[end:]
+
+
 def refresh_spec_block(md_path: Path, entry: dict, specs_lookup: dict[str, dict[str, str]] | None = None) -> bool:
-    text = md_path.read_text(encoding="utf-8")
+    original = md_path.read_text(encoding="utf-8")
+    text = hoist_stray_sections(original)
     new_block = render_spec_block(entry, specs_lookup)
     if SPEC_START in text and SPEC_END in text:
         pattern = re.compile(re.escape(SPEC_START) + r".*?" + re.escape(SPEC_END), re.DOTALL)
-        new_text = pattern.sub(new_block, text, count=1)
+        new_text = pattern.sub(lambda m: new_block, text, count=1)
         # also bump `updated:` in frontmatter if present
         new_text = re.sub(r"^updated:\s*.+$", f"updated: {dt.date.today().isoformat()}", new_text, count=1, flags=re.MULTILINE)
-        if new_text != text:
+        if new_text != original:
             md_path.write_text(new_text, encoding="utf-8")
             return True
     return False
@@ -820,20 +848,21 @@ CAPACITY_ROW_RE = re.compile(r"^\| Capacity \|.*\|[ \t]*\n(?:\| " + re.escape(CA
 
 def refresh_capacity_rows(md_path: Path, props: dict, csv_row: dict[str, str]) -> bool:
     """Rewrite only the Capacity (and legacy-capacity) rows inside the page's generated specs block."""
-    text = md_path.read_text(encoding="utf-8")
-    if SPEC_START not in text or SPEC_END not in text:
+    original = md_path.read_text(encoding="utf-8")
+    if SPEC_START not in original or SPEC_END not in original:
         return False
+    text = hoist_stray_sections(original)
     start = text.index(SPEC_START)
     end = text.index(SPEC_END, start)
     block = text[start:end]
     rows = capacity_rows(props, csv_row)
-    if not rows or not CAPACITY_ROW_RE.search(block):
-        return False
-    new_rows = "".join(f"| {k} | {v} |\n" for k, v in rows)
-    new_block = CAPACITY_ROW_RE.sub(lambda m: new_rows, block, count=1)
-    if new_block == block:
-        return False
+    new_block = block
+    if rows and CAPACITY_ROW_RE.search(block):
+        new_rows = "".join(f"| {k} | {v} |\n" for k, v in rows)
+        new_block = CAPACITY_ROW_RE.sub(lambda m: new_rows, block, count=1)
     new_text = text[:start] + new_block + text[end:]
+    if new_text == original:
+        return False
     new_text = re.sub(r"^updated:\s*.+$", f"updated: {dt.date.today().isoformat()}", new_text, count=1, flags=re.MULTILINE)
     md_path.write_text(new_text, encoding="utf-8")
     return True

@@ -12,6 +12,8 @@ page_quality: brief
 
 # Middle Tamor
 
+## Summary
+
 **Middle Tamor is a 73 MW run-of-river plant on the Tamor river in Taplejung, owned by the listed Sanima Middle Tamor Hydropower Ltd (NEPSE: TAMOR), that began commercial operation on 5 May 2024 under a contingency evacuation plan, about 2.7 years after NEA's required date of September 2021.** Its 220 kV evacuation line was not finished when the plant was: NEA says the first circuit of the Basantapur-Dhungesanghu line was strung by April 2024 and the Dhungesanghu substation was commissioned on 6 July 2025, and CARE Ratings Nepal still flags evacuation risk in March 2026. The wiki holds no generation figure for the plant, so how much energy was lost to the constraint is not known. Earlier text on this page described the plant as under construction and "stranded"; that came from a mid-2020 ministry snapshot and has been corrected.
 
 <!-- generated:status:start -->
@@ -28,10 +30,6 @@ page_quality: brief
 <!-- generated:status:end -->
 
 <!-- generated:specs:start -->
-
-## Summary
-
-**Middle Tamor is a 73 MW run-of-river hydropower project under construction on the Tamor River in Taplejung district, Koshi basin.** It is a Sanima Group private IPP stranded pending completion of the Dhunge-Sanghu substation and Basantapur–Dhungesanghu 220 kV evacuation line. The page tracks it as a stranded-generation case study using the NEA licence and Urja Khabar/MoEWRI source set.
 
 ## Specifications
 

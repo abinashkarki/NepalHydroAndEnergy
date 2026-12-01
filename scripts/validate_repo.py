@@ -842,6 +842,31 @@ def validate_plant_page_headings() -> None:
              "(warning only until Phase 6; set WIKI_VERBOSE=1 for all):\n  " + "\n  ".join(shown))
 
 
+SPECS_BLOCK_RE = re.compile(r"<!-- generated:specs:start -->(.*?)<!-- generated:specs:end -->", re.DOTALL)
+
+
+def stray_specs_block_headings(text: str) -> list[str]:
+    """H2 headings inside a generated:specs block other than "## Specifications".
+
+    gen_wiki_stubs only writes "## Specifications" there; any other H2 (a pasted
+    "## Summary", for instance) is hand prose that the next refresh would delete.
+    """
+    found: list[str] = []
+    for m in SPECS_BLOCK_RE.finditer(text):
+        found += [h for h in re.findall(r"^## (.+?)\s*$", m.group(1), re.MULTILINE) if h != "Specifications"]
+    return found
+
+
+def validate_specs_block_purity() -> None:
+    bad = []
+    for path in sorted((WIKI_PAGES / "entities").glob("*.md")):
+        stray = stray_specs_block_headings(path.read_text(encoding="utf-8"))
+        if stray:
+            bad.append(f"{path.stem}: {', '.join(stray)}")
+    if bad:
+        fail("hand-written sections inside generated:specs blocks (move them outside the markers):\n  " + "\n  ".join(bad[:30]))
+
+
 def validate_status_consistency() -> None:
     rows = read_specs_csv()
     if not rows:
@@ -1488,6 +1513,7 @@ def main() -> None:
     validate_source_blocks()
     validate_required_sections()
     validate_status_consistency()
+    validate_specs_block_purity()
     validate_plant_page_headings()
     validate_claim_integrity(slugs)
     print(f"OK: {len(slugs)} wiki pages, caches valid, map manifest valid, tracked hygiene clean")

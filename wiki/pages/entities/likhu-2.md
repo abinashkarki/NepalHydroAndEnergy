@@ -24,7 +24,7 @@ page_quality: analysis
 
 **Provenance**
 
-- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 146, COD 2080-04-15 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 180; type, PPA tariff and lead bank from Likhu cascade research compilation (entity page); NEA appendix lists 52.465 MW; Sprint 2 (2026-11-25): gross head, discharge, 6.57 km HRT, surface powerhouse, Francis per Mogha Energy 'Likhu 2 Hydroelectric Project' page (via Likhu cascade research compilation); contracted energy 242.36 MU at 50.30% PLF for 52.465 MW from CARE Ratings Nepal, Global Hydropower Associate Ltd bank-facility rating revised (Mar 2025); ~78:22 D/E per CARE Nepal GHAL rating reaffirmed (Apr 2024); num_units=2 (1 x 44 MW + 1 x 11 MW vertical Francis, so unit_capacity_mw left blank): ANDRITZ Hydro (equipment supplier) Hydronews no. 37 (2023) https://www.andritz.com/hydro-en/hydronews/hn37/likhu-nepal; rated net head 229.53 m there, not stored (gross head already from the Mogha Energy figure); as of 2026-12-02
+- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 146, COD 2080-04-15 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 180; type, PPA tariff and lead bank from Likhu cascade research compilation (entity page); NEA appendix lists 52.465 MW; Sprint 2 (2026-11-25): gross head, discharge, 6.57 km HRT, surface powerhouse, Francis per Mogha Energy 'Likhu 2 Hydroelectric Project' page (via Likhu cascade research compilation); contracted energy 242.36 MU, a 50.30% PLF on 55 MW (on the 52.465 MW in the NEA appendix the same energy is 52.7%) from CARE Ratings Nepal, Global Hydropower Associate Ltd bank-facility rating revised (Mar 2025); ~78:22 D/E per CARE Nepal GHAL rating reaffirmed (Apr 2024); num_units=2 (1 x 44 MW + 1 x 11 MW vertical Francis, so unit_capacity_mw left blank): ANDRITZ Hydro (equipment supplier) Hydronews no. 37 (2023) https://www.andritz.com/hydro-en/hydronews/hn37/likhu-nepal; rated net head 229.53 m there, not stored (gross head already from the Mogha Energy figure); as of 2026-12-02
 - DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
 
 <!-- generated:status:end -->
@@ -129,7 +129,7 @@ The GWh figures are the compilation's arithmetic from CARE's percentages (60% an
 | [[likhu-1]] | 77.0 | Pan Himalaya Energy Ltd | Apr 2024 | MV Dugar Group + Mogha Energy (UAE) |
 | **Likhu-2** | **55.0** | **Global Hydropower Associate Ltd** | **Jul 2023** | **MV Dugar Group + Mogha Energy (UAE)** |
 | [[likhu-4]] | 52.4 | Green Ventures Ltd | Nov 2021 | Triveni Group + Bhilwara Energy (India) |
-| Likhu Khola A | 29.04 | Numbur Himalaya Hydropower Ltd | Feb 2022 | MV Dugar Group + Mogha Energy (UAE) |
+| Likhu Khola A | 29.04 (51 in DoED and the specs) | Numbur Himalaya Hydropower Ltd | Feb 2022 | MV Dugar Group + Mogha Energy (UAE) |
 
 All four use the New Khimti evacuation route. The compilation reports that India's Central Electricity Authority approved wheeling of Likhu-2 and Likhu-4 power over the Dhalkebar-Muzaffarpur 400 kV link into the Indian day-ahead market. That is a secondary report of a regulatory approval; the wiki holds no export volume for either plant.
 

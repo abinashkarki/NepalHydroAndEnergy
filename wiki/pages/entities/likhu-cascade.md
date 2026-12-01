@@ -16,7 +16,7 @@ The Likhu Khola is a hydropower-rich tributary in the [[koshi-basin]], straddlin
 
 ## Summary
 
-**The Likhu Cascade is a 213 MW cluster of four run-of-river hydropower plants on the Likhu Khola in the Koshi basin, spanning Solukhumbu and Ramechhap districts.** The page tracks the cascade as a single-corridor generation cluster with shared transmission infrastructure and mixed developer equity, using the current wiki source set.
+**The Likhu Cascade is a cluster of four operating run-of-river hydropower plants on the Likhu Khola in the Koshi basin, spanning Solukhumbu and Ramechhap districts.** Its capacity is 235.4 MW on the project-specs (DoED register) capacities of 77, 55, 52.4 and 51 MW, or 210.9 MW on the NEA operating-IPP annex capacities of 77, 52.465, 52.4 and 29.04 MW; an older 213 MW figure mixed the two bases. The page tracks the cascade as a single-corridor generation cluster with shared transmission infrastructure and mixed developer equity, using the current wiki source set.
 
 <!-- generated:status:start -->
 
@@ -34,13 +34,13 @@ The Likhu Khola is a hydropower-rich tributary in the [[koshi-basin]], straddlin
 
 | Plant | Capacity (MW) | Status | District |
 |-------|--------------|--------|----------|
-| [[likhu-1]] | 77.0 | Under construction | Solukhumbu |
-| [[likhu-2]] | 55.0 | Under construction | Solukhumbu |
-| [[likhu-khola-a]] | 29.04 | Operating | Solukhumbu |
-| [[likhu-4]] | 52.4 | Under construction | Ramechhap |
+| [[likhu-1]] | 77.0 | Operating | Solukhumbu |
+| [[likhu-2]] | 55.0 (52.465 in NEA's annex) | Operating | Solukhumbu |
+| [[likhu-khola-a]] | 51.0 (29.04 in NEA's annex) | Operating | Solukhumbu |
+| [[likhu-4]] | 52.4 | Operating | Ramechhap |
 | [[lower-likhu]] | 28.1 | Under construction | Ramechhap |
 | Nupche Likhu HEP | 57.5 | Survey | Ramechhap |
-| **Total** | **~299** | | |
+| **Total** | **~321** on the specs capacities (about 299 if Likhu Khola A is taken at 29.04 MW and Likhu-2 at 55 MW) | | |
 
 > [!note] **Likhu-3** does not appear in the current MoE/DoED registry. The numbering (1, 2, 4) reflects the registry's actual naming — Likhu-3 may have been a planned designation that was never licensed, or the gap reflects the staggered licensing history of the corridor.
 
