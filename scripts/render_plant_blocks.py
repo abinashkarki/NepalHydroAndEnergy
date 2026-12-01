@@ -52,6 +52,11 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import gen_wiki_stubs as gws  # noqa: E402
 import plant_classify as pc  # noqa: E402
 
+try:  # BS calendar converter; dates are shown AD-only when it is unavailable
+    import bs_date  # noqa: E402
+except ImportError:  # pragma: no cover
+    bs_date = None
+
 ROOT = Path(__file__).resolve().parent.parent
 ENTITIES = ROOT / "wiki" / "pages" / "entities"
 DATA = ROOT / "data"
@@ -299,6 +304,21 @@ def md_link(url: str, title: str) -> str:
     return f"[{title}]({url})" if re.match(r"^https?://", url or "") else title
 
 
+ISO_DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+
+
+def fmt_date(value: str | None) -> str:
+    """'YYYY-MM-DD' -> 'YYYY-MM-DD (BS YYYY-MM-DD)' when the BS date is computable."""
+    v = (value or "").strip()
+    if bs_date is None or not ISO_DATE_RE.match(v):
+        return cell(v)
+    try:
+        y, m, d = bs_date.ad_to_bs(dt.date.fromisoformat(v))
+    except (ValueError, KeyError):
+        return cell(v)
+    return f"{v} (BS {y}-{m:02d}-{d:02d})"
+
+
 def table(headers: list[str], rows: list[list[str]]) -> list[str]:
     out = ["| " + " | ".join(headers) + " |", "|" + "|".join("---" for _ in headers) + "|"]
     out += ["| " + " | ".join(r) + " |" for r in rows]
@@ -501,7 +521,7 @@ def render_status(ctx: Context) -> str | None:
             line += ". The two sources differ on status; the curated project-specs value is shown above"
         prov.append(line)
     if not prov and ctx.status:
-        prov.append("- Derived from page tags; no structured specs row or registry match for this page.")
+        prov.append("- Classified from the page's own description; no structured project record or registry match yet.")
     head = data_h3(ctx, "status") or heading(ctx, "Status & Provenance", "Status and provenance", group={"status provenance", "current status"})
     lines = [head, ""]
     lines.append(" · ".join(parts) if parts else "")
@@ -523,12 +543,12 @@ def render_timeline(ctx: Context) -> str | None:
         if r.get("description"):
             ev += f" — {cell(r['description'])}"
         src = md_link(r.get("source_url", ""), r.get("source_title", ""))
-        body.append([cell(r.get("event_date")), ev, cell(r.get("status_after")) or "—", src, cell(r.get("confidence")) or "—"])
+        body.append([fmt_date(r.get("event_date")), ev, cell(r.get("status_after")) or "—", src, cell(r.get("confidence")) or "—"])
     verified = max((r.get("verified_on", "") for r in rows), default="")
     lines = [data_h3(ctx, "timeline") or pt_head(ctx, "Timeline", lead=not has_performance(ctx)), ""]
     lines += table(["Date", "Event", "Status after", "Source", "Confidence"], body)
     if verified:
-        lines += ["", f"_Events last verified {verified}. Source: `data/project_events.csv`._"]
+        lines += ["", f"_Events last verified {verified}._"]
     return "\n".join(lines)
 
 
@@ -549,7 +569,6 @@ def render_blockers(ctx: Context) -> str | None:
         ])
     lines = [data_h3(ctx, "blockers") or heading(ctx, "Blockers & Risks", "Tracked blockers"), ""]
     lines += table(["Category", "Status", "Blocked milestone", "Detail", "Last verified", "Source"], body)
-    lines += ["", "_Source: `data/project_blockers.csv`._"]
     return "\n".join(lines)
 
 
@@ -605,6 +624,12 @@ def has_performance(ctx: Context) -> bool:
     return any(r["actual"] is not None for r in chosen)
 
 
+PERF_ORIGIN_LABEL = {
+    "plant_annual_generation": "Plant generation register",
+    "nepse_hydro_performance": "Listed-company annual report",
+}
+
+
 def render_performance(ctx: Context) -> str | None:
     chosen, notes = resolve_performance(ctx)
     chosen = [r for r in chosen if r["actual"] is not None]
@@ -630,7 +655,7 @@ def render_performance(ctx: Context) -> str | None:
             fy, design_cell, fmt_num(r["actual"]),
             f"{pct:.1f}%" if pct is not None else "—",
             (f"{plf:.1f}%{mark}" if plf is not None else "—"),
-            link_source(r["source_slug"], d) or r["origin"],
+            link_source(r["source_slug"], d) or PERF_ORIGIN_LABEL.get(r["origin"], "Project data"),
         ])
     lines = [data_h3(ctx, "performance") or pt_head(ctx, "Performance", lead=True), ""]
     lines += table(["Fiscal year", "Design (GWh)", "Delivered (GWh)", "% of design", "Implied PLF", "Source"], body)
@@ -650,7 +675,6 @@ def render_performance(ctx: Context) -> str | None:
         lines.append(f"- {f}")
     if locs:
         lines.append("- Locators: " + " · ".join(cell(l) for l in locs))
-    lines += ["", "_Sources: `data/plant_annual_generation.csv`, `data/nepse_hydro_performance.csv`._"]
     return "\n".join(lines)
 
 
@@ -666,7 +690,7 @@ def render_hazards(ctx: Context) -> str | None:
     for r in d.flood.get(ctx.slug, []):
         src = ", ".join(link_source(s, d) for s in split_list(r.get("sources")))
         impact = f"**{cell(r.get('status_tier'))}** — {cell(r.get('impact_summary'))}"
-        rows.append([cell(r.get("as_of")), "Flood (Aug 2026 register)", impact, cell(r.get("confidence")) or "—", src or "—"])
+        rows.append([fmt_date(r.get("as_of")), "Flood (Aug 2026 register)", impact, cell(r.get("confidence")) or "—", src or "—"])
     for r in d.hazard_events.get(ctx.slug, []):
         if "flood_2026_08_impact_register" in r.get("affected_asset_name", ""):
             continue  # cross-reference row; detail lives in the register
@@ -680,7 +704,7 @@ def render_hazards(ctx: Context) -> str | None:
             extra.append(f"USD {r['estimated_damage_usd_m']} m")
         if extra:
             impact += " (" + "; ".join(extra) + ")"
-        rows.append([cell(r.get("event_date")), cell(r.get("hazard_type")).capitalize(), impact,
+        rows.append([fmt_date(r.get("event_date")), cell(r.get("hazard_type")).capitalize(), impact,
                      cell(r.get("confidence")) or "—", md_link(r.get("source_url", ""), r.get("source_title", ""))])
     for r in d.glof_by_slug.get(ctx.slug, []):
         lake = r.get("lake_name") or r.get("lake_id")
@@ -690,7 +714,7 @@ def render_hazards(ctx: Context) -> str | None:
                   f"({cell(r.get('river_basin'))}/{cell(r.get('sub_basin'))}, rank {cell(r.get('rank'))})")
         if basis == "river-network-derived":
             impact += "; indicative river-network proximity, not a flood-routing result"
-        rows.append([cell(r.get("verified_on")), label, impact,
+        rows.append([fmt_date(r.get("verified_on")), label, impact,
                      cell(r.get("confidence")) or "—", link_source(r.get("source_slug", ""), d) or "—"])
     if not rows:
         return None
@@ -850,19 +874,20 @@ def render_owner(ctx: Context) -> str | None:
     if not key and not company:
         return None
     lines = ["### Ownership", ""]
-    name = (company or {}).get("company_name") or display
-    parts = [f"- Owner / developer: {cell(name)}"]
+    name = cell((company or {}).get("company_name") or display)
+    company_slug = (company or {}).get("company_slug") or row.get("owner_company_slug", "")
+    parts = [f"- Owner / developer: {name}"]
+    if company_slug and company_slug in d.plant_slugs:
+        parts[0] = f"- Owner / developer: [[{company_slug}|{name}]]"
     if is_solar and ctx.solar.get("developer_type"):
         parts[0] += f" ({cell(ctx.solar['developer_type'])})"
     ticker = row.get("nepse_ticker") or (company or {}).get("nepse_ticker", "")
     if ticker:
-        parts.append(f"- NEPSE ticker: {cell(ticker)}" + (f" (listed {cell(company['listing_date'])})" if company and company.get("listing_date") else ""))
+        parts.append(f"- NEPSE ticker: {cell(ticker)}" + (f"; listed {fmt_date(company['listing_date'])}" if company and company.get("listing_date") else ""))
     if company and company.get("parent_group"):
         parts.append(f"- Parent group: {cell(company['parent_group'])}")
-    if row.get("owner_company_slug") and company is None:
-        parts.append(f"- Company slug: `{row['owner_company_slug']}`")
     lines += parts
-    # Other plants by the same owner.
+    # Other plants owned by the same company.
     others: dict[str, str] = {}
     pool = d.solar if is_solar else d.specs
     for slug, r in pool.items():
@@ -880,13 +905,11 @@ def render_owner(ctx: Context) -> str | None:
             row_ = d.specs.get(item[0]) or d.solar.get(item[0]) or {}
             return -(to_float(row_.get("capacity_mw")) or 0.0)
         ordered = sorted(others.items(), key=lambda kv: (cap_of(kv), kv[0]))
-        lines += ["", "Other plants by this owner:", ""]
+        lines += ["", "Other plants owned by this company:", ""]
         for slug, summ in ordered[:MAX_OTHER_PLANTS]:
             lines.append(f"- [[{slug}]]" + (f" — {summ}" if summ else ""))
         if len(ordered) > MAX_OTHER_PLANTS:
             lines.append(f"- … and {len(ordered) - MAX_OTHER_PLANTS} more")
-    basis = "`owner_company_slug`" if row.get("owner_company_slug") else ("the `owner` field" if is_solar else "the normalised `developer` name")
-    lines += ["", f"_Grouped by {basis}._"]
     return "\n".join(lines)
 
 

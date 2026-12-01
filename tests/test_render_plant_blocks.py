@@ -87,7 +87,7 @@ def make_data() -> rpb.PlantData:
         },
     }
     d.known_slugs = {"nea-annual-report-fy2025-26", "doed-solar-power-plants-table", "sister-plant", "other-plant", "demo-ss"}
-    d.plant_slugs = {SLUG, "sister-plant", "demo-solar"}
+    d.plant_slugs = {SLUG, "sister-plant", "demo-solar", "demo-power"}
     d.overlay_by_slug = {SLUG: {
         "doed_status_display": "Generation licence", "doed_source_updated_on": "2026-07-02",
         "match_status": "exact", "match_confidence": "high"}}
@@ -151,6 +151,10 @@ GRID_CONN = {SLUG: [
          "line_name": "", "corridor_slug": "", "basis": "ppa-connection-point",
          "source_slug": "", "source_locator": "", "verified_on": "2026-12-01"},
 ]}
+
+
+RENDER = {"owner": rpb.render_owner, "timeline": rpb.render_timeline, "blockers": rpb.render_blockers,
+          "performance": rpb.render_performance, "hazards": rpb.render_hazards}
 
 
 def ctx_for(data: rpb.PlantData, slug: str = SLUG, text: str = PAGE, **specs_extra: str) -> rpb.Context:
@@ -267,6 +271,20 @@ class BlockGoldenTests(unittest.TestCase):
 
     def test_owner(self) -> None:
         check_golden(self, "owner", rpb.render_owner(ctx_for(self.data)))
+
+    def test_public_wording_has_no_internal_jargon(self) -> None:
+        self.data.glof_by_slug = {}
+        for name in ("owner", "timeline", "blockers", "performance", "hazards"):
+            out = RENDER[name](ctx_for(self.data))
+            self.assertNotIn("`", out, name)
+            self.assertNotIn(".csv", out, name)
+            self.assertNotIn("Grouped by", out, name)
+
+    def test_dates_show_bs_when_known(self) -> None:
+        self.assertEqual(rpb.fmt_date("2026-07-16"), "2026-07-16 (BS 2083-03-32)")
+        self.assertEqual(rpb.fmt_date("2025"), "2025")
+        self.assertEqual(rpb.fmt_date(""), "")
+        self.assertIn("2025-03-01 (BS 2081-11-17)", rpb.render_timeline(ctx_for(self.data)))
 
     def test_owner_falls_back_to_developer_slug(self) -> None:
         self.data.specs[SLUG]["owner_company_slug"] = ""
