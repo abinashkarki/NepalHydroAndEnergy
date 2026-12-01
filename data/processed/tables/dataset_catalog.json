@@ -886,7 +886,7 @@
       "domain": "system-timeseries",
       "path": "data/electricity_system_data_gaps.csv",
       "format": "csv",
-      "rows": 10,
+      "rows": 14,
       "columns": 7,
       "column_names": [
         "gap_id",

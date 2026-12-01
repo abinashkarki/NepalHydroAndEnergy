@@ -114,7 +114,7 @@ The catalog only describes files. It does not add any new figures, and it makes 
 | Dataset | Rows | Cols | Last verified | Companion page | Schema | Download |
 |---|---:|---:|---|---|---|---|
 | Electricity system indicators | 46 | 12 | 2026-11-24 | [[data-electricity-system-indicators]] | — | [electricity_system_indicators.csv](../../../data/electricity_system_indicators.csv) |
-| Electricity system data gaps | 10 | 7 | 2026-11-04 | [[data-electricity-system-evidence-gaps]] | — | [electricity_system_data_gaps.csv](../../../data/electricity_system_data_gaps.csv) |
+| Electricity system data gaps | 14 | 7 | 2026-11-04 | [[data-electricity-system-evidence-gaps]] | — | [electricity_system_data_gaps.csv](../../../data/electricity_system_data_gaps.csv) |
 | NEA system annual time series | 11 | 24 | 2026-11-24 | [[data-nea-system-annual-timeseries]] | — | [nea_system_annual_timeseries.csv](../../../data/nea_system_annual_timeseries.csv) |
 | NEA monthly energy balance FY 2025/26 | 11 | 14 | 2026-11-24 | [[data-nea-system-annual-timeseries]] | — | [nea_energy_balance_monthly_fy2025_26.csv](../../../data/processed/tables/nea_energy_balance_monthly_fy2025_26.csv) |
 | NEA monthly energy balance FY 2024/25 | 11 | 16 | 2026-05-13 | [[data-domestic-demand]] | — | [nea_monthly_energy_balance_fy2024_2025.csv](../../../data/processed/tables/nea_monthly_energy_balance_fy2024_2025.csv) |
