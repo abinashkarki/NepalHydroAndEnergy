@@ -1,7 +1,7 @@
 {
   "generated": "auto",
-  "total_targets": 372,
-  "total_refs": 3068,
+  "total_targets": 385,
+  "total_refs": 3115,
   "backlinks": {
     "buildability": [
       {
@@ -644,6 +644,13 @@
         "target_exists": true
       },
       {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| tanahu-hydropower | 140 | 502.58 | n/a | n/a | 166.82 | 1.19 | 597.38 | n/a |…",
+        "target_exists": true
+      },
+      {
         "slug": "twenty-year-strategy",
         "title": "Twenty-Year Strategy",
         "category": "syntheses",
@@ -1122,6 +1129,34 @@
         "target_exists": true
       },
       {
+        "slug": "nea-annual-report-fy2019-20",
+        "title": "NEA Annual Report FY 2019/20",
+        "category": "sources",
+        "context": "nea-annual-report-fy2024-25",
+        "target_exists": true
+      },
+      {
+        "slug": "nea-annual-report-fy2020-21",
+        "title": "NEA Annual Report FY 2020/21",
+        "category": "sources",
+        "context": "nea-annual-report-fy2024-25",
+        "target_exists": true
+      },
+      {
+        "slug": "nea-annual-report-fy2022-23",
+        "title": "NEA Annual Report FY 2022/23",
+        "category": "sources",
+        "context": "nea-annual-report-fy2024-25",
+        "target_exists": true
+      },
+      {
+        "slug": "nea-annual-report-fy2023-24",
+        "title": "NEA Annual Report FY 2023/24",
+        "category": "sources",
+        "context": "nea-annual-report-fy2024-25",
+        "target_exists": true
+      },
+      {
         "slug": "nea-annual-report-fy2025-26",
         "title": "NEA Annual Report FY 2025/26",
         "category": "sources",
@@ -1564,7 +1599,7 @@
       },
       {
         "slug": "data-plant-annual-generation",
-        "title": "Plant Annual Generation FY 2024/25–2025/26",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
         "category": "data",
         "context": "…Y 2025/26, while Upper Tamakoshi rose above design. Source: nea-annual-report-fy2024-25 and nea-annual-report-fy2025-26, via the CSV on this pa…",
         "target_exists": true
@@ -1625,6 +1660,13 @@
         "title": "Dudhkoshi Storage — NEA Proposal & Feasibility Record",
         "category": "sources",
         "context": "dudhkoshi-storage",
+        "target_exists": true
+      },
+      {
+        "slug": "jica-storage-master-plan-vol2",
+        "title": "JICA/NEA Nationwide Master Plan Study on Storage-type Hydroelectric Power Development (Vol. 2)",
+        "category": "sources",
+        "context": "design now led by NEA (dudhkoshi-storage).",
         "target_exists": true
       },
       {
@@ -1765,6 +1807,13 @@
         "title": "Solar's Role in the Winter Deficit",
         "category": "syntheses",
         "context": "…n the NEA FY 2025/26 report, up from ~67% a year earlier) + dudhkoshi-storage (670 MW, COD ambitious ~2035). (budhigandaki 1,200 MW e…",
+        "target_exists": true
+      },
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| dudhkoshi-storage | 670 | 3423 | 1298 | 37.9 | n/a | n/a | 2465 | 1.90 | n/a…",
         "target_exists": true
       },
       {
@@ -2707,6 +2756,13 @@
         "target_exists": true
       },
       {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| budhigandaki | 1200 | 3338 | n/a | n/a | 2226.0 | 1.85 | 2770 | n/a | n/…",
+        "target_exists": true
+      },
+      {
         "slug": "twenty-year-strategy",
         "title": "Twenty-Year Strategy",
         "category": "syntheses",
@@ -3097,6 +3153,34 @@
       {
         "slug": "doed-hydropower-registry",
         "title": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "category": "sources",
+        "context": "nea-annual-report-fy2025-26",
+        "target_exists": true
+      },
+      {
+        "slug": "nea-annual-report-fy2019-20",
+        "title": "NEA Annual Report FY 2019/20",
+        "category": "sources",
+        "context": "nea-annual-report-fy2025-26",
+        "target_exists": true
+      },
+      {
+        "slug": "nea-annual-report-fy2020-21",
+        "title": "NEA Annual Report FY 2020/21",
+        "category": "sources",
+        "context": "nea-annual-report-fy2025-26",
+        "target_exists": true
+      },
+      {
+        "slug": "nea-annual-report-fy2022-23",
+        "title": "NEA Annual Report FY 2022/23",
+        "category": "sources",
+        "context": "nea-annual-report-fy2025-26",
+        "target_exists": true
+      },
+      {
+        "slug": "nea-annual-report-fy2023-24",
+        "title": "NEA Annual Report FY 2023/24",
         "category": "sources",
         "context": "nea-annual-report-fy2025-26",
         "target_exists": true
@@ -3691,9 +3775,9 @@
       },
       {
         "slug": "data-plant-annual-generation",
-        "title": "Plant Annual Generation FY 2024/25–2025/26",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
         "category": "data",
-        "context": "…e above design. Source: nea-annual-report-fy2024-25 and nea-annual-report-fy2025-26, via the CSV on this page.</figcaption>",
+        "context": "…Y 2022/23 (1,945.83 GWh) and FY 2023/24 (2,058.37 GWh) from nea-annual-report-fy2025-26 PDF p.111; Chilime FY 2018/19, 2019/20 and 2021/22 from [[c…",
         "target_exists": true
       },
       {
@@ -8379,6 +8463,13 @@
         "target_exists": true
       },
       {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "moewri-ipsdp-exec-summary-2025",
+        "target_exists": true
+      },
+      {
         "slug": "data-ipsdp-milestone-ladder-2022-2040",
         "title": "IPSDP Milestone Ladder 2022-2040",
         "category": "data",
@@ -8852,6 +8943,13 @@
         "target_exists": true
       },
       {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "…, pancheshwar, west-seti, karnali-chisapani and kulekhani-cascade have no sourced dry-season figure, so they cannot enter the…",
+        "target_exists": true
+      },
+      {
         "slug": "claim-floating-pv-leverage",
         "title": "Floating PV Is a Leverage Play, Not a Core Supply Pillar",
         "category": "claims",
@@ -8902,7 +9000,7 @@
       },
       {
         "slug": "data-plant-annual-generation",
-        "title": "Plant Annual Generation FY 2024/25–2025/26",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
         "category": "data",
         "context": "…ual-timeseries]] · data-electricity-system-indicators · kulekhani-cascade · upper-tamakoshi",
         "target_exists": true
@@ -9016,7 +9114,7 @@
       },
       {
         "slug": "data-plant-annual-generation",
-        "title": "Plant Annual Generation FY 2024/25–2025/26",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
         "category": "data",
         "context": "| Kaligandaki A | kali-gandaki-a | nea | 144 | 863.48 | 870.02 | 842 | 69.0 |",
         "target_exists": true
@@ -9035,6 +9133,218 @@
         "title": "UAHEL Upper Arun Hydroelectric Project Page",
         "category": "sources",
         "context": "Provides the current project-parameter basis for upper-arun, replacing the earlier entity-page limitation that no publi…",
+        "target_exists": true
+      }
+    ],
+    "jica-ipsdp-main-report-vol2": [
+      {
+        "slug": "jica-storage-master-plan-vol2",
+        "title": "JICA/NEA Nationwide Master Plan Study on Storage-type Hydroelectric Power Development (Vol. 2)",
+        "category": "sources",
+        "context": "The same ten projects are the MP2014 selection that jica-ipsdp-main-report-vol2 later",
+        "target_exists": true
+      },
+      {
+        "slug": "moewri-ipsdp-exec-summary-2025",
+        "title": "MoEWRI IPSDP Executive Summary",
+        "category": "sources",
+        "context": "…o sensitivity analyses live in the main report volumes (see jica-ipsdp-main-report-vol2).",
+        "target_exists": true
+      },
+      {
+        "slug": "andhi-khola",
+        "title": "Andhi Khola",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "arun-3",
+        "title": "Arun 3",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "bagmati-nadi",
+        "title": "Bagmati Nadi",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "balephi",
+        "title": "Balephi",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "budhigandaki",
+        "title": "Budhigandaki Hydroelectric Project",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "chera-1",
+        "title": "Chera-1",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "dudhkoshi-storage",
+        "title": "Dudhkoshi Storage Hydroelectric Project",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "humla-karnali-1",
+        "title": "Humla Karnali 1 HPP",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "karnali-chisapani",
+        "title": "Karnali Chisapani Project",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "khimti-i",
+        "title": "Khimti -I",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "khimti-cascade",
+        "title": "Khimti Cascade",
+        "category": "entities",
+        "context": "jica-ipsdp-main-report-vol2",
+        "target_exists": true
+      },
+      {
+        "slug": "kokhajor-1",
+        "title": "Kokhajor-1",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "likhu-4",
+        "title": "Likhu-4",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "lower-badigad",
+        "title": "Lower Badigad",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "lower-jhimruk",
+        "title": "Lower Jhimruk",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "madi",
+        "title": "Madi",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "marsyangdi",
+        "title": "Marsyangdi",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "nalsyau-gad",
+        "title": "Nalsyau Gad",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "naumure-w-rapti",
+        "title": "Naumure (W. Rapti)",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "phukot-karnali",
+        "title": "Phukot Karnali",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "sun-koshi-no-3",
+        "title": "Sun Koshi No.3",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "tamakoshi-v",
+        "title": "Tamakoshi V",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "trishuli",
+        "title": "Trishuli",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-karnali",
+        "title": "Upper Karnali",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-myagdi",
+        "title": "Upper Myagdi",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "west-seti",
+        "title": "West Seti Hydroelectric Project",
+        "category": "entities",
+        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "…gad, Chera-1, Kokhajor-1 and Lower Jhimruk rated C on both (jica-ipsdp-main-report-vol2, Table 4.1-4). tanahu-hydropower is the only reservoir…",
+        "target_exists": true
+      },
+      {
+        "slug": "figure-index",
+        "title": "Figure Index",
+        "category": "data",
+        "context": "…data-storage-comparison]] | wb-water-sector-diagnostic, jica-ipsdp-main-report-vol2 | JICA storage-need estimates are electricity-system planni…",
         "target_exists": true
       }
     ],
@@ -9801,7 +10111,7 @@
       },
       {
         "slug": "data-plant-annual-generation",
-        "title": "Plant Annual Generation FY 2024/25–2025/26",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
         "category": "data",
         "context": "| Chameliya | chameliya-hydropower | nea | 30 | 142.39 | 136.18 | 184.2 | 51.8 |",
         "target_exists": true
@@ -10192,204 +10502,6 @@
         "target_exists": true
       }
     ],
-    "jica-ipsdp-main-report-vol2": [
-      {
-        "slug": "moewri-ipsdp-exec-summary-2025",
-        "title": "MoEWRI IPSDP Executive Summary",
-        "category": "sources",
-        "context": "…o sensitivity analyses live in the main report volumes (see jica-ipsdp-main-report-vol2).",
-        "target_exists": true
-      },
-      {
-        "slug": "andhi-khola",
-        "title": "Andhi Khola",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "arun-3",
-        "title": "Arun 3",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "bagmati-nadi",
-        "title": "Bagmati Nadi",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "balephi",
-        "title": "Balephi",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "budhigandaki",
-        "title": "Budhigandaki Hydroelectric Project",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "chera-1",
-        "title": "Chera-1",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "dudhkoshi-storage",
-        "title": "Dudhkoshi Storage Hydroelectric Project",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "humla-karnali-1",
-        "title": "Humla Karnali 1 HPP",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "karnali-chisapani",
-        "title": "Karnali Chisapani Project",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "khimti-i",
-        "title": "Khimti -I",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "khimti-cascade",
-        "title": "Khimti Cascade",
-        "category": "entities",
-        "context": "jica-ipsdp-main-report-vol2",
-        "target_exists": true
-      },
-      {
-        "slug": "kokhajor-1",
-        "title": "Kokhajor-1",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "likhu-4",
-        "title": "Likhu-4",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "lower-badigad",
-        "title": "Lower Badigad",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "lower-jhimruk",
-        "title": "Lower Jhimruk",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "madi",
-        "title": "Madi",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "marsyangdi",
-        "title": "Marsyangdi",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "nalsyau-gad",
-        "title": "Nalsyau Gad",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "naumure-w-rapti",
-        "title": "Naumure (W. Rapti)",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "phukot-karnali",
-        "title": "Phukot Karnali",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "sun-koshi-no-3",
-        "title": "Sun Koshi No.3",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "tamakoshi-v",
-        "title": "Tamakoshi V",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "trishuli",
-        "title": "Trishuli",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "upper-karnali",
-        "title": "Upper Karnali",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "upper-myagdi",
-        "title": "Upper Myagdi",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "west-seti",
-        "title": "West Seti Hydroelectric Project",
-        "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
-        "target_exists": true
-      },
-      {
-        "slug": "figure-index",
-        "title": "Figure Index",
-        "category": "data",
-        "context": "…data-storage-comparison]] | wb-water-sector-diagnostic, jica-ipsdp-main-report-vol2 | JICA storage-need estimates are electricity-system planni…",
-        "target_exists": true
-      }
-    ],
     "data-ipsdp-milestone-ladder-2022-2040": [
       {
         "slug": "moewri-ipsdp-exec-summary-2025",
@@ -10600,6 +10712,13 @@
         "title": "Hybrid Siting Logic",
         "category": "concepts",
         "context": "| mugu-karnali-storage | ~9,000 | 900 | **~720 MWp** | Proposed |",
+        "target_exists": true
+      },
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| mugu-karnali-storage | 1902 | 6291.8 | 2415 | 38.4 | 2238.95 | 1.18 | n/a | n/a…",
         "target_exists": true
       },
       {
@@ -10926,6 +11045,71 @@
         "title": "Bhotekoshi–Trishuli Flood 2026",
         "category": "syntheses",
         "context": "rasuwagadhi — the destroyed project, with its 2025 damage-recovery hist…",
+        "target_exists": true
+      }
+    ],
+    "data-plant-annual-generation": [
+      {
+        "slug": "nea-annual-report-fy2019-20",
+        "title": "NEA Annual Report FY 2019/20",
+        "category": "sources",
+        "context": "| Plant-level generation and PPA annex tables used in data-plant-annual-generation | see Summary |",
+        "target_exists": true
+      },
+      {
+        "slug": "nea-annual-report-fy2020-21",
+        "title": "NEA Annual Report FY 2020/21",
+        "category": "sources",
+        "context": "| Plant-level generation and PPA annex tables used in data-plant-annual-generation | see Summary |",
+        "target_exists": true
+      },
+      {
+        "slug": "nea-annual-report-fy2022-23",
+        "title": "NEA Annual Report FY 2022/23",
+        "category": "sources",
+        "context": "| Plant-level generation and PPA annex tables used in data-plant-annual-generation | see Summary |",
+        "target_exists": true
+      },
+      {
+        "slug": "nea-annual-report-fy2023-24",
+        "title": "NEA Annual Report FY 2023/24",
+        "category": "sources",
+        "context": "| Plant-level generation and PPA annex tables used in data-plant-annual-generation | see Summary |",
+        "target_exists": true
+      },
+      {
+        "slug": "start-here",
+        "title": "Nepal Energy Wiki",
+        "category": "syntheses",
+        "context": "…et** | hydropower-system · data-fleet-composition · data-plant-annual-generation |",
+        "target_exists": true
+      },
+      {
+        "slug": "figure-index",
+        "title": "Figure Index",
+        "category": "data",
+        "context": "…wiki/assets/figures/plant_generation_vs_design.svg) | SVG | data-plant-annual-generation | nea-annual-report-fy2024-25, [[nea-annual-report-fy20…",
+        "target_exists": true
+      },
+      {
+        "slug": "data-nepse-hydro-performance",
+        "title": "Listed Hydropower Performance (Starter)",
+        "category": "data",
+        "context": "data-plant-annual-generation",
+        "target_exists": true
+      },
+      {
+        "slug": "data-nea-grid-infrastructure-fy2025-26",
+        "title": "NEA Grid Infrastructure FY 2025/26",
+        "category": "data",
+        "context": "data-nea-system-annual-timeseries · data-plant-annual-generation · nepal-transmission-landscape-2025",
+        "target_exists": true
+      },
+      {
+        "slug": "data-open-data-catalog",
+        "title": "Open Data Catalog",
+        "category": "data",
+        "context": "| Plant annual generation | 181 | 13 | 2026-12-01 | data-plant-annual-generation | — | [plant_annual_generation.csv](../../../data/plant_ann…",
         "target_exists": true
       }
     ],
@@ -12304,6 +12488,13 @@
         "target_exists": true
       },
       {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| pancheshwar | 6720 | 12333 | n/a | n/a | 6560 | 0.98 | n/a | n/a | n/a…",
+        "target_exists": true
+      },
+      {
         "slug": "unresolved-questions",
         "title": "Unresolved Questions",
         "category": "syntheses",
@@ -13299,9 +13490,9 @@
       },
       {
         "slug": "data-plant-annual-generation",
-        "title": "Plant Annual Generation FY 2024/25–2025/26",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
         "category": "data",
-        "context": "| Upper Tamakoshi | upper-tamakoshi | nea-subsidiary | 456 | 1,529.07 | 2,388.02 | 2,281 | 59.8…",
+        "context": "| Upper Tamakoshi | upper-tamakoshi | nea-subsidiary | 456 | 1,527.77 | 2,388.02 | 2,281 | 59.8…",
         "target_exists": true
       }
     ],
@@ -16089,7 +16280,7 @@
       },
       {
         "slug": "data-plant-annual-generation",
-        "title": "Plant Annual Generation FY 2024/25–2025/26",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
         "category": "data",
         "context": "| Trishuli | trishuli | nea | 24 | 97.70 | 80.35 | 163 | 38.2 |",
         "target_exists": true
@@ -16341,6 +16532,13 @@
         "title": "Chameliya Hydropower",
         "category": "entities",
         "context": "\"NEA Generation Directorate Data — FY 2080/81\"",
+        "target_exists": true
+      },
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
+        "category": "data",
+        "context": "…rt-fy2078-79]]; and Chameliya FY 2023/24 (133.968 GWh) from nea-generation-directorate-2081. A column marks the last two sources…",
         "target_exists": true
       }
     ],
@@ -16994,6 +17192,13 @@
         "category": "data",
         "context": "| PPA standard rates | 25 | 20 | 2026-11-24 | data-ppa-standard-rates | — | [ppa_standard_rates.csv](../../../data/ppa_standard_r…",
         "target_exists": true
+      },
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
+        "category": "data",
+        "context": "…9 plants. For the others, the posted run-of-river rates in data-ppa-standard-rates (NPR 4.80 wet, 8.40 dry) are applied with the label…",
+        "target_exists": true
       }
     ],
     "powergrid-gorakhpur-butwal-fy2024-25": [
@@ -17344,6 +17549,13 @@
         "title": "Pancheshwar Multipurpose Project",
         "category": "entities",
         "context": "karnali-chisapani — the other mega-project in the same governance class",
+        "target_exists": true
+      },
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| karnali-chisapani | 10800 | n/a | n/a | n/a | 16200 | 1.50 | n/a | n/a | n/a…",
         "target_exists": true
       }
     ],
@@ -17705,8 +17917,15 @@
         "target_exists": true
       },
       {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| kulekhani-i | 60 | 211 | n/a | n/a | 73.3 | 1.22 | n/a | n/a | n/a | n/…",
+        "target_exists": true
+      },
+      {
         "slug": "data-plant-annual-generation",
-        "title": "Plant Annual Generation FY 2024/25–2025/26",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
         "category": "data",
         "context": "| Kulekhani I | kulekhani-i | nea | 60 | 170.56 | 53.05 | 211 | 10.1 |",
         "target_exists": true
@@ -17743,7 +17962,7 @@
       },
       {
         "slug": "data-plant-annual-generation",
-        "title": "Plant Annual Generation FY 2024/25–2025/26",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
         "category": "data",
         "context": "| Kulekhani II | kulekhani-ii | nea | 32 | 74.95 | 26.39 | 104.6 | 9.4 |",
         "target_exists": true
@@ -17780,7 +17999,7 @@
       },
       {
         "slug": "data-plant-annual-generation",
-        "title": "Plant Annual Generation FY 2024/25–2025/26",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
         "category": "data",
         "context": "| Kulekhani III | kulekhani-iii | nea | 14 | 34.28 | 12.92 | 40.85 | 10.5 |",
         "target_exists": true
@@ -17838,7 +18057,7 @@
       },
       {
         "slug": "data-plant-annual-generation",
-        "title": "Plant Annual Generation FY 2024/25–2025/26",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
         "category": "data",
         "context": "| Marsyangdi | marsyangdi | nea | 69 | 451.79 | 466.86 | 462.5 | 77.2 |",
         "target_exists": true
@@ -17921,6 +18140,13 @@
         "title": "Madi",
         "category": "entities",
         "context": "…ith or complements other West Rapti storage options such as naumure-w-rapti.",
+        "target_exists": true
+      },
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| naumure-w-rapti | 245 | 1157.5 | 309.9 | 26.8 | 580.0 | 2.37 | 954.5 | 3.08…",
         "target_exists": true
       }
     ],
@@ -18075,6 +18301,13 @@
         "category": "entities",
         "context": "…i]] (900 MW, stalled), phukot-karnali (426 MW, survey), nalsyau-gad (410 MW, survey), karnali-chisapani (10,800 MW, concept…",
         "target_exists": true
+      },
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| nalsyau-gad | 410 | 1406.1 | 581.8 | 41.4 | 296.3 | 0.72 | 966.9 | 1.66…",
+        "target_exists": true
       }
     ],
     "west-seti": [
@@ -18104,6 +18337,13 @@
         "title": "Project Roadmap",
         "category": "concepts",
         "context": "…cing and performance evidence for major projects, including west-seti and pancheshwar.",
+        "target_exists": true
+      },
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| west-seti | 750 | 2876 | n/a | n/a | 843.0 | 1.12 | n/a | n/a | n/a |…",
         "target_exists": true
       },
       {
@@ -18658,6 +18898,13 @@
         "category": "entities",
         "context": "…middle-tamor (73 MW) is in the DoED operating register. tamor-storage (200 MW) is a separate storage proposal. See also the broad…",
         "target_exists": true
+      },
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| tamor-storage | 200 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a…",
+        "target_exists": true
       }
     ],
     "upper-trishuli-3a": [
@@ -18705,7 +18952,7 @@
       },
       {
         "slug": "data-plant-annual-generation",
-        "title": "Plant Annual Generation FY 2024/25–2025/26",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
         "category": "data",
         "context": "| Upper Trishuli 3A | upper-trishuli-3a | nea | 60 | 355.97 | 391.90 | 489.76 | 74.6 |",
         "target_exists": true
@@ -18947,7 +19194,7 @@
       },
       {
         "slug": "data-plant-annual-generation",
-        "title": "Plant Annual Generation FY 2024/25–2025/26",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
         "category": "data",
         "context": "| Middle Marsyangdi | madhya-marsyangdi | nea | 70 | 427.91 | 451.58 | 398 | 73.6 |",
         "target_exists": true
@@ -19880,7 +20127,7 @@
         "slug": "data-open-data-catalog",
         "title": "Open Data Catalog",
         "category": "data",
-        "context": "| Project blockers | 40 | 12 | 2026-11-20 | unresolved-questions | — | [project_blockers.csv](../../../data/project_blockers…",
+        "context": "| Project blockers | 44 | 12 | 2026-12-01 | unresolved-questions | — | [project_blockers.csv](../../../data/project_blockers…",
         "target_exists": true
       },
       {
@@ -20415,6 +20662,13 @@
         "category": "data",
         "context": "…ed_energy_performance.svg) | SVG | q-design-discharge | chilime-annual-report-fy2078-79, care-ratings-sanima-mai, ukhl-annual-report | A sm…",
         "target_exists": true
+      },
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
+        "category": "data",
+        "context": "…6]] PDF p.111; Chilime FY 2018/19, 2019/20 and 2021/22 from chilime-annual-report-fy2078-79; and Chameliya FY 2023/24 (133.968 GWh) from [[nea-generati…",
+        "target_exists": true
       }
     ],
     "intervention-sebon-data-transparency": [
@@ -20530,6 +20784,13 @@
         "target_exists": true
       },
       {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "18 storage plants from hydropower-system specs. Full source locators, notes and verification dates a…",
+        "target_exists": true
+      },
+      {
         "slug": "data-open-data-catalog",
         "title": "Open Data Catalog",
         "category": "data",
@@ -20578,6 +20839,13 @@
         "title": "State of Nepal's Electricity System",
         "category": "syntheses",
         "context": "…why wet-season surplus and dry-season weakness can coexist. storage-and-flexibility covers the limited tools available to shift energy across s…",
+        "target_exists": true
+      },
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "storage-and-flexibility",
         "target_exists": true
       },
       {
@@ -21121,43 +21389,6 @@
         "target_exists": true
       }
     ],
-    "data-plant-annual-generation": [
-      {
-        "slug": "start-here",
-        "title": "Nepal Energy Wiki",
-        "category": "syntheses",
-        "context": "…et** | hydropower-system · data-fleet-composition · data-plant-annual-generation |",
-        "target_exists": true
-      },
-      {
-        "slug": "figure-index",
-        "title": "Figure Index",
-        "category": "data",
-        "context": "…wiki/assets/figures/plant_generation_vs_design.svg) | SVG | data-plant-annual-generation | nea-annual-report-fy2024-25, [[nea-annual-report-fy20…",
-        "target_exists": true
-      },
-      {
-        "slug": "data-nepse-hydro-performance",
-        "title": "Listed Hydropower Performance (Starter)",
-        "category": "data",
-        "context": "data-plant-annual-generation",
-        "target_exists": true
-      },
-      {
-        "slug": "data-nea-grid-infrastructure-fy2025-26",
-        "title": "NEA Grid Infrastructure FY 2025/26",
-        "category": "data",
-        "context": "data-nea-system-annual-timeseries · data-plant-annual-generation · nepal-transmission-landscape-2025",
-        "target_exists": true
-      },
-      {
-        "slug": "data-open-data-catalog",
-        "title": "Open Data Catalog",
-        "category": "data",
-        "context": "| Plant annual generation | 44 | 12 | 2026-11-24 | data-plant-annual-generation | — | [plant_annual_generation.csv](../../../data/plant_ann…",
-        "target_exists": true
-      }
-    ],
     "data-substation-inventory": [
       {
         "slug": "start-here",
@@ -21272,7 +21503,7 @@
       },
       {
         "slug": "data-plant-annual-generation",
-        "title": "Plant Annual Generation FY 2024/25–2025/26",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
         "category": "data",
         "context": "The aggregate figures come from data-nea-system-annual-timeseries. All values are in GWh.",
         "target_exists": true
@@ -21534,6 +21765,78 @@
         "target_exists": true
       }
     ],
+    "lower-badigad": [
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| lower-badigad | 380.3 | 1366.0 | 354.7 | 26.0 | 505.5 | 1.33 | 1209.8 | 3…",
+        "target_exists": true
+      }
+    ],
+    "sun-koshi-no-3": [
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| sun-koshi-no-3 | 536 | 1883.6 | 335.9 | 17.8 | 555.0 | 1.04 | 1690.5 | 5.0…",
+        "target_exists": true
+      }
+    ],
+    "madi": [
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| madi | 199.8 | 621.1 | 170.7 | 27.5 | 235.1 | 1.18 | 637.3 | 3.7…",
+        "target_exists": true
+      }
+    ],
+    "andhi-khola": [
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| andhi-khola | 180 | 648.7 | 137.1 | 21.1 | 238.7 | 1.33 | 665.8 | 4.86…",
+        "target_exists": true
+      }
+    ],
+    "chera-1": [
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| chera-1 | 148.7 | 563.2 | 120.6 | 21.4 | 141.1 | 0.95 | 576.9 | 4.7…",
+        "target_exists": true
+      }
+    ],
+    "lower-jhimruk": [
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| lower-jhimruk | 142.5 | 454.7 | 94.4 | 20.8 | 211.6 | 1.48 | 520.9 | 5.52…",
+        "target_exists": true
+      }
+    ],
+    "kokhajor-1": [
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| kokhajor-1 | 111.5 | 278.9 | 94.1 | 33.7 | 166.1 | 1.49 | 476.5 | 5.06…",
+        "target_exists": true
+      }
+    ],
+    "jica-storage-master-plan-vol2": [
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "jica-storage-master-plan-vol2",
+        "target_exists": true
+      }
+    ],
     "data-mountain-hydro-comparison": [
       {
         "slug": "unresolved-questions",
@@ -21685,7 +21988,7 @@
       },
       {
         "slug": "data-plant-annual-generation",
-        "title": "Plant Annual Generation FY 2024/25–2025/26",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
         "category": "data",
         "context": "data-nea-system-annual-timeseries · data-electricity-system-indicators · kulekhani-cascade · upper-tamakoshi",
         "target_exists": true
@@ -21703,7 +22006,14 @@
         "slug": "data-open-data-catalog",
         "title": "Open Data Catalog",
         "category": "data",
-        "context": "| Electricity system data gaps | 14 | 7 | 2026-11-04 | data-electricity-system-evidence-gaps | — | [electricity_system_data_gaps.csv](../../../data/elec…",
+        "context": "| Electricity system data gaps | 24 | 7 | 2026-11-04 | data-electricity-system-evidence-gaps | — | [electricity_system_data_gaps.csv](../../../data/elec…",
+        "target_exists": true
+      },
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
+        "category": "data",
+        "context": "…ent or deemed-energy payments are public in the corpus. See data-electricity-system-evidence-gaps.",
         "target_exists": true
       }
     ],
@@ -22178,6 +22488,15 @@
         "target_exists": true
       }
     ],
+    "storage-shortlist-compared": [
+      {
+        "slug": "data-open-data-catalog",
+        "title": "Open Data Catalog",
+        "category": "data",
+        "context": "| Storage plant comparison | 18 | 21 | 2026-12-01 | storage-shortlist-compared | — | [storage_comparison.csv](../../../data/storage_compar…",
+        "target_exists": true
+      }
+    ],
     "data-nepse-hydro-performance": [
       {
         "slug": "data-open-data-catalog",
@@ -22193,6 +22512,42 @@
         "title": "Open Data Catalog",
         "category": "data",
         "context": "start-here",
+        "target_exists": true
+      }
+    ],
+    "nea-annual-report-fy2019-20": [
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
+        "category": "data",
+        "context": "…history.** The Generation Directorate statistics tables in nea-annual-report-fy2019-20 (PDF p.43), nea-annual-report-fy2020-21 (PDF p.44) and…",
+        "target_exists": true
+      }
+    ],
+    "nea-annual-report-fy2020-21": [
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
+        "category": "data",
+        "context": "…stics tables in nea-annual-report-fy2019-20 (PDF p.43), nea-annual-report-fy2020-21 (PDF p.44) and nea-annual-report-fy2023-24 (PDF p.200)…",
+        "target_exists": true
+      }
+    ],
+    "nea-annual-report-fy2023-24": [
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
+        "category": "data",
+        "context": "…(PDF p.43), nea-annual-report-fy2020-21 (PDF p.44) and nea-annual-report-fy2023-24 (PDF p.200) print three years of actual generation per NEA…",
+        "target_exists": true
+      }
+    ],
+    "nea-annual-report-fy2022-23": [
+      {
+        "slug": "data-plant-annual-generation",
+        "title": "Plant Annual Generation FY 2017/18–2025/26",
+        "category": "data",
+        "context": "…report's tables are scanned images and were not extracted (nea-annual-report-fy2022-23).",
         "target_exists": true
       }
     ],

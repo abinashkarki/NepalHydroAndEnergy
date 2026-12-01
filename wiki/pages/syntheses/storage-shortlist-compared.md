@@ -39,12 +39,13 @@ Sorted by dry-season energy (plants with no sourced dry figure last). `(c)` mark
 | [[kokhajor-1]] | 111.5 | 278.9 | 94.1 | 33.7 | 166.1 | 1.49 | 476.5 | 5.06 | 4.6 | 92 | JICA 2018 progress C / risk C | DoED gon_studied (63 MW record) |
 | [[budhigandaki]] | 1200 | 3338 | n/a | n/a | 2226.0 | 1.85 | 2770 | n/a | n/a | n/a | IPSDP Annex 4 treats it as ongoing storage in 2014 (600 MW design, COD target 2022/23) | Pre-construction: survey licence #1545 (2083-02-12) |
 | [[karnali-chisapani]] | 10800 | n/a | n/a | n/a | 16200 | 1.50 | n/a | n/a | n/a | n/a | IPSDP Table 6.4-1 No.42: 'No progress. Impact to protected area' | Conceptual |
-| [[kulekhani-cascade]] | 106 | 279.8 | n/a | n/a | 73.3 | 0.69 | n/a | n/a | n/a | n/a | Operating | Operating |
+| [[kulekhani-i]] | 60 | 211 | n/a | n/a | 73.3 | 1.22 | n/a | n/a | n/a | n/a | n/a | operating |
 | [[pancheshwar]] | 6720 | 12333 | n/a | n/a | 6560 | 0.98 | n/a | n/a | n/a | n/a | IPSDP lists Pancheswor Multipurpose 6,480 MW as OT-011 'Indo-Nepal' (Table 6.4-1 No.43) and 3,240 MW as the Zone 1 main source (Table 4.2-2) | DPR unresolved |
+| [[tamor-storage]] | 200 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | survey |
 | [[tanahu-hydropower]] | 140 | 502.58 | n/a | n/a | 166.82 | 1.19 | 597.38 | n/a | n/a | n/a | Under construction | Under construction, about 78% physical progress |
 | [[west-seti]] | 750 | 2876 | n/a | n/a | 843.0 | 1.12 | n/a | n/a | n/a | n/a | GoN project: IPSDP Table 2.4-3 commissioning 2033, 2,876 GWh | Survey licence (NHPC, 800 MW record, 2079-07-03 to 2083-07-02) |
 
-17 storage plants from [[hydropower-system]] specs. Full source locators, notes and verification dates are in `data/storage_comparison.csv`.
+18 storage plants from [[hydropower-system]] specs. Full source locators, notes and verification dates are in `data/storage_comparison.csv`.
 
 <!-- generated:storage-comparison:end -->
 

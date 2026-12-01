@@ -13,8 +13,8 @@
     "system-timeseries": "System indicators & time series"
   },
   "counts": {
-    "datasets": 56,
-    "csv": 41,
+    "datasets": 59,
+    "csv": 44,
     "geojson": 15
   },
   "datasets": [
@@ -24,7 +24,7 @@
       "domain": "hydropower",
       "path": "data/project_specs.csv",
       "format": "csv",
-      "rows": 90,
+      "rows": 127,
       "columns": 49,
       "column_names": [
         "slug",
@@ -90,8 +90,8 @@
       "domain": "hydropower",
       "path": "data/plant_annual_generation.csv",
       "format": "csv",
-      "rows": 44,
-      "columns": 12,
+      "rows": 181,
+      "columns": 13,
       "column_names": [
         "plant_name",
         "project_slug",
@@ -104,14 +104,98 @@
         "source_slug",
         "source_locator",
         "verified_on",
+        "confidence",
         "notes"
       ],
       "schema_path": "",
       "companion_page_slug": "data-plant-annual-generation",
-      "last_verified": "2026-11-24",
+      "last_verified": "2026-12-01",
       "last_verified_basis": "row verification dates",
       "license": "MIT (repository compilation); upstream public-source terms apply",
       "summary": "Reported annual generation by plant and fiscal year against design energy."
+    },
+    {
+      "id": "plant-ppa-terms",
+      "title": "Plant PPA terms",
+      "domain": "hydropower",
+      "path": "data/plant_ppa_terms.csv",
+      "format": "csv",
+      "rows": 47,
+      "columns": 12,
+      "column_names": [
+        "project_slug",
+        "ppa_date",
+        "ppa_contract_energy_gwh",
+        "wet_rate_npr_kwh",
+        "dry_rate_npr_kwh",
+        "rate_basis",
+        "escalation_note",
+        "source_slug",
+        "source_locator",
+        "verified_on",
+        "confidence",
+        "notes"
+      ],
+      "schema_path": "",
+      "companion_page_slug": "data-plant-annual-generation",
+      "last_verified": "2026-12-01",
+      "last_verified_basis": "row verification dates",
+      "license": "MIT (repository compilation); upstream public-source terms apply",
+      "summary": "Sourced PPA date, contract energy and wet/dry rates for operating hydropower plants; standard rates only where the regime is sourced."
+    },
+    {
+      "id": "plant-cod-history",
+      "title": "Plant COD history",
+      "domain": "hydropower",
+      "path": "data/plant_cod_history.csv",
+      "format": "csv",
+      "rows": 52,
+      "columns": 10,
+      "column_names": [
+        "project_slug",
+        "original_cod_target",
+        "actual_cod",
+        "actual_cod_ad_year",
+        "slip_years",
+        "source_slug",
+        "source_locator",
+        "verified_on",
+        "confidence",
+        "notes"
+      ],
+      "schema_path": "",
+      "companion_page_slug": "data-plant-annual-generation",
+      "last_verified": "2026-12-01",
+      "last_verified_basis": "row verification dates",
+      "license": "MIT (repository compilation); upstream public-source terms apply",
+      "summary": "Actual commercial operation dates from the DoED operating register, with original targets where a source states them."
+    },
+    {
+      "id": "plant-curtailment-notes",
+      "title": "Plant curtailment and outage notes",
+      "domain": "hydropower",
+      "path": "data/plant_curtailment_notes.csv",
+      "format": "csv",
+      "rows": 1,
+      "columns": 10,
+      "column_names": [
+        "project_slug",
+        "fiscal_year",
+        "metric",
+        "value",
+        "unit",
+        "source_slug",
+        "source_locator",
+        "verified_on",
+        "confidence",
+        "notes"
+      ],
+      "schema_path": "",
+      "companion_page_slug": "data-plant-annual-generation",
+      "last_verified": "2026-12-01",
+      "last_verified_basis": "row verification dates",
+      "license": "MIT (repository compilation); upstream public-source terms apply",
+      "summary": "Sourced spill, curtailment and forced-outage records by plant or system and fiscal year."
     },
     {
       "id": "capacity-authority-decisions",
@@ -211,7 +295,7 @@
       "domain": "hydropower",
       "path": "data/project_events.csv",
       "format": "csv",
-      "rows": 57,
+      "rows": 61,
       "columns": 12,
       "column_names": [
         "event_id",
@@ -229,7 +313,7 @@
       ],
       "schema_path": "",
       "companion_page_slug": "hydropower-system",
-      "last_verified": "2026-11-25",
+      "last_verified": "2026-12-01",
       "last_verified_basis": "row verification dates",
       "license": "MIT (repository compilation); upstream public-source terms apply",
       "summary": "Dated, sourced milestone events (licences, financing, COD, outages) for tracked projects."
@@ -240,7 +324,7 @@
       "domain": "hydropower",
       "path": "data/project_blockers.csv",
       "format": "csv",
-      "rows": 40,
+      "rows": 44,
       "columns": 12,
       "column_names": [
         "blocker_id",
@@ -258,7 +342,7 @@
       ],
       "schema_path": "",
       "companion_page_slug": "unresolved-questions",
-      "last_verified": "2026-11-20",
+      "last_verified": "2026-12-01",
       "last_verified_basis": "row verification dates",
       "license": "MIT (repository compilation); upstream public-source terms apply",
       "summary": "Observed delivery blockers per project with first-observed and last-verified dates."
@@ -269,7 +353,7 @@
       "domain": "hydropower",
       "path": "data/storage_comparison.csv",
       "format": "csv",
-      "rows": 17,
+      "rows": 18,
       "columns": 21,
       "column_names": [
         "project_slug",
@@ -980,7 +1064,7 @@
       "domain": "system-timeseries",
       "path": "data/electricity_system_data_gaps.csv",
       "format": "csv",
-      "rows": 16,
+      "rows": 24,
       "columns": 7,
       "column_names": [
         "gap_id",

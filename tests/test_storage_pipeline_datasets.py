@@ -41,7 +41,7 @@ class StoragePipelineDatasets(unittest.TestCase):
     def setUpClass(cls):
         _, specs = load("project_specs.csv")
         cls.spec_slugs = {r["slug"] for r in specs}
-        cls.storage_slugs = {r["slug"] for r in specs if "torage" in r["project_type"]}
+        cls.storage_slugs = {r["slug"] for r in specs if r.get("plant_class", "").startswith("storage-") and r["status"] != "cancelled"}
 
     def test_storage_comparison_schema_and_coverage(self):
         cols, rows = load("storage_comparison.csv")
