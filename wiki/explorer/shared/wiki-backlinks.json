@@ -21639,7 +21639,7 @@
         "slug": "data-open-data-catalog",
         "title": "Open Data Catalog",
         "category": "data",
-        "context": "| Electricity system data gaps | 10 | 7 | 2026-11-04 | data-electricity-system-evidence-gaps | — | [electricity_system_data_gaps.csv](../../../data/elec…",
+        "context": "| Electricity system data gaps | 14 | 7 | 2026-11-04 | data-electricity-system-evidence-gaps | — | [electricity_system_data_gaps.csv](../../../data/elec…",
         "target_exists": true
       }
     ],

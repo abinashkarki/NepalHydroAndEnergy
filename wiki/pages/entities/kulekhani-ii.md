@@ -5,7 +5,17 @@ created: 2026-05-04
 updated: 2026-05-13
 sources: [nea-annual-report-fy2024-25]
 tags: [project, operating, cascade, makawanpur]
-images: []
+images:
+  - src: kulekhani-ii/kulekhani-hydropower-dam.jpg
+    caption: Kulekhani Hydropower Dam
+    credit: Bhisma Rimal
+    license: CC BY-SA 4.0
+    source_url: "https://commons.wikimedia.org/wiki/File%3AKulekhani_Hydropower_Dam.jpg"
+  - src: kulekhani-ii/kulekhani-cloud-in-water.jpg
+    caption: This is reservoir of kulekhani hydropower in nepal
+    credit: आभास
+    license: CC BY-SA 4.0
+    source_url: "https://commons.wikimedia.org/wiki/File%3AKulekhani_cloud_in_water.jpg"
 generator: specs-refresh
 page_quality: brief
 ---
