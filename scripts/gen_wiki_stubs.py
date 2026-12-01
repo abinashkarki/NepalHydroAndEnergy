@@ -665,7 +665,7 @@ def render_stub(slug: str, entry: dict, specs_lookup: dict[str, dict[str, str]] 
             fm_lines.append("")
 
     if sa_ordered:
-        fm_lines += ["## See also", ""]
+        fm_lines += ["## Related", ""]
         for s in sa_ordered:
             fm_lines.append(f"- [[{s}]]")
         fm_lines.append("")

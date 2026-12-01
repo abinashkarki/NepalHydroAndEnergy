@@ -176,7 +176,9 @@ def insert_inline_figure(text: str, figure_block: str, src: str, paragraph_ancho
             insert_at = para_end + 2
             return text[:insert_at] + figure_block + "\n" + text[insert_at:]
 
-    see_also_idx = text.find("\n## See also")
+    see_also_idx = text.find("\n## Related")
+    if see_also_idx == -1:
+        see_also_idx = text.find("\n## See also")  # legacy heading fallback
     if see_also_idx != -1:
         return text[:see_also_idx].rstrip() + "\n\n" + figure_block + "\n" + text[see_also_idx:]
 
@@ -249,7 +251,7 @@ def build_new_node_page(
         f"# {title}\n\n"
         f"{summary} This placeholder page was created from the PDF image decisions manifest and still needs hand narration.\n\n"
         f"The current page exists so the extracted figure has a stable wiki home and can be linked back to {', '.join(f'[[{link}]]' for link in related[:2])}.\n\n"
-        "## See also\n\n"
+        "## Related\n\n"
         f"{link_lines}\n"
     )
 

@@ -122,6 +122,13 @@ images: []
         self.assertIn("images:\n  - src: sample/two.png", updated)
         self.assertNotIn("images: []", updated)
 
+    def test_insert_inline_figure_prefers_related_heading(self) -> None:
+        module = load_module(EXTRACT_MODULE_PATH, "extract_pdf_images")
+        text = "---\ntitle: Sample\n---\n\n# Sample\n\nBody.\n\n## Related\n\n- [[nea]]\n"
+        figure = module.build_inline_figure_block("sample/foo.png", "Foo figure")
+        updated = module.insert_inline_figure(text, figure, "sample/foo.png", None)
+        self.assertLess(updated.index(figure.strip()), updated.index("## Related"))
+
     def test_insert_inline_figure_uses_anchor_and_is_idempotent(self) -> None:
         module = load_module(EXTRACT_MODULE_PATH, "extract_pdf_images")
         text = """---
