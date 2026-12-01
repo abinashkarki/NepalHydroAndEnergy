@@ -22,7 +22,7 @@ Nepal's problem is dry-season energy, not nameplate. This page puts the seventee
 
 <!-- generated:storage-comparison:start -->
 
-Sorted by dry-season energy (plants with no sourced dry figure last). `(c)` marks columns computed in this repo from the sourced inputs shown; `n/a` means no sourced value. Cost is not price-aligned: MP2014 rows are 2014 study estimates, Dudhkoshi and Tanahu are NEA 2025-26 estimates.
+Sorted by dry-season energy (plants with no sourced dry figure last). `(c)` marks columns computed in this repo from the sourced inputs shown; `n/a` means no sourced value. Cost is not price-aligned: MP2014 rows are 2014 study estimates, Dudhkoshi and Tanahu are NEA 2025-26 estimates, and Karnali Chisapani is the 1989 feasibility estimate at 1988 prices.
 
 | Project | MW | Annual GWh | Dry GWh | Dry share % (c) | Effective storage MCM | MCM per MW (c) | Cost USD m | USD m per dry GWh (c) | Reservoir km2 | Households | JICA 2018 progress / risk or IPSDP status | Stage |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -38,7 +38,7 @@ Sorted by dry-season energy (plants with no sourced dry figure last). `(c)` mark
 | [[lower-jhimruk]] | 142.5 | 454.7 | 94.4 | 20.8 | 211.6 | 1.48 | 520.9 | 5.52 | 6.0 | 229 | JICA 2018 progress C / risk C | Desk study, no progress (JICA 2018) |
 | [[kokhajor-1]] | 111.5 | 278.9 | 94.1 | 33.7 | 166.1 | 1.49 | 476.5 | 5.06 | 4.6 | 92 | JICA 2018 progress C / risk C | DoED gon_studied (63 MW record) |
 | [[budhigandaki]] | 1200 | 3338 | n/a | n/a | 2226.0 | 1.85 | 2770 | n/a | n/a | n/a | IPSDP Annex 4 treats it as ongoing storage in 2014 (600 MW design, COD target 2022/23) | Pre-construction: survey licence #1545 (2083-02-12) |
-| [[karnali-chisapani]] | 10800 | n/a | n/a | n/a | 16200 | 1.50 | n/a | n/a | n/a | n/a | IPSDP Table 6.4-1 No.42: 'No progress. Impact to protected area' | Conceptual |
+| [[karnali-chisapani]] | 10800 | 20842 | n/a | n/a | 16200 | 1.50 | 4890 | n/a | n/a | n/a | IPSDP Table 6.4-1 No.42: 'No progress. Impact to protected area' | Conceptual |
 | [[kulekhani-i]] | 60 | 211 | n/a | n/a | 73.3 | 1.22 | n/a | n/a | n/a | n/a | n/a | operating |
 | [[pancheshwar]] | 6720 | 12333 | n/a | n/a | 6560 | 0.98 | n/a | n/a | n/a | n/a | IPSDP lists Pancheswor Multipurpose 6,480 MW as OT-011 'Indo-Nepal' (Table 6.4-1 No.43) and 3,240 MW as the Zone 1 main source (Table 4.2-2) | DPR unresolved |
 | [[tamor-storage]] | 200 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | survey |
@@ -60,7 +60,7 @@ Sorted by dry-season energy (plants with no sourced dry figure last). `(c)` mark
 ## Limitations
 
 - **Mixed vintage and design.** The JICA figures are 2014 study estimates. [[dudhkoshi-storage]] is the current 670 MW design, not the 300 MW scheme in the JICA table. [[naumure-w-rapti]] has a different design in IPSDP Annex 6. [[madi]] has a 156 MW redesign in the MoEWRI priority list.
-- **Cost columns are not price-aligned.** No inflation, currency or interest-during-construction adjustment is applied. Several plants have no sourced cost: [[mugu-karnali-storage]] (VUCL states 46,000 crore without a currency), [[west-seti]], [[pancheshwar]] and [[karnali-chisapani]].
+- **Cost columns are not price-aligned.** No inflation, currency or interest-during-construction adjustment is applied. Several plants have no sourced cost: [[mugu-karnali-storage]] (VUCL states 46,000 crore without a currency), [[west-seti]] and [[pancheshwar]]. [[karnali-chisapani]]'s USD 4,890 million is the 1989 feasibility estimate at 1988 prices and its 20,842 GWh is the 1989 peaking design, so neither is comparable with the 2014 or 2025-26 rows.
 - **Missing dry-season energy.** [[tanahu-hydropower]], [[budhigandaki]], [[pancheshwar]], [[west-seti]], [[karnali-chisapani]] and [[kulekhani-cascade]] have no sourced dry-season figure, so they cannot enter the dry-share or cost-per-dry-GWh columns.
 - **Resettlement and reservoir area** come from JICA desk estimates for ten sites and from AIIB for Dudhkoshi only. Budhigandaki's reservoir area and household figures on its entity page have no source locator and are not used.
 - **Downstream regulation benefit is not quantified.** The repo's downstream layers describe India and Bangladesh basin systems, not Nepali cascade plants, so no plant-to-plant regulation is stated (logged in the data-gaps table).

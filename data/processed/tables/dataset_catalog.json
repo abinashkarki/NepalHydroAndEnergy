@@ -380,7 +380,7 @@
       ],
       "schema_path": "",
       "companion_page_slug": "storage-shortlist-compared",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-02",
       "last_verified_basis": "row verification dates",
       "license": "MIT (repository compilation); upstream public-source terms apply",
       "summary": "One row per storage plant in the specs with sourced dry energy, storage, cost, reservoir area and resettlement, plus labelled computed ratios."
@@ -391,7 +391,7 @@
       "domain": "hydropower",
       "path": "data/project_milestones.csv",
       "format": "csv",
-      "rows": 90,
+      "rows": 97,
       "columns": 11,
       "column_names": [
         "project_slug",
@@ -419,7 +419,7 @@
       "domain": "hydropower",
       "path": "data/project_cost_revisions.csv",
       "format": "csv",
-      "rows": 33,
+      "rows": 35,
       "columns": 11,
       "column_names": [
         "project_slug",
@@ -436,7 +436,7 @@
       ],
       "schema_path": "",
       "companion_page_slug": "hydropower-system",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-02",
       "last_verified_basis": "row verification dates",
       "license": "MIT (repository compilation); upstream public-source terms apply",
       "summary": "Dated cost estimates per storage and large pipeline plant, with currency, scope note and confidence."

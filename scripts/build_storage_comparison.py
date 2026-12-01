@@ -35,7 +35,7 @@ def render(rows: list[dict[str, str]]) -> str:
     lines = [
         START,
         "",
-        "Sorted by dry-season energy (plants with no sourced dry figure last). `(c)` marks columns computed in this repo from the sourced inputs shown; `n/a` means no sourced value. Cost is not price-aligned: MP2014 rows are 2014 study estimates, Dudhkoshi and Tanahu are NEA 2025-26 estimates.",
+        "Sorted by dry-season energy (plants with no sourced dry figure last). `(c)` marks columns computed in this repo from the sourced inputs shown; `n/a` means no sourced value. Cost is not price-aligned: MP2014 rows are 2014 study estimates, Dudhkoshi and Tanahu are NEA 2025-26 estimates, and Karnali Chisapani is the 1989 feasibility estimate at 1988 prices.",
         "",
         "| Project | MW | Annual GWh | Dry GWh | Dry share % (c) | Effective storage MCM | MCM per MW (c) | Cost USD m | USD m per dry GWh (c) | Reservoir km2 | Households | JICA 2018 progress / risk or IPSDP status | Stage |",
         "|---|---|---|---|---|---|---|---|---|---|---|---|---|",

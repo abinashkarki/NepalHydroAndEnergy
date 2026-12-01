@@ -33,6 +33,7 @@ The 2024 master planning document for Nepal's river basins. Provides basin-level
 - **[[karnali-basin]]**: 43,153 km² in Nepal; 1,255.9 cumec average border flow; highest hydropower potential per WECS
 - **75% or more** of river flow occurs in the wet season (June–September)
 - Storage and multipurpose projects treated as central to moving value from surplus to deficit basins
+- **Karnali Chisapani (KARN038):** listed in Table 3-1 (GON HPP projects) at a "reduced capacity" of **4,024 MW** and **18,480 GWh** a year, with the remark "Located in National Park" (PDF pp.58 and 112). The plan says the project, if implemented, would irrigate 83,320 ha on the east bank (Bardiya and Banke), 90,630 ha on the west bank (Kailali) and 13,000 ha of Geruwa Island farmland, a command area of 188,950 ha in Nepal and "about 2 million ha" in India, and that its social and environmental costs "would be also very high" (PDF p.58). A Karnali Chisapani Development scenario with the Karnali High Dam (2050 only) is modelled on top of the maximum Karnali development scenario (PDF pp.105, 210).
 - Babai explicitly described as rain-fed; West Rapti, Kamala, Kankai as water-deficit / dry-season constrained
 
 ## Relevance to Project

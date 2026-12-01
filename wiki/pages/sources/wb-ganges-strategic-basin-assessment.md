@@ -24,6 +24,8 @@ Regional-scale analysis of the Ganges basin covering water storage, flood manage
 - Proposed Andhi Khola Dam (Nepal, 110m): only **0.9 BCM** — steep V-shaped Himalayan valley
 - Karnali Chisapani proposed gross storage: **28.2 BCM**, usable live capacity only **16.2 BCM**
 - Nepal's annual water flow through territory: **175–225 BCM**
+- Table 7 (PDF p.76) lists "Chisapani" on the Karnali with a **total dam height of 240 m** and 28.2 BCM gross storage; the text (PDF p.74) puts average annual flow at the site at about 44 BCM, so even this dam cannot give over-year storage or hold the full monsoon flow.
+- Power model (PDF p.94): the Kosi High Dam, at 3,500 MW, "can produce more power than the Chisapani Dam with an installed capacity of more than 10,000 megawatts". No GWh figure is printed for Chisapani, only chart bars (Figure 51).
 
 ## Relevance to Project
 

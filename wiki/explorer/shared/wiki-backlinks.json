@@ -1,7 +1,7 @@
 {
   "generated": "auto",
-  "total_targets": 426,
-  "total_refs": 3953,
+  "total_targets": 432,
+  "total_refs": 3978,
   "backlinks": {
     "buildability": [
       {
@@ -1185,6 +1185,13 @@
         "target_exists": true
       },
       {
+        "slug": "ratopati-karnali-chisapani-ded-shortlist-2024",
+        "title": "Ratopati — Irregularities at NEA, Karnali Chisapani design shortlist (2024)",
+        "category": "sources",
+        "context": "…FY 2024/25 report's statement that firms were shortlisted (nea-annual-report-fy2024-25), and names the firms. It is the only source found for who…",
+        "target_exists": true
+      },
+      {
         "slug": "tanahu-progress-2026",
         "title": "Tanahu Hydropower Progress Update (April 2026)",
         "category": "sources",
@@ -1300,7 +1307,7 @@
         "slug": "karnali-chisapani",
         "title": "Karnali Chisapani Project",
         "category": "entities",
-        "context": "…EA's feasibility study, which NEA later set out to update | nea-annual-report-fy2024-25 (PDF p.63) |",
+        "context": "…nvestment arrangements with different financial entities\" | nea-annual-report-fy2024-25 (PDF p.63) |",
         "target_exists": true
       },
       {
@@ -1999,6 +2006,94 @@
         "target_exists": true
       }
     ],
+    "karnali-chisapani": [
+      {
+        "slug": "kathmandupost-karnali-chisapani-2023",
+        "title": "Kathmandu Post — Nepal gears up for 10,800MW Karnali Chisapani project (2023)",
+        "category": "sources",
+        "context": "Supports the financing and buyer discussion in karnali-chisapani: NEA itself says the project is beyond domestic resources a…",
+        "target_exists": true
+      },
+      {
+        "slug": "rss-karnali-chisapani-cost-estimate-2023",
+        "title": "RSS — NEA advances study for Karnali Chisapani, estimated cost Rs 1.147 trillion (2023)",
+        "category": "sources",
+        "context": "The cost and reservoir length in karnali-chisapani come from here, labelled as press-reported. The 54,600 figu…",
+        "target_exists": true
+      },
+      {
+        "slug": "saarc-energy-centre-karnali-chisapani-review-2018",
+        "title": "SAARC Energy Centre Review of the Karnali Chisapani Feasibility Study (2018)",
+        "category": "sources",
+        "context": "This is the source for the 1989 parameters in karnali-chisapani and in . Its figures are the b…",
+        "target_exists": true
+      },
+      {
+        "slug": "annapurna-express-karnali-chisapani-2023",
+        "title": "The Annapurna Express — Karnali Chisapani Project back in news (2023)",
+        "category": "sources",
+        "context": "…\"Rs 500 billion\" figure that circulates for the 1989 cost. karnali-chisapani records it as unreconciled with the USD 4,890 million in [[…",
+        "target_exists": true
+      },
+      {
+        "slug": "karnali-basin",
+        "title": "Karnali Basin",
+        "category": "entities",
+        "context": "The proposed karnali-chisapani (10,800 MW) alone would transform Nepal's energy posture, b…",
+        "target_exists": true
+      },
+      {
+        "slug": "mugu-karnali-storage",
+        "title": "Mugu Karnali Storage HEP",
+        "category": "entities",
+        "context": "| karnali-chisapani | 10,800 | Storage | Conceptual | None |",
+        "target_exists": true
+      },
+      {
+        "slug": "pancheshwar",
+        "title": "Pancheshwar Multipurpose Project",
+        "category": "entities",
+        "context": "karnali-chisapani — the other mega-project in the same governance class",
+        "target_exists": true
+      },
+      {
+        "slug": "sun-koshi-no-3",
+        "title": "Sun Koshi No.3",
+        "category": "entities",
+        "context": "…ed at other large storage sites such as andhi-khola and karnali-chisapani.",
+        "target_exists": true
+      },
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| karnali-chisapani | 10800 | 20842 | n/a | n/a | 16200 | 1.50 | 4890 | n/a | n…",
+        "target_exists": true
+      }
+    ],
+    "saarc-energy-centre-karnali-chisapani-review-2018": [
+      {
+        "slug": "rss-karnali-chisapani-cost-estimate-2023",
+        "title": "RSS — NEA advances study for Karnali Chisapani, estimated cost Rs 1.147 trillion (2023)",
+        "category": "sources",
+        "context": "…igure cannot be compared with the 1988 USD 4,890 million in saarc-energy-centre-karnali-chisapani-review-2018.",
+        "target_exists": true
+      },
+      {
+        "slug": "annapurna-express-karnali-chisapani-2023",
+        "title": "The Annapurna Express — Karnali Chisapani Project back in news (2023)",
+        "category": "sources",
+        "context": "…]] records it as unreconciled with the USD 4,890 million in saarc-energy-centre-karnali-chisapani-review-2018.",
+        "target_exists": true
+      },
+      {
+        "slug": "karnali-chisapani",
+        "title": "Karnali Chisapani Project",
+        "category": "entities",
+        "context": "…ion at 1988 prices and about 60,000 people to be resettled (saarc-energy-centre-karnali-chisapani-review-2018). Later studies disagree with it: WECS gives 6,397 MW in 20…",
+        "target_exists": true
+      }
+    ],
     "data-nepse-hydro-performance": [
       {
         "slug": "api-power-disclosures",
@@ -2374,7 +2469,7 @@
         "slug": "karnali-chisapani",
         "title": "Karnali Chisapani Project",
         "category": "entities",
-        "context": "…ion of Karnali Chisapani benefits is in the source set. See hydro-geopolitics and downstream-river-geopolitics.",
+        "context": "…dia as co-investor. That is an argument, not a finding. See hydro-geopolitics, downstream-river-geopolitics and [[india-energy-relati…",
         "target_exists": true
       },
       {
@@ -2910,7 +3005,7 @@
         "slug": "karnali-chisapani",
         "title": "Karnali Chisapani Project",
         "category": "entities",
-        "context": "…: about 2.5 times Pancheshwar's 6,560 MCM and about 7 times budhigandaki's 2,226 MCM (storage-shortlist-compared).",
+        "context": "…out 2.5 times pancheshwar's 6,560 MCM and about 7 times budhigandaki's 2,226 MCM (storage-shortlist-compared). Sediment is a…",
         "target_exists": true
       },
       {
@@ -3521,6 +3616,13 @@
         "target_exists": true
       },
       {
+        "slug": "laganinews-ghising-karnali-chisapani-2025",
+        "title": "Lagani News — Minister Ghising on the 10,800 MW Karnali Chisapani project (2025)",
+        "category": "sources",
+        "context": "…at consultant selection, matching NEA's FY 2025/26 report (nea-annual-report-fy2025-26).",
+        "target_exists": true
+      },
+      {
         "slug": "nea-annual-report-fy2019-20",
         "title": "NEA Annual Report FY 2019/20",
         "category": "sources",
@@ -3546,6 +3648,20 @@
         "title": "NEA Annual Report FY 2023/24",
         "category": "sources",
         "context": "nea-annual-report-fy2025-26",
+        "target_exists": true
+      },
+      {
+        "slug": "ratopati-karnali-chisapani-ded-shortlist-2024",
+        "title": "Ratopati — Irregularities at NEA, Karnali Chisapani design shortlist (2024)",
+        "category": "sources",
+        "context": "…5/26 report still describes the process as being initiated (nea-annual-report-fy2025-26).",
+        "target_exists": true
+      },
+      {
+        "slug": "saarc-energy-centre-karnali-chisapani-review-2018",
+        "title": "SAARC Energy Centre Review of the Karnali Chisapani Feasibility Study (2018)",
+        "category": "sources",
+        "context": "…e the baseline against which the current NEA design update (nea-annual-report-fy2025-26) will be measured.",
         "target_exists": true
       },
       {
@@ -5321,7 +5437,7 @@
         "slug": "karnali-chisapani",
         "title": "Karnali Chisapani Project",
         "category": "entities",
-        "context": "storage-deficit",
+        "context": "…ing storage cascade, Kulekhani, generated 92 GWh that year (storage-deficit). Those ratios say the plant cannot be sized to domestic de…",
         "target_exists": true
       },
       {
@@ -6143,7 +6259,7 @@
         "slug": "karnali-chisapani",
         "title": "Karnali Chisapani Project",
         "category": "entities",
-        "context": "…r approvals are for projects an order of magnitude smaller (data-cross-border-approved-plants). pancheshwar, with a draft final DPR since 2016 and no…",
+        "context": "…s on record are for projects an order of magnitude smaller (data-cross-border-approved-plants).",
         "target_exists": true
       },
       {
@@ -7685,6 +7801,13 @@
         "target_exists": true
       },
       {
+        "slug": "karnali-chisapani",
+        "title": "Karnali Chisapani Project",
+        "category": "entities",
+        "context": "…red]]). Sediment is a second constraint on that volume: see sediment-as-design-constraint.",
+        "target_exists": true
+      },
+      {
         "slug": "khimti-i",
         "title": "Khimti -I",
         "category": "entities",
@@ -8019,6 +8142,13 @@
         "title": "Dhalkebar–Muzaffarpur 400 kV Cross-Border Interconnection",
         "category": "entities",
         "context": "india-energy-relationship",
+        "target_exists": true
+      },
+      {
+        "slug": "karnali-chisapani",
+        "title": "Karnali Chisapani Project",
+        "category": "entities",
+        "context": "…hydro-geopolitics, downstream-river-geopolitics and india-energy-relationship.",
         "target_exists": true
       },
       {
@@ -8593,7 +8723,7 @@
         "slug": "karnali-chisapani",
         "title": "Karnali Chisapani Project",
         "category": "entities",
-        "context": "WECS Assessment of Hydropower Potential of Nepal (2019)",
+        "context": "…5 km upstream of the DoED 10,800 MW record) | 2019 | WECS | wecs-hydropower-potential-2019 Tables 10-2 and 10-5 (PDF pp.123, 126) |",
         "target_exists": true
       },
       {
@@ -9089,6 +9219,13 @@
         "title": "Chera-1",
         "category": "entities",
         "context": "MoEWRI IPSDP Executive Summary",
+        "target_exists": true
+      },
+      {
+        "slug": "karnali-chisapani",
+        "title": "Karnali Chisapani Project",
+        "category": "entities",
+        "context": "…). MoEWRI's 2025 priority list does not name the project (moewri-ipsdp-exec-summary-2025).",
         "target_exists": true
       },
       {
@@ -12023,7 +12160,7 @@
         "slug": "karnali-chisapani",
         "title": "Karnali Chisapani Project",
         "category": "entities",
-        "context": "…m), Karnali (Surkhet) and Lumbini (Bardiya) provinces meet (nea-annual-report-fy2023-24). The sources give this sequence:",
+        "context": "…m), Karnali (Surkhet) and Lumbini (Bardiya) provinces meet (nea-annual-report-fy2023-24). The current-phase record is:",
         "target_exists": true
       },
       {
@@ -12599,7 +12736,7 @@
         "slug": "karnali-chisapani",
         "title": "Karnali Chisapani Project",
         "category": "entities",
-        "context": "| River | Karnali main stem (karnali-basin) |",
+        "context": "karnali-basin: the river system",
         "target_exists": true
       },
       {
@@ -13157,6 +13294,13 @@
         "target_exists": true
       },
       {
+        "slug": "karnali-chisapani",
+        "title": "Karnali Chisapani Project",
+        "category": "entities",
+        "context": "…system peak of 3,226 MW and 18,624 GWh of energy available (state-of-the-system). The 10,800 MW design is therefore about 2.6 times the who…",
+        "target_exists": true
+      },
+      {
         "slug": "project-roadmap",
         "title": "Project Roadmap",
         "category": "concepts",
@@ -13254,6 +13398,13 @@
         "title": "Kali Gandaki A",
         "category": "entities",
         "context": "…ening within a day; it does not reduce this seasonal swing (seasonal-mismatch, claim-pror-not-storage).",
+        "target_exists": true
+      },
+      {
+        "slug": "karnali-chisapani",
+        "title": "Karnali Chisapani Project",
+        "category": "entities",
+        "context": "…[wb-ganges-strategic-basin-assessment]], PDF p.94). Nepal's seasonal-mismatch is a gap of about 1,155 to 1,171 GWh of imports in FY 2025/…",
         "target_exists": true
       },
       {
@@ -14414,7 +14565,7 @@
         "slug": "karnali-chisapani",
         "title": "Karnali Chisapani Project",
         "category": "entities",
-        "context": "…ssment gives it 16,200 MCM of live storage, about 2.5 times pancheshwar's. The JICA IPSDP (2024) records it as \"No progress. Impact…",
+        "context": "…r storage (PDF p.74). Live storage is still about 2.5 times pancheshwar's 6,560 MCM and about 7 times budhigandaki's 2,226 MCM…",
         "target_exists": true
       },
       {
@@ -14887,6 +15038,36 @@
         "title": "Trishuli Galchhi",
         "category": "entities",
         "context": "projects — including upper-trishuli-3a (60 MW), upper-trishuli-3b (37 MW),",
+        "target_exists": true
+      }
+    ],
+    "wb-ganges-strategic-basin-assessment": [
+      {
+        "slug": "saarc-energy-centre-karnali-chisapani-review-2018",
+        "title": "SAARC Energy Centre Review of the Karnali Chisapani Feasibility Study (2018)",
+        "category": "sources",
+        "context": "…16.2 billion m3, which agrees with the World Bank figure in wb-ganges-strategic-basin-assessment).",
+        "target_exists": true
+      },
+      {
+        "slug": "andhi-khola",
+        "title": "Andhi Khola",
+        "category": "entities",
+        "context": "…al (238.7 MCM effective) for a 157 m dam in the JICA table (wb-ganges-strategic-basin-assessment). The two describe different dam heights and are not reconc…",
+        "target_exists": true
+      },
+      {
+        "slug": "karnali-chisapani",
+        "title": "Karnali Chisapani Project",
+        "category": "entities",
+        "context": "…ight, World Bank | 240 m total height | 2014 | World Bank | wb-ganges-strategic-basin-assessment Table 7 (PDF p.76) |",
+        "target_exists": true
+      },
+      {
+        "slug": "pancheshwar",
+        "title": "Pancheshwar Multipurpose Project",
+        "category": "entities",
+        "context": "World Bank Ganges Strategic Basin Assessment",
         "target_exists": true
       }
     ],
@@ -16903,7 +17084,7 @@
         "slug": "karnali-chisapani",
         "title": "Karnali Chisapani Project",
         "category": "entities",
-        "context": "…6-19 BS) all appear in DoED's cancelled-applications list | doed-hydropower-registry |",
+        "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
         "target_exists": true
       },
       {
@@ -17436,29 +17617,6 @@
         "target_exists": true
       }
     ],
-    "wb-ganges-strategic-basin-assessment": [
-      {
-        "slug": "andhi-khola",
-        "title": "Andhi Khola",
-        "category": "entities",
-        "context": "…al (238.7 MCM effective) for a 157 m dam in the JICA table (wb-ganges-strategic-basin-assessment). The two describe different dam heights and are not reconc…",
-        "target_exists": true
-      },
-      {
-        "slug": "karnali-chisapani",
-        "title": "Karnali Chisapani Project",
-        "category": "entities",
-        "context": "The storage figures come from the wb-ganges-strategic-basin-assessment and are study-era. NEA's reports give no design energy for…",
-        "target_exists": true
-      },
-      {
-        "slug": "pancheshwar",
-        "title": "Pancheshwar Multipurpose Project",
-        "category": "entities",
-        "context": "World Bank Ganges Strategic Basin Assessment",
-        "target_exists": true
-      }
-    ],
     "storage-shortlist-compared": [
       {
         "slug": "andhi-khola",
@@ -17478,7 +17636,7 @@
         "slug": "karnali-chisapani",
         "title": "Karnali Chisapani Project",
         "category": "entities",
-        "context": "…s 6,560 MCM and about 7 times budhigandaki's 2,226 MCM (storage-shortlist-compared).",
+        "context": "…s 6,560 MCM and about 7 times budhigandaki's 2,226 MCM (storage-shortlist-compared). Sediment is a second constraint on that volume: see [[sed…",
         "target_exists": true
       },
       {
@@ -22210,7 +22368,7 @@
         "slug": "karnali-chisapani",
         "title": "Karnali Chisapani Project",
         "category": "entities",
-        "context": "…800 MW; 16,200 MCM live) and the least defined. By contrast nalsyau-gad (410 MW) has a costed 2014 study and budhigandaki (1,20…",
+        "context": "…by an order of magnitude and the least defined. By contrast nalsyau-gad (410 MW) has a costed 2014 study and budhigandaki (1,20…",
         "target_exists": true
       },
       {
@@ -23284,40 +23442,134 @@
         "target_exists": true
       }
     ],
-    "karnali-chisapani": [
+    "kathmandupost-karnali-chisapani-2023": [
       {
-        "slug": "karnali-basin",
-        "title": "Karnali Basin",
+        "slug": "karnali-chisapani",
+        "title": "Karnali Chisapani Project",
         "category": "entities",
-        "context": "The proposed karnali-chisapani (10,800 MW) alone would transform Nepal's energy posture, b…",
+        "context": "…es a tripartite India-China-Nepal project; little follows | kathmandupost-karnali-chisapani-2023 |",
+        "target_exists": true
+      }
+    ],
+    "rss-karnali-chisapani-cost-estimate-2023": [
+      {
+        "slug": "karnali-chisapani",
+        "title": "Karnali Chisapani Project",
+        "category": "entities",
+        "context": "…m and a 167 km reservoir; press reports Rs 1.147 trillion | rss-karnali-chisapani-cost-estimate-2023 |",
+        "target_exists": true
+      }
+    ],
+    "ratopati-karnali-chisapani-ded-shortlist-2024": [
+      {
+        "slug": "karnali-chisapani",
+        "title": "Karnali Chisapani Project",
+        "category": "entities",
+        "context": "…Engineering; allegations about the process, denied by NEA | ratopati-karnali-chisapani-ded-shortlist-2024 |",
+        "target_exists": true
+      }
+    ],
+    "laganinews-ghising-karnali-chisapani-2025": [
+      {
+        "slug": "karnali-chisapani",
+        "title": "Karnali Chisapani Project",
+        "category": "entities",
+        "context": "…consultant selection \"has moved forward\"; no award named | laganinews-ghising-karnali-chisapani-2025 |",
+        "target_exists": true
+      }
+    ],
+    "wecs-river-basin-plan-2024": [
+      {
+        "slug": "karnali-chisapani",
+        "title": "Karnali Chisapani Project",
+        "category": "entities",
+        "context": "…an | 4,024 MW, \"reduced capacity\" (KARN038) | 2024 | WECS | wecs-river-basin-plan-2024 Table 3-1 (PDF p.112) |",
         "target_exists": true
       },
       {
-        "slug": "mugu-karnali-storage",
-        "title": "Mugu Karnali Storage HEP",
+        "slug": "wecs",
+        "title": "Water and Energy Commission Secretariat (WECS)",
         "category": "entities",
-        "context": "| karnali-chisapani | 10,800 | Storage | Conceptual | None |",
+        "context": "wecs-river-basin-plan-2024 — Basin-level discharge, seasonal profiles, strategic plann…",
         "target_exists": true
       },
       {
-        "slug": "pancheshwar",
-        "title": "Pancheshwar Multipurpose Project",
-        "category": "entities",
-        "context": "karnali-chisapani — the other mega-project in the same governance class",
+        "slug": "seasonal-mismatch",
+        "title": "Seasonal Mismatch",
+        "category": "concepts",
+        "context": "…–14% after the monsoon and 5–11% in winter and pre-monsoon (wecs-river-basin-plan-2024, p.20). Other basins differ in detail but share the shape.…",
         "target_exists": true
       },
       {
-        "slug": "sun-koshi-no-3",
-        "title": "Sun Koshi No.3",
-        "category": "entities",
-        "context": "…ed at other large storage sites such as andhi-khola and karnali-chisapani.",
+        "slug": "solar-hydro-complementarity",
+        "title": "Solar–Hydro Complementarity",
+        "category": "concepts",
+        "context": "wecs-river-basin-plan-2024",
         "target_exists": true
       },
       {
-        "slug": "storage-shortlist-compared",
-        "title": "Storage Shortlist Compared",
+        "slug": "film-nepal-has-hydropower",
+        "title": "Film Evidence: Nepal Has Hydropower. Why Isn't It Enough?",
         "category": "syntheses",
-        "context": "| karnali-chisapani | 10800 | n/a | n/a | n/a | 16200 | 1.50 | n/a | n/a | n/a…",
+        "context": "…ly 67–78% of annual flow arrives June–September, by basin | wecs-river-basin-plan-2024 | WECS 2024, p.20 (Koshi basin) | Modelled basin shares; di…",
+        "target_exists": true
+      },
+      {
+        "slug": "master-thesis",
+        "title": "Master Thesis",
+        "category": "syntheses",
+        "context": "…s place roughly 67–78% of annual flow in June to September (wecs-river-basin-plan-2024). See seasonal-mismatch and claim-timing-not-volume…",
+        "target_exists": true
+      },
+      {
+        "slug": "claim-timing-not-volume",
+        "title": "Nepal's Core Hydro Problem Is Timing, Not Annual Volume",
+        "category": "claims",
+        "context": "wecs-river-basin-plan-2024 documents the strong wet-season concentration of basin flow…",
+        "target_exists": true
+      },
+      {
+        "slug": "data-basin-discharge",
+        "title": "Basin Discharge Data",
+        "category": "data",
+        "context": "…koshi-basin]] | 27,818 | 1,827 | ~57.6 | 67–78% | 25–50:1 | wecs-river-basin-plan-2024 |",
+        "target_exists": true
+      },
+      {
+        "slug": "figure-index",
+        "title": "Figure Index",
+        "category": "data",
+        "context": "…seasonality_compare.svg) | SVG | data-basin-discharge | wecs-river-basin-plan-2024, national-water-plan-nepal | Metrics mix runoff, surfac…",
+        "target_exists": true
+      },
+      {
+        "slug": "data-layer-nepal-tributaries",
+        "title": "Layer: Nepal Tributaries (HydroRIVERS)",
+        "category": "data",
+        "context": "wecs-river-basin-plan-2024",
+        "target_exists": true
+      },
+      {
+        "slug": "data-solar-hydro-complementarity-profile",
+        "title": "Solar–Hydro Complementarity Profile",
+        "category": "data",
+        "context": "wecs-river-basin-plan-2024",
+        "target_exists": true
+      },
+      {
+        "slug": "intervention-q-design-climate-adjustment",
+        "title": "Decision Dossier — Climate-Risk Requirements in Hydropower Studies",
+        "category": "interventions",
+        "context": "wecs-river-basin-plan-2024 documents strong wet–dry seasonality using model-derived ba…",
+        "target_exists": true
+      }
+    ],
+    "annapurna-express-karnali-chisapani-2023": [
+      {
+        "slug": "karnali-chisapani",
+        "title": "Karnali Chisapani Project",
+        "category": "entities",
+        "context": "…he dollar figure above | Aug 2023 | The Annapurna Express | annapurna-express-karnali-chisapani-2023 |",
         "target_exists": true
       }
     ],
@@ -23326,7 +23578,7 @@
         "slug": "karnali-chisapani",
         "title": "Karnali Chisapani Project",
         "category": "entities",
-        "context": "…flood damage in the eastern Uttar Pradesh and Bihar plains (ghaghara-ganges-merge). NEA lists flow regulation for agriculture \"in both Nepal…",
+        "context": "…flood damage in the eastern Uttar Pradesh and Bihar plains (ghaghara-ganges-merge). The sources agree that most of the irrigation benefit is…",
         "target_exists": true
       },
       {
@@ -23377,7 +23629,7 @@
         "slug": "karnali-chisapani",
         "title": "Karnali Chisapani Project",
         "category": "entities",
-        "context": "…enefits is in the source set. See hydro-geopolitics and downstream-river-geopolitics.",
+        "context": "…t is an argument, not a finding. See hydro-geopolitics, downstream-river-geopolitics and india-energy-relationship.",
         "target_exists": true
       },
       {
@@ -23448,6 +23700,94 @@
         "title": "Layer: Nepal-Origin Routes To Ocean",
         "category": "data",
         "context": "downstream-river-geopolitics",
+        "target_exists": true
+      }
+    ],
+    "west-seti": [
+      {
+        "slug": "karnali-chisapani",
+        "title": "Karnali Chisapani Project",
+        "category": "entities",
+        "context": "west-seti",
+        "target_exists": true
+      },
+      {
+        "slug": "mugu-karnali-storage",
+        "title": "Mugu Karnali Storage HEP",
+        "category": "entities",
+        "context": "west-seti",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-karnali",
+        "title": "Upper Karnali",
+        "category": "entities",
+        "context": "**Other stalled PDAs:** west-seti (750 MW, NHPC), arun-3 (already executing, less relevan…",
+        "target_exists": true
+      },
+      {
+        "slug": "hydro-geopolitics",
+        "title": "Hydro-Geopolitics",
+        "category": "concepts",
+        "context": "…ceding, not growing**: China Three Gorges **withdrew** from west-seti in 2018; China Gezhouba was **blocked** from [[budhigandaki…",
+        "target_exists": true
+      },
+      {
+        "slug": "project-roadmap",
+        "title": "Project Roadmap",
+        "category": "concepts",
+        "context": "…cing and performance evidence for major projects, including west-seti and pancheshwar.",
+        "target_exists": true
+      },
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| west-seti | 750 | 2876 | n/a | n/a | 843.0 | 1.12 | n/a | n/a | n/a |…",
+        "target_exists": true
+      },
+      {
+        "slug": "unresolved-questions",
+        "title": "Unresolved Questions",
+        "category": "syntheses",
+        "context": "…, NHPC now), Budhigandaki (Gezhouba blocked, domestic). See west-seti, budhigandaki |",
+        "target_exists": true
+      },
+      {
+        "slug": "data-agricultural-energy-consumption",
+        "title": "Agricultural Energy Consumption",
+        "category": "data",
+        "context": "The budhigandaki, west-seti, and pancheshwar projects all have irrigation component…",
+        "target_exists": true
+      }
+    ],
+    "environmental-and-social-impacts": [
+      {
+        "slug": "karnali-chisapani",
+        "title": "Karnali Chisapani Project",
+        "category": "entities",
+        "context": "environmental-and-social-impacts",
+        "target_exists": true
+      },
+      {
+        "slug": "project-roadmap",
+        "title": "Project Roadmap",
+        "category": "concepts",
+        "context": "system consequences through environmental-and-social-impacts and climate-resilience-and-decarbonization.",
+        "target_exists": true
+      },
+      {
+        "slug": "climate-resilience-and-decarbonization",
+        "title": "Climate Resilience and Decarbonization",
+        "category": "syntheses",
+        "context": "environmental-and-social-impacts · seasonal-mismatch · solar-system · [[storage-and-…",
+        "target_exists": true
+      },
+      {
+        "slug": "state-of-the-system",
+        "title": "State of Nepal's Electricity System",
+        "category": "syntheses",
+        "context": "…system]] · institutions-finance-and-project-delivery · environmental-and-social-impacts · climate-resilience-and-decarbonization",
         "target_exists": true
       }
     ],
@@ -24475,57 +24815,6 @@
         "target_exists": true
       }
     ],
-    "west-seti": [
-      {
-        "slug": "mugu-karnali-storage",
-        "title": "Mugu Karnali Storage HEP",
-        "category": "entities",
-        "context": "west-seti",
-        "target_exists": true
-      },
-      {
-        "slug": "upper-karnali",
-        "title": "Upper Karnali",
-        "category": "entities",
-        "context": "**Other stalled PDAs:** west-seti (750 MW, NHPC), arun-3 (already executing, less relevan…",
-        "target_exists": true
-      },
-      {
-        "slug": "hydro-geopolitics",
-        "title": "Hydro-Geopolitics",
-        "category": "concepts",
-        "context": "…ceding, not growing**: China Three Gorges **withdrew** from west-seti in 2018; China Gezhouba was **blocked** from [[budhigandaki…",
-        "target_exists": true
-      },
-      {
-        "slug": "project-roadmap",
-        "title": "Project Roadmap",
-        "category": "concepts",
-        "context": "…cing and performance evidence for major projects, including west-seti and pancheshwar.",
-        "target_exists": true
-      },
-      {
-        "slug": "storage-shortlist-compared",
-        "title": "Storage Shortlist Compared",
-        "category": "syntheses",
-        "context": "| west-seti | 750 | 2876 | n/a | n/a | 843.0 | 1.12 | n/a | n/a | n/a |…",
-        "target_exists": true
-      },
-      {
-        "slug": "unresolved-questions",
-        "title": "Unresolved Questions",
-        "category": "syntheses",
-        "context": "…, NHPC now), Budhigandaki (Gezhouba blocked, domestic). See west-seti, budhigandaki |",
-        "target_exists": true
-      },
-      {
-        "slug": "data-agricultural-energy-consumption",
-        "title": "Agricultural Energy Consumption",
-        "category": "data",
-        "context": "The budhigandaki, west-seti, and pancheshwar projects all have irrigation component…",
-        "target_exists": true
-      }
-    ],
     "vucl-mugu-karnali-project": [
       {
         "slug": "mugu-karnali-storage",
@@ -25415,85 +25704,6 @@
         "title": "Upper Tamakoshi",
         "category": "entities",
         "context": "UKHLL Financials and Generation Data — FY 2079/80 to FY 2081/82",
-        "target_exists": true
-      }
-    ],
-    "wecs-river-basin-plan-2024": [
-      {
-        "slug": "wecs",
-        "title": "Water and Energy Commission Secretariat (WECS)",
-        "category": "entities",
-        "context": "wecs-river-basin-plan-2024 — Basin-level discharge, seasonal profiles, strategic plann…",
-        "target_exists": true
-      },
-      {
-        "slug": "seasonal-mismatch",
-        "title": "Seasonal Mismatch",
-        "category": "concepts",
-        "context": "…–14% after the monsoon and 5–11% in winter and pre-monsoon (wecs-river-basin-plan-2024, p.20). Other basins differ in detail but share the shape.…",
-        "target_exists": true
-      },
-      {
-        "slug": "solar-hydro-complementarity",
-        "title": "Solar–Hydro Complementarity",
-        "category": "concepts",
-        "context": "wecs-river-basin-plan-2024",
-        "target_exists": true
-      },
-      {
-        "slug": "film-nepal-has-hydropower",
-        "title": "Film Evidence: Nepal Has Hydropower. Why Isn't It Enough?",
-        "category": "syntheses",
-        "context": "…ly 67–78% of annual flow arrives June–September, by basin | wecs-river-basin-plan-2024 | WECS 2024, p.20 (Koshi basin) | Modelled basin shares; di…",
-        "target_exists": true
-      },
-      {
-        "slug": "master-thesis",
-        "title": "Master Thesis",
-        "category": "syntheses",
-        "context": "…s place roughly 67–78% of annual flow in June to September (wecs-river-basin-plan-2024). See seasonal-mismatch and claim-timing-not-volume…",
-        "target_exists": true
-      },
-      {
-        "slug": "claim-timing-not-volume",
-        "title": "Nepal's Core Hydro Problem Is Timing, Not Annual Volume",
-        "category": "claims",
-        "context": "wecs-river-basin-plan-2024 documents the strong wet-season concentration of basin flow…",
-        "target_exists": true
-      },
-      {
-        "slug": "data-basin-discharge",
-        "title": "Basin Discharge Data",
-        "category": "data",
-        "context": "…koshi-basin]] | 27,818 | 1,827 | ~57.6 | 67–78% | 25–50:1 | wecs-river-basin-plan-2024 |",
-        "target_exists": true
-      },
-      {
-        "slug": "figure-index",
-        "title": "Figure Index",
-        "category": "data",
-        "context": "…seasonality_compare.svg) | SVG | data-basin-discharge | wecs-river-basin-plan-2024, national-water-plan-nepal | Metrics mix runoff, surfac…",
-        "target_exists": true
-      },
-      {
-        "slug": "data-layer-nepal-tributaries",
-        "title": "Layer: Nepal Tributaries (HydroRIVERS)",
-        "category": "data",
-        "context": "wecs-river-basin-plan-2024",
-        "target_exists": true
-      },
-      {
-        "slug": "data-solar-hydro-complementarity-profile",
-        "title": "Solar–Hydro Complementarity Profile",
-        "category": "data",
-        "context": "wecs-river-basin-plan-2024",
-        "target_exists": true
-      },
-      {
-        "slug": "intervention-q-design-climate-adjustment",
-        "title": "Decision Dossier — Climate-Risk Requirements in Hydropower Studies",
-        "category": "interventions",
-        "context": "wecs-river-basin-plan-2024 documents strong wet–dry seasonality using model-derived ba…",
         "target_exists": true
       }
     ],
@@ -26935,29 +27145,6 @@
         "title": "Open Data Catalog",
         "category": "data",
         "context": "| Transmission corridor specs | 40 | 16 | 2026-11-04 | transmission-and-cross-border-trade | — | [corridor_specs.csv](../../../data/corridor_specs.csv…",
-        "target_exists": true
-      }
-    ],
-    "environmental-and-social-impacts": [
-      {
-        "slug": "project-roadmap",
-        "title": "Project Roadmap",
-        "category": "concepts",
-        "context": "system consequences through environmental-and-social-impacts and climate-resilience-and-decarbonization.",
-        "target_exists": true
-      },
-      {
-        "slug": "climate-resilience-and-decarbonization",
-        "title": "Climate Resilience and Decarbonization",
-        "category": "syntheses",
-        "context": "environmental-and-social-impacts · seasonal-mismatch · solar-system · [[storage-and-…",
-        "target_exists": true
-      },
-      {
-        "slug": "state-of-the-system",
-        "title": "State of Nepal's Electricity System",
-        "category": "syntheses",
-        "context": "…system]] · institutions-finance-and-project-delivery · environmental-and-social-impacts · climate-resilience-and-decarbonization",
         "target_exists": true
       }
     ],

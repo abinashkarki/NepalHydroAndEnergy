@@ -22,6 +22,10 @@
         "title": "AIIB Dudhkoshi Storage Hydroelectric Project Summary (2026)"
       },
       {
+        "slug": "annapurna-express-karnali-chisapani-2023",
+        "title": "The Annapurna Express \u2014 Karnali Chisapani Project back in news (2023)"
+      },
+      {
         "slug": "api-power-disclosures",
         "title": "Api Power Company Limited Disclosures (FY 2081/82-2082/83)"
       },
@@ -202,6 +206,10 @@
         "title": "Kathmandu Post \u2014 India approves purchase of additional 200 MW from Nepal (2025)"
       },
       {
+        "slug": "kathmandupost-karnali-chisapani-2023",
+        "title": "Kathmandu Post \u2014 Nepal gears up for 10,800MW Karnali Chisapani project (2023)"
+      },
+      {
         "slug": "kathmandupost-kulekhani-automation-2025",
         "title": "Kathmandu Post \u2014 Kulekhani units now run fully automated (2025)"
       },
@@ -216,6 +224,10 @@
       {
         "slug": "khimti-i-project-research",
         "title": "Khimti-I Project Research \u2014 PPA, Generation, Finance, Ownership"
+      },
+      {
+        "slug": "laganinews-ghising-karnali-chisapani-2025",
+        "title": "Lagani News \u2014 Minister Ghising on the 10,800 MW Karnali Chisapani project (2025)"
       },
       {
         "slug": "likhu-cascade-research-compilation",
@@ -330,8 +342,20 @@
         "title": "Investigative Report: PPA Data Retrieval from ICRA & CARE Ratings Nepal"
       },
       {
+        "slug": "ratopati-karnali-chisapani-ded-shortlist-2024",
+        "title": "Ratopati \u2014 Irregularities at NEA, Karnali Chisapani design shortlist (2024)"
+      },
+      {
         "slug": "reuters-bhotekoshi-flood-climate-attribution-2026",
         "title": "Reuters \u2014 Climate change boosted risk of devastating Himalayan flood, experts say (2026)"
+      },
+      {
+        "slug": "rss-karnali-chisapani-cost-estimate-2023",
+        "title": "RSS \u2014 NEA advances study for Karnali Chisapani, estimated cost Rs 1.147 trillion (2023)"
+      },
+      {
+        "slug": "saarc-energy-centre-karnali-chisapani-review-2018",
+        "title": "SAARC Energy Centre Review of the Karnali Chisapani Feasibility Study (2018)"
       },
       {
         "slug": "sahas-urja-benchmark-icra-2026",
@@ -2029,6 +2053,7 @@
     "adb-tanahu-project-documents-2026",
     "aepc-renewable-framework",
     "aiib-dudhkoshi-project-2026",
+    "annapurna-express-karnali-chisapani-2023",
     "api-power-disclosures",
     "arun-3-project-status-2025",
     "bgjcl-project-record-2026",
@@ -2074,10 +2099,12 @@
     "kathmandupost-bhotekoshi-floods-kulekhani-continuous-2026",
     "kathmandupost-export-approval-renewals-2026",
     "kathmandupost-india-approves-additional-200mw-2025",
+    "kathmandupost-karnali-chisapani-2023",
     "kathmandupost-kulekhani-automation-2025",
     "kathmandupost-kulekhani-reservoir-fails-to-fill-2025",
     "kathmandupost-nvvn-200mw-five-year-deal-2023",
     "khimti-i-project-research",
+    "laganinews-ghising-karnali-chisapani-2025",
     "likhu-cascade-research-compilation",
     "moewri-ipsdp-exec-summary-2025",
     "mugu-karnali-feasibility-2025",
@@ -2106,7 +2133,10 @@
     "pancheshwar-official-project-record",
     "powergrid-gorakhpur-butwal-fy2024-25",
     "ppa-data-retrieval-icra-care-2026",
+    "ratopati-karnali-chisapani-ded-shortlist-2024",
     "reuters-bhotekoshi-flood-climate-attribution-2026",
+    "rss-karnali-chisapani-cost-estimate-2023",
+    "saarc-energy-centre-karnali-chisapani-review-2018",
     "sahas-urja-benchmark-icra-2026",
     "sahas-urja-disclosures",
     "sahas-urja-progress-report-w010",
@@ -2533,6 +2563,7 @@
     "adb-tanahu-project-documents-2026": "sources",
     "aepc-renewable-framework": "sources",
     "aiib-dudhkoshi-project-2026": "sources",
+    "annapurna-express-karnali-chisapani-2023": "sources",
     "api-power-disclosures": "sources",
     "arun-3-project-status-2025": "sources",
     "bgjcl-project-record-2026": "sources",
@@ -2578,10 +2609,12 @@
     "kathmandupost-bhotekoshi-floods-kulekhani-continuous-2026": "sources",
     "kathmandupost-export-approval-renewals-2026": "sources",
     "kathmandupost-india-approves-additional-200mw-2025": "sources",
+    "kathmandupost-karnali-chisapani-2023": "sources",
     "kathmandupost-kulekhani-automation-2025": "sources",
     "kathmandupost-kulekhani-reservoir-fails-to-fill-2025": "sources",
     "kathmandupost-nvvn-200mw-five-year-deal-2023": "sources",
     "khimti-i-project-research": "sources",
+    "laganinews-ghising-karnali-chisapani-2025": "sources",
     "likhu-cascade-research-compilation": "sources",
     "moewri-ipsdp-exec-summary-2025": "sources",
     "mugu-karnali-feasibility-2025": "sources",
@@ -2610,7 +2643,10 @@
     "pancheshwar-official-project-record": "sources",
     "powergrid-gorakhpur-butwal-fy2024-25": "sources",
     "ppa-data-retrieval-icra-care-2026": "sources",
+    "ratopati-karnali-chisapani-ded-shortlist-2024": "sources",
     "reuters-bhotekoshi-flood-climate-attribution-2026": "sources",
+    "rss-karnali-chisapani-cost-estimate-2023": "sources",
+    "saarc-energy-centre-karnali-chisapani-review-2018": "sources",
     "sahas-urja-benchmark-icra-2026": "sources",
     "sahas-urja-disclosures": "sources",
     "sahas-urja-progress-report-w010": "sources",
@@ -3037,6 +3073,7 @@
     "adb-tanahu-project-documents-2026": "ADB Tanahu Hydropower Project Documents (2026)",
     "aepc-renewable-framework": "AEPC Renewable Framework and Progress Reports",
     "aiib-dudhkoshi-project-2026": "AIIB Dudhkoshi Storage Hydroelectric Project Summary (2026)",
+    "annapurna-express-karnali-chisapani-2023": "The Annapurna Express \u2014 Karnali Chisapani Project back in news (2023)",
     "api-power-disclosures": "Api Power Company Limited Disclosures (FY 2081/82-2082/83)",
     "arun-3-project-status-2025": "Arun-3 Project Status & PDA Summary (2025)",
     "bgjcl-project-record-2026": "Budhigandaki Jalbidhyut Company Project Record and Notices (2026)",
@@ -3082,10 +3119,12 @@
     "kathmandupost-bhotekoshi-floods-kulekhani-continuous-2026": "Kathmandu Post \u2014 Bhotekoshi floods push Kulekhani into continuous generation (2026)",
     "kathmandupost-export-approval-renewals-2026": "Kathmandu Post \u2014 India renews export approvals for four Nepali hydropower projects (2026)",
     "kathmandupost-india-approves-additional-200mw-2025": "Kathmandu Post \u2014 India approves purchase of additional 200 MW from Nepal (2025)",
+    "kathmandupost-karnali-chisapani-2023": "Kathmandu Post \u2014 Nepal gears up for 10,800MW Karnali Chisapani project (2023)",
     "kathmandupost-kulekhani-automation-2025": "Kathmandu Post \u2014 Kulekhani units now run fully automated (2025)",
     "kathmandupost-kulekhani-reservoir-fails-to-fill-2025": "Kathmandu Post \u2014 Kulekhani reservoir fails to fill (2025)",
     "kathmandupost-nvvn-200mw-five-year-deal-2023": "Kathmandu Post \u2014 Nepal to sell 200MW under 5-year deal (2023)",
     "khimti-i-project-research": "Khimti-I Project Research \u2014 PPA, Generation, Finance, Ownership",
+    "laganinews-ghising-karnali-chisapani-2025": "Lagani News \u2014 Minister Ghising on the 10,800 MW Karnali Chisapani project (2025)",
     "likhu-cascade-research-compilation": "Likhu Cascade Research Compilation",
     "moewri-ipsdp-exec-summary-2025": "MoEWRI IPSDP Executive Summary",
     "mugu-karnali-feasibility-2025": "Mugu Karnali Storage \u2014 Feasibility, Bids & EOI Record (2024\u20132025)",
@@ -3114,7 +3153,10 @@
     "pancheshwar-official-project-record": "Pancheshwar Official Project Records \u2014 Nepal and India",
     "powergrid-gorakhpur-butwal-fy2024-25": "POWERGRID FY 2024/25 \u2014 Gorakhpur\u2013New Butwal Joint Venture Record",
     "ppa-data-retrieval-icra-care-2026": "Investigative Report: PPA Data Retrieval from ICRA & CARE Ratings Nepal",
+    "ratopati-karnali-chisapani-ded-shortlist-2024": "Ratopati \u2014 Irregularities at NEA, Karnali Chisapani design shortlist (2024)",
     "reuters-bhotekoshi-flood-climate-attribution-2026": "Reuters \u2014 Climate change boosted risk of devastating Himalayan flood, experts say (2026)",
+    "rss-karnali-chisapani-cost-estimate-2023": "RSS \u2014 NEA advances study for Karnali Chisapani, estimated cost Rs 1.147 trillion (2023)",
+    "saarc-energy-centre-karnali-chisapani-review-2018": "SAARC Energy Centre Review of the Karnali Chisapani Feasibility Study (2018)",
     "sahas-urja-benchmark-icra-2026": "Mission 1: Sahas Urja (Solu Khola, 86 MW) \u2014 Benchmark IPP Success",
     "sahas-urja-disclosures": "Sahas Urja Limited Disclosures (Q4 FY 2082/83)",
     "sahas-urja-progress-report-w010": "Sahas Urja \u2014 Progress Report W010",
@@ -3535,5 +3577,5 @@
     "intervention-sebon-data-transparency": "Decision Dossier \u2014 Hydropower Securities Disclosure",
     "intervention-transmission-completion": "Decision Dossier \u2014 Hetauda\u2013Dhalkebar Completion and Community Resolution"
   },
-  "totalPages": 502
+  "totalPages": 508
 }

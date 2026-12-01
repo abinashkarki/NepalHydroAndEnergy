@@ -33,6 +33,7 @@ The revised national hydropower potential assessment. Supersedes the older 83,00
   - [[gandaki-basin]]: 19,803 MW
   - All remaining basins: ~4,551 MW
 - **~94%** of gross potential is in the three major Himalayan basins
+- **Karnali-1 reservoir screen (Karnali Chisapani site):** dam height 186.5 m, reservoir area 277.4 km², storage volume 19,361.02 million m³, installed capacity 6,397 MW, energy 7,704.8 GWh, benefit-cost ratio 3.67 (Table 10-5, PDF p.126). Table 10-2 (PDF p.123) sets it against the DoED "KAN-CHI Chisapani" record of 10,800 MW and notes the new site is about 1.5 km upstream of the DoED site; Table 10-6 (PDF p.128) places the dam axis about 3 km upstream of the Karnali Chisapani Bridge. The screen values energy at NRs 10 per kWh, discounts at 10% over 30 years, and keeps storage projects over 100 MW with a benefit-cost ratio above 1.5 (PDF p.122).
 
 ## Limitations
 
