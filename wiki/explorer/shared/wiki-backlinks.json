@@ -1,7 +1,7 @@
 {
   "generated": "auto",
-  "total_targets": 403,
-  "total_refs": 3372,
+  "total_targets": 404,
+  "total_refs": 3390,
   "backlinks": {
     "buildability": [
       {
@@ -3035,6 +3035,13 @@
         "target_exists": true
       },
       {
+        "slug": "kokhajor-1",
+        "title": "Kokhajor-1",
+        "category": "entities",
+        "context": "…al's tariffs paid a premium for dry-season firm energy (see ppa-pricing and erc-eca-storage-ppa-discussion-paper-2025 for the c…",
+        "target_exists": true
+      },
+      {
         "slug": "kulekhani-cascade",
         "title": "Kulekhani Cascade",
         "category": "entities",
@@ -5039,7 +5046,7 @@
         "slug": "tamor-storage",
         "title": "Tamor Storage",
         "category": "entities",
-        "context": "…ollapse during the dry season when system demand peaks. See storage-deficit and seasonal-mismatch.",
+        "context": "…produce in the monsoon and fall away in the dry season. See storage-deficit and seasonal-mismatch. A reservoir on the Tamor would g…",
         "target_exists": true
       },
       {
@@ -8687,7 +8694,7 @@
         "slug": "tamor-storage",
         "title": "Tamor Storage",
         "category": "entities",
-        "context": "moewri-ipsdp-exec-summary-2025",
+        "context": "…6-2030 | MoEWRI milestone ladder window for Tamor Storage | moewri-ipsdp-exec-summary-2025 |",
         "target_exists": true
       },
       {
@@ -9565,7 +9572,7 @@
         "slug": "chera-1",
         "title": "Chera-1",
         "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "context": "…MP2014 base case commissioning 2031/32, high case 2029/30 | jica-ipsdp-main-report-vol2 Table 4.1-2 |",
         "target_exists": true
       },
       {
@@ -9607,7 +9614,7 @@
         "slug": "kokhajor-1",
         "title": "Kokhajor-1",
         "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "context": "…RR 7.6%); it was not in the MP2014 commissioning schedule | jica-ipsdp-main-report-vol2 Tables 4.1-1 and 4.1-2 |",
         "target_exists": true
       },
       {
@@ -9635,7 +9642,7 @@
         "slug": "lower-jhimruk",
         "title": "Lower Jhimruk",
         "category": "entities",
-        "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "context": "…R 11.5%); it was not in the MP2014 commissioning schedule | jica-ipsdp-main-report-vol2 Tables 4.1-1 and 4.1-2 |",
         "target_exists": true
       },
       {
@@ -9685,6 +9692,13 @@
         "title": "Tamakoshi V",
         "category": "entities",
         "context": "JICA IPSDP Final Report Annexes (Vol. 2)",
+        "target_exists": true
+      },
+      {
+        "slug": "tamor-storage",
+        "title": "Tamor Storage",
+        "category": "entities",
+        "context": "…se is to be resubmitted because of the Project upgrading\" | jica-ipsdp-main-report-vol2 Tables 4.1-3 and 4.1-4 |",
         "target_exists": true
       },
       {
@@ -10917,6 +10931,13 @@
         "target_exists": true
       },
       {
+        "slug": "kokhajor-1",
+        "title": "Kokhajor-1",
+        "category": "entities",
+        "context": "kulekhani-i: Nepal's only operating seasonal-storage plant",
+        "target_exists": true
+      },
+      {
         "slug": "kulekhani-cascade",
         "title": "Kulekhani Cascade",
         "category": "entities",
@@ -11235,13 +11256,6 @@
       {
         "slug": "bheri-1",
         "title": "Bheri-1 HEP",
-        "category": "entities",
-        "context": "data-ipsdp-milestone-ladder-2022-2040",
-        "target_exists": true
-      },
-      {
-        "slug": "chera-1",
-        "title": "Chera-1",
         "category": "entities",
         "context": "data-ipsdp-milestone-ladder-2022-2040",
         "target_exists": true
@@ -12215,7 +12229,7 @@
         "slug": "tamor-storage",
         "title": "Tamor Storage",
         "category": "entities",
-        "context": "…eason when system demand peaks. See storage-deficit and seasonal-mismatch.",
+        "context": "…nd fall away in the dry season. See storage-deficit and seasonal-mismatch. A reservoir on the Tamor would give firm, schedulable capa…",
         "target_exists": true
       },
       {
@@ -13501,7 +13515,7 @@
         "slug": "tamor-storage",
         "title": "Tamor Storage",
         "category": "entities",
-        "context": "…loan interest, depreciation, and foreign exchange risk. See nea-triple-authority.",
+        "context": "…over loan interest, depreciation and foreign-exchange risk (nea-triple-authority).",
         "target_exists": true
       },
       {
@@ -14509,7 +14523,7 @@
         "slug": "tamor-storage",
         "title": "Tamor Storage",
         "category": "entities",
-        "context": "…ct that adds to the monsoon surplus. See firm-power and solar-hydro-complementarity for the integrated portfolio argument.",
+        "context": "…re than the same MW of run-of-river output (firm-power, solar-hydro-complementarity).",
         "target_exists": true
       },
       {
@@ -15547,6 +15561,13 @@
         "target_exists": true
       },
       {
+        "slug": "chera-1",
+        "title": "Chera-1",
+        "category": "entities",
+        "context": "…29 MW and 14.9 MW), all in the cancelled-applications list (doed-hydropower-registry).",
+        "target_exists": true
+      },
+      {
         "slug": "dordi-khola",
         "title": "Dordi Khola",
         "category": "entities",
@@ -15603,6 +15624,13 @@
         "target_exists": true
       },
       {
+        "slug": "kokhajor-1",
+        "title": "Kokhajor-1",
+        "category": "entities",
+        "context": "…ncelled list are all small run-of-river schemes under 2 MW (doed-hydropower-registry).",
+        "target_exists": true
+      },
+      {
         "slug": "lapche-khola",
         "title": "Lapche Khola",
         "category": "entities",
@@ -15649,6 +15677,13 @@
         "title": "Lower Hewa",
         "category": "entities",
         "context": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
+        "target_exists": true
+      },
+      {
+        "slug": "lower-jhimruk",
+        "title": "Lower Jhimruk",
+        "category": "entities",
+        "context": "…Storage Project\" (100 MW), in the government-studied table (doed-hydropower-registry).",
         "target_exists": true
       },
       {
@@ -15848,6 +15883,13 @@
         "target_exists": true
       },
       {
+        "slug": "tamor-storage",
+        "title": "Tamor Storage",
+        "category": "entities",
+        "context": "…NEA survey licence 666 granted for 200 MW (2070-04-16 BS) | doed-hydropower-registry |",
+        "target_exists": true
+      },
+      {
         "slug": "thulo-khola",
         "title": "Thulo Khola",
         "category": "entities",
@@ -15964,8 +16006,29 @@
         "target_exists": true
       },
       {
+        "slug": "chera-1",
+        "title": "Chera-1",
+        "category": "entities",
+        "context": "…age identification study is the design basis for the site | jica-storage-master-plan-vol2 Table 10.2.1.1-4 |",
+        "target_exists": true
+      },
+      {
+        "slug": "kokhajor-1",
+        "title": "Kokhajor-1",
+        "category": "entities",
+        "context": "…age identification study is the design basis for the site | jica-storage-master-plan-vol2 Table 10.2.1.1-4 |",
+        "target_exists": true
+      },
+      {
         "slug": "lower-badigad",
         "title": "Lower Badigad",
+        "category": "entities",
+        "context": "…age identification study is the design basis for the site | jica-storage-master-plan-vol2 Table 10.2.1.1-4 |",
+        "target_exists": true
+      },
+      {
+        "slug": "lower-jhimruk",
+        "title": "Lower Jhimruk",
         "category": "entities",
         "context": "…age identification study is the design basis for the site | jica-storage-master-plan-vol2 Table 10.2.1.1-4 |",
         "target_exists": true
@@ -16031,10 +16094,24 @@
         "target_exists": true
       },
       {
+        "slug": "chera-1",
+        "title": "Chera-1",
+        "category": "entities",
+        "context": "Among the nine JICA sites scored on the same basis (storage-shortlist-compared):",
+        "target_exists": true
+      },
+      {
         "slug": "karnali-chisapani",
         "title": "Karnali Chisapani Project",
         "category": "entities",
         "context": "…s 6,560 MCM and about 7 times budhigandaki's 2,226 MCM (storage-shortlist-compared).",
+        "target_exists": true
+      },
+      {
+        "slug": "kokhajor-1",
+        "title": "Kokhajor-1",
+        "category": "entities",
+        "context": "Among the nine JICA sites scored on the same basis (storage-shortlist-compared):",
         "target_exists": true
       },
       {
@@ -16049,6 +16126,13 @@
         "title": "Lower Badigad",
         "category": "entities",
         "context": "Among the nine sites scored on the 2014 JICA basis (storage-shortlist-compared):",
+        "target_exists": true
+      },
+      {
+        "slug": "lower-jhimruk",
+        "title": "Lower Jhimruk",
+        "category": "entities",
+        "context": "Among the nine JICA sites scored on the same basis (storage-shortlist-compared):",
         "target_exists": true
       },
       {
@@ -16070,6 +16154,13 @@
         "title": "Sun Koshi No.3",
         "category": "entities",
         "context": "…tes on the same basis. Sun Koshi No.3 comes out as follows (storage-shortlist-compared):",
+        "target_exists": true
+      },
+      {
+        "slug": "tamor-storage",
+        "title": "Tamor Storage",
+        "category": "entities",
+        "context": "…s the lowest of any storage design with a sourced volume in storage-shortlist-compared, and that comparison has no energy or cost row for this pro…",
         "target_exists": true
       },
       {
@@ -16211,7 +16302,7 @@
         "slug": "tamor-storage",
         "title": "Tamor Storage",
         "category": "entities",
-        "context": "…run-of-river project that adds to the monsoon surplus. See firm-power and solar-hydro-complementarity for the integrated port…",
+        "context": "…hich is worth more than the same MW of run-of-river output (firm-power, solar-hydro-complementarity).",
         "target_exists": true
       },
       {
@@ -16388,14 +16479,14 @@
         "slug": "chera-1",
         "title": "Chera-1",
         "category": "entities",
-        "context": "pinned in data-layer-storage-shortlist.",
+        "context": "data-layer-storage-shortlist",
         "target_exists": true
       },
       {
         "slug": "kokhajor-1",
         "title": "Kokhajor-1",
         "category": "entities",
-        "context": "…ising-storage candidate in the Koshi basin. It is pinned in data-layer-storage-shortlist because it has a high dry-energy share for a relatively sma…",
+        "context": "data-layer-storage-shortlist",
         "target_exists": true
       },
       {
@@ -16409,7 +16500,7 @@
         "slug": "lower-jhimruk",
         "title": "Lower Jhimruk",
         "category": "entities",
-        "context": "…storage candidate in the West Rapti basin. It is pinned in data-layer-storage-shortlist as a medium-basin storage option, with the important caveat…",
+        "context": "data-layer-storage-shortlist",
         "target_exists": true
       },
       {
@@ -18502,6 +18593,59 @@
         "target_exists": true
       }
     ],
+    "bheri-4": [
+      {
+        "slug": "chera-1",
+        "title": "Chera-1",
+        "category": "entities",
+        "context": "…h Chera-1, but does not say that is the downstream project. bheri-4's survey licence is itself listed as cancelled in the July…",
+        "target_exists": true
+      }
+    ],
+    "nalsyau-gad": [
+      {
+        "slug": "chera-1",
+        "title": "Chera-1",
+        "category": "entities",
+        "context": "nalsyau-gad: the best-ranked JICA site",
+        "target_exists": true
+      },
+      {
+        "slug": "karnali-chisapani",
+        "title": "Karnali Chisapani Project",
+        "category": "entities",
+        "context": "…800 MW; 16,200 MCM live) and the least defined. By contrast nalsyau-gad (410 MW) has a costed 2014 study and budhigandaki (1,20…",
+        "target_exists": true
+      },
+      {
+        "slug": "kulekhani-i",
+        "title": "Kulekhani I",
+        "category": "entities",
+        "context": "…horizon in dudhkoshi-storage, tanahu-hydropower and nalsyau-gad has to include a sediment plan from the start. A future pum…",
+        "target_exists": true
+      },
+      {
+        "slug": "lower-badigad",
+        "title": "Lower Badigad",
+        "category": "entities",
+        "context": "It is a strong volume plant: only nalsyau-gad adds more dry-season energy. It is a middling efficiency pl…",
+        "target_exists": true
+      },
+      {
+        "slug": "mugu-karnali-storage",
+        "title": "Mugu Karnali Storage HEP",
+        "category": "entities",
+        "context": "…i]] (900 MW, stalled), phukot-karnali (426 MW, survey), nalsyau-gad (410 MW, survey), karnali-chisapani (10,800 MW, concept…",
+        "target_exists": true
+      },
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared",
+        "category": "syntheses",
+        "context": "| nalsyau-gad | 410 | 1406.1 | 581.8 | 41.4 | 296.3 | 0.72 | 966.9 | 1.66…",
+        "target_exists": true
+      }
+    ],
     "budhi-gandaki-prok-khola": [
       {
         "slug": "chilime",
@@ -18968,6 +19112,13 @@
         "title": "Electricity Regulatory Commission (ERC)",
         "category": "entities",
         "context": "…ve-2082|reservoir PPA directive 2082]] and commissioned the 2025 storage PPA discussion paper. Public reporting also records an [[erc-open-access-directi…",
+        "target_exists": true
+      },
+      {
+        "slug": "kokhajor-1",
+        "title": "Kokhajor-1",
+        "category": "entities",
+        "context": "…premium for dry-season firm energy (see ppa-pricing and erc-eca-storage-ppa-discussion-paper-2025 for the current debate), a plant with a 33.7% dry share wou…",
         "target_exists": true
       },
       {
@@ -19474,43 +19625,6 @@
         "title": "Storage Shortlist Compared",
         "category": "syntheses",
         "context": "| karnali-chisapani | 10800 | n/a | n/a | n/a | 16200 | 1.50 | n/a | n/a | n/a…",
-        "target_exists": true
-      }
-    ],
-    "nalsyau-gad": [
-      {
-        "slug": "karnali-chisapani",
-        "title": "Karnali Chisapani Project",
-        "category": "entities",
-        "context": "…800 MW; 16,200 MCM live) and the least defined. By contrast nalsyau-gad (410 MW) has a costed 2014 study and budhigandaki (1,20…",
-        "target_exists": true
-      },
-      {
-        "slug": "kulekhani-i",
-        "title": "Kulekhani I",
-        "category": "entities",
-        "context": "…horizon in dudhkoshi-storage, tanahu-hydropower and nalsyau-gad has to include a sediment plan from the start. A future pum…",
-        "target_exists": true
-      },
-      {
-        "slug": "lower-badigad",
-        "title": "Lower Badigad",
-        "category": "entities",
-        "context": "It is a strong volume plant: only nalsyau-gad adds more dry-season energy. It is a middling efficiency pl…",
-        "target_exists": true
-      },
-      {
-        "slug": "mugu-karnali-storage",
-        "title": "Mugu Karnali Storage HEP",
-        "category": "entities",
-        "context": "…i]] (900 MW, stalled), phukot-karnali (426 MW, survey), nalsyau-gad (410 MW, survey), karnali-chisapani (10,800 MW, concept…",
-        "target_exists": true
-      },
-      {
-        "slug": "storage-shortlist-compared",
-        "title": "Storage Shortlist Compared",
-        "category": "syntheses",
-        "context": "| nalsyau-gad | 410 | 1406.1 | 581.8 | 41.4 | 296.3 | 0.72 | 966.9 | 1.66…",
         "target_exists": true
       }
     ],
@@ -20179,6 +20293,13 @@
         "target_exists": true
       },
       {
+        "slug": "lower-jhimruk",
+        "title": "Lower Jhimruk",
+        "category": "entities",
+        "context": "madi",
+        "target_exists": true
+      },
+      {
         "slug": "naumure-w-rapti",
         "title": "Naumure (W. Rapti)",
         "category": "entities",
@@ -20205,7 +20326,7 @@
         "slug": "lower-jhimruk",
         "title": "Lower Jhimruk",
         "category": "entities",
-        "context": "…shortlist notes that Lower Jhimruk's layout conflicts with naumure-w-rapti in the current design. That means the project should not be…",
+        "context": "…registry record and no milestone date. Its fate is tied to naumure-w-rapti.",
         "target_exists": true
       },
       {
@@ -20988,6 +21109,13 @@
         "title": "Super Tamor",
         "category": "entities",
         "context": "…stry tier — distinct from \"Upper\". On the same Tamor River, upper-tamor (285 MW) and Super Tamor (166 MW) appear in NEA's FY 2025/2…",
+        "target_exists": true
+      },
+      {
+        "slug": "tamor-storage",
+        "title": "Tamor Storage",
+        "category": "entities",
+        "context": "upper-tamor: run-of-river project in the same basin",
         "target_exists": true
       }
     ],
