@@ -37,6 +37,8 @@ This page describes the data behind the listed-company layer of the plant pages.
 > [!finding]
 > Only six of the 15 pilot companies (Upper Tamakoshi, Sahas Urja, National Hydro, Khanikhola, Arun Valley, Api Power) have a rating rationale this pass could retrieve from ICRA Nepal or CARE Ratings Nepal, so the debt-service picture for Chilime, Butwal Power, Sanjen, Rasuwagadhi, Middle Bhotekoshi, Sanima Mai, Ridi, Barun and Himalayan Power Partner comes from filings only.
 
+The comparison of these offering projections with the later COD, cost, EPS, delivered-energy and rating record is on [[listed-hydropower-promised-vs-delivered]].
+
 ## Coverage and Method
 
 - **Census.** Names, symbols and listed shares come from MeroLagani's Hydro Power table and company pages ([[nepse-listed-hydropower-discovery-2026]]), tier `secondary`. Capital is listed shares × NPR 100. Listing dates and promoter/public splits were not available and are blank.
