@@ -49,7 +49,7 @@ images:
 
 **Provenance**
 
-- Project specs: ADB evaluation documents; design_discharge_m3s=nea-annual-report-fy2025-26 PDF p.187 (NEA power-station salient table): 47 m3/s per unit x 3 units; design-energy check: nea-annual-report-fy2025-26 PDF p.25 prints 842 GWh and p.187 prints 842.6 GWh while annual_design_energy_gwh=860 comes from the earlier ADB figure; left unchanged and flagged as unresolved; as of 2026-12-02
+- Project specs: ADB evaluation documents; design_discharge_m3s=nea-annual-report-fy2025-26 PDF p.187 (NEA power-station salient table): 47 m3/s per unit x 3 units; annual_design_energy_gwh=842 from nea-annual-report-fy2025-26 PDF p.25 (plant fact sheet prints 842 GWh; PDF p.187 salient table prints 842.6 GWh); the earlier 860 GWh figure is not stated in the ADB 2012 evaluation text and was replaced with NEA value; as of 2026-12-02
 - DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
 
 <!-- generated:status:end -->
@@ -75,12 +75,11 @@ Three Toshiba Francis units in an above-ground powerhouse fed by a diversion dam
 | Owner / Operator | [[nea]] |
 
 ### Output
-NEA's plant salient table gives a design energy of 842.6 GWh/yr; the ADB-derived figure in the specifications table below is ~860 GWh. Either way, NEA's generation tables show the plant delivering about 100% of design in recent years (see the performance table below). The ~592 GWh "average actual output" row in the table comes from a compilation that includes Wikipedia ([[kali-gandaki-a-adb-evaluation]]) and conflicts with NEA's figures; see Limitations & Controversies.
+NEA gives a design energy of 842 GWh/yr on the plant fact sheet (PDF p.25) and 842.6 GWh in its power-station salient table (PDF p.187) ([[nea-annual-report-fy2025-26]]); the specifications table uses 842. NEA's generation tables show the plant delivering about 100% of design in recent years (see the performance table below). The ADB's ~592 GWh a year is an average over the plant's first years, from a 2012 evaluation, and is not comparable with recent output; see Limitations & Controversies.
 
 | Parameter | Value |
 |-----------|-------|
-| Annual design energy | 860 GWh |
-| Actual avg output | ~592 GWh |
+| Annual design energy | 842 GWh |
 
 ### Financial
 Built at USD 354.8 million with ADB and JBIC financing, Kali Gandaki A was for two decades Nepal's single largest plant — the reference case for multilaterally-financed domestic hydropower. Compare with [[upper-tamakoshi]] (NPR 87 billion, domestic) and [[chameliya-hydropower]] (USD 226 million for 30 MW, 11-year build) for the cost-efficiency spectrum.
@@ -149,7 +148,7 @@ _Connection points last checked 2026-12-02. Only connections stated in a cited s
 | FY 2021/22 | 842.57 | 974.83 | 115.7% | 77.3% | [[nea-annual-report-fy2023-24]] |
 | FY 2022/23 | 842.57 | 832.68 | 98.8% | 66.0% | [[nea-annual-report-fy2023-24]] |
 | FY 2023/24 | 842.57 | 841.6 | 99.9% | 66.7% | [[nea-annual-report-fy2023-24]] |
-| FY 2024/25 | 860† | 863.48 | 100.4% | 68.5% | [[nea-annual-report-fy2024-25]] |
+| FY 2024/25 | 842† | 863.48 | 102.6% | 68.5% | [[nea-annual-report-fy2024-25]] |
 | FY 2025/26 | 842 | 870.02 | 103.3% | 69.0% | [[nea-annual-report-fy2025-26]] |
 
 - † Design energy taken from the project specs table, not the source row.
@@ -163,7 +162,7 @@ Kali Gandaki A is a steady performer. Across nine years the delivered-to-design 
 
 Two years stand out. FY 2021/22 (974.83 GWh) is the best on record and equals the "max generation" column in NEA's power-station table. FY 2020/21 (817.71 GWh) is the weakest; the sources in the wiki do not give a cause, so it should be read as a low-water or outage year without a documented reason.
 
-NEA's own targets are tougher than design energy. In FY 2081/82 (2024/25) the plant delivered 863.48 GWh, 2.48% above its design energy but 97.62% of NEA's generation target ([[nea-annual-report-fy2024-25]]). In FY 2082/83 (2025/26) it delivered 870.02 GWh, 103.33% of design and 96.08% of target ([[nea-annual-report-fy2025-26]]). The generation block's FY 2024/25 row shows 100.4% because it divides by the 860 GWh specs figure; against NEA's 842.6 GWh design the ratio is about 102.5%.
+NEA's own targets are tougher than design energy. In FY 2081/82 (2024/25) the plant delivered 863.48 GWh, 2.48% above its design energy but 97.62% of NEA's generation target ([[nea-annual-report-fy2024-25]]). In FY 2082/83 (2025/26) it delivered 870.02 GWh, 103.33% of design and 96.08% of target ([[nea-annual-report-fy2025-26]]). Against the 842 GWh design figure now used in the specs, FY 2024/25 reads as about 102.5% of design.
 
 **Seasonal shape.** NEA's monthly table for FY 2082/83 shows the plant's output swinging from 101.07 GWh in Ashar (mid-June to mid-July) to 44.33 GWh in Magh (mid-January to mid-February), a ratio of about 2.3 to 1. In the dry months from Poush to Chaitra the plant produces between 44 and 58 GWh a month, roughly half of its monsoon output. The six-hour daily peaking operation NEA describes moves energy into the evening within a day; it does not reduce this seasonal swing ([[seasonal-mismatch]], [[claim-pror-not-storage]]).
 
@@ -188,9 +187,9 @@ The plant is a daily peaker, not a storage plant. Its pondage covers about six h
 
 ## Limitations & Controversies
 
-**The 592 GWh claim is not supported.** [[kali-gandaki-a-adb-evaluation]] and the earlier version of this page described average output of about 592 GWh against 860 GWh design, a ~30% gap attributed to sedimentation, hydrology and ageing equipment. That source is a compilation of an ADB evaluation, Wikipedia and trade press, and it does not say which years the 592 GWh average covers. NEA's generation tables for FY 2017/18 to FY 2025/26 show 817.71 to 974.83 GWh a year, never below 97% of design. The two cannot both describe the same recent years. A lifetime average since 2002 could include a weak early period, but the compilation does not say so. The specifications table above still carries the 592 GWh row; treat it as unreconciled.
+**The 592 GWh figure is an early-years average from 2012, not recent output.** The ADB's performance evaluation (27 December 2012) says the project was "producing on average close to 592 gigawatt-hours/year since commissioning", and, in its efficiency section, "a respectable production of energy, averaging 600 GWh/year between 2002 and 2010" ([[kali-gandaki-a-adb-evaluation]]). Its own economic table shows annual net sales of 400 to 563 GWh for 2003-2010, so the average covers a decade that includes a part-year in 2002 and the plant's early, lower years. NEA's generation tables for FY 2017/18 to FY 2025/26 show 817.71 to 974.83 GWh a year, never below 97% of design. The two do not conflict: they describe different periods. Earlier versions of this page and the source page read the ADB figure as a current ~30% shortfall against 860 GWh design. The ADB text does not state an 860 GWh design energy and does not describe a shortfall, and the wiki's inference was wrong. The ADB document also does not say whether 592 GWh is gross generation or net sales, so it should not be set against NEA's gross figures even for the same years.
 
-**Two design-energy figures.** The specifications table uses ~860 GWh (ADB lineage); NEA's tables use 842 to 842.6 GWh. The difference is about 2% and changes whether FY 2024/25 reads as 100.4% or 102.5% of design.
+**Design energy.** Earlier versions used ~860 GWh. NEA gives 842 GWh (PDF p.25) and 842.6 GWh (PDF p.187) in the FY 2025/26 report, and the specifications table now uses 842. The 0.6 GWh gap between NEA's own two figures is rounding.
 
 **Rehabilitation scope is thin.** The ADB source mentions a 2024 tender for rehabilitation consultants for all three units. The NEA annual reports document stator-bar replacement and overhauls, but no source in the wiki gives a full rehabilitation scope, cost or outage schedule. Any outage of a plant this size matters most in the dry season ([[storage-deficit]]).
 
