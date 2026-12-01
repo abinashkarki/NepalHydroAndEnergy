@@ -1,0 +1,31 @@
+{
+  "slug": "kulekhani-ii",
+  "entries": [
+    {
+      "commons_title": "File:Kulekhani Hydropower Dam.jpg",
+      "src": "kulekhani-ii/kulekhani-hydropower-dam.jpg",
+      "filename": "kulekhani-hydropower-dam.jpg",
+      "caption": "Kulekhani Hydropower Dam",
+      "credit": "Bhisma Rimal",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AKulekhani_Hydropower_Dam.jpg",
+      "width": 4608,
+      "height": 3456,
+      "fetched_at": 1796119143
+    },
+    {
+      "commons_title": "File:Kulekhani cloud in water.jpg",
+      "src": "kulekhani-ii/kulekhani-cloud-in-water.jpg",
+      "filename": "kulekhani-cloud-in-water.jpg",
+      "caption": "This is reservoir of kulekhani hydropower in nepal",
+      "credit": "आभास",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AKulekhani_cloud_in_water.jpg",
+      "width": 2880,
+      "height": 1728,
+      "fetched_at": 1796119145
+    }
+  ]
+}

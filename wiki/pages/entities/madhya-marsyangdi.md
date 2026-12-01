@@ -5,7 +5,17 @@ created: 2026-04-20
 updated: 2026-11-24
 sources: [nea-annual-report-fy2024-25, doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, operating, gandaki]
-images: []
+images:
+  - src: madhya-marsyangdi/middle-marshyandi-hydro-electricity-dam-udipur.jpg
+    caption: Middle Marshyandi Hydro Electricity Dam Udipur
+    credit: Bijaya.Ad
+    license: CC BY-SA 3.0
+    source_url: "https://commons.wikimedia.org/wiki/File%3AMiddle_Marshyandi_Hydro_Electricity_Dam_Udipur.jpg"
+  - src: madhya-marsyangdi/mmhe-dam-bridge.jpg
+    caption: MMHE Dam Bridge
+    credit: Bijaya.Ad
+    license: CC BY-SA 3.0
+    source_url: "https://commons.wikimedia.org/wiki/File%3AMMHE_Dam_Bridge.jpg"
 generator: manual
 page_quality: brief
 ---

@@ -2,9 +2,9 @@
 title: Kali Gandaki Kowan
 type: entity
 created: 2026-04-20
-updated: 2026-05-13
+updated: 2026-12-01
 sources: [kali-gandaki-a-adb-evaluation]
-tags: [project, under-construction, gandaki]
+tags: [project, licensed, gandaki]
 images: ['- src: kali-gandaki-kowan/ipsdpv2-p263-img00.png']
 generator: manual
 page_quality: brief
@@ -12,11 +12,11 @@ page_quality: brief
 
 # Kali Gandaki-Kowan
 
-Kali Gandaki-Kowan is a 400 MW hydropower project under construction on the Kali Gandaki River — one of the largest projects in Nepal's active construction pipeline.
+Kali Gandaki-Kowan is a 400 MW generation-licensed hydropower project on the Kali Gandaki River (DoED record 167, listed as Kaligandaki Koban). Construction has not been evidenced in the current source set.
 
 ## Summary
 
-**Kali Gandaki-Kowan is tracked as a 400 MW under-construction hydropower project on the Kali Gandaki River.** The page situates it in the Gandaki basin and frames its main analytical questions around evacuation capacity, construction scale, and project-delivery risk.
+**Kali Gandaki-Kowan is tracked as a 400 MW generation-licensed hydropower project on the Kali Gandaki River; the DoED registry does not evidence construction.** The page situates it in the Gandaki basin and frames its main analytical questions around evacuation capacity, construction scale, and project-delivery risk.
 
 ## Kali Gandaki Basin
 
@@ -37,7 +37,7 @@ Projects in this capacity range face proportionally higher execution risk. The K
 | Parameter | Value |
 |-----------|-------|
 | Capacity | 400 MW |
-| Status | Under construction |
+| Status | Generation licence; delivery status unverified |
 | Registry licence | Generation |
 | River | Kali Gandaki ([[gandaki-basin]]) |
 | District | Mustang |
