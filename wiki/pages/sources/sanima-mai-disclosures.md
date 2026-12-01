@@ -21,7 +21,7 @@ The unaudited fourth-quarter financial report for FY 2082/83 (32 Ashadh 2083): o
 
 - Revenue fell to NPR 512.74 m (from NPR 684.80 m) because both plants were non-operational from 18 Ashwin 2082 to 10 Falgun 2082 after headworks damage.
 - Net profit was NPR 293.45 m (EPS 7.85), helped by NPR 170.70 m of equity-method profit from associates.
-- A NPR 286.01 m posted-rate claim against NEA remained unpaid; the 22 MW plant's construction loan was fully repaid in Ashadh 2083.
+- The company's NPR 286.01 m posted-rate claim receivable from NEA (owed to Sanima Mai by NEA) remained unpaid; the 22 MW plant's construction loan was fully repaid in Ashadh 2083.
 
 ## Relevance
 

@@ -20,7 +20,7 @@ Rating rationales and IPO-grading reports published on icranepal.com (and one CA
 ## Key Findings
 
 - ICRA Nepal's release archive (56 pages) was crawled on 2026-12-01 and every PDF with a pilot-company name was downloaded. Rationales exist for Upper Tamakoshi, Sahas Urja, National Hydro, Khani Khola, Arun Valley, Api Power and (as IPO or rights gradings, 2015-2019) Sanjen, Rasuwagadhi, Himalayan Power Partner, Sanima Mai, Ridi, Barun and Khanikhola. None were found for Chilime, Butwal Power, Middle Bhotekoshi or Sanima Mai's recent years.
-- **Upper Tamakoshi** was rated [ICRANP-IR] D on 25 September 2025 after debt-service delays, and reaffirmed at D on 27 May 2026. ICRA records a cost of about NPR 90,139 million against an initial NPR 35,294 million estimate (+153%).
+- **Upper Tamakoshi** was rated [ICRANP-IR] D on 25 September 2025 after debt-service delays, and reaffirmed at D on 27 May 2026. ICRA records a cost of about NPR 90,139 million against an initial NPR 35,294 million estimate (+155.4%, computed from the two figures; +36.9% over the NPR 65,860 million figure in the January 2018 IPO grading).
 - **Sahas Urja** was upgraded to [ICRANP-IR] BBB on 16 April 2026, with generation of about 89% of contract energy in FY2025.
 - **National Hydro** was downgraded to BB on 12 March 2026 because its 4.5 MW Lower Indrawati project cost rose 23% and its required COD of December 2024 has expired.
 - **Arun Valley's** loan rating fell from LBBB- to LB- on 17 January 2024 after the June 2023 flood shut both its plants and debt service slipped.
