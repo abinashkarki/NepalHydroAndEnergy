@@ -58,7 +58,8 @@ PY_TESTS := \
 	tests.test_bs_date \
 	tests.test_storage_pipeline_datasets \
 	tests.test_build_storage_comparison \
-	tests.test_plant_performance_data
+	tests.test_plant_performance_data \
+	tests.test_listed_hydro_layer
 
 test:
 	$(PYTHON) -m unittest $(PY_TESTS)

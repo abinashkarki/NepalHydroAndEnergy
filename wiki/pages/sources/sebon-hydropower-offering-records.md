@@ -80,6 +80,7 @@ This source record indexes selected official Securities Board of Nepal (SEBON) p
   approved offer record, but no issuer, SEBON or NEPSE post-offer filing
   located in this pass establishes final allotment, actual application of
   proceeds or a subsequent audited loan balance.
+- **Pilot-15 index (2026-12-01).** SEBON's prospectus archive (53 pages, 524 records from 2018) was crawled in full. It holds 21 records for pilot listed hydropower companies: Upper Tamakoshi (2018 IPO record, whose linked PDF now returns HTTP 404, and a 2023 1:1 rights issue of NPR 10,590 m), Middle Bhotekoshi (2018 and two 2021 IPO records), Sanjen (2019 IPO, 2022 local issue), Rasuwagadhi (2022 local issue), Sahas Urja (two 2021 IPO records), Api Power (four rights issues, 2020-2023), Arun Valley (2021 and 2024 rights), Ridi (2024 rights), Barun (2022 and 2025 rights), National Hydro (2023 rights) and Himalayan Power Partner (2026 rights). No SEBON record is online for Chilime, Butwal Power, Sanima Mai, Khanikhola or earlier Ridi, Barun and Himalayan Power Partner issues. Issue sizes and the prospectus key-indicator tables are transcribed in [ipo_promises.csv](../../../data/ipo_promises.csv); see [[data-listed-hydro-companies]].
 - The pipeline snapshots label processing stages such as "reviewed and comment sent". Those stages must not be described as completed rights issues without a subsequent completion, allotment or financial-statement record.
 
 ## Relevance
