@@ -2,7 +2,7 @@
 title: Mithila Solar PV Electric Project (Eco Power, 10 MWp)
 type: entity
 created: 2026-04-23
-updated: 2026-05-13
+updated: 2026-12-01
 sources: [nea-annual-report-fy2024-25]
 tags: [solar, mithila, eco-power, dhanusha, madhesh, ipp, phase-i, operating]
 generator: manual
@@ -16,6 +16,19 @@ Early-round IPP utility solar plant developed by **Eco Power Development Company
 ## Summary
 
 **Mithila Solar is a 10 MWp operating utility solar plant in Dhanusha district, Madhesh Province, developed by Eco Power Development Company Pvt. Ltd.** Commissioned circa 2021, it is the largest single Phase I IPP solar plant and a grid-adjacent Terai siting archetype. The page tracks it as a Phase I operational benchmark using the NEA annual report source set.
+
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Operating · **Plant class:** Solar
+
+**Provenance**
+
+- Solar record: DoED Power Plants :: Solar table, updated Jan 9 2026; source [[doed-solar-power-plants-table]]; as of 2026-01-09; confidence high
+- Delivery check: Listed as operating in the DoED source snapshot; no plant-output series is included.
+
+<!-- generated:status:end -->
 
 ## Specifications
 
@@ -31,6 +44,66 @@ Early-round IPP utility solar plant developed by **Eco Power Development Company
 | **Site elevation** | ~80 m |
 | **Expected annual generation** | ~16 GWh/yr |
 | **Status** | Operating |
+
+<!-- generated:specs:start -->
+
+### Registry specifications (generated)
+
+#### Capacity & output
+
+| Parameter | Value |
+|-----------|-------|
+| Capacity (DC) | 10 MWp |
+| Capacity | 10 MW |
+| Capacity basis | source-reported-mw-ac-dc-unspecified |
+| Generation basis | not-published-in-source |
+
+#### Commercial
+
+| Parameter | Value |
+|-----------|-------|
+| Procurement stage | commissioned |
+
+#### Location & grid
+
+| Parameter | Value |
+|-----------|-------|
+| District | Dhanusha |
+| Province | Madhesh |
+| Resource zone | B2 |
+| Siting archetype | unknown |
+| Location precision | DoED coordinate midpoint |
+| Location basis | DoED operating solar table coordinate midpoint |
+
+#### Ownership
+
+| Parameter | Value |
+|-----------|-------|
+| Owner | Eco Power Development Pvt. Ltd. |
+| Developer type | IPP |
+
+#### Record
+
+| Parameter | Value |
+|-----------|-------|
+| Status | operating |
+| Status as of | 2026-01-09 |
+| Source note | DoED Power Plants :: Solar table, updated Jan 9 2026 |
+| Source | [[doed-solar-power-plants-table]] |
+| Confidence | high |
+| Verified on | 2026-07-19 |
+
+<!-- generated:specs:end -->
+
+<!-- generated:owner:start -->
+
+### Ownership
+
+- Owner / developer: Eco Power Development Pvt. Ltd. (IPP)
+
+_Grouped by the `owner` field._
+
+<!-- generated:owner:end -->
 
 ## Significance
 

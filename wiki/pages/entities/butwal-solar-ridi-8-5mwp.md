@@ -2,7 +2,7 @@
 title: Butwal Solar (Ridi Hydropower Development, 8.5 MWp)
 type: entity
 created: 2026-04-23
-updated: 2026-05-13
+updated: 2026-12-01
 sources: [nea-annual-report-fy2024-25]
 tags: [solar, butwal, ridi, rupandehi, ipp, phase-i, operating]
 generator: manual
@@ -16,6 +16,19 @@ Early-round IPP utility solar plant developed by **Ridi Hydropower Development C
 ## Summary
 
 **Butwal Solar is an 8.5 MWp operating IPP utility solar plant in the Rupandehi/Butwal area.** The page places it in Nepal's first utility-scale solar IPP cycle and the early Terai grid-adjacent siting pattern.
+
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Operating · **Plant class:** Solar
+
+**Provenance**
+
+- Solar record: DoED Power Plants :: Solar table, updated Jan 9 2026; source [[doed-solar-power-plants-table]]; as of 2026-01-09; confidence high
+- Delivery check: Listed as operating in the DoED source snapshot; no plant-output series is included.
+
+<!-- generated:status:end -->
 
 ## Specifications
 
@@ -31,6 +44,66 @@ Early-round IPP utility solar plant developed by **Ridi Hydropower Development C
 | **Site elevation** | ~200 m |
 | **Expected annual generation** | ~13–14 GWh/yr |
 | **Status** | Operating |
+
+<!-- generated:specs:start -->
+
+### Registry specifications (generated)
+
+#### Capacity & output
+
+| Parameter | Value |
+|-----------|-------|
+| Capacity (DC) | 8.5 MWp |
+| Capacity | 8.5 MW |
+| Capacity basis | source-reported-mw-ac-dc-unspecified |
+| Generation basis | not-published-in-source |
+
+#### Commercial
+
+| Parameter | Value |
+|-----------|-------|
+| Procurement stage | commissioned |
+
+#### Location & grid
+
+| Parameter | Value |
+|-----------|-------|
+| District | Rupandehi |
+| Province | Lumbini |
+| Resource zone | B1 |
+| Siting archetype | substation-adjacent |
+| Location precision | DoED coordinate midpoint |
+| Location basis | DoED operating solar table coordinate midpoint |
+
+#### Ownership
+
+| Parameter | Value |
+|-----------|-------|
+| Owner | Ridi Power Company Ltd. |
+| Developer type | IPP |
+
+#### Record
+
+| Parameter | Value |
+|-----------|-------|
+| Status | operating |
+| Status as of | 2026-01-09 |
+| Source note | DoED Power Plants :: Solar table, updated Jan 9 2026 |
+| Source | [[doed-solar-power-plants-table]] |
+| Confidence | high |
+| Verified on | 2026-07-19 |
+
+<!-- generated:specs:end -->
+
+<!-- generated:owner:start -->
+
+### Ownership
+
+- Owner / developer: Ridi Power Company Ltd. (IPP)
+
+_Grouped by the `owner` field._
+
+<!-- generated:owner:end -->
 
 ## Significance
 

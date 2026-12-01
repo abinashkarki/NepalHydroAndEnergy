@@ -2,7 +2,7 @@
 title: Bishnu Priya Solar Farm (Surya Power, ~1 MWp)
 type: entity
 created: 2026-04-23
-updated: 2026-05-13
+updated: 2026-12-01
 sources: [nea-annual-report-fy2024-25]
 tags: [solar, bishnu-priya, surya-power, nawalparasi, lumbini, ipp, phase-i, operating]
 generator: manual
@@ -17,6 +17,19 @@ Small demonstration-scale IPP solar plant developed by **Surya Power Company Pvt
 
 **Bishnu Priya is a roughly 1 MWp operating IPP solar plant in Nawalparasi.** The page tracks it as an early Phase I proof-of-concept for Nepal's grid-tied commercial IPP solar programme.
 
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Operating · **Plant class:** Solar
+
+**Provenance**
+
+- Solar record: DoED Power Plants :: Solar table, updated Jan 9 2026; source [[doed-solar-power-plants-table]]; as of 2026-01-09; confidence high
+- Delivery check: Listed as operating in the DoED source snapshot; no plant-output series is included.
+
+<!-- generated:status:end -->
+
 ## Specifications
 
 | Item | Value |
@@ -30,6 +43,66 @@ Small demonstration-scale IPP solar plant developed by **Surya Power Company Pvt
 | **Site elevation** | ~130 m |
 | **Expected annual generation** | ~1.5 GWh/yr |
 | **Status** | Operating |
+
+<!-- generated:specs:start -->
+
+### Registry specifications (generated)
+
+#### Capacity & output
+
+| Parameter | Value |
+|-----------|-------|
+| Capacity (DC) | 1 MWp |
+| Capacity | 1 MW |
+| Capacity basis | source-reported-mw-ac-dc-unspecified |
+| Generation basis | not-published-in-source |
+
+#### Commercial
+
+| Parameter | Value |
+|-----------|-------|
+| Procurement stage | commissioned |
+
+#### Location & grid
+
+| Parameter | Value |
+|-----------|-------|
+| District | Nawalparasi |
+| Province | Lumbini |
+| Resource zone | B1 |
+| Siting archetype | unknown |
+| Location precision | DoED coordinate midpoint |
+| Location basis | DoED operating solar table coordinate midpoint |
+
+#### Ownership
+
+| Parameter | Value |
+|-----------|-------|
+| Owner | Surya Power Company P. Ltd. |
+| Developer type | IPP |
+
+#### Record
+
+| Parameter | Value |
+|-----------|-------|
+| Status | operating |
+| Status as of | 2026-01-09 |
+| Source note | DoED Power Plants :: Solar table, updated Jan 9 2026 |
+| Source | [[doed-solar-power-plants-table]] |
+| Confidence | high |
+| Verified on | 2026-07-19 |
+
+<!-- generated:specs:end -->
+
+<!-- generated:owner:start -->
+
+### Ownership
+
+- Owner / developer: Surya Power Company P. Ltd. (IPP)
+
+_Grouped by the `owner` field._
+
+<!-- generated:owner:end -->
 
 ## Significance
 
