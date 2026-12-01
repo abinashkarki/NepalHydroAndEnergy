@@ -4,8 +4,8 @@
 Joins data/ipo_promises.csv (what offering documents projected) with the later record in
 data/plant_cod_history.csv, data/nepse_hydro_performance.csv and data/hydro_credit_ratings.csv.
 One row per company with at least one offering record. A cell is filled only when every input
-it needs is sourced in those files; projections are read out of the CSV note text, never typed
-in here. Writes only the text between the ``generated:promised-vs-delivered`` markers; prose
+it needs is sourced in those files; projections are read from the structured columns of ipo_promises.csv (projected_cost_npr_m,
+initial_cost_npr_m, projected_eps_by_fy, promised_cod_date), never parsed from note text or typed in here. Writes only the text between the ``generated:promised-vs-delivered`` markers; prose
 outside the markers is never touched. Use ``--check`` to fail when the page is stale.
 """
 from __future__ import annotations
@@ -28,14 +28,9 @@ END = "<!-- generated:promised-vs-delivered:end -->"
 
 # Strongest first. The weakest input of a row is the one latest in this list.
 TIER_ORDER = ["audited", "regulator", "unaudited-quarterly", "rating-rationale", "secondary"]
-MONTHS = {m: i for i, m in enumerate(
-    ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"], start=1)}
-COD_RE = re.compile(r"^(mid-)?(" + "|".join(MONTHS) + r")\s+(\d{4})", re.I)
+MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
 NUM = r"([\d][\d,]*(?:\.\d+)?)"
-PROMISED_COST_RE = re.compile(r"(?:total )?project cost\s+(?:of\s+)?NPR\s+" + NUM + r"\s*m", re.I)
-INITIAL_COST_RE = re.compile(r"(?:initial|earlier)\s+NPR\s+" + NUM + r"\s*m", re.I)
 ACTUAL_COST_RE = re.compile(r"completed at ~?NPR\s+" + NUM + r"\s+million", re.I)
-EPS_PAIR_RE = re.compile(r"(?:FY)?\s*(\d{4}/\d{2,3})\s+(\d+(?:\.\d+)?)")
 
 
 def read(name: str) -> list[dict[str, str]]:
@@ -56,29 +51,42 @@ def num(text: str) -> float:
     return float(text.replace(",", ""))
 
 
-def parse_promised_cod(text: str) -> tuple[str, date | None]:
-    """Return (display text, mid-month date). 'Not stated' and other prose give ('', None)."""
-    match = COD_RE.match((text or "").strip())
-    if not match:
+def parse_promised_cod(value: str) -> tuple[str, date | None]:
+    """Parse the structured `promised_cod_date` column.
+
+    `YYYY-MM-DD` is a stated mid-month date and displays as "mid-Month YYYY"; `YYYY-MM` is a month the
+    source gives without "mid" and displays as "Month YYYY". Both slip-count from the 15th. Blank gives ('', None).
+    """
+    value = (value or "").strip()
+    if not value:
         return "", None
-    month, year = MONTHS[match.group(2).lower()], int(match.group(3))
-    shown = f"{'mid-' if match.group(1) else ''}{match.group(2).capitalize()} {year}"
-    return shown, date(year, month, 15)
+    try:
+        if len(value) == 7:
+            year, month = int(value[:4]), int(value[5:])
+            return f"{MONTHS[month - 1]} {year}", date(year, month, 15)
+        when = date.fromisoformat(value)
+    except (ValueError, IndexError):
+        raise ValueError(f"promised_cod_date must be YYYY-MM or YYYY-MM-DD, got {value!r}") from None
+    if when.day != 15:
+        raise ValueError(f"promised_cod_date {value!r}: only mid-month (day 15) dates are rendered as 'mid-Month'")
+    return f"mid-{MONTHS[when.month - 1]} {when.year}", when
 
 
-def parse_projected_cost(note: str) -> tuple[float | None, float | None]:
-    """(initial estimate, projected cost) in NPR m as stated in an offering note."""
-    projected = PROMISED_COST_RE.search(note or "")
-    initial = INITIAL_COST_RE.search(note or "")
-    return (num(initial.group(1)) if initial else None, num(projected.group(1)) if projected else None)
+def parse_cost(value: str) -> float | None:
+    return num(value) if (value or "").strip() else None
 
 
-def parse_projected_eps(note: str) -> dict[str, float]:
-    match = re.search(r"projected EPS", note or "", re.I)
-    if not match:
-        return {}
-    tail = re.split(r";|\(actual", note[match.end():], maxsplit=1)[0]
-    return {fy: float(v) for fy, v in EPS_PAIR_RE.findall(tail)}
+def parse_projected_eps(value: str) -> dict[str, float]:
+    """Parse `projected_eps_by_fy`, e.g. `2081/82:16.62;2082/83:17.10`."""
+    out: dict[str, float] = {}
+    for part in (value or "").split(";"):
+        if not part.strip():
+            continue
+        fy, _, eps = part.strip().partition(":")
+        if not re.fullmatch(r"\d{4}/\d{2,3}", fy) or not eps:
+            raise ValueError(f"projected_eps_by_fy entry must look like 2081/82:16.62, got {part!r}")
+        out[fy] = float(eps)
+    return out
 
 
 def parse_actual_cost(text: str) -> float | None:
@@ -126,7 +134,7 @@ def build_rows() -> list[dict]:
         # Promised COD: the first IPO-era row that states a month and year (ICRA grading or prospectus).
         promised_txt, promised_date, cod_row = "", None, None
         for r in offers:
-            shown, when = parse_promised_cod(r["projected_cod"])
+            shown, when = parse_promised_cod(r["promised_cod_date"])
             if when:
                 promised_txt, promised_date, cod_row = shown, when, r
                 break
@@ -154,7 +162,7 @@ def build_rows() -> list[dict]:
                 break
         if actual_cost:
             for r in offers:
-                initial, projected = parse_projected_cost(r["projected_revenue_or_return_note"])
+                initial, projected = parse_cost(r["initial_cost_npr_m"]), parse_cost(r["projected_cost_npr_m"])
                 if projected:
                     steps = [v for v in (initial, projected, actual_cost) if v]
                     cost_cell = " → ".join(money(v) for v in steps) + f" (+{(actual_cost / steps[0] - 1) * 100:.0f}%)"
@@ -166,7 +174,7 @@ def build_rows() -> list[dict]:
         actuals = {p["fiscal_year_bs"]: p for p in performance.get(slug, []) if p["eps_npr"]}
         projected: dict[str, tuple[float, dict]] = {}
         for r in offers:
-            for fy, value in parse_projected_eps(r["projected_revenue_or_return_note"]).items():
+            for fy, value in parse_projected_eps(r["projected_eps_by_fy"]).items():
                 projected[fy] = (value, r)
         eps_bits = []
         for fy in sorted(set(projected) & set(actuals)):
