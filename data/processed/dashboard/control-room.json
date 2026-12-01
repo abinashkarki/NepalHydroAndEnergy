@@ -2299,56 +2299,6 @@
       },
       {
         "active_blocker_count": 0,
-        "capacity_mw": 10800.0,
-        "completeness": {
-          "filled": 4,
-          "pct": 11.4,
-          "sections": {
-            "engineering": {
-              "filled": 1,
-              "pct": 8.3,
-              "total": 12
-            },
-            "financial": {
-              "filled": 0,
-              "pct": 0.0,
-              "total": 5
-            },
-            "governance": {
-              "filled": 0,
-              "pct": 0.0,
-              "total": 4
-            },
-            "output": {
-              "filled": 1,
-              "pct": 12.5,
-              "total": 8
-            },
-            "schedule": {
-              "filled": 0,
-              "pct": 0.0,
-              "total": 3
-            },
-            "storage": {
-              "filled": 2,
-              "pct": 66.7,
-              "total": 3
-            }
-          },
-          "tier": "thin",
-          "total": 35
-        },
-        "event_count": 0,
-        "identity_state": "linked",
-        "last_updated": "2026-05-05",
-        "monitoring_state": "registry-only",
-        "slug": "karnali-chisapani",
-        "status": "conceptual",
-        "title": "Karnali Chisapani Project",
-        "wiki_url": "/wiki/explorer/?page=karnali-chisapani"
-      },
-      {
-        "active_blocker_count": 0,
         "capacity_mw": 32.0,
         "completeness": {
           "filled": 4,
@@ -3696,6 +3646,56 @@
         "status": "operating",
         "title": "Fewa",
         "wiki_url": "/wiki/explorer/?page=fewa"
+      },
+      {
+        "active_blocker_count": 0,
+        "capacity_mw": 10800.0,
+        "completeness": {
+          "filled": 8,
+          "pct": 22.9,
+          "sections": {
+            "engineering": {
+              "filled": 4,
+              "pct": 33.3,
+              "total": 12
+            },
+            "financial": {
+              "filled": 0,
+              "pct": 0.0,
+              "total": 5
+            },
+            "governance": {
+              "filled": 0,
+              "pct": 0.0,
+              "total": 4
+            },
+            "output": {
+              "filled": 2,
+              "pct": 25.0,
+              "total": 8
+            },
+            "schedule": {
+              "filled": 0,
+              "pct": 0.0,
+              "total": 3
+            },
+            "storage": {
+              "filled": 2,
+              "pct": 66.7,
+              "total": 3
+            }
+          },
+          "tier": "thin",
+          "total": 35
+        },
+        "event_count": 0,
+        "identity_state": "linked",
+        "last_updated": "2026-12-02",
+        "monitoring_state": "registry-only",
+        "slug": "karnali-chisapani",
+        "status": "conceptual",
+        "title": "Karnali Chisapani Project",
+        "wiki_url": "/wiki/explorer/?page=karnali-chisapani"
       },
       {
         "active_blocker_count": 0,
@@ -6903,19 +6903,19 @@
   "inputs": [
     {
       "path": "wiki/explorer/shared/wiki-page-meta.json",
-      "sha256": "d7101f9d5629c135fb77b8bad7b31fedc2209bdee0a178ebef04e2b9a101b6c4"
+      "sha256": "2b0bcd841726fe3a794039a856c06544586cfbcd76884913db036ff006243626"
     },
     {
       "path": "wiki/explorer/shared/wiki-backlinks.json",
-      "sha256": "2b5710b9e67c2bf1307362c00f5016ecab08c7beffa1f7a64dc4c2d7e5345e34"
+      "sha256": "ec9622c19483963e75cc002457ca948163f56f9b2afe468a54ab8eddda753bbe"
     },
     {
       "path": "wiki/explorer/shared/wiki-fact-index.json",
-      "sha256": "fe3d17b2d48c73f8a3edea26cf035e6ee29c2ac5ac8b0adf5d36500d72636d8b"
+      "sha256": "d5dcf1f4084d7ccf009d6631f85c06e5eb65c66b0674951f8a7bc53f930a612f"
     },
     {
       "path": "data/project_specs.csv",
-      "sha256": "438fe3c53bca61df8974a957996ff3292d7a1875532f2951d65bb22fdd7046b1"
+      "sha256": "056eff5c576315dc25fa59498c8706ce29b497500b942feac03b361732d8e81d"
     },
     {
       "path": "data/project_events.csv",
@@ -12257,31 +12257,31 @@
         "auto-stub": 75,
         "figures": 1,
         "manual": 89,
-        "none": 286,
+        "none": 292,
         "specs-refresh": 51
       },
       "quality_counts": {
-        "analysis": 122,
+        "analysis": 123,
         "brief": 174,
         "flagship": 11,
-        "record": 195
+        "record": 200
       },
-      "source_pages": 116,
+      "source_pages": 122,
       "sources_missing_date": 22,
       "sources_missing_url": 15,
-      "sources_with_date": 94,
+      "sources_with_date": 100,
       "sources_with_last_checked": 0,
-      "sources_with_url": 101,
+      "sources_with_url": 107,
       "sources_without_backlinks": 5,
       "structured_facts": 1063,
-      "total_pages": 502,
+      "total_pages": 508,
       "type_counts": {
         "claim": 16,
         "concept": 46,
         "data": 79,
         "decision-dossier": 5,
         "entity": 215,
-        "source": 116,
+        "source": 122,
         "synthesis": 25
       }
     },
@@ -12310,7 +12310,7 @@
       "unmatched_local_rows": 27
     },
     "specifications": {
-      "average_completeness_pct": 21.2,
+      "average_completeness_pct": 21.3,
       "by_plant_class": {
         "hydro-operating": {
           "average_pct": 58.6,
@@ -12379,7 +12379,7 @@
           ]
         },
         "storage-candidate": {
-          "average_pct": 74.6,
+          "average_pct": 75.8,
           "expected_fields": 14,
           "pages": 18,
           "weakest_fields": [
@@ -12406,8 +12406,8 @@
               "slug": "tamor-storage"
             },
             {
-              "pct": 50.0,
-              "slug": "karnali-chisapani"
+              "pct": 64.3,
+              "slug": "pancheshwar"
             }
           ]
         },
@@ -15017,6 +15017,20 @@
         "has_source_date": true,
         "has_url": true,
         "last_checked": null,
+        "slug": "annapurna-express-karnali-chisapani-2023",
+        "source_date": "2023-08-28",
+        "source_href": "https://theannapurnaexpress.com/story/45586",
+        "source_url": "https://theannapurnaexpress.com/story/45586",
+        "title": "The Annapurna Express — Karnali Chisapani Project back in news (2023)",
+        "updated": "2026-12-02",
+        "used_by_count": 1,
+        "wiki_url": "/wiki/explorer/?page=annapurna-express-karnali-chisapani-2023"
+      },
+      {
+        "has_last_checked": false,
+        "has_source_date": true,
+        "has_url": true,
+        "last_checked": null,
         "slug": "api-power-disclosures",
         "source_date": "2026-12-01",
         "source_href": "https://www.apipower.com.np/discloser/financial-report",
@@ -15647,6 +15661,20 @@
         "has_source_date": true,
         "has_url": true,
         "last_checked": null,
+        "slug": "kathmandupost-karnali-chisapani-2023",
+        "source_date": "2023-11-11",
+        "source_href": "https://kathmandupost.com/national/2023/11/11/nepal-gears-up-for-10-800mw-karnali-chisapani-project",
+        "source_url": "https://kathmandupost.com/national/2023/11/11/nepal-gears-up-for-10-800mw-karnali-chisapani-project",
+        "title": "Kathmandu Post — Nepal gears up for 10,800MW Karnali Chisapani project (2023)",
+        "updated": "2026-12-02",
+        "used_by_count": 1,
+        "wiki_url": "/wiki/explorer/?page=kathmandupost-karnali-chisapani-2023"
+      },
+      {
+        "has_last_checked": false,
+        "has_source_date": true,
+        "has_url": true,
+        "last_checked": null,
         "slug": "kathmandupost-kulekhani-automation-2025",
         "source_date": "2025-12-21",
         "source_href": "https://kathmandupost.com/province-no-3/2025/12/21/kulekhani-units-now-run-fully-automated",
@@ -15700,6 +15728,20 @@
       },
       {
         "has_last_checked": false,
+        "has_source_date": true,
+        "has_url": true,
+        "last_checked": null,
+        "slug": "laganinews-ghising-karnali-chisapani-2025",
+        "source_date": "2025-12-16",
+        "source_href": "https://laganinews.com/en/2025/12/16/10800-mw-karnali-chisapani-hydropower-project-minister-ghising-2/",
+        "source_url": "https://laganinews.com/en/2025/12/16/10800-mw-karnali-chisapani-hydropower-project-minister-ghising-2/",
+        "title": "Lagani News — Minister Ghising on the 10,800 MW Karnali Chisapani project (2025)",
+        "updated": "2026-12-02",
+        "used_by_count": 1,
+        "wiki_url": "/wiki/explorer/?page=laganinews-ghising-karnali-chisapani-2025"
+      },
+      {
+        "has_last_checked": false,
         "has_source_date": false,
         "has_url": true,
         "last_checked": null,
@@ -15723,7 +15765,7 @@
         "source_url": "data/raw/corridor_tracing/moewri/moewri_ipsdp_exec_summary_2025.pdf",
         "title": "MoEWRI IPSDP Executive Summary",
         "updated": "2026-05-11",
-        "used_by_count": 25,
+        "used_by_count": 26,
         "wiki_url": "/wiki/explorer/?page=moewri-ipsdp-exec-summary-2025"
       },
       {
@@ -15849,7 +15891,7 @@
         "source_url": "https://nea.org.np/uploads/shares/publication/77022320.pdf",
         "title": "NEA Annual Report FY 2024/25",
         "updated": "2026-05-21",
-        "used_by_count": 95,
+        "used_by_count": 96,
         "wiki_url": "/wiki/explorer/?page=nea-annual-report-fy2024-25"
       },
       {
@@ -15863,7 +15905,7 @@
         "source_url": "https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf",
         "title": "NEA Annual Report FY 2025/26",
         "updated": "2026-11-04",
-        "used_by_count": 132,
+        "used_by_count": 135,
         "wiki_url": "/wiki/explorer/?page=nea-annual-report-fy2025-26"
       },
       {
@@ -16095,6 +16137,20 @@
         "has_source_date": true,
         "has_url": true,
         "last_checked": null,
+        "slug": "ratopati-karnali-chisapani-ded-shortlist-2024",
+        "source_date": "2024-10-27",
+        "source_href": "https://english.ratopati.com/story/36045",
+        "source_url": "https://english.ratopati.com/story/36045",
+        "title": "Ratopati — Irregularities at NEA, Karnali Chisapani design shortlist (2024)",
+        "updated": "2026-12-02",
+        "used_by_count": 1,
+        "wiki_url": "/wiki/explorer/?page=ratopati-karnali-chisapani-ded-shortlist-2024"
+      },
+      {
+        "has_last_checked": false,
+        "has_source_date": true,
+        "has_url": true,
+        "last_checked": null,
         "slug": "reuters-bhotekoshi-flood-climate-attribution-2026",
         "source_date": "2026-08-27",
         "source_href": "https://kathmandupost.com/world/2026/08/27/climate-change-boosted-risk-of-devastating-himalayan-flood-experts-say",
@@ -16103,6 +16159,34 @@
         "updated": "2026-08-30",
         "used_by_count": 2,
         "wiki_url": "/wiki/explorer/?page=reuters-bhotekoshi-flood-climate-attribution-2026"
+      },
+      {
+        "has_last_checked": false,
+        "has_source_date": true,
+        "has_url": true,
+        "last_checked": null,
+        "slug": "rss-karnali-chisapani-cost-estimate-2023",
+        "source_date": "2023-12-29",
+        "source_href": "https://thehimalayantimes.com/business/nea-advances-study-for-karnali-chisapani-hydropower-project-estimated-cost-rs-1147-trillion",
+        "source_url": "https://thehimalayantimes.com/business/nea-advances-study-for-karnali-chisapani-hydropower-project-estimated-cost-rs-1147-trillion",
+        "title": "RSS — NEA advances study for Karnali Chisapani, estimated cost Rs 1.147 trillion (2023)",
+        "updated": "2026-12-02",
+        "used_by_count": 1,
+        "wiki_url": "/wiki/explorer/?page=rss-karnali-chisapani-cost-estimate-2023"
+      },
+      {
+        "has_last_checked": false,
+        "has_source_date": true,
+        "has_url": true,
+        "last_checked": null,
+        "slug": "saarc-energy-centre-karnali-chisapani-review-2018",
+        "source_date": "2018-05-11",
+        "source_href": "https://www.saarcenergy.org/wp-content/uploads/2018/05/PPT-on-Study-Report-on-Review-of-Karnali-HPP.pdf",
+        "source_url": "https://www.saarcenergy.org/wp-content/uploads/2018/05/PPT-on-Study-Report-on-Review-of-Karnali-HPP.pdf",
+        "title": "SAARC Energy Centre Review of the Karnali Chisapani Feasibility Study (2018)",
+        "updated": "2026-12-02",
+        "used_by_count": 3,
+        "wiki_url": "/wiki/explorer/?page=saarc-energy-centre-karnali-chisapani-review-2018"
       },
       {
         "has_last_checked": false,
@@ -16409,7 +16493,7 @@
         "source_url": "https://documents.worldbank.org/curated/en/955751468000263739/pdf/103889-WP-Ganges-Strategic-Basin-Assessment-A-Discussion-of-Regional-Opportunities-and-Risks-PUBLIC.pdf",
         "title": "World Bank Ganges Strategic Basin Assessment",
         "updated": "2026-05-11",
-        "used_by_count": 3,
+        "used_by_count": 4,
         "wiki_url": "/wiki/explorer/?page=wb-ganges-strategic-basin-assessment"
       },
       {
@@ -16535,7 +16619,7 @@
         "source_url": "https://giwmscdntwo.gov.np/media/pdf_upload/River%20Basin%20Plan_Final%20Main%20Report_Print%20version_corrected_20240924_vvcb7lm.pdf",
         "title": "WECS River Basin Plans and Hydropower Development Master Plan (2024)",
         "updated": "2026-05-11",
-        "used_by_count": 11,
+        "used_by_count": 12,
         "wiki_url": "/wiki/explorer/?page=wecs-river-basin-plan-2024"
       },
       {

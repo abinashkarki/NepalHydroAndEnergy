@@ -17699,7 +17699,7 @@
         "slug": "data-open-data-catalog",
         "title": "Open Data Catalog",
         "category": "data",
-        "context": "| Storage plant comparison | 18 | 21 | 2026-12-01 | storage-shortlist-compared | — | [storage_comparison.csv](../../../data/storage_compar…",
+        "context": "| Storage plant comparison | 18 | 21 | 2026-12-02 | storage-shortlist-compared | — | [storage_comparison.csv](../../../data/storage_compar…",
         "target_exists": true
       }
     ],
