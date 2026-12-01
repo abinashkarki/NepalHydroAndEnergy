@@ -36,6 +36,8 @@ The earlier five-row inventory has been retired. It referred to six companies wh
 
 Claims about NEPSE suspensions, insider trading, promoter sales or debt-repayment outcomes are not retained here until an official NEPSE notice, issuer filing or audited statement is linked.
 
+For a wider, cohort-level comparison of what 14 listed hydropower companies projected at offering time against later schedules, costs, earnings and ratings, see [[listed-hydropower-promised-vs-delivered]].
+
 ## The Chilime contrast
 
 Chilime Hydropower's 2010 IPO occurred after **seven years of profitable operations** and distributed a 35% dividend within a year. This is a documented contrast case, but whether newer issuers were pre-revenue, distressed or using equity for debt retirement must be established from each issuer's own record. See [[chilime]] for the pre-IPO profitability context.
