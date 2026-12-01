@@ -81,7 +81,7 @@ About nine years passed between the PPA and commercial operation. The project is
 
 | Date | Hazard | Impact | Confidence | Source |
 |---|---|---|---|---|
-| 2026-08-30 (BS 2083-05-14) | Flood (Aug 2026 register) | **exposed_watch** — No project-level damage statement located as of 2026-08-30; upper Sanjen development near the border ridge above the Bhote Koshi valley. | watch_market_signal | [[kathmandupost-bhotekoshi-flood-hydropower-damage-2026]] |
+| 2026-08-30 (BS 2083-05-14) | Flood (Aug 2026 register) | **exposed_watch** — No project-level damage statement located as of 2026-08-30. This is the 78 MW Sanjen Khola (Salasungi Power; NEA annex PPA 2072.12.02, commercial operation 2081.10.29 BS), not the 14.8 MW SJCL plant that NEA's FY 2025/26 report calls 'Sanjen (Upper)' (listed in this register as Upper Sanjen). | watch_market_signal | [[kathmandupost-bhotekoshi-flood-hydropower-damage-2026]] |
 
 _Sources: the 2026 flood impact register and the infrastructure hazard register._
 

@@ -61,14 +61,14 @@ page_quality: brief
 |-----------|-------|
 | Developer | Sanima Middle Tamor Hydropower Ltd (Sanima Group; formerly Tamor Sanima Energy Pvt. Ltd.) |
 | Capacity | 73 MW (73,000 kW — confirmed from NEA generation licence table and Urja Khabar MoEWRI data) |
-| Status | Operating since 5 May 2024 (the "under construction, stranded" status in this row is out of date) |
+| Status | Operating since 5 May 2024 |
 | River | Tamor River, Taplejung district, Koshi basin (eastern Nepal) |
-| Generation licence | 2073.09.26 (approx December 2016) |
+| PPA date | 2073.09.26 BS (approx. 10 January 2017; PPA date column of NEA's FY 2025/26 operating-IPP annex, not a licence date) |
 | Loan | NPR 7.3 billion (per NEA licence table) |
 | Evacuation | Basantapur–Dhungesanghu 220 kV line (127 towers, first circuit strung by April 2024) |
 | Substation | Dhungesanghu substation commissioned July 6, 2025 |
 
-> [!warning] **Capacity and date notes.** The specifications table above shows 73 MW, from the NEA operating-IPP annex, the NEA licence table, `data/project_specs.csv` and the DoED record; the 54 MW figure is the older Naxa map snapshot, listed in its own row and kept on the map by the capacity-authority decision (`data/capacity_authority_decisions.csv`, dual-value). The date 2073.09.26 BS appears in NEA's FY 2025/26 annex in its PPA-date column; the row above calls it the licence date, and the wiki has not checked which is right.
+> [!warning] **Capacity and date notes.** The specifications table above shows 73 MW, from the NEA operating-IPP annex, the NEA licence table, `data/project_specs.csv` and the DoED record; the 54 MW figure is the older Naxa map snapshot, listed in its own row and kept on the map by the capacity-authority decision (`data/capacity_authority_decisions.csv`, dual-value). The date 2073.09.26 BS is in the PPA-date column of NEA's FY 2025/26 operating-IPP annex (commercial operation 2081.01.23 BS), so it is the PPA date; the hand table's earlier 'Generation licence' label was wrong and has been corrected. This page has no sourced generation-licence date.
 
 ### Design and financing
 
@@ -96,7 +96,7 @@ _Events last verified 2026-11-25._
 
 | Date | Event | Source |
 |---|---|---|
-| About December 2016 / January 2017 | Licence or PPA date (2073.09.26 BS) | NEA annex |
+| About 10 January 2017 | PPA date (2073.09.26 BS) | NEA annex |
 | June 2018 | Package KC3 (Basantapur-Dhungesanghu line) awarded to KEC International for USD 21.41 million | [[nea-annual-report-fy2024-25]] |
 | About September 2021 | Plant's required commercial operation date (2078-05-28 BS) | [[nea-annual-report-fy2019-20]], via the COD history |
 | April 2024 | All 127 towers erected and first circuit strung, evacuating 73 MW at 220 kV | [[nea-annual-report-fy2024-25]] |
@@ -133,7 +133,7 @@ It is also a test case for the listed-company layer. TAMOR is a listed company w
 - **No generation data.** The effect of the contingency evacuation on delivered energy is unknown; the plant's contract is 429 GWh a year.
 - **Evacuation status unresolved.** NEA's text on line and substation commissioning, NEA's description of the substation as 132/33 kV, and CARE's continuing flag are not reconciled.
 - **Stale registry fields.** The 54 MW legacy map capacity is superseded by 73 MW (NEA, DoED, project specs); the hand specs table's status row was out of date and has been corrected.
-- **Date labels.** 2073.09.26 BS is labelled differently in NEA's annex (PPA date) and on this page (licence date).
+- **Date labels.** 2073.09.26 BS is the PPA date in NEA's annex; this page earlier called it the licence date and has been corrected.
 - **Mid-2020 distress snapshot.** The ministry statistic that named the plant as stranded is six years old and covers a pre-commissioning state.
 - **CARE rating value not recorded.** The March 2026 release is cited for evacuation risk, but the rating itself is not in the wiki's ratings table.
 

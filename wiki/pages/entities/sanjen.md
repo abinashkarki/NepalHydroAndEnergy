@@ -12,13 +12,13 @@ page_quality: brief
 
 # Sanjen
 
-> [!note] **Status update (24 Nov 2026):** the DoED operating-plants register (snapshot 2 July 2026) lists this plant as operating (record no. 55, commercial operation 2081-09-01 BS, about AD 2024). Descriptions of the project as under construction elsewhere on this page predate commissioning. Source: [[doed-hydropower-registry]].
+> [!note] **Status update (24 Nov 2026):** the DoED operating-plants register (snapshot 2 July 2026) lists this plant as operating (record no. 55, commercial operation 2081-09-01 BS, about AD 2024). Wording on this page that described the project as under construction has been updated. Source: [[doed-hydropower-registry]].
 
 ## Summary
 
-Sanjen is a 42.5 MW run-of-river project in Rasuwa developed within the Chilime subsidiary network and treated here as under construction.
+Sanjen is a 42.5 MW run-of-river plant in Rasuwa, developed within the Chilime subsidiary network, that began commercial operation on 16 December 2024 (2081.09.01 BS) per NEA's FY 2025/26 operating-IPP annex.
 
-Sanjen is a 42.5 MW run-of-river hydropower project under construction on the Sanjen River in Rasuwa district, promoted as part of the **Chilime Hydropower Company Limited (CHCL) subsidiary network**.
+Sanjen is a 42.5 MW run-of-river hydropower plant, in commercial operation since 16 December 2024 (2081.09.01 BS), on the Sanjen River in Rasuwa district, promoted as part of the **Chilime Hydropower Company Limited (CHCL) subsidiary network**.
 
 <!-- generated:status:start -->
 
