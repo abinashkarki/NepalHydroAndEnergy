@@ -187,6 +187,30 @@ class BlockGoldenTests(unittest.TestCase):
     def test_hazards(self) -> None:
         check_golden(self, "hazards", rpb.render_hazards(ctx_for(self.data)))
 
+    def test_glof_rows_are_labelled_by_exposure_basis(self) -> None:
+        self.data.glof_by_slug = {SLUG: [{"lake_id": "L1", "lake_name": "Demo Tso", "river_basin": "Koshi",
+                                          "sub_basin": "Demo", "rank": "3", "confidence": "medium",
+                                          "verified_on": "2026-12-01", "source_slug": "nea-annual-report-fy2025-26",
+                                          "exposure_basis": "river-network-derived"}]}
+        out = rpb.render_hazards(ctx_for(self.data))
+        self.assertIn("downstream on the river network; derived, HydroRIVERS", out)
+        self.assertNotIn("explicit join", out)
+        self.assertNotIn("`", out)  # no internal file names or slugs in public wording
+
+    def test_flood_register_prefers_project_slug(self) -> None:
+        import csv
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "data").mkdir()
+            (root / "wiki" / "pages" / "entities").mkdir(parents=True)
+            (root / "wiki" / "pages" / "entities" / "real-plant.md").write_text("x")
+            with (root / "data" / "flood_2026_08_impact_register.csv").open("w", newline="") as fh:
+                w = csv.DictWriter(fh, ["match_name", "project", "project_slug", "status_tier"])
+                w.writeheader()
+                w.writerow({"match_name": "Totally Different", "project": "x", "project_slug": "real-plant", "status_tier": "severe"})
+            self.assertIn("real-plant", rpb.load_data(root).flood)
+
     def test_hazards_without_blockers_opens_the_section(self) -> None:
         self.data.blockers = {}
         self.assertIn("## Blockers & Risks", rpb.render_hazards(ctx_for(self.data)))

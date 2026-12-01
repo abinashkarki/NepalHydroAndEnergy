@@ -238,13 +238,16 @@ def load_data(root: Path = ROOT) -> PlantData:
     pd.perf = normalise_perf_rows(read_csv(d / "plant_annual_generation.csv"),
                                   read_csv(d / "nepse_hydro_performance.csv"))
     for r in read_csv(d / "flood_2026_08_impact_register.csv"):
-        slug = (resolve_name_slug(r.get("match_name", ""), entity_slugs, pd.aliases)
-                or resolve_name_slug(r.get("project", ""), entity_slugs, pd.aliases))
+        # Prefer the curated project_slug column; fall back to exact name matching.
+        slug = r.get("project_slug", "")
+        if slug not in entity_slugs:
+            slug = (resolve_name_slug(r.get("match_name", ""), entity_slugs, pd.aliases)
+                    or resolve_name_slug(r.get("project", ""), entity_slugs, pd.aliases))
         if slug:
             pd.flood.setdefault(slug, []).append(r)
     pd.hazard_events = index_by(read_csv(d / "infrastructure_hazard_events.csv"), "asset_slug")
-    # GLOF: only an explicit lake -> plant join counts (downstream_hydro_exposure
-    # listing project slugs). There is no basin/river inference in this phase.
+    # GLOF: lake -> plant links come from downstream_hydro_exposure, labelled by
+    # exposure_basis (river-network-derived by scripts/derive_glof_downstream_exposure.py).
     for r in read_csv(d / "glof_dangerous_lakes.csv"):
         for s in split_list(r.get("downstream_hydro_exposure")):
             pd.glof_by_slug.setdefault(s, []).append(r)
@@ -278,7 +281,7 @@ def link_source(slug: str, data: PlantData) -> str:
         return ""
     if slug in data.known_slugs:
         return f"[[{slug}]]"
-    return f"`{slug}`"
+    return cell(slug)
 
 
 def md_link(url: str, title: str) -> str:
@@ -586,6 +589,12 @@ def render_performance(ctx: Context) -> str | None:
     return "\n".join(lines)
 
 
+GLOF_BASIS_LABEL = {
+    "river-network-derived": "GLOF lake upstream (downstream on the river network; derived, HydroRIVERS)",
+    "explicit": "GLOF lake upstream (stated in source)",
+}
+
+
 def render_hazards(ctx: Context) -> str | None:
     d = ctx.data
     rows: list[list[str]] = []
@@ -610,8 +619,13 @@ def render_hazards(ctx: Context) -> str | None:
                      cell(r.get("confidence")) or "—", md_link(r.get("source_url", ""), r.get("source_title", ""))])
     for r in d.glof_by_slug.get(ctx.slug, []):
         lake = r.get("lake_name") or r.get("lake_id")
-        rows.append([cell(r.get("verified_on")), "GLOF lake upstream (explicit join)",
-                     f"ICIMOD-listed potentially dangerous lake {cell(lake)} ({cell(r.get('river_basin'))}/{cell(r.get('sub_basin'))}, rank {cell(r.get('rank'))})",
+        basis = r.get("exposure_basis", "")
+        label = GLOF_BASIS_LABEL.get(basis, "GLOF lake upstream (basis not stated)")
+        impact = (f"ICIMOD-listed potentially dangerous lake {cell(lake)} "
+                  f"({cell(r.get('river_basin'))}/{cell(r.get('sub_basin'))}, rank {cell(r.get('rank'))})")
+        if basis == "river-network-derived":
+            impact += "; indicative river-network proximity, not a flood-routing result"
+        rows.append([cell(r.get("verified_on")), label, impact,
                      cell(r.get("confidence")) or "—", link_source(r.get("source_slug", ""), d) or "—"])
     if not rows:
         return None
@@ -625,8 +639,11 @@ def render_hazards(ctx: Context) -> str | None:
         head = "## Blockers & Risks\n\n### Hazard exposure"
     lines = [head, ""]
     lines += table(["Date", "Hazard", "Impact", "Confidence", "Source"], rows)
-    lines += ["", "_Sources: `data/flood_2026_08_impact_register.csv`, `data/infrastructure_hazard_events.csv`; "
-                  "GLOF lakes appear only where `glof_dangerous_lakes.csv` names this plant explicitly._"]
+    note = "_Sources: the 2026 flood impact register and the infrastructure hazard register."
+    if any(r.get("exposure_basis") == "river-network-derived" for r in d.glof_by_slug.get(ctx.slug, [])):
+        note += (" Glacial-lake links are derived by tracing the river network downstream of each ICIMOD-listed lake "
+                 "(HydroRIVERS, 150 km) and are indicative only.")
+    lines += ["", note + "_"]
     return "\n".join(lines)
 
 

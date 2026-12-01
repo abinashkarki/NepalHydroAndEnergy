@@ -1,6 +1,6 @@
 PYTHON ?= python3
 
-.PHONY: plant-blocks plant-blocks-check wiki-index wiki-site validate serve figures test release-check release-record-check mcp deficit-model wiki-figures lead1-outputs wiki-build dashboard-build dashboard-check dashboard-serve
+.PHONY: glof-exposure plant-blocks plant-blocks-check wiki-index wiki-site validate serve figures test release-check release-record-check mcp deficit-model wiki-figures lead1-outputs wiki-build dashboard-build dashboard-check dashboard-serve
 
 wiki-index:
 	$(PYTHON) scripts/build_wiki_page_index.py
@@ -43,6 +43,11 @@ test:
 #   make plant-blocks WRITE=1 SCOPE=all     # also add blocks to every plant page
 #   make plant-blocks WRITE=1 SCOPE=solar   # solar pages only
 # Run it BEFORE `make wiki-index` (it edits wiki/pages; the index reads them).
+# Re-derive glacial-lake -> downstream-plant links (needs gitignored HydroRIVERS under data/raw/maps/hydrorivers/;
+# dry-run unless WRITE=1). Output columns: downstream_hydro_exposure, exposure_basis, exposure_source.
+glof-exposure:
+	$(PYTHON) scripts/derive_glof_downstream_exposure.py $(if $(WRITE),--write)
+
 plant-blocks:
 	$(PYTHON) scripts/render_plant_blocks.py $(if $(WRITE),--write --scope $(or $(SCOPE),managed)) $(if $(REPORT),--report $(REPORT))
 
