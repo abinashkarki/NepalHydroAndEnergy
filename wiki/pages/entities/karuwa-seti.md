@@ -35,10 +35,18 @@ page_quality: record
 |-----------|-------|
 | Capacity | 32 MW |
 | Status | Operating |
+| Registry licence | Survey |
 | DoED register | Operating record no. 305; commercial operation 2082-01-19 BS (about AD 2025) |
 | River | Seti Khola ([[gandaki-basin]]) |
 | District | Kaski |
+| Province | Gandaki Pradesh |
 | Promoter | Jhyamolongma Hydropower Development Company Pvt. Ltd. |
+
+### Output
+
+| Parameter | Value |
+|-----------|-------|
+| Type | RoR |
 
 ### Governance
 

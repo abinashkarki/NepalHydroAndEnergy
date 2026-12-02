@@ -40,6 +40,13 @@ page_quality: record
 | River | Mai Khola |
 | District | Ilam |
 | Province | Province No 1 |
+| Promoter | Sanima Mai Hydropower Limited |
+
+### Output
+
+| Parameter | Value |
+|-----------|-------|
+| Type | RoR |
 
 ### Governance
 

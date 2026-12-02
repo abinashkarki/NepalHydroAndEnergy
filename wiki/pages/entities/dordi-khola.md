@@ -40,6 +40,13 @@ page_quality: record
 | River | Dordi |
 | District | Lamjung |
 | Province | Gandaki Pradesh |
+| Promoter | Himalaya Power Partner Pvt. Ltd |
+
+### Output
+
+| Parameter | Value |
+|-----------|-------|
+| Type | RoR |
 
 ### Governance
 

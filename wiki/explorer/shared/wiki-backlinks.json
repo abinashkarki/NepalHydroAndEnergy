@@ -1,7 +1,7 @@
 {
   "generated": "auto",
   "total_targets": 432,
-  "total_refs": 3978,
+  "total_refs": 3983,
   "backlinks": {
     "buildability": [
       {
@@ -1311,6 +1311,13 @@
         "target_exists": true
       },
       {
+        "slug": "khimti-i",
+        "title": "Khimti -I",
+        "category": "entities",
+        "context": "NEA Annual Report FY 2024/25",
+        "target_exists": true
+      },
+      {
         "slug": "khimti-ii",
         "title": "Khimti II",
         "category": "entities",
@@ -1350,6 +1357,27 @@
         "title": "Kulekhani III",
         "category": "entities",
         "context": "| FY 2024/25 | 40.85† | 34.28 | 83.9% | 27.9% | nea-annual-report-fy2024-25 |",
+        "target_exists": true
+      },
+      {
+        "slug": "likhu-1",
+        "title": "Likhu -1",
+        "category": "entities",
+        "context": "NEA Annual Report FY 2024/25",
+        "target_exists": true
+      },
+      {
+        "slug": "likhu-2",
+        "title": "Likhu -2",
+        "category": "entities",
+        "context": "NEA Annual Report FY 2024/25",
+        "target_exists": true
+      },
+      {
+        "slug": "likhu-4",
+        "title": "Likhu-4",
+        "category": "entities",
+        "context": "NEA Annual Report FY 2024/25",
         "target_exists": true
       },
       {
@@ -24485,6 +24513,13 @@
         "title": "Lower Solu Hydropower Project",
         "category": "entities",
         "context": "nepse-listed-hydropower-discovery-2026",
+        "target_exists": true
+      },
+      {
+        "slug": "middle-tamor",
+        "title": "Middle Tamor",
+        "category": "entities",
+        "context": "NEPSE Hydro Power Sector Listing (Discovery Snapshot, 2026-12-01)",
         "target_exists": true
       },
       {

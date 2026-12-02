@@ -55,6 +55,8 @@ page_quality: record
 | River | Seti ([[karnali-basin]]) |
 | District | Bajhang |
 | Province | Sudurpashchim Pradesh |
+| Dry share | 30.8% |
+| Promoter | Chainpur Seti Jalbidhyut Company Limited (NEA subsidiary) |
 
 ### Output
 
@@ -63,6 +65,7 @@ page_quality: record
 | Annual design energy | 1206.674 GWh |
 | Dry-season energy | 371.973 GWh |
 | Dry-season share | 30.8 % |
+| Plant load factor | 65.6 % |
 | Type | PROR |
 
 ### Governance
@@ -70,6 +73,7 @@ page_quality: record
 | Parameter | Value |
 |-----------|-------|
 | Developer | Chainpur Seti Jalbidhyut Company Limited (NEA subsidiary) |
+| Lead financier | HIDCL (lead bank, indicative term sheet; Sanima Bank co-lead) |
 
 <!-- generated:specs:end -->
 

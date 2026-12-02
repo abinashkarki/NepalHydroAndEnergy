@@ -34,11 +34,18 @@ page_quality: record
 | Parameter | Value |
 |-----------|-------|
 | Capacity | 260 MW |
-| Status | Survey / study |
+| Status | Pre-construction |
 | Registry licence | Survey |
 | River | Budhigandaki ([[gandaki-basin]]) |
 | District | Gorkha |
 | Province | Gandaki Pradesh |
+| Promoter | Naulo Nepal Hydroelectric Pvt. Ltd. |
+
+### Governance
+
+| Parameter | Value |
+|-----------|-------|
+| Developer | Naulo Nepal Hydroelectric Pvt. Ltd. |
 
 <!-- generated:specs:end -->
 

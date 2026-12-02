@@ -35,9 +35,11 @@ page_quality: record
 |-----------|-------|
 | Capacity | 24 MW |
 | Status | Operating |
+| Registry licence | Survey |
 | DoED register | Operating record no. 299; commercial operation 2082-09-12 BS (about AD 2025) |
 | River | Madme Khola ([[gandaki-basin]]) |
 | District | Kaski |
+| Province | Gandaki Pradesh |
 | Promoter | Madme Khola Hydropower Ltd. |
 
 ### Governance

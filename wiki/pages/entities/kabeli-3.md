@@ -35,10 +35,18 @@ page_quality: record
 |-----------|-------|
 | Capacity | 21.93 MW |
 | Status | Operating |
+| Registry licence | Survey |
 | DoED register | Operating record no. 350; commercial operation 2082-05-08 BS (about AD 2025) |
 | River | Kabeli Khola ([[koshi-basin]]) |
 | District | Taplejung |
+| Province | Province No 1 |
 | Promoter | Kabeli Hydropower Company Ltd |
+
+### Output
+
+| Parameter | Value |
+|-----------|-------|
+| Type | RoR |
 
 ### Governance
 

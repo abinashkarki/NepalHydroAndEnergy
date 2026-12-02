@@ -39,6 +39,13 @@ page_quality: record
 | River | Dudhkoshi (eastern [[koshi-basin]]) |
 | District | Solukhumbu |
 | Province | Province No 1 |
+| Promoter | Summit Power Company Private Limited |
+
+### Governance
+
+| Parameter | Value |
+|-----------|-------|
+| Developer | Summit Power Company Private Limited |
 
 <!-- generated:specs:end -->
 

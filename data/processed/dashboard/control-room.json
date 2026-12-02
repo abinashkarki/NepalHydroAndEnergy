@@ -6903,11 +6903,11 @@
   "inputs": [
     {
       "path": "wiki/explorer/shared/wiki-page-meta.json",
-      "sha256": "2b0bcd841726fe3a794039a856c06544586cfbcd76884913db036ff006243626"
+      "sha256": "f099f9b2ec42eb585111e08008d19ea2915361d45ec5410e38853a0a6ab23e0f"
     },
     {
       "path": "wiki/explorer/shared/wiki-backlinks.json",
-      "sha256": "ec9622c19483963e75cc002457ca948163f56f9b2afe468a54ab8eddda753bbe"
+      "sha256": "9c14ec1c12ec10932ee9a4d5b3f40cfb30ea0cc1a87dae0edafd4fccd1df00dc"
     },
     {
       "path": "wiki/explorer/shared/wiki-fact-index.json",
@@ -15891,7 +15891,7 @@
         "source_url": "https://nea.org.np/uploads/shares/publication/77022320.pdf",
         "title": "NEA Annual Report FY 2024/25",
         "updated": "2026-05-21",
-        "used_by_count": 96,
+        "used_by_count": 100,
         "wiki_url": "/wiki/explorer/?page=nea-annual-report-fy2024-25"
       },
       {
@@ -16073,7 +16073,7 @@
         "source_url": "https://merolagani.com/CompanyList.aspx",
         "title": "NEPSE Hydro Power Sector Listing (Discovery Snapshot, 2026-12-01)",
         "updated": "2026-12-01",
-        "used_by_count": 4,
+        "used_by_count": 5,
         "wiki_url": "/wiki/explorer/?page=nepse-listed-hydropower-discovery-2026"
       },
       {

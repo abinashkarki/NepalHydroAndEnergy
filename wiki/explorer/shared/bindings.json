@@ -807,6 +807,11 @@
             "value": "Tanahu HEP"
           }
         }
+      ],
+      "layers_on": [
+        "country_outline",
+        "tributaries",
+        "hydropower_verified_construction"
       ]
     },
     "dudhkoshi-storage": {
@@ -1361,7 +1366,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction",
+        "hydropower_verified_construction",
         "priority_watchlist"
       ]
     },
@@ -1389,7 +1394,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_survey",
+        "hydropower_verified_construction",
         "priority_watchlist",
         "top_capacity"
       ]
@@ -1792,7 +1797,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_survey"
       ]
     },
     "kaligandaki-upper": {
@@ -1830,7 +1835,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_verified_construction"
       ]
     },
     "likhu-1": {
@@ -1849,7 +1854,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_operating"
       ]
     },
     "likhu-2": {
@@ -1868,7 +1873,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_operating"
       ]
     },
     "likhu-khola-a": {
@@ -1887,7 +1892,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_operating"
       ]
     },
     "likhu-4": {
@@ -1906,7 +1911,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_operating"
       ]
     },
     "madhya-bhotekoshi": {
@@ -1925,7 +1930,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_operating"
       ]
     },
     "marsyangdi-besi": {
@@ -1944,7 +1949,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_survey"
       ]
     },
     "mewa-khola-hydropower-project": {
@@ -1963,7 +1968,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_operating"
       ]
     },
     "middle-tamor": {
@@ -1982,7 +1987,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_operating"
       ]
     },
     "rasuwa-bhotekoshi": {
@@ -2001,7 +2006,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_verified_construction"
       ]
     },
     "rasuwagadhi": {
@@ -2020,7 +2025,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_operating"
       ]
     },
     "sanjen-khola": {
@@ -2039,7 +2044,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_operating"
       ]
     },
     "solu-khola-dudha-koshi": {
@@ -2058,7 +2063,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_operating"
       ]
     },
     "super-trishuli": {
@@ -2077,7 +2082,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_verified_construction"
       ]
     },
     "tamakoshi-v": {
@@ -2096,7 +2101,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_verified_construction"
       ]
     },
     "trishuli-galchhi": {
@@ -2115,7 +2120,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_verified_construction"
       ]
     },
     "upper-lapche-khola": {
@@ -2134,7 +2139,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_survey"
       ]
     },
     "upper-tamor": {
@@ -2153,7 +2158,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_verified_construction"
       ]
     },
     "upper-trishuli-3a": {
@@ -2172,7 +2177,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_operating"
       ]
     },
     "bheri-4": {
@@ -2191,7 +2196,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_survey"
+        "hydropower_cancelled"
       ]
     },
     "chainpur-seti": {
@@ -2248,7 +2253,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_verified_construction"
       ]
     },
     "bagmati-nadi": {
@@ -2267,7 +2272,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_operating"
       ]
     },
     "balephi": {
@@ -2286,7 +2291,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_cancelled"
       ]
     },
     "dordi-khola": {
@@ -2305,7 +2310,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_operating"
       ]
     },
     "durbang-myagdi-khola": {
@@ -2324,7 +2329,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_survey"
       ]
     },
     "kabeli-b-1": {
@@ -2343,7 +2348,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_operating"
       ]
     },
     "kabeli-a": {
@@ -2362,7 +2367,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_survey"
       ]
     },
     "khani-khola-dolakha": {
@@ -2381,7 +2386,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_survey"
       ]
     },
     "khani-khola-1": {
@@ -2400,7 +2405,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_survey"
       ]
     },
     "khimti-ii": {
@@ -2419,7 +2424,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_verified_construction"
       ]
     },
     "lower-hewa": {
@@ -2438,7 +2443,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_operating"
       ]
     },
     "lower-likhu": {
@@ -2457,7 +2462,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_operating"
       ]
     },
     "lower-modi-khola": {
@@ -2476,7 +2481,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_operating"
       ]
     },
     "mristi-khola": {
@@ -2495,7 +2500,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_operating"
       ]
     },
     "nilgiri-khola": {
@@ -2514,7 +2519,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_operating"
       ]
     },
     "nyadi-khola": {
@@ -2533,7 +2538,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_operating"
       ]
     },
     "rahughat": {
@@ -2552,7 +2557,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_verified_construction"
       ]
     },
     "rahughat-mangale": {
@@ -2571,7 +2576,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_operating"
       ]
     },
     "sanjen": {
@@ -2590,7 +2595,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_operating"
       ]
     },
     "singati-khola-hydropower-project": {
@@ -2609,7 +2614,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_operating"
       ]
     },
     "super-dordi-kha-hydropower-project": {
@@ -2628,7 +2633,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_operating"
       ]
     },
     "super-madi": {
@@ -2647,7 +2652,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_operating"
       ]
     },
     "super-nyadi-hydropower-project": {
@@ -2666,7 +2671,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_survey"
       ]
     },
     "upper-balephi-a": {
@@ -2685,7 +2690,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_operating"
       ]
     },
     "upper-chaku-a": {
@@ -2704,7 +2709,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_operating"
       ]
     },
     "upper-kalangad": {
@@ -2723,7 +2728,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_operating"
       ]
     },
     "upper-khudi": {
@@ -2742,7 +2747,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_survey"
       ]
     },
     "upper-modi-a": {
@@ -2761,7 +2766,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_survey"
       ]
     },
     "upper-myagdi": {
@@ -2780,7 +2785,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_survey"
       ]
     },
     "upper-nyasim-khola": {
@@ -2799,7 +2804,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_survey"
       ]
     },
     "upper-trishuli-3b": {
@@ -2818,7 +2823,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_verified_construction"
       ]
     },
     "data-nepal-solar-resource-zones": {
@@ -3432,7 +3437,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_survey",
+        "hydropower_construction",
         "priority_watchlist",
         "top_capacity"
       ]
@@ -3457,7 +3462,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_survey",
+        "hydropower_construction",
         "top_capacity"
       ]
     },
@@ -3601,7 +3606,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_survey"
       ]
     },
     "khare": {
@@ -3620,7 +3625,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_survey"
       ]
     },
     "lower-solu": {
@@ -3639,7 +3644,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_operating"
       ]
     },
     "solu": {
@@ -3658,7 +3663,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_operating"
       ]
     },
     "upper-dordi-a": {
@@ -3677,7 +3682,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_operating"
       ]
     },
     "bheri-2": {
@@ -3715,7 +3720,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_survey"
+        "hydropower_construction"
       ]
     },
     "budhi-gandaki-kha": {
@@ -3810,7 +3815,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_survey"
+        "hydropower_verified_construction"
       ]
     },
     "lantang-khola-reservoir": {
@@ -3829,7 +3834,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_survey"
+        "hydropower_cancelled"
       ]
     },
     "surke-dudhkoshi": {
@@ -3867,7 +3872,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_survey"
+        "hydropower_cancelled"
       ]
     },
     "super-mai": {
@@ -3885,7 +3890,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_operating"
       ]
     },
     "super-mai-a": {
@@ -3903,7 +3908,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_construction"
+        "hydropower_operating"
       ]
     },
     "super-tamor": {
@@ -3921,7 +3926,7 @@
       "layers_on": [
         "country_outline",
         "tributaries",
-        "hydropower_survey"
+        "hydropower_verified_construction"
       ]
     },
     "trishuli-cascade": {
@@ -4124,6 +4129,120 @@
           "match": {
             "field": "project",
             "value": "Phewa"
+          },
+          "primary": true
+        }
+      ],
+      "layers_on": [
+        "country_outline",
+        "tributaries",
+        "hydropower_operating"
+      ]
+    },
+    "kabeli-3": {
+      "type": "entity",
+      "category": "project",
+      "features": [
+        {
+          "layer": "hydropower_points",
+          "match": {
+            "field": "project",
+            "value": "Kabeli-3 HEP"
+          },
+          "primary": true
+        }
+      ],
+      "layers_on": [
+        "country_outline",
+        "tributaries",
+        "hydropower_operating"
+      ]
+    },
+    "karuwa-seti": {
+      "type": "entity",
+      "category": "project",
+      "features": [
+        {
+          "layer": "hydropower_points",
+          "match": {
+            "field": "project",
+            "value": "Karuwa Seti HEP"
+          },
+          "primary": true
+        }
+      ],
+      "layers_on": [
+        "country_outline",
+        "tributaries",
+        "hydropower_operating"
+      ]
+    },
+    "madme-khola": {
+      "type": "entity",
+      "category": "project",
+      "features": [
+        {
+          "layer": "hydropower_points",
+          "match": {
+            "field": "project",
+            "value": "Madme Khola HPP"
+          },
+          "primary": true
+        }
+      ],
+      "layers_on": [
+        "country_outline",
+        "tributaries",
+        "hydropower_operating"
+      ]
+    },
+    "sagu-khola": {
+      "type": "entity",
+      "category": "project",
+      "features": [
+        {
+          "layer": "hydropower_points",
+          "match": {
+            "field": "project",
+            "value": "Sagu Khola HEP"
+          },
+          "primary": true
+        }
+      ],
+      "layers_on": [
+        "country_outline",
+        "tributaries",
+        "hydropower_operating"
+      ]
+    },
+    "thulo-khola": {
+      "type": "entity",
+      "category": "project",
+      "features": [
+        {
+          "layer": "hydropower_points",
+          "match": {
+            "field": "project",
+            "value": "Thulo Khola Hydropower Project"
+          },
+          "primary": true
+        }
+      ],
+      "layers_on": [
+        "country_outline",
+        "tributaries",
+        "hydropower_operating"
+      ]
+    },
+    "upper-chameliya": {
+      "type": "entity",
+      "category": "project",
+      "features": [
+        {
+          "layer": "hydropower_points",
+          "match": {
+            "field": "project",
+            "value": "Upper Chameliya HP"
           },
           "primary": true
         }

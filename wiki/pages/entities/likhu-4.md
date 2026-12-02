@@ -47,6 +47,41 @@ page_quality: brief
 | River | Likhu Khola (eastern [[koshi-basin]]) |
 | District | Ramechhap |
 | Province | Bagmati Pradesh |
+| Promoter | Green Ventures Ltd |
+
+### Engineering
+
+| Parameter | Value |
+|-----------|-------|
+| Gross head | 221.27 m |
+| Design discharge | 26.7 m³/s |
+
+### Output
+
+| Parameter | Value |
+|-----------|-------|
+| Q-design | Q40 |
+| Type | RoR |
+| Catchment area | 655 km² |
+
+### Financial
+
+| Parameter | Value |
+|-----------|-------|
+| Debt/equity | 75/25 |
+
+### Governance
+
+| Parameter | Value |
+|-----------|-------|
+| Developer | Green Ventures Ltd |
+
+### Schedule
+
+| Parameter | Value |
+|-----------|-------|
+| Commercial operation | 2021 |
+| Completion | 100 % |
 
 <!-- generated:specs:end -->
 
@@ -160,5 +195,6 @@ Because it is a listed company with an IPO-era record and a plant that is commis
 - [[jica-ipsdp-main-report-vol2|JICA IPSDP Final Report Annexes (Vol. 2)]]
 - [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
 - [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
+- [[nea-annual-report-fy2024-25|NEA Annual Report FY 2024/25]]
 
 <!-- generated:sources:end -->

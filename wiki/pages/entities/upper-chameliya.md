@@ -35,10 +35,26 @@ page_quality: record
 |-----------|-------|
 | Capacity | 40 MW |
 | Status | Operating |
+| Registry licence | Survey |
 | DoED register | Operating record no. 273; commercial operation 2080-04-28 BS (about AD 2023) |
 | River | Chameliya Khola ([[mahakali-basin]]) |
 | District | Darchula |
+| Province | Sudurpashchim Pradesh |
 | Promoter | Api Power Co. Ltd |
+
+### Engineering
+
+| Parameter | Value |
+|-----------|-------|
+| Gross head | 215 m |
+| Design discharge | 22.79 m³/s |
+| Turbine type | Francis |
+
+### Output
+
+| Parameter | Value |
+|-----------|-------|
+| Type | RoR |
 
 ### Governance
 

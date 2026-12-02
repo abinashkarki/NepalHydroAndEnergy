@@ -40,6 +40,13 @@ page_quality: record
 | River | Likhu Khola (eastern [[koshi-basin]]) |
 | District | Ramechhap |
 | Province | Bagmati Pradesh |
+| Promoter | Swaita Ganga Hydropower and Construction Pvt. Ltd. |
+
+### Output
+
+| Parameter | Value |
+|-----------|-------|
+| Type | RoR |
 
 ### Governance
 

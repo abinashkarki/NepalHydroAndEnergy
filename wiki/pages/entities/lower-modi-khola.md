@@ -40,6 +40,13 @@ page_quality: record
 | River | Modi Khola ([[gandaki-basin]]) |
 | District | Parbat |
 | Province | Gandaki Pradesh |
+| Promoter | Modi Energy Pvt. Ltd |
+
+### Output
+
+| Parameter | Value |
+|-----------|-------|
+| Type | RoR |
 
 ### Governance
 

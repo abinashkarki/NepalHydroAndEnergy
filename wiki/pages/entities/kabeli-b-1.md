@@ -40,6 +40,35 @@ page_quality: record
 | River | Kabeli Khola |
 | District | Taplejung |
 | Province | Province No 1 |
+| Dry share | 16.15% |
+| Promoter | Arun Kabeli Power Limited. |
+
+### Engineering
+
+| Parameter | Value |
+|-----------|-------|
+| Gross head | 93.7 m |
+| Units | 2 |
+| Unit capacity | 12.5 MW |
+| Turbine type | Francis |
+
+### Output
+
+| Parameter | Value |
+|-----------|-------|
+| Annual design energy | 141.74 GWh |
+| Dry-season energy | 22.89 GWh |
+| Dry-season share | 16.15 % |
+| Plant load factor | 64.72 % |
+| Type | RoR |
+| Catchment area | 710 km² |
+
+### Financial
+
+| Parameter | Value |
+|-----------|-------|
+| PPA rate (wet) | 4.8 NPR/kWh |
+| PPA rate (dry) | 8.4 NPR/kWh |
 
 ### Governance
 

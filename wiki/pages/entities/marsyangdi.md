@@ -87,6 +87,37 @@ page_quality: analysis
 | River | Marsyangdi ([[gandaki-basin]]) |
 | District | Gorkha |
 | Province | Gandaki Pradesh |
+| Promoter | Nepal Electricity Authority |
+
+### Engineering
+
+| Parameter | Value |
+|-----------|-------|
+| Design discharge | 91.5 m³/s |
+| Units | 3 |
+| Unit capacity | 23 MW |
+| Turbine type | Francis |
+
+### Output
+
+| Parameter | Value |
+|-----------|-------|
+| Annual design energy | 462.5 GWh |
+| Plant load factor | 76.5 % |
+| Type | PROR |
+
+### Governance
+
+| Parameter | Value |
+|-----------|-------|
+| Developer | Nepal Electricity Authority |
+
+### Schedule
+
+| Parameter | Value |
+|-----------|-------|
+| Commercial operation | 1989 |
+| Completion | 100 % |
 
 <!-- generated:specs:end -->
 
@@ -243,5 +274,8 @@ It also illustrates the seasonal limit: even a plant delivering its design energ
 - [[jica-ipsdp-main-report-vol2|JICA IPSDP Final Report Annexes (Vol. 2)]]
 - [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
 - [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
+- [[nea-annual-report-fy2019-20|NEA Annual Report FY 2019/20]]
+- [[nea-annual-report-fy2020-21|NEA Annual Report FY 2020/21]]
+- [[nea-annual-report-fy2023-24|NEA Annual Report FY 2023/24]]
 
 <!-- generated:sources:end -->

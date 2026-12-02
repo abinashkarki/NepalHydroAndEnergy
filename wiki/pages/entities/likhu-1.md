@@ -42,6 +42,46 @@ page_quality: analysis
 | River | Likhu Khola (eastern [[koshi-basin]]) |
 | District | Solukhumbu |
 | Province | Province No 1 |
+| Promoter | Pan Himalaya Energy Ltd |
+
+### Engineering
+
+| Parameter | Value |
+|-----------|-------|
+| Gross head | 534.25 m |
+| Units | 3 |
+| Unit capacity | 25.67 MW |
+| Turbine type | Pelton |
+
+### Output
+
+| Parameter | Value |
+|-----------|-------|
+| Annual design energy | 363.11 GWh |
+| Plant load factor | 52.71 % |
+| Type | RoR |
+
+### Financial
+
+| Parameter | Value |
+|-----------|-------|
+| PPA rate (wet) | 4.8 NPR/kWh |
+| PPA rate (dry) | 8.4 NPR/kWh |
+| Debt/equity | 80/20 |
+
+### Governance
+
+| Parameter | Value |
+|-----------|-------|
+| Developer | Pan Himalaya Energy Ltd |
+| Lead financier | Nabil Bank (consortium lead) |
+
+### Schedule
+
+| Parameter | Value |
+|-----------|-------|
+| Commercial operation | 2024 |
+| Completion | 100 % |
 
 <!-- generated:specs:end -->
 
@@ -173,5 +213,6 @@ The cascade also adds a hydrological coupling that no PPA prices. Tailwater from
 - [[likhu-cascade-research-compilation|Likhu Cascade Research Compilation]]
 - [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
 - [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
+- [[nea-annual-report-fy2024-25|NEA Annual Report FY 2024/25]]
 
 <!-- generated:sources:end -->

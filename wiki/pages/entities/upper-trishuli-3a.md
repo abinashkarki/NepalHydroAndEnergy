@@ -57,6 +57,38 @@ page_quality: analysis
 | River | Trishuli ([[gandaki-basin]]) |
 | District | Rasuwa |
 | Province | Bagmati Pradesh |
+| Promoter | Nepal Electricity Authority |
+
+### Engineering
+
+| Parameter | Value |
+|-----------|-------|
+| Gross head | 144.5 m |
+| Design discharge | 51 m³/s |
+| Units | 2 |
+| Unit capacity | 30 MW |
+| Turbine type | Francis |
+
+### Output
+
+| Parameter | Value |
+|-----------|-------|
+| Annual design energy | 489.8 GWh |
+| Plant load factor | 93.2 % |
+| Type | RoR |
+
+### Governance
+
+| Parameter | Value |
+|-----------|-------|
+| Developer | Nepal Electricity Authority |
+
+### Schedule
+
+| Parameter | Value |
+|-----------|-------|
+| Commercial operation | 2019 |
+| Completion | 100 % |
 
 <!-- generated:specs:end -->
 
@@ -244,6 +276,8 @@ It also anchors the Trishuli corridor's flood problem. An underground powerhouse
 ## Sources
 
 - [[nea-transmission-annual-book-2077|NEA Transmission Annual Book 2077]]
+- [[nea-annual-report-fy2020-21|NEA Annual Report FY 2020/21]]
+- [[nea-annual-report-fy2023-24|NEA Annual Report FY 2023/24]]
 - [[nea-annual-report-fy2024-25|NEA Annual Report FY 2024/25]]
 - [[kathmandupost-bhotekoshi-flood-tunnel-rescues-2026|Kathmandu Post — Hundreds feared trapped in hydropower tunnels after Bhotekoshi flood (2026)]]
 - [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]

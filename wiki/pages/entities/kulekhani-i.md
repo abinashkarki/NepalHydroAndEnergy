@@ -46,6 +46,47 @@ page_quality: analysis
 | River | Kulekhani |
 | District | Makawanpur |
 | Province | Bagmati Pradesh |
+| Total storage | 85.3 MCM |
+| Effective storage | 73.3 MCM |
+| Promoter | Nepal Electricity Authority |
+
+### Engineering
+
+| Parameter | Value |
+|-----------|-------|
+| Design discharge | 12.1 m³/s |
+| Dam height | 114 m |
+| Dam type | Rockfill |
+| Units | 2 |
+| Unit capacity | 30 MW |
+| Turbine type | Pelton |
+
+### Storage
+
+| Parameter | Value |
+|-----------|-------|
+| Total storage | 85.3 MCM |
+| Effective storage | 73.3 MCM |
+
+### Output
+
+| Parameter | Value |
+|-----------|-------|
+| Annual design energy | 211 GWh |
+| Type | Storage |
+
+### Governance
+
+| Parameter | Value |
+|-----------|-------|
+| Developer | Nepal Electricity Authority |
+
+### Schedule
+
+| Parameter | Value |
+|-----------|-------|
+| Commercial operation | 1982 |
+| Completion | 100 % |
 
 <!-- generated:specs:end -->
 

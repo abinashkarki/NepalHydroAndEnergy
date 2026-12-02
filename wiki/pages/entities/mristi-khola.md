@@ -40,6 +40,36 @@ page_quality: record
 | River | Mristi |
 | District | Myagdi |
 | Province | Gandaki Pradesh |
+| Promoter | Mountain Energy Nepal Limited |
+
+### Engineering
+
+| Parameter | Value |
+|-----------|-------|
+| Gross head | 302.75 m |
+| Design discharge | 17.01 m³/s |
+| Headrace tunnel | 2.27 km |
+| Dam type | Gravity |
+| Units | 3 |
+| Unit capacity | 14 MW |
+| Turbine type | Pelton |
+| Underground powerhouse | no |
+| Penstock length | 1655 m |
+
+### Output
+
+| Parameter | Value |
+|-----------|-------|
+| Annual design energy | 232 GWh |
+| Plant load factor | 63.1 % |
+| Type | RoR |
+
+### Financial
+
+| Parameter | Value |
+|-----------|-------|
+| PPA rate (wet) | 5.4 NPR/kWh |
+| PPA rate (dry) | 5.4 NPR/kWh |
 
 ### Governance
 

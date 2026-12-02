@@ -13,6 +13,9 @@ import subprocess
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from hydropower_status import load_display_points, reconcile_layers_on  # noqa: E402
+
 try:
     import yaml
 except ImportError:
@@ -330,8 +333,16 @@ def validate_map_bindings() -> None:
     bindings = load_json(BINDINGS)
     valid_selection = {None, "focus", "overview"}
     id_cache: dict[str, set[str]] = {}
+    display_points = load_display_points()
 
     for slug, page in (bindings.get("pages") or {}).items():
+        expected_layers = reconcile_layers_on(page, display_points)
+        if expected_layers is not None and expected_layers != page.get("layers_on"):
+            fail(
+                f"binding {slug} layers_on {page.get('layers_on')} does not switch on the layer its "
+                f"project is drawn on; expected {expected_layers} "
+                "(run: python scripts/gen_wiki_stubs.py --write --no-new-stubs)"
+            )
         selection = page.get("selection")
         if selection not in valid_selection:
             fail(f"binding {slug} has invalid selection={selection!r}; expected focus or overview")

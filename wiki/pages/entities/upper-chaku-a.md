@@ -40,6 +40,13 @@ page_quality: record
 | River | Chaku |
 | District | Sindhupalchok |
 | Province | Bagmati Pradesh |
+| Promoter | Shiva Sri Hydropower Pvt. Ltd |
+
+### Output
+
+| Parameter | Value |
+|-----------|-------|
+| Type | RoR |
 
 ### Governance
 

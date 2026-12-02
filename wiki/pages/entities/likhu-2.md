@@ -42,6 +42,48 @@ page_quality: analysis
 | River | Likhu Khola (eastern [[koshi-basin]]) |
 | District | Solukhumbu |
 | Province | Province No 1 |
+| Promoter | Global Hydropower Associate Ltd |
+
+### Engineering
+
+| Parameter | Value |
+|-----------|-------|
+| Gross head | 247.25 m |
+| Design discharge | 26.4 m³/s |
+| Headrace tunnel | 6.57 km |
+| Units | 2 |
+| Turbine type | Francis |
+| Underground powerhouse | no |
+
+### Output
+
+| Parameter | Value |
+|-----------|-------|
+| Annual design energy | 242.36 GWh |
+| Plant load factor | 50.3 % |
+| Type | RoR |
+
+### Financial
+
+| Parameter | Value |
+|-----------|-------|
+| PPA rate (wet) | 4.8 NPR/kWh |
+| PPA rate (dry) | 8.4 NPR/kWh |
+| Debt/equity | 78/22 |
+
+### Governance
+
+| Parameter | Value |
+|-----------|-------|
+| Developer | Global Hydropower Associate Ltd |
+| Lead financier | Machhapuchchhre Bank (6-bank consortium) |
+
+### Schedule
+
+| Parameter | Value |
+|-----------|-------|
+| Commercial operation | 2023 |
+| Completion | 100 % |
 
 <!-- generated:specs:end -->
 
@@ -183,5 +225,6 @@ It matters for the system because it shares one evacuation node with the 456 MW 
 - [[likhu-cascade-research-compilation|Likhu Cascade Research Compilation]]
 - [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
 - [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
+- [[nea-annual-report-fy2024-25|NEA Annual Report FY 2024/25]]
 
 <!-- generated:sources:end -->

@@ -40,6 +40,13 @@ page_quality: record
 | River | Singati |
 | District | Dolakha |
 | Province | Bagmati Pradesh |
+| Promoter | Singati Hydro Energy Pvt. Ltd. |
+
+### Output
+
+| Parameter | Value |
+|-----------|-------|
+| Type | RoR |
 
 ### Governance
 

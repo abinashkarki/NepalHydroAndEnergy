@@ -41,6 +41,15 @@ import subprocess
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from hydropower_status import (  # noqa: E402
+    STATUS_CLASS_FIELD,
+    layer_for_props,
+    load_display_points,
+    reconcile_layers_on,
+    status_class,
+)
+
 ROOT = Path(__file__).resolve().parent.parent
 SHARED = ROOT / "wiki" / "explorer" / "shared"
 MANIFEST = SHARED / "layer-manifest.json"
@@ -214,7 +223,12 @@ def load_features(manifest: dict, layer_key: str) -> list[dict]:
     feats = gj.get("features", [])
     flt = layer.get("filter")
     if flt:
-        feats = [ft for ft in feats if (ft.get("properties") or {}).get(flt["field"]) == flt["equals"]]
+        def value(props: dict):
+            # The explorer derives this field at runtime; it is not in the GeoJSON.
+            if flt["field"] == STATUS_CLASS_FIELD:
+                return status_class(props)
+            return props.get(flt["field"])
+        feats = [ft for ft in feats if value(ft.get("properties") or {}) == flt["equals"]]
     return feats
 
 
@@ -747,10 +761,8 @@ def build_binding_features(entry: dict, canonical_slug: str) -> list[dict]:
 def default_layers_on(entry: dict) -> list[str]:
     base = ["country_outline", "tributaries"]
     if any(l.startswith("hydropower_") for l in entry["layers"]):
-        lt = (entry["props"].get("license_type") or "").lower()
-        if lt == "operation":   base.append("hydropower_operating")
-        elif lt == "generation":base.append("hydropower_construction")
-        elif lt == "survey":    base.append("hydropower_survey")
+        # Same classification the explorer uses to place the point.
+        base.append(layer_for_props(entry["props"]))
     if "storage_shortlist"  in entry["layers"]: base.append("storage_shortlist")
     if "priority_watchlist" in entry["layers"]: base.append("priority_watchlist")
     if "top_capacity"       in entry["layers"]: base.append("top_capacity")
@@ -767,8 +779,10 @@ def sync_bindings(bindings: dict, targets: dict[str, dict], existing_slugs: set[
     stats = {"added": 0, "already": 0, "aliased_added": 0}
     for raw_slug, entry in targets.items():
         slug = SLUG_ALIASES.get(raw_slug, raw_slug)
-        if slug not in existing_slugs and raw_slug not in existing_slugs:
-            # we're about to create the stub at slug == raw_slug
+        if slug not in existing_slugs:
+            if raw_slug not in existing_slugs:
+                # No page (and none about to be written): nothing to bind.
+                continue
             slug = raw_slug
         if slug in pages:
             stats["already"] += 1
@@ -786,6 +800,17 @@ def sync_bindings(bindings: dict, targets: dict[str, dict], existing_slugs: set[
             stats["aliased_added"] += 1
         else:
             stats["added"] += 1
+    # Keep every project binding's hydropower layer in step with the layer the
+    # explorer actually draws the project on (status can change after the
+    # binding was first written).
+    layers_fixed: list[str] = []
+    display_points = load_display_points()
+    for slug, page in pages.items():
+        fixed = reconcile_layers_on(page, display_points)
+        if fixed is not None and fixed != page.get("layers_on"):
+            page["layers_on"] = fixed
+            layers_fixed.append(slug)
+    stats["layers_fixed"] = layers_fixed  # type: ignore[assignment]
     if write:
         BINDINGS.write_text(json.dumps(bindings, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     return stats
@@ -844,19 +869,120 @@ def hoist_stray_sections(text: str) -> str:
     return text[:start] + stray + "\n\n" + SPEC_START + "\n\n" + block[m.start():] + text[end:]
 
 
-def refresh_spec_block(md_path: Path, entry: dict, specs_lookup: dict[str, dict[str, str]] | None = None) -> bool:
+_TABLE_ROW_RE = re.compile(r"^\|\s*(.+?)\s*\|\s*(.*?)\s*\|\s*$")
+
+
+def _parse_spec_tables(block: str) -> list[tuple[str, list[tuple[str, str]], list[str]]]:
+    """Split a spec block into [(heading, [(label, value), ...], prose_lines), ...].
+
+    Prose under a heading (e.g. a hand-written ``## Summary``) is kept verbatim.
+    """
+    tables: list[tuple[str, list[tuple[str, str]], list[str]]] = []
+    for line in block.splitlines():
+        if line.strip() in (SPEC_START, SPEC_END):
+            continue
+        if re.match(r"^#{2,6} ", line):
+            tables.append((line.strip(), [], []))
+            continue
+        if not tables:
+            if line.strip():
+                tables.append(("", [], []))
+            else:
+                continue
+        m = _TABLE_ROW_RE.match(line)
+        if not m:
+            tables[-1][2].append(line)
+            continue
+        label, value = m.group(1), m.group(2)
+        if label == "Parameter" or set(label) <= {"-", ":"}:
+            continue
+        tables[-1][1].append((label, value))
+    return tables
+
+
+MAIN_SPEC_HEADING = "## Specifications"
+
+
+def merge_spec_blocks(old_block: str, new_block: str, main_overrides: set[str] | frozenset[str] = frozenset()) -> str:
+    """Merge a freshly generated spec block into the one already on the page.
+
+    The ``### <section>`` tables come from project_specs.csv, so generated rows
+    win there. The main ``## Specifications`` table is often hand-corrected
+    (river and basin links, "DoED register", "Status basis"), so existing rows
+    win there except for labels in ``main_overrides``; generated rows are only
+    added when the label is missing. Rows only present on the page are always
+    kept. Newly generated tables are inserted before the first later table they
+    precede in the generated block.
+    """
+    old_tables = _parse_spec_tables(old_block)
+    new_tables = [(h, rows) for h, rows, _prose in _parse_spec_tables(new_block)]
+    new_by_heading = dict(new_tables)
+    old_headings = [h for h, _, _ in old_tables]
+
+    merged: list[tuple[str, list[tuple[str, str]], list[str]]] = []
+    for heading, rows, prose in old_tables:
+        fresh = dict(new_by_heading.get(heading, []))
+        if heading == MAIN_SPEC_HEADING:
+            fresh = {k: v for k, v in fresh.items() if k in main_overrides}
+        seen = {label for label, _ in rows}
+        out = [(label, fresh.get(label, value)) for label, value in rows]
+        prev = None
+        for label, value in new_by_heading.get(heading, []):
+            if label not in seen:
+                pos = next((k + 1 for k, (lab, _v) in enumerate(out) if lab == prev), len(out))
+                out.insert(pos, (label, value))
+                seen.add(label)
+            prev = label
+        merged.append((heading, out, prose))
+    for i, (heading, rows) in enumerate(new_tables):
+        if heading in old_headings:
+            continue
+        later = [h for h, _ in new_tables[i + 1:]]
+        pos = next((j for j, (h, _, _) in enumerate(merged) if h in later), len(merged))
+        merged.insert(pos, (heading, rows, []))
+
+    lines = [SPEC_START, ""]
+    for heading, rows, prose in merged:
+        text = "\n".join(prose).strip("\n")
+        if not rows and not text and heading not in old_headings:
+            continue
+        if heading:
+            lines += [heading, ""]
+        if text:
+            lines += [text, ""]
+        if rows:
+            lines += ["| Parameter | Value |", "|-----------|-------|"]
+            lines += [f"| {label} | {value} |" for label, value in rows]
+            lines.append("")
+    lines.append(SPEC_END)
+    return "\n".join(lines)
+
+
+def refresh_spec_block(md_path: Path, entry: dict, specs_lookup: dict[str, dict[str, str]] | None = None, write: bool = True) -> bool:
     original = md_path.read_text(encoding="utf-8")
     text = hoist_stray_sections(original)
-    new_block = render_spec_block(entry, specs_lookup)
-    if SPEC_START in text and SPEC_END in text:
-        pattern = re.compile(re.escape(SPEC_START) + r".*?" + re.escape(SPEC_END), re.DOTALL)
-        new_text = pattern.sub(lambda m: new_block, text, count=1)
-        # also bump `updated:` in frontmatter if present
-        new_text = re.sub(r"^updated:\s*.+$", f"updated: {dt.date.today().isoformat()}", new_text, count=1, flags=re.MULTILINE)
-        if new_text != original:
-            md_path.write_text(new_text, encoding="utf-8")
-            return True
-    return False
+    if SPEC_START not in text or SPEC_END not in text:
+        return False
+    pattern = re.compile(re.escape(SPEC_START) + r".*?" + re.escape(SPEC_END), re.DOTALL)
+    found = pattern.search(text)
+    if not found:
+        return False
+    # Capacity follows the capacity-authority convention (curated specs value
+    # first); a curated CSV status is authoritative. Other main-table rows on
+    # the page are hand-maintained and are only added when missing.
+    slug = slugify(clean_project_name(entry["name"]))
+    overrides = {"Capacity", CAPACITY_LEGACY_LABEL}
+    if (specs_lookup or {}).get(slug, {}).get("status"):
+        overrides.add("Status")
+    new_block = merge_spec_blocks(found.group(0), render_spec_block(entry, specs_lookup), overrides)
+    new_text = pattern.sub(lambda _m: new_block, text, count=1)
+    if new_text == original:
+        return False
+    # also bump `updated:` in frontmatter if present
+    new_text = re.sub(r"^updated:\s*.+$", f"updated: {dt.date.today().isoformat()}", new_text, count=1, flags=re.MULTILINE)
+    if write:
+        md_path.write_text(new_text, encoding="utf-8")
+    return True
 
 
 CAPACITY_ROW_RE = re.compile(r"^\| Capacity \|.*\|[ \t]*\n(?:\| " + re.escape(CAPACITY_LEGACY_LABEL) + r" \|.*\|[ \t]*\n)?", re.MULTILINE)
@@ -939,6 +1065,7 @@ def main():
     ap.add_argument("--refresh-capacity", action="store_true", help="Rewrite only the Capacity rows in generated spec blocks of auto-stub/specs-refresh pages (curated specs value first, legacy map snapshot second)")
     ap.add_argument("--write", action="store_true", help="Actually write files (default: dry-run)")
     ap.add_argument("--refresh-specs", action="store_true", help="Also refresh generated spec blocks in existing auto-stubs")
+    ap.add_argument("--no-new-stubs", action="store_true", help="Do not create pages for projects that have none yet")
     args = ap.parse_args()
 
     if args.refresh_capacity:
@@ -985,6 +1112,9 @@ def main():
 
     # Create new stubs
     created_count = 0
+    if args.no_new_stubs and to_create:
+        print(f"skipping {len(to_create)} new stubs (--no-new-stubs)")
+        to_create = []
     if to_create and args.write:
         for slug in to_create:
             path = ENTITIES / f"{slug}.md"
@@ -1004,11 +1134,12 @@ def main():
         source_refreshed = 0
         source_titles = load_source_titles()
         for slug in to_refresh:
-            if refresh_spec_block(ENTITIES / f"{slug}.md", targets[slug], specs_lookup):
+            if refresh_spec_block(ENTITIES / f"{slug}.md", targets[slug], specs_lookup, write=args.write):
                 refreshed += 1
-            if refresh_source_block(ENTITIES / f"{slug}.md", source_titles):
+            if args.write and refresh_source_block(ENTITIES / f"{slug}.md", source_titles):
                 source_refreshed += 1
-        print(f"refreshed spec block in {refreshed}/{len(to_refresh)} auto-stubs")
+        verb = "refreshed" if args.write else "[dry-run] would refresh"
+        print(f"{verb} spec block in {refreshed}/{len(to_refresh)} auto-stubs")
         if source_refreshed:
             print(f"refreshed/inserted source block in {source_refreshed}/{len(to_refresh)} pages")
 
@@ -1016,6 +1147,8 @@ def main():
     existing_after = existing_slug_set() if args.write else (existing | set(to_create))
     stats = sync_bindings(bindings, targets, existing_after, write=args.write)
     print(f"bindings: {stats['added']} new (+{stats['aliased_added']} aliased), {stats['already']} already present")
+    if stats["layers_fixed"]:
+        print(f"bindings: corrected hydropower layer in {len(stats['layers_fixed'])}: {', '.join(stats['layers_fixed'])}")
     if not args.write:
         print("\n[dry-run] rerun with --write to apply.")
         return 0

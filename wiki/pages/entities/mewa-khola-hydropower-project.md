@@ -40,6 +40,31 @@ page_quality: record
 | River | Mewa Khola |
 | District | Taplejung |
 | Province | Province No 1 |
+| Promoter | United Mewa Khola Hydropower Ltd |
+
+### Engineering
+
+| Parameter | Value |
+|-----------|-------|
+| Design discharge | 33 m³/s |
+
+### Output
+
+| Parameter | Value |
+|-----------|-------|
+| Annual design energy | 303.01 GWh |
+| Plant load factor | 69.18 % |
+| Q-design | Q40 |
+| Type | RoR |
+| Catchment area | 527 km² |
+
+### Financial
+
+| Parameter | Value |
+|-----------|-------|
+| PPA rate (wet) | 4.8 NPR/kWh |
+| PPA rate (dry) | 8.4 NPR/kWh |
+| Debt/equity | 75/25 |
 
 ### Governance
 

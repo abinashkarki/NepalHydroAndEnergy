@@ -46,6 +46,13 @@ page_quality: record
 | River | Bagmati |
 | District | Lalitpur |
 | Province | Bagmati Pradesh |
+| Promoter | Mandu Hydropower Ltd. |
+
+### Output
+
+| Parameter | Value |
+|-----------|-------|
+| Type | RoR |
 
 ### Governance
 
