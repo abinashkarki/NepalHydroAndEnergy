@@ -2,7 +2,7 @@
 title: Barahi Hydropower
 type: entity
 created: 2026-05-02
-updated: 2026-07-19
+updated: 2026-12-02
 reviewed: 2026-11-04
 review_due: 2027-02-04
 as_of: 2026-07-19
@@ -23,11 +23,31 @@ This slug is retained because legacy research identified Barahi Hydropower as a 
 
 The page must not be cited as an audited demonstration of the [[nea-triple-authority]] conflict.
 
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Operating · **Plant class:** Hydro · operating
+
+**Provenance**
+
+- Project specs: DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), operating record rec 140 (Theule Khola HPP, 1.5 MW, Baglung; COD 2075-03-24 BS = 2018); project identity via alias theule-khola-hpp; the AD-penalty research lead on the page remains unverified; as of 2026-12-01
+
+<!-- generated:status:end -->
+
+<!-- generated:owner:start -->
+
+### Ownership
+
+- Owner / developer: Barahi Hydropower Pvt Ltd
+
+<!-- generated:owner:end -->
+
 ## Current Evidence Status
 
 | Question | Current status |
 |---|---|
-| Project identity, capacity and operating status | Not established by a primary registry or company record linked here |
+| Project identity, capacity and operating status | DoED operating record 140 lists Theule Khola HPP (1.5 MW, Baglung) under Barahi Hydropower Pvt Ltd, COD 2075-03-24 BS; whether this is the entity in the research lead is not confirmed by the secondary source |
 | Reported penalty deduction | Recorded only in a secondary research compilation |
 | Audited financial statement | Not present in the current corpus |
 | Fiscal year and report date | Not established |
@@ -49,13 +69,13 @@ Until those records are available, no amount, legal conclusion or institutional 
 
 The absence of a primary record in this corpus does not establish that the reported dispute did not occur. It means the wiki cannot presently identify the exact entity, reproduce the accounting treatment, test the contractual interpretation or report an outcome. If the underlying company and filing cannot be located, this page should remain a research lead rather than a project dossier.
 
-## Sources
-
-- [[sector-financial-analysis-triple-authority-2026]] — provenance-incomplete secondary research compilation; retained only as the origin of this research lead.
-
 ## Related
 
 - [[nea-triple-authority]]
 - [[ad-penalties]]
 - [[intervention-nea-structural-separation]]
 - [[sector-financial-analysis-triple-authority-2026]]
+
+## Sources
+
+- [[sector-financial-analysis-triple-authority-2026]] — provenance-incomplete secondary research compilation; retained only as the origin of this research lead.

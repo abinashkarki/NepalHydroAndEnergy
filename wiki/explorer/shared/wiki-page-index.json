@@ -22,6 +22,14 @@
         "title": "AIIB Dudhkoshi Storage Hydroelectric Project Summary (2026)"
       },
       {
+        "slug": "annapurna-express-karnali-chisapani-2023",
+        "title": "The Annapurna Express \u2014 Karnali Chisapani Project back in news (2023)"
+      },
+      {
+        "slug": "api-power-disclosures",
+        "title": "Api Power Company Limited Disclosures (FY 2081/82-2082/83)"
+      },
+      {
         "slug": "arun-3-project-status-2025",
         "title": "Arun-3 Project Status & PDA Summary (2025)"
       },
@@ -30,12 +38,20 @@
         "title": "Budhigandaki Jalbidhyut Company Project Record and Notices (2026)"
       },
       {
+        "slug": "butwal-power-disclosures",
+        "title": "Butwal Power Company Disclosures (FY 2081/82)"
+      },
+      {
         "slug": "care-ratings-sanima-mai",
         "title": "CARE Ratings Nepal \u2014 Sanima Mai Hydropower Credit Assessments"
       },
       {
         "slug": "chilime-annual-report-fy2078-79",
         "title": "Chilime Hydropower Company Limited Annual Report FY 2078/79"
+      },
+      {
+        "slug": "chilime-disclosures",
+        "title": "Chilime Hydropower Company Disclosures (FY 2080/81-2082/83)"
       },
       {
         "slug": "clickmandu-financial-reporting",
@@ -118,6 +134,10 @@
         "title": "Thame Valley GLOF 2024 \u2014 Causes, Impacts and Future Risks"
       },
       {
+        "slug": "icra-nepal-hydropower-ratings-2026",
+        "title": "ICRA Nepal and CARE Ratings Nepal Hydropower Rating Rationales (2015-2026)"
+      },
+      {
         "slug": "icra-nepal-surveillance-a996-b119",
         "title": "ICRA Nepal \u2014 Surveillance Rating A996/B119"
       },
@@ -146,6 +166,10 @@
         "title": "JICA IPSDP Final Report Annexes (Vol. 2)"
       },
       {
+        "slug": "jica-storage-master-plan-vol2",
+        "title": "JICA/NEA Nationwide Master Plan Study on Storage-type Hydroelectric Power Development (Vol. 2)"
+      },
+      {
         "slug": "kali-gandaki-a-adb-evaluation",
         "title": "Kali Gandaki A \u2014 ADB Performance Evaluation & Wikipedia"
       },
@@ -170,6 +194,10 @@
         "title": "Kathmandu Post \u2014 Hundreds feared trapped in hydropower tunnels after Bhotekoshi flood (2026)"
       },
       {
+        "slug": "kathmandupost-bhotekoshi-floods-kulekhani-continuous-2026",
+        "title": "Kathmandu Post \u2014 Bhotekoshi floods push Kulekhani into continuous generation (2026)"
+      },
+      {
         "slug": "kathmandupost-export-approval-renewals-2026",
         "title": "Kathmandu Post \u2014 India renews export approvals for four Nepali hydropower projects (2026)"
       },
@@ -178,12 +206,28 @@
         "title": "Kathmandu Post \u2014 India approves purchase of additional 200 MW from Nepal (2025)"
       },
       {
+        "slug": "kathmandupost-karnali-chisapani-2023",
+        "title": "Kathmandu Post \u2014 Nepal gears up for 10,800MW Karnali Chisapani project (2023)"
+      },
+      {
+        "slug": "kathmandupost-kulekhani-automation-2025",
+        "title": "Kathmandu Post \u2014 Kulekhani units now run fully automated (2025)"
+      },
+      {
+        "slug": "kathmandupost-kulekhani-reservoir-fails-to-fill-2025",
+        "title": "Kathmandu Post \u2014 Kulekhani reservoir fails to fill (2025)"
+      },
+      {
         "slug": "kathmandupost-nvvn-200mw-five-year-deal-2023",
         "title": "Kathmandu Post \u2014 Nepal to sell 200MW under 5-year deal (2023)"
       },
       {
         "slug": "khimti-i-project-research",
         "title": "Khimti-I Project Research \u2014 PPA, Generation, Finance, Ownership"
+      },
+      {
+        "slug": "laganinews-ghising-karnali-chisapani-2025",
+        "title": "Lagani News \u2014 Minister Ghising on the 10,800 MW Karnali Chisapani project (2025)"
       },
       {
         "slug": "likhu-cascade-research-compilation",
@@ -208,6 +252,22 @@
       {
         "slug": "ndrrma-rasuwa-glacial-flood-sitrep-2025",
         "title": "NDRRMA Rasuwa Glacial Flood Situation Report 1 (2025)"
+      },
+      {
+        "slug": "nea-annual-report-fy2019-20",
+        "title": "NEA Annual Report FY 2019/20"
+      },
+      {
+        "slug": "nea-annual-report-fy2020-21",
+        "title": "NEA Annual Report FY 2020/21"
+      },
+      {
+        "slug": "nea-annual-report-fy2022-23",
+        "title": "NEA Annual Report FY 2022/23"
+      },
+      {
+        "slug": "nea-annual-report-fy2023-24",
+        "title": "NEA Annual Report FY 2023/24"
       },
       {
         "slug": "nea-annual-report-fy2024-25",
@@ -262,6 +322,14 @@
         "title": "Nepal Transmission System \u2014 400 kV Landscape & Cross-Border Plan (2025)"
       },
       {
+        "slug": "nepse-listed-hydropower-discovery-2026",
+        "title": "NEPSE Hydro Power Sector Listing (Discovery Snapshot, 2026-12-01)"
+      },
+      {
+        "slug": "nepse-q4-fy2082-83-filing-mirrors",
+        "title": "NEPSE Final-Quarter Filings FY 2082/83, via NEPSE Trading Mirrors"
+      },
+      {
         "slug": "pancheshwar-official-project-record",
         "title": "Pancheshwar Official Project Records \u2014 Nepal and India"
       },
@@ -274,12 +342,28 @@
         "title": "Investigative Report: PPA Data Retrieval from ICRA & CARE Ratings Nepal"
       },
       {
+        "slug": "ratopati-karnali-chisapani-ded-shortlist-2024",
+        "title": "Ratopati \u2014 Irregularities at NEA, Karnali Chisapani design shortlist (2024)"
+      },
+      {
         "slug": "reuters-bhotekoshi-flood-climate-attribution-2026",
         "title": "Reuters \u2014 Climate change boosted risk of devastating Himalayan flood, experts say (2026)"
       },
       {
+        "slug": "rss-karnali-chisapani-cost-estimate-2023",
+        "title": "RSS \u2014 NEA advances study for Karnali Chisapani, estimated cost Rs 1.147 trillion (2023)"
+      },
+      {
+        "slug": "saarc-energy-centre-karnali-chisapani-review-2018",
+        "title": "SAARC Energy Centre Review of the Karnali Chisapani Feasibility Study (2018)"
+      },
+      {
         "slug": "sahas-urja-benchmark-icra-2026",
         "title": "Mission 1: Sahas Urja (Solu Khola, 86 MW) \u2014 Benchmark IPP Success"
+      },
+      {
+        "slug": "sahas-urja-disclosures",
+        "title": "Sahas Urja Limited Disclosures (Q4 FY 2082/83)"
       },
       {
         "slug": "sahas-urja-progress-report-w010",
@@ -288,6 +372,10 @@
       {
         "slug": "sangroula-ntnu-kulekhani-bathymetry",
         "title": "Sangroula/NTNU Kulekhani Reservoir Bathymetry and Sedimentation Studies"
+      },
+      {
+        "slug": "sanima-mai-disclosures",
+        "title": "Sanima Mai Hydropower Disclosures (Q4 FY 2082/83)"
       },
       {
         "slug": "sebon-hydropower-offering-records",
@@ -512,6 +600,10 @@
         "title": "Chandranigahpur Solar Project"
       },
       {
+        "slug": "chatara",
+        "title": "Chatara"
+      },
+      {
         "slug": "chera-1",
         "title": "Chera-1"
       },
@@ -534,6 +626,10 @@
       {
         "slug": "ddb-saurya",
         "title": "DDB Saurya Vidyut Aayojana"
+      },
+      {
+        "slug": "devighat",
+        "title": "Devighat"
       },
       {
         "slug": "dhalkebar-muzaffarpur",
@@ -578,6 +674,14 @@
       {
         "slug": "erc",
         "title": "Electricity Regulatory Commission (ERC)"
+      },
+      {
+        "slug": "fewa",
+        "title": "Fewa"
+      },
+      {
+        "slug": "gandak",
+        "title": "Gandak"
       },
       {
         "slug": "gandaki-basin",
@@ -872,6 +976,10 @@
         "title": "Mithila Solar PV Electric Project (Eco Power, 10 MWp)"
       },
       {
+        "slug": "modi-khola-nea",
+        "title": "Modi Khola (NEA)"
+      },
+      {
         "slug": "modi-lekhnath-132kv",
         "title": "New Modi\u2013Lekhnath 132 kV Transmission Line"
       },
@@ -948,6 +1056,10 @@
         "title": "Nyadi Khola"
       },
       {
+        "slug": "panauti",
+        "title": "Panauti"
+      },
+      {
         "slug": "pancheshwar",
         "title": "Pancheshwar Multipurpose Project"
       },
@@ -962,6 +1074,10 @@
       {
         "slug": "purbi-chitwan-132kv-substation",
         "title": "Purbi Chitwan 132 kV Substation"
+      },
+      {
+        "slug": "puwa-khola",
+        "title": "Puwa Khola (NEA)"
       },
       {
         "slug": "rahughat-mangale",
@@ -1004,10 +1120,6 @@
         "title": "Sahas Urja \u2014 Solu Khola (Dudh Koshi) Hydroelectric Project"
       },
       {
-        "slug": "sanima-mai",
-        "title": "Sanima Mai"
-      },
-      {
         "slug": "sanjen-khola",
         "title": "Sanjen Khola"
       },
@@ -1018,6 +1130,10 @@
       {
         "slug": "seti-khola-kaski",
         "title": "Seti Khola HPP (Kaski, 25 MW)"
+      },
+      {
+        "slug": "seti-pokhara",
+        "title": "Seti (Pokhara)"
       },
       {
         "slug": "shivasatakshi-jhapa",
@@ -1050,6 +1166,14 @@
       {
         "slug": "sun-koshi-no-3",
         "title": "Sun Koshi No.3"
+      },
+      {
+        "slug": "sundarijal",
+        "title": "Sundarijal"
+      },
+      {
+        "slug": "sunkoshi-nea",
+        "title": "Sunkoshi (NEA)"
       },
       {
         "slug": "super-dordi-kha-hydropower-project",
@@ -1464,6 +1588,10 @@
         "title": "IPSDP 2025 vs Wiki Claims"
       },
       {
+        "slug": "listed-hydropower-promised-vs-delivered",
+        "title": "Promised vs. Delivered: Nepal's Listed Hydropower"
+      },
+      {
         "slug": "master-thesis",
         "title": "Master Thesis"
       },
@@ -1494,6 +1622,10 @@
       {
         "slug": "storage-and-flexibility",
         "title": "Storage and System Flexibility"
+      },
+      {
+        "slug": "storage-shortlist-compared",
+        "title": "Storage Shortlist Compared"
       },
       {
         "slug": "transmission-and-cross-border-trade",
@@ -1780,6 +1912,10 @@
         "title": "Internal Data: Transmission Trace Gaps"
       },
       {
+        "slug": "data-listed-hydro-companies",
+        "title": "Listed Hydropower Companies, Offering Promises and Credit Ratings"
+      },
+      {
         "slug": "data-load-anchors-and-fossil-backbone",
         "title": "Load Anchors and Fossil Backbone Registry"
       },
@@ -1841,7 +1977,7 @@
       },
       {
         "slug": "data-plant-annual-generation",
-        "title": "Plant Annual Generation FY 2024/25\u20132025/26"
+        "title": "Plant Annual Generation FY 2017/18\u20132025/26"
       },
       {
         "slug": "data-potential-pyramid",
@@ -1917,10 +2053,14 @@
     "adb-tanahu-project-documents-2026",
     "aepc-renewable-framework",
     "aiib-dudhkoshi-project-2026",
+    "annapurna-express-karnali-chisapani-2023",
+    "api-power-disclosures",
     "arun-3-project-status-2025",
     "bgjcl-project-record-2026",
+    "butwal-power-disclosures",
     "care-ratings-sanima-mai",
     "chilime-annual-report-fy2078-79",
+    "chilime-disclosures",
     "clickmandu-financial-reporting",
     "customs-foreign-trade-statistics-2080-83",
     "doed-hydropower-registry",
@@ -1941,6 +2081,7 @@
     "icimod-koshi-basin",
     "icimod-koshi-sediment-threats",
     "icimod-ndrrma-thame-glof-2024",
+    "icra-nepal-hydropower-ratings-2026",
     "icra-nepal-surveillance-a996-b119",
     "icra-upper-karnali-2026",
     "iea-tracking-sdg7-2025",
@@ -1948,22 +2089,32 @@
     "indian-embassy-motihari-amlekhgunj-pipeline-2019",
     "irena-remap-nepal",
     "jica-ipsdp-main-report-vol2",
+    "jica-storage-master-plan-vol2",
     "kali-gandaki-a-adb-evaluation",
     "kathmandu-post-chameliya",
     "kathmandupost-bhotekoshi-flood-barrier-lake-2026",
     "kathmandupost-bhotekoshi-flood-hydropower-damage-2026",
     "kathmandupost-bhotekoshi-flood-sitrep-ndrrma-2026",
     "kathmandupost-bhotekoshi-flood-tunnel-rescues-2026",
+    "kathmandupost-bhotekoshi-floods-kulekhani-continuous-2026",
     "kathmandupost-export-approval-renewals-2026",
     "kathmandupost-india-approves-additional-200mw-2025",
+    "kathmandupost-karnali-chisapani-2023",
+    "kathmandupost-kulekhani-automation-2025",
+    "kathmandupost-kulekhani-reservoir-fails-to-fill-2025",
     "kathmandupost-nvvn-200mw-five-year-deal-2023",
     "khimti-i-project-research",
+    "laganinews-ghising-karnali-chisapani-2025",
     "likhu-cascade-research-compilation",
     "moewri-ipsdp-exec-summary-2025",
     "mugu-karnali-feasibility-2025",
     "myrepublica-pac-chameliya",
     "national-water-plan-nepal",
     "ndrrma-rasuwa-glacial-flood-sitrep-2025",
+    "nea-annual-report-fy2019-20",
+    "nea-annual-report-fy2020-21",
+    "nea-annual-report-fy2022-23",
+    "nea-annual-report-fy2023-24",
     "nea-annual-report-fy2024-25",
     "nea-annual-report-fy2025-26",
     "nea-engineering-annual-report-2081-82",
@@ -1977,13 +2128,20 @@
     "nepal-energy-institution-websites-2026",
     "nepal-ndc-3-2025",
     "nepal-transmission-landscape-2025",
+    "nepse-listed-hydropower-discovery-2026",
+    "nepse-q4-fy2082-83-filing-mirrors",
     "pancheshwar-official-project-record",
     "powergrid-gorakhpur-butwal-fy2024-25",
     "ppa-data-retrieval-icra-care-2026",
+    "ratopati-karnali-chisapani-ded-shortlist-2024",
     "reuters-bhotekoshi-flood-climate-attribution-2026",
+    "rss-karnali-chisapani-cost-estimate-2023",
+    "saarc-energy-centre-karnali-chisapani-review-2018",
     "sahas-urja-benchmark-icra-2026",
+    "sahas-urja-disclosures",
     "sahas-urja-progress-report-w010",
     "sangroula-ntnu-kulekhani-bathymetry",
+    "sanima-mai-disclosures",
     "sebon-hydropower-offering-records",
     "sector-financial-analysis-triple-authority-2026",
     "sjvn-arun-3-project-record",
@@ -2039,12 +2197,14 @@
     "chameliya-hydropower",
     "chameliya-jauljibi-interconnection",
     "chandranigahpur-solar",
+    "chatara",
     "chera-1",
     "chilime-trishuli-220kv-transmission-line",
     "chilime",
     "damak-godak-phidim-132kv",
     "dana-kushma-butwal-corridor",
     "ddb-saurya",
+    "devighat",
     "dhalkebar-muzaffarpur",
     "dhalkebar-solar-1mw",
     "dhalkebar-solar-3mw",
@@ -2056,6 +2216,8 @@
     "dudhkoshi-storage",
     "durbang-myagdi-khola",
     "erc",
+    "fewa",
+    "gandak",
     "gandaki-basin",
     "gorakhpur-butwal-interconnection",
     "hetauda-bharatpur-bardaghat-corridor",
@@ -2129,6 +2291,7 @@
     "mewa-khola-hydropower-project",
     "middle-tamor",
     "mithila-solar-dhanusha-10mwp",
+    "modi-khola-nea",
     "modi-lekhnath-132kv",
     "moewri",
     "morang-utility-solar",
@@ -2148,10 +2311,12 @@
     "nilgiri-khola",
     "noc",
     "nyadi-khola",
+    "panauti",
     "pancheshwar",
     "phukot-karnali",
     "pratappur-solar",
     "purbi-chitwan-132kv-substation",
+    "puwa-khola",
     "rahughat-mangale",
     "rahughat",
     "ramgram-solar",
@@ -2162,10 +2327,10 @@
     "rpgcl",
     "sagu-khola",
     "sahas-urja",
-    "sanima-mai",
     "sanjen-khola",
     "sanjen",
     "seti-khola-kaski",
+    "seti-pokhara",
     "shivasatakshi-jhapa",
     "simara-solar",
     "singati-khola-hydropower-project",
@@ -2174,6 +2339,8 @@
     "solu",
     "som-radha-krishna",
     "sun-koshi-no-3",
+    "sundarijal",
+    "sunkoshi-nea",
     "super-dordi-kha-hydropower-project",
     "super-madi",
     "super-mai-a",
@@ -2276,6 +2443,7 @@
     "hydropower-system",
     "institutions-finance-and-project-delivery",
     "ipsdp-2025-vs-wiki-claims",
+    "listed-hydropower-promised-vs-delivered",
     "master-thesis",
     "provider-comparison",
     "solar-in-the-master-narrative",
@@ -2284,6 +2452,7 @@
     "start-here",
     "state-of-the-system",
     "storage-and-flexibility",
+    "storage-shortlist-compared",
     "transmission-and-cross-border-trade",
     "twenty-year-strategy",
     "unresolved-questions",
@@ -2354,6 +2523,7 @@
     "data-layer-transmission-network-nodes",
     "data-layer-transmission-raw-traced-segments",
     "data-layer-transmission-trace-gaps-qa",
+    "data-listed-hydro-companies",
     "data-load-anchors-and-fossil-backbone",
     "data-major-developers",
     "data-map-inventory",
@@ -2393,10 +2563,14 @@
     "adb-tanahu-project-documents-2026": "sources",
     "aepc-renewable-framework": "sources",
     "aiib-dudhkoshi-project-2026": "sources",
+    "annapurna-express-karnali-chisapani-2023": "sources",
+    "api-power-disclosures": "sources",
     "arun-3-project-status-2025": "sources",
     "bgjcl-project-record-2026": "sources",
+    "butwal-power-disclosures": "sources",
     "care-ratings-sanima-mai": "sources",
     "chilime-annual-report-fy2078-79": "sources",
+    "chilime-disclosures": "sources",
     "clickmandu-financial-reporting": "sources",
     "customs-foreign-trade-statistics-2080-83": "sources",
     "doed-hydropower-registry": "sources",
@@ -2417,6 +2591,7 @@
     "icimod-koshi-basin": "sources",
     "icimod-koshi-sediment-threats": "sources",
     "icimod-ndrrma-thame-glof-2024": "sources",
+    "icra-nepal-hydropower-ratings-2026": "sources",
     "icra-nepal-surveillance-a996-b119": "sources",
     "icra-upper-karnali-2026": "sources",
     "iea-tracking-sdg7-2025": "sources",
@@ -2424,22 +2599,32 @@
     "indian-embassy-motihari-amlekhgunj-pipeline-2019": "sources",
     "irena-remap-nepal": "sources",
     "jica-ipsdp-main-report-vol2": "sources",
+    "jica-storage-master-plan-vol2": "sources",
     "kali-gandaki-a-adb-evaluation": "sources",
     "kathmandu-post-chameliya": "sources",
     "kathmandupost-bhotekoshi-flood-barrier-lake-2026": "sources",
     "kathmandupost-bhotekoshi-flood-hydropower-damage-2026": "sources",
     "kathmandupost-bhotekoshi-flood-sitrep-ndrrma-2026": "sources",
     "kathmandupost-bhotekoshi-flood-tunnel-rescues-2026": "sources",
+    "kathmandupost-bhotekoshi-floods-kulekhani-continuous-2026": "sources",
     "kathmandupost-export-approval-renewals-2026": "sources",
     "kathmandupost-india-approves-additional-200mw-2025": "sources",
+    "kathmandupost-karnali-chisapani-2023": "sources",
+    "kathmandupost-kulekhani-automation-2025": "sources",
+    "kathmandupost-kulekhani-reservoir-fails-to-fill-2025": "sources",
     "kathmandupost-nvvn-200mw-five-year-deal-2023": "sources",
     "khimti-i-project-research": "sources",
+    "laganinews-ghising-karnali-chisapani-2025": "sources",
     "likhu-cascade-research-compilation": "sources",
     "moewri-ipsdp-exec-summary-2025": "sources",
     "mugu-karnali-feasibility-2025": "sources",
     "myrepublica-pac-chameliya": "sources",
     "national-water-plan-nepal": "sources",
     "ndrrma-rasuwa-glacial-flood-sitrep-2025": "sources",
+    "nea-annual-report-fy2019-20": "sources",
+    "nea-annual-report-fy2020-21": "sources",
+    "nea-annual-report-fy2022-23": "sources",
+    "nea-annual-report-fy2023-24": "sources",
     "nea-annual-report-fy2024-25": "sources",
     "nea-annual-report-fy2025-26": "sources",
     "nea-engineering-annual-report-2081-82": "sources",
@@ -2453,13 +2638,20 @@
     "nepal-energy-institution-websites-2026": "sources",
     "nepal-ndc-3-2025": "sources",
     "nepal-transmission-landscape-2025": "sources",
+    "nepse-listed-hydropower-discovery-2026": "sources",
+    "nepse-q4-fy2082-83-filing-mirrors": "sources",
     "pancheshwar-official-project-record": "sources",
     "powergrid-gorakhpur-butwal-fy2024-25": "sources",
     "ppa-data-retrieval-icra-care-2026": "sources",
+    "ratopati-karnali-chisapani-ded-shortlist-2024": "sources",
     "reuters-bhotekoshi-flood-climate-attribution-2026": "sources",
+    "rss-karnali-chisapani-cost-estimate-2023": "sources",
+    "saarc-energy-centre-karnali-chisapani-review-2018": "sources",
     "sahas-urja-benchmark-icra-2026": "sources",
+    "sahas-urja-disclosures": "sources",
     "sahas-urja-progress-report-w010": "sources",
     "sangroula-ntnu-kulekhani-bathymetry": "sources",
+    "sanima-mai-disclosures": "sources",
     "sebon-hydropower-offering-records": "sources",
     "sector-financial-analysis-triple-authority-2026": "sources",
     "sjvn-arun-3-project-record": "sources",
@@ -2515,12 +2707,14 @@
     "chameliya-hydropower": "entities",
     "chameliya-jauljibi-interconnection": "entities",
     "chandranigahpur-solar": "entities",
+    "chatara": "entities",
     "chera-1": "entities",
     "chilime-trishuli-220kv-transmission-line": "entities",
     "chilime": "entities",
     "damak-godak-phidim-132kv": "entities",
     "dana-kushma-butwal-corridor": "entities",
     "ddb-saurya": "entities",
+    "devighat": "entities",
     "dhalkebar-muzaffarpur": "entities",
     "dhalkebar-solar-1mw": "entities",
     "dhalkebar-solar-3mw": "entities",
@@ -2532,6 +2726,8 @@
     "dudhkoshi-storage": "entities",
     "durbang-myagdi-khola": "entities",
     "erc": "entities",
+    "fewa": "entities",
+    "gandak": "entities",
     "gandaki-basin": "entities",
     "gorakhpur-butwal-interconnection": "entities",
     "hetauda-bharatpur-bardaghat-corridor": "entities",
@@ -2605,6 +2801,7 @@
     "mewa-khola-hydropower-project": "entities",
     "middle-tamor": "entities",
     "mithila-solar-dhanusha-10mwp": "entities",
+    "modi-khola-nea": "entities",
     "modi-lekhnath-132kv": "entities",
     "moewri": "entities",
     "morang-utility-solar": "entities",
@@ -2624,10 +2821,12 @@
     "nilgiri-khola": "entities",
     "noc": "entities",
     "nyadi-khola": "entities",
+    "panauti": "entities",
     "pancheshwar": "entities",
     "phukot-karnali": "entities",
     "pratappur-solar": "entities",
     "purbi-chitwan-132kv-substation": "entities",
+    "puwa-khola": "entities",
     "rahughat-mangale": "entities",
     "rahughat": "entities",
     "ramgram-solar": "entities",
@@ -2638,10 +2837,10 @@
     "rpgcl": "entities",
     "sagu-khola": "entities",
     "sahas-urja": "entities",
-    "sanima-mai": "entities",
     "sanjen-khola": "entities",
     "sanjen": "entities",
     "seti-khola-kaski": "entities",
+    "seti-pokhara": "entities",
     "shivasatakshi-jhapa": "entities",
     "simara-solar": "entities",
     "singati-khola-hydropower-project": "entities",
@@ -2650,6 +2849,8 @@
     "solu": "entities",
     "som-radha-krishna": "entities",
     "sun-koshi-no-3": "entities",
+    "sundarijal": "entities",
+    "sunkoshi-nea": "entities",
     "super-dordi-kha-hydropower-project": "entities",
     "super-madi": "entities",
     "super-mai-a": "entities",
@@ -2752,6 +2953,7 @@
     "hydropower-system": "syntheses",
     "institutions-finance-and-project-delivery": "syntheses",
     "ipsdp-2025-vs-wiki-claims": "syntheses",
+    "listed-hydropower-promised-vs-delivered": "syntheses",
     "master-thesis": "syntheses",
     "provider-comparison": "syntheses",
     "solar-in-the-master-narrative": "syntheses",
@@ -2760,6 +2962,7 @@
     "start-here": "syntheses",
     "state-of-the-system": "syntheses",
     "storage-and-flexibility": "syntheses",
+    "storage-shortlist-compared": "syntheses",
     "transmission-and-cross-border-trade": "syntheses",
     "twenty-year-strategy": "syntheses",
     "unresolved-questions": "syntheses",
@@ -2830,6 +3033,7 @@
     "data-layer-transmission-network-nodes": "data",
     "data-layer-transmission-raw-traced-segments": "data",
     "data-layer-transmission-trace-gaps-qa": "data",
+    "data-listed-hydro-companies": "data",
     "data-load-anchors-and-fossil-backbone": "data",
     "data-major-developers": "data",
     "data-map-inventory": "data",
@@ -2869,10 +3073,14 @@
     "adb-tanahu-project-documents-2026": "ADB Tanahu Hydropower Project Documents (2026)",
     "aepc-renewable-framework": "AEPC Renewable Framework and Progress Reports",
     "aiib-dudhkoshi-project-2026": "AIIB Dudhkoshi Storage Hydroelectric Project Summary (2026)",
+    "annapurna-express-karnali-chisapani-2023": "The Annapurna Express \u2014 Karnali Chisapani Project back in news (2023)",
+    "api-power-disclosures": "Api Power Company Limited Disclosures (FY 2081/82-2082/83)",
     "arun-3-project-status-2025": "Arun-3 Project Status & PDA Summary (2025)",
     "bgjcl-project-record-2026": "Budhigandaki Jalbidhyut Company Project Record and Notices (2026)",
+    "butwal-power-disclosures": "Butwal Power Company Disclosures (FY 2081/82)",
     "care-ratings-sanima-mai": "CARE Ratings Nepal \u2014 Sanima Mai Hydropower Credit Assessments",
     "chilime-annual-report-fy2078-79": "Chilime Hydropower Company Limited Annual Report FY 2078/79",
+    "chilime-disclosures": "Chilime Hydropower Company Disclosures (FY 2080/81-2082/83)",
     "clickmandu-financial-reporting": "Clickmandu \u2014 Sahas Urja Financial Reporting",
     "customs-foreign-trade-statistics-2080-83": "Department of Customs Foreign Trade Statistics, FY 2080/81\u20132082/83",
     "doed-hydropower-registry": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
@@ -2893,6 +3101,7 @@
     "icimod-koshi-basin": "ICIMOD Koshi Basin Programme",
     "icimod-koshi-sediment-threats": "ICIMOD Threats to the Koshi River Basin",
     "icimod-ndrrma-thame-glof-2024": "Thame Valley GLOF 2024 \u2014 Causes, Impacts and Future Risks",
+    "icra-nepal-hydropower-ratings-2026": "ICRA Nepal and CARE Ratings Nepal Hydropower Rating Rationales (2015-2026)",
     "icra-nepal-surveillance-a996-b119": "ICRA Nepal \u2014 Surveillance Rating A996/B119",
     "icra-upper-karnali-2026": "ICRA GMR Energy Rating Rationale \u2014 Upper Karnali (June 2026)",
     "iea-tracking-sdg7-2025": "IEA / Tracking SDG7 Energy Progress Report 2025",
@@ -2900,22 +3109,32 @@
     "indian-embassy-motihari-amlekhgunj-pipeline-2019": "Embassy of India Release on the Motihari\u2013Amlekhgunj Pipeline (2019)",
     "irena-remap-nepal": "IRENA Renewable Readiness Assessment and REmap Nepal",
     "jica-ipsdp-main-report-vol2": "JICA IPSDP Final Report Annexes (Vol. 2)",
+    "jica-storage-master-plan-vol2": "JICA/NEA Nationwide Master Plan Study on Storage-type Hydroelectric Power Development (Vol. 2)",
     "kali-gandaki-a-adb-evaluation": "Kali Gandaki A \u2014 ADB Performance Evaluation & Wikipedia",
     "kathmandu-post-chameliya": "Kathmandu Post \u2014 Chameliya Hydropower Coverage",
     "kathmandupost-bhotekoshi-flood-barrier-lake-2026": "Kathmandu Post \u2014 New barrier lake in Nepal raises fresh flood threat, China warns (2026)",
     "kathmandupost-bhotekoshi-flood-hydropower-damage-2026": "Kathmandu Post \u2014 Flood damage to Nepal's hydropower sector could run into billions (2026)",
     "kathmandupost-bhotekoshi-flood-sitrep-ndrrma-2026": "Kathmandu Post / NDRRMA \u2014 Death toll from Bhotekoshi flood reaches 734 (2026)",
     "kathmandupost-bhotekoshi-flood-tunnel-rescues-2026": "Kathmandu Post \u2014 Hundreds feared trapped in hydropower tunnels after Bhotekoshi flood (2026)",
+    "kathmandupost-bhotekoshi-floods-kulekhani-continuous-2026": "Kathmandu Post \u2014 Bhotekoshi floods push Kulekhani into continuous generation (2026)",
     "kathmandupost-export-approval-renewals-2026": "Kathmandu Post \u2014 India renews export approvals for four Nepali hydropower projects (2026)",
     "kathmandupost-india-approves-additional-200mw-2025": "Kathmandu Post \u2014 India approves purchase of additional 200 MW from Nepal (2025)",
+    "kathmandupost-karnali-chisapani-2023": "Kathmandu Post \u2014 Nepal gears up for 10,800MW Karnali Chisapani project (2023)",
+    "kathmandupost-kulekhani-automation-2025": "Kathmandu Post \u2014 Kulekhani units now run fully automated (2025)",
+    "kathmandupost-kulekhani-reservoir-fails-to-fill-2025": "Kathmandu Post \u2014 Kulekhani reservoir fails to fill (2025)",
     "kathmandupost-nvvn-200mw-five-year-deal-2023": "Kathmandu Post \u2014 Nepal to sell 200MW under 5-year deal (2023)",
     "khimti-i-project-research": "Khimti-I Project Research \u2014 PPA, Generation, Finance, Ownership",
+    "laganinews-ghising-karnali-chisapani-2025": "Lagani News \u2014 Minister Ghising on the 10,800 MW Karnali Chisapani project (2025)",
     "likhu-cascade-research-compilation": "Likhu Cascade Research Compilation",
     "moewri-ipsdp-exec-summary-2025": "MoEWRI IPSDP Executive Summary",
     "mugu-karnali-feasibility-2025": "Mugu Karnali Storage \u2014 Feasibility, Bids & EOI Record (2024\u20132025)",
     "myrepublica-pac-chameliya": "My Republica \u2014 PAC Chameliya Investigation",
     "national-water-plan-nepal": "National Water Plan, Nepal",
     "ndrrma-rasuwa-glacial-flood-sitrep-2025": "NDRRMA Rasuwa Glacial Flood Situation Report 1 (2025)",
+    "nea-annual-report-fy2019-20": "NEA Annual Report FY 2019/20",
+    "nea-annual-report-fy2020-21": "NEA Annual Report FY 2020/21",
+    "nea-annual-report-fy2022-23": "NEA Annual Report FY 2022/23",
+    "nea-annual-report-fy2023-24": "NEA Annual Report FY 2023/24",
     "nea-annual-report-fy2024-25": "NEA Annual Report FY 2024/25",
     "nea-annual-report-fy2025-26": "NEA Annual Report FY 2025/26",
     "nea-engineering-annual-report-2081-82": "NEA Engineering Company Annual Report FY 2081/82",
@@ -2929,13 +3148,20 @@
     "nepal-energy-institution-websites-2026": "Nepal Energy Institution Official Websites (Nov 2026 Review)",
     "nepal-ndc-3-2025": "Nepal Nationally Determined Contribution 3.0 (2025)",
     "nepal-transmission-landscape-2025": "Nepal Transmission System \u2014 400 kV Landscape & Cross-Border Plan (2025)",
+    "nepse-listed-hydropower-discovery-2026": "NEPSE Hydro Power Sector Listing (Discovery Snapshot, 2026-12-01)",
+    "nepse-q4-fy2082-83-filing-mirrors": "NEPSE Final-Quarter Filings FY 2082/83, via NEPSE Trading Mirrors",
     "pancheshwar-official-project-record": "Pancheshwar Official Project Records \u2014 Nepal and India",
     "powergrid-gorakhpur-butwal-fy2024-25": "POWERGRID FY 2024/25 \u2014 Gorakhpur\u2013New Butwal Joint Venture Record",
     "ppa-data-retrieval-icra-care-2026": "Investigative Report: PPA Data Retrieval from ICRA & CARE Ratings Nepal",
+    "ratopati-karnali-chisapani-ded-shortlist-2024": "Ratopati \u2014 Irregularities at NEA, Karnali Chisapani design shortlist (2024)",
     "reuters-bhotekoshi-flood-climate-attribution-2026": "Reuters \u2014 Climate change boosted risk of devastating Himalayan flood, experts say (2026)",
+    "rss-karnali-chisapani-cost-estimate-2023": "RSS \u2014 NEA advances study for Karnali Chisapani, estimated cost Rs 1.147 trillion (2023)",
+    "saarc-energy-centre-karnali-chisapani-review-2018": "SAARC Energy Centre Review of the Karnali Chisapani Feasibility Study (2018)",
     "sahas-urja-benchmark-icra-2026": "Mission 1: Sahas Urja (Solu Khola, 86 MW) \u2014 Benchmark IPP Success",
+    "sahas-urja-disclosures": "Sahas Urja Limited Disclosures (Q4 FY 2082/83)",
     "sahas-urja-progress-report-w010": "Sahas Urja \u2014 Progress Report W010",
     "sangroula-ntnu-kulekhani-bathymetry": "Sangroula/NTNU Kulekhani Reservoir Bathymetry and Sedimentation Studies",
+    "sanima-mai-disclosures": "Sanima Mai Hydropower Disclosures (Q4 FY 2082/83)",
     "sebon-hydropower-offering-records": "SEBON Hydropower Offering Records (Selected Issuers, 2018\u20132025)",
     "sector-financial-analysis-triple-authority-2026": "Systemic Risk and Triple-Authority Research Compilation (2026)",
     "sjvn-arun-3-project-record": "SJVN Arun III HEP Project Record",
@@ -2991,12 +3217,14 @@
     "chameliya-hydropower": "Chameliya Hydropower",
     "chameliya-jauljibi-interconnection": "Chameliya\u2013Jauljibi 220 kV Cross-Border Interconnection",
     "chandranigahpur-solar": "Chandranigahpur Solar Project",
+    "chatara": "Chatara",
     "chera-1": "Chera-1",
     "chilime-trishuli-220kv-transmission-line": "Chilime-Trishuli 220 kV Transmission Line",
     "chilime": "Chilime",
     "damak-godak-phidim-132kv": "Damak\u2013Godak\u2013Phidim 132 kV Corridor",
     "dana-kushma-butwal-corridor": "Dana\u2013Kushma\u2013New Butwal 220 kV Corridor",
     "ddb-saurya": "DDB Saurya Vidyut Aayojana",
+    "devighat": "Devighat",
     "dhalkebar-muzaffarpur": "Dhalkebar\u2013Muzaffarpur 400 kV Cross-Border Interconnection",
     "dhalkebar-solar-1mw": "Solar Power Project, Dhalkebar 11 kV S/S",
     "dhalkebar-solar-3mw": "Grid-Connected Solar Power Project, Dhalkebar 33 kV S/S",
@@ -3008,6 +3236,8 @@
     "dudhkoshi-storage": "Dudhkoshi Storage Hydroelectric Project",
     "durbang-myagdi-khola": "Durbang Myagdi Khola",
     "erc": "Electricity Regulatory Commission (ERC)",
+    "fewa": "Fewa",
+    "gandak": "Gandak",
     "gandaki-basin": "Gandaki Basin",
     "gorakhpur-butwal-interconnection": "Gorakhpur\u2013New Butwal 400 kV Cross-Border Interconnection",
     "hetauda-bharatpur-bardaghat-corridor": "Hetauda\u2013Bharatpur\u2013Bardaghat 220 kV Corridor",
@@ -3081,6 +3311,7 @@
     "mewa-khola-hydropower-project": "Mewa Khola Hydropower Project",
     "middle-tamor": "Middle Tamor",
     "mithila-solar-dhanusha-10mwp": "Mithila Solar PV Electric Project (Eco Power, 10 MWp)",
+    "modi-khola-nea": "Modi Khola (NEA)",
     "modi-lekhnath-132kv": "New Modi\u2013Lekhnath 132 kV Transmission Line",
     "moewri": "Ministry of Energy, Water Resources and Irrigation (MoEWRI)",
     "morang-utility-solar": "Utility Scale Solar PV, Grid Connected Solar Project, Morang",
@@ -3100,10 +3331,12 @@
     "nilgiri-khola": "Nilgiri Khola",
     "noc": "Nepal Oil Corporation (NOC)",
     "nyadi-khola": "Nyadi Khola",
+    "panauti": "Panauti",
     "pancheshwar": "Pancheshwar Multipurpose Project",
     "phukot-karnali": "Phukot Karnali",
     "pratappur-solar": "Solar PV Pratappur",
     "purbi-chitwan-132kv-substation": "Purbi Chitwan 132 kV Substation",
+    "puwa-khola": "Puwa Khola (NEA)",
     "rahughat-mangale": "Rahughat Mangale",
     "rahughat": "Rahughat",
     "ramgram-solar": "Grid Connected Solar PV Project, Ramgram",
@@ -3114,10 +3347,10 @@
     "rpgcl": "Rastriya Prasaran Grid Company Limited (RPGCL)",
     "sagu-khola": "Sagu Khola",
     "sahas-urja": "Sahas Urja \u2014 Solu Khola (Dudh Koshi) Hydroelectric Project",
-    "sanima-mai": "Sanima Mai",
     "sanjen-khola": "Sanjen Khola",
     "sanjen": "Sanjen",
     "seti-khola-kaski": "Seti Khola HPP (Kaski, 25 MW)",
+    "seti-pokhara": "Seti (Pokhara)",
     "shivasatakshi-jhapa": "Grid Connected Solar Project, Shivasatakshi Jhapa",
     "simara-solar": "Solar Power Project, Simara 11 kV S/S",
     "singati-khola-hydropower-project": "Singati Khola Hydropower Project",
@@ -3126,6 +3359,8 @@
     "solu": "Solu Hydropower Project",
     "som-radha-krishna": "Som Radha Krishna Solar Farm Project",
     "sun-koshi-no-3": "Sun Koshi No.3",
+    "sundarijal": "Sundarijal",
+    "sunkoshi-nea": "Sunkoshi (NEA)",
     "super-dordi-kha-hydropower-project": "Super Dordi Kha Hydropower Project",
     "super-madi": "Super Madi",
     "super-mai-a": "Super Mai-A HPP",
@@ -3228,6 +3463,7 @@
     "hydropower-system": "Nepal's Hydropower System",
     "institutions-finance-and-project-delivery": "Institutions, Finance and Project Delivery",
     "ipsdp-2025-vs-wiki-claims": "IPSDP 2025 vs Wiki Claims",
+    "listed-hydropower-promised-vs-delivered": "Promised vs. Delivered: Nepal's Listed Hydropower",
     "master-thesis": "Master Thesis",
     "provider-comparison": "Evidence Review Notes",
     "solar-in-the-master-narrative": "Solar in the Master Narrative",
@@ -3236,6 +3472,7 @@
     "start-here": "Nepal Energy Wiki",
     "state-of-the-system": "State of Nepal's Electricity System",
     "storage-and-flexibility": "Storage and System Flexibility",
+    "storage-shortlist-compared": "Storage Shortlist Compared",
     "transmission-and-cross-border-trade": "Transmission and Cross-Border Electricity Trade",
     "twenty-year-strategy": "Twenty-Year Strategy",
     "unresolved-questions": "Unresolved Questions",
@@ -3306,6 +3543,7 @@
     "data-layer-transmission-network-nodes": "Internal Data: Transmission Topology Nodes",
     "data-layer-transmission-raw-traced-segments": "Internal Data: Source Trace Fragments",
     "data-layer-transmission-trace-gaps-qa": "Internal Data: Transmission Trace Gaps",
+    "data-listed-hydro-companies": "Listed Hydropower Companies, Offering Promises and Credit Ratings",
     "data-load-anchors-and-fossil-backbone": "Load Anchors and Fossil Backbone Registry",
     "data-major-developers": "Major Hydropower Developers Registry",
     "data-map-inventory": "Map Inventory",
@@ -3321,7 +3559,7 @@
     "data-non-dam-storage-pipeline": "Non-Dam Storage Pipeline (BESS and Pumped Hydro)",
     "data-open-data-catalog": "Open Data Catalog",
     "data-pipeline-readme": "Data Pipeline Readme",
-    "data-plant-annual-generation": "Plant Annual Generation FY 2024/25\u20132025/26",
+    "data-plant-annual-generation": "Plant Annual Generation FY 2017/18\u20132025/26",
     "data-potential-pyramid": "Hydropower Potential Pyramid",
     "data-ppa-standard-rates": "NEA Standard PPA Rate Schedule",
     "data-rooftop-shs-deployment": "Rooftop and Solar Home System Deployment",
@@ -3339,5 +3577,5 @@
     "intervention-sebon-data-transparency": "Decision Dossier \u2014 Hydropower Securities Disclosure",
     "intervention-transmission-completion": "Decision Dossier \u2014 Hetauda\u2013Dhalkebar Completion and Community Resolution"
   },
-  "totalPages": 474
+  "totalPages": 508
 }

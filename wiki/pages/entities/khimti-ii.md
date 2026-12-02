@@ -2,7 +2,7 @@
 title: Khimti II
 type: entity
 created: 2026-04-20
-updated: 2026-11-24
+updated: 2026-12-02
 sources: [nea-annual-report-fy2024-25, icra-nepal-surveillance-a996-b119, doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, under-construction, private-ipp, dolakha, koshi]
 images: []
@@ -17,6 +17,19 @@ page_quality: brief
 ## Summary
 
 **Khimti II is a 48.8 MW under-construction run-of-river project on the Khimti Khola in Dolakha.** The page distinguishes it from Khimti-I, documents its PEL/RM Group ownership, and tracks its construction, PPA, financing, credit, and corridor-dependency risks.
+
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Under construction · **Plant class:** Hydro · pipeline
+
+**Provenance**
+
+- Project specs: NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Under Construction) as of FY 2082/83 (Financial Closure concluded projects)" p. 185 (Khimti-2, 48.8 MW); engineering, tariff and financing fields from ICRA Nepal surveillance and NEA FY 2024/25 via entity page; DoED generation-licence table (snapshot 2026-07-02); as of 2026-11-24
+- DoED registry overlay: Generation licence; DoED table updated 2026-07-02; exact name match (high confidence). The two sources differ on status; the curated project-specs value is shown above
+
+<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -34,16 +47,13 @@ page_quality: brief
 
 <!-- generated:specs:end -->
 
-<!-- generated:sources:start -->
+<!-- generated:owner:start -->
 
-## Sources
+### Ownership
 
-- [[nea-annual-report-fy2024-25|NEA Annual Report FY 2024/25]]
-- [[icra-nepal-surveillance-a996-b119|ICRA Nepal — Surveillance Rating A996/B119]]
-- [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
-- [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
+- Owner / developer: Peoples Energy Limited
 
-<!-- generated:sources:end -->
+<!-- generated:owner:end -->
 
 ## Specifications (DOED / PEL data)
 
@@ -205,7 +215,7 @@ assigned to [[likhu-4]] (under construction). The ratings reflect:
 
 Several fields depend on rating reports and source snapshots rather than post-COD operating evidence. RCOD, target COD, construction progress, final cost, IPO status, and corridor congestion exposure should be refreshed against current project disclosures before financial or delivery conclusions are treated as settled.
 
-## See also
+## Related
 
 - [[khimti-i]] — the 60 MW predecessor on the same river (different developer, different era)
 - [[khimti-dhalkebar-corridor]] — the 220 kV backbone shared with the Likhu cascade
@@ -216,3 +226,14 @@ Several fields depend on rating reports and source snapshots rather than post-CO
 - [[ppa-pricing]] — the tariff evolution from Khimti-I's USD PPA to the current NPR regime
 - [[ipo-hydropower-bailout]] — the pre-revenue IPO pattern
 - [[koshi-basin]] — basin context
+
+<!-- generated:sources:start -->
+
+## Sources
+
+- [[nea-annual-report-fy2024-25|NEA Annual Report FY 2024/25]]
+- [[icra-nepal-surveillance-a996-b119|ICRA Nepal — Surveillance Rating A996/B119]]
+- [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
+- [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
+
+<!-- generated:sources:end -->

@@ -2,7 +2,7 @@
 title: Nalsyau Gad
 type: entity
 created: 2026-04-20
-updated: 2026-11-24
+updated: 2026-12-02
 generator: specs-refresh
 page_quality: analysis
 sources: [jica-ipsdp-main-report-vol2, moewri-ipsdp-exec-summary-2025]
@@ -68,16 +68,7 @@ contributes the kind of dry-season energy Nepal's run-of-river-heavy system is m
 
 <!-- generated:specs:end -->
 
-<!-- generated:sources:start -->
-
-## Sources
-
-- [[jica-ipsdp-main-report-vol2|JICA IPSDP Final Report Annexes (Vol. 2)]]
-- [[moewri-ipsdp-exec-summary-2025|MoEWRI IPSDP Executive Summary]]
-
-<!-- generated:sources:end -->
-
-## Why It Matters
+## Significance
 
 Nalsyau Gad's value is not just its 410 MW nameplate. The JICA/NEA storage-screening
 figures give it **581.8 GWh** of dry-season energy, equal to **41.4%** of annual energy.
@@ -143,6 +134,19 @@ Near-term milestones that would need to occur:
 - **Financing structure** — whether this follows the NEA/AIIB sovereign model (Dudhkoshi), the VUCL/PPP model (Mugu Karnali), or a new structure
 - **Transmission evacuation** — routing from the upper Karnali catchment into the western hill grid and ultimately to the 400 kV backbone. See [[nepal-transmission-landscape-2025]]
 
+<!-- generated:status:start -->
+
+### Data (generated)
+
+**Status:** Survey / study · **Plant class:** Storage · candidate
+
+**Provenance**
+
+- Project specs: JICA Storage Master Plan Vol 2, Salient Features (W-23, p.10-122); as of 2026-11-24
+- DoED registry overlay: Generation-licence application; DoED table updated 2026-07-02; exact name match (high confidence)
+
+<!-- generated:status:end -->
+
 ## Transmission & Grid Integration
 
 Nalsyau Gad's location in the upper Karnali catchment presents a transmission challenge.
@@ -205,7 +209,7 @@ be treated as a final dam-axis coordinate.
 
 - JICA/NEA storage master plan volume 2
 
-## See also
+## Related
 
 - [[karnali-basin]]
 - [[storage-deficit]]
@@ -217,3 +221,12 @@ be treated as a final dam-axis coordinate.
 - [[sediment-as-design-constraint]]
 - [[nepal-transmission-landscape-2025]]
 - [[data-map-inventory]]
+
+<!-- generated:sources:start -->
+
+## Sources
+
+- [[jica-ipsdp-main-report-vol2|JICA IPSDP Final Report Annexes (Vol. 2)]]
+- [[moewri-ipsdp-exec-summary-2025|MoEWRI IPSDP Executive Summary]]
+
+<!-- generated:sources:end -->

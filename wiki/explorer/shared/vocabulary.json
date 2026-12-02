@@ -2,16 +2,18 @@
   "_doc": "Controlled vocabularies for project spec fields. Used for schema validation, tag suggestion, and UI normalization.",
   "project_type": {
     "RoR": "Run-of-river — no storage, power follows flow",
-    "PROR": "Peaking run-of-river — limited pondage for daily peaking",
-    "Peaking RoR": "Peaking run-of-river (alternate label)",
+    "PROR": "Peaking run-of-river — limited pondage for daily peaking (NEA 'Peaking ROR' normalised to PROR)",
     "RoR With Pondage": "Run-of-river with pondage",
+    "Semi-reservoir": "Semi-reservoir — partial storage with peaking operation",
     "Storage": "Reservoir storage — seasonal or multi-seasonal regulation",
+    "Storage-fed cascade": "Cascade plant fed by a storage reservoir's regulated releases (e.g. Kulekhani II, III)",
     "Pumped-storage": "Pumped-storage — reversible pump-turbine units",
     "Storage / Pumped-storage": "Combined storage and pumped-storage",
     "Storage / Multipurpose": "Storage for hydropower, irrigation, and flood control"
   },
   "status": {
     "operating": "Commissioned and generating",
+    "out-of-service": "Built and commissioned but not generating (destroyed, or inoperable after damage); reason and date come from the cited source",
     "under-construction": "Active construction underway",
     "pre-construction": "Licensed, pre-construction activities (access roads, camps, detailed design)",
     "survey": "Survey licence — feasibility studies only, no construction licence yet",
@@ -55,5 +57,12 @@
     "brief": "Short interpretive page with key context",
     "analysis": "Substantial narrative with evidence and sourcing",
     "flagship": "Comprehensive core page for understanding the electricity system"
+  },
+  "plant_class": {
+    "hydro-operating": "Operating hydropower plant (non-storage)",
+    "hydro-pipeline": "Hydropower project not yet operating (survey, licence, construction, stalled)",
+    "storage-candidate": "Storage or pumped-storage project not yet operating",
+    "storage-operating": "Operating storage plant",
+    "umbrella": "Umbrella page grouping several plants (cascade or system)"
   }
 }

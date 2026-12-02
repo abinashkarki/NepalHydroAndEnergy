@@ -2,7 +2,7 @@
 title: Budhigandaki Hydroelectric Project
 type: entity
 created: 2026-04-14
-updated: 2026-07-10
+updated: 2026-12-02
 reviewed: 2026-11-04
 review_due: 2027-02-04
 as_of: 2026-07-10
@@ -116,6 +116,14 @@ establish a firm construction-start or commercial-operation date.
 | Construction start | Not established in current primary record |
 | Commercial operation | Not established in current primary record |
 
+<!-- generated:owner:start -->
+
+### Ownership
+
+- Owner / developer: Budhigandaki Jalbidhyut Company Limited
+
+<!-- generated:owner:end -->
+
 ## Current Status and Performance Provenance
 
 **As of 10 July 2026:** pre-construction with active company and
@@ -137,7 +145,7 @@ major-works procurement.
 | 8 Jul 2026 | BGJCL published a letter-of-intent notice |
 | 23–30 Jun 2026 | BGJCL published financial-bid opening notices and an addendum |
 
-## Active Blockers
+## Blockers & Risks
 
 | Blocker | Prevents | Required evidence |
 |---|---|---|
@@ -145,6 +153,13 @@ major-works procurement.
 | Current compensation/resettlement completion is not established | Construction readiness | Project-company or government implementation disclosure |
 | Exact design figures differ across public records | Stable public specification baseline | Current approved DPR/salient-features document |
 
+
+## Significance
+
+If built, Budhigandaki would not just add generation — it would **change the economic character of Nepal's electricity system**. It addresses [[storage-deficit]], [[seasonal-mismatch]], and [[firm-power]] simultaneously. The revenue difference from shifting monsoon water to dry-season generation at higher prices makes storage an economic optimization instrument, not just infrastructure.
+
+> [!warning]
+> The project's repeated delays exemplify why [[buildability]] and governance matter as much as engineering. Nepal has no shortage of storage concepts — it has a shortage of executed storage.
 
 ## Limitations & Controversies
 
@@ -164,13 +179,6 @@ major-works procurement.
 - **Procurement is not construction.** A letter of intent or bid-opening
   notice shows administrative progress but does not establish notice to
   proceed, mobilisation or physical completion.
-
-## Why It Matters
-
-If built, Budhigandaki would not just add generation — it would **change the economic character of Nepal's electricity system**. It addresses [[storage-deficit]], [[seasonal-mismatch]], and [[firm-power]] simultaneously. The revenue difference from shifting monsoon water to dry-season generation at higher prices makes storage an economic optimization instrument, not just infrastructure.
-
-> [!warning]
-> The project's repeated delays exemplify why [[buildability]] and governance matter as much as engineering. Nepal has no shortage of storage concepts — it has a shortage of executed storage.
 
 ## Map Assets
 

@@ -17,7 +17,7 @@ page_quality: brief
 
 ## Summary
 
-The register records missing public measures, why they matter and the next evidence required. It currently covers interruption and voltage quality, feeder hosting capacity, hourly demand, cooking adoption, batteries, reserves, ancillary services, dispatch and state of charge.
+The register records missing public measures, why they matter and the next evidence required. It currently covers interruption and voltage quality, feeder hosting capacity, hourly demand, cooking adoption, batteries, reserves, ancillary services, dispatch and state of charge, plus five plant-level hydropower performance gaps (per-plant generation for earlier fiscal years, IPP delivered energy, PPA terms, original COD targets and plant curtailment).
 
 ## What This Shows
 

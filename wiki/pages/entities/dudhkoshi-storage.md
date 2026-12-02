@@ -2,7 +2,7 @@
 title: Dudhkoshi Storage Hydroelectric Project
 type: entity
 created: 2026-04-14
-updated: 2026-07-10
+updated: 2026-12-02
 reviewed: 2026-11-04
 review_due: 2027-02-04
 as_of: 2026-07-10
@@ -128,6 +128,14 @@ establish them as firm milestones.
 | Construction start | Not established in current primary source |
 | Commercial operation | Not established in current primary source |
 
+<!-- generated:owner:start -->
+
+### Ownership
+
+- Owner / developer: NEA / Dudhkoshi Jalvidyut Company Limited
+
+<!-- generated:owner:end -->
+
 ## Current Status and Performance Provenance
 
 **As of 10 July 2026:** proposed / pre-construction. The project has a
@@ -151,7 +159,7 @@ milestones.
 | 5 Feb 2026 | AIIB published the proposed-project summary and financing envelope | [AIIB project summary](https://www.aiib.org/en/projects/details/2026/proposed/nepal-dudhkoshi-storage-hydroelectric-project.html) |
 | 2 Feb 2026 | DKJVCL issued the current market-sounding teaser | [Development teaser](https://dkjvcl.org.np/wp-content/uploads/2026/02/20260202-Teaser-for-Market-Sounding-Final-2.pdf) |
 
-## Active Blockers
+## Blockers & Risks
 
 | Blocker | Prevents | Current evidence |
 |---|---|---|

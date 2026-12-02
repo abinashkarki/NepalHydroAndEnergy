@@ -172,6 +172,24 @@ code, pre, .mono { font-family: var(--mono); }
 .maturity-verified-core { color: var(--warn); background: var(--warn-soft); border-color: var(--warn); }
 .maturity-working-page { color: var(--accent-strong); background: var(--accent-soft); border-color: var(--accent-line); }
 .maturity-registry-record { color: var(--warn); background: var(--surface-3); border-color: var(--warn); }
+.plant-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 7px;
+  border: 1px solid var(--accent-line);
+  border-radius: 999px;
+  font-family: var(--sans);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  color: var(--ink-soft);
+  background: var(--surface-2);
+}
+.plant-chip.plant-status-operating { color: var(--accent-strong); background: var(--accent-soft); }
+.plant-chip.plant-status-stalled,
+.plant-chip.plant-status-cancelled { color: var(--bad); background: var(--warn-soft); border-color: var(--warn); }
+.leaflet-popup-content .popup-chips { margin: 2px 0 6px; display: flex; flex-wrap: wrap; gap: 4px; }
 .freshness-alert { color: var(--bad); background: var(--warn-soft); border-color: var(--warn); }
 .wiki-caveat {
   display: grid;

@@ -2,7 +2,7 @@
 title: Khungri Solar Award (50 MW, Rolpa)
 type: entity
 created: 2026-04-23
-updated: 2026-05-13
+updated: 2026-12-02
 sources: [nea-solar-loi-2024]
 tags: [solar, khungri, rolpa, lumbini, tender, loi, ipp, substation, planned]
 generator: manual
@@ -17,18 +17,84 @@ Khungri is a **50 MW LoI-awarded solar project in Rolpa district**, selected in 
 
 **Khungri is a 50 MW LoI-awarded IPP solar project anchored to the Khungri grid node in Rolpa.** The page treats it as a planned tender award from NEA's 960 MW solar procurement round, not as an operating or confirmed hybrid project.
 
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Planned · **Plant class:** Solar
+
+**Provenance**
+
+- Solar record: NEA Notice of Intent to Award Solar Projects, Nov 11 2024 corrected Nov 12 2024; source [[nea-solar-loi-2024]]; as of 2024-11-12; confidence low-medium
+- Delivery check: NEA LoI establishes an award only; PPA, financing, construction and operation are not established.
+
+<!-- generated:status:end -->
+
 ## Specifications
 
-| Item | Value |
-|---|---|
-| **Capacity** | 50 MW |
-| **District** | Rolpa |
-| **Substation / grid-node anchor** | Khungri |
-| **Bidder** | Rapti Urja Pvt. Ltd. |
-| **Developer type** | IPP |
-| **Awarded tariff** | NPR 5.21/kWh |
-| **Procurement stage** | LoI-awarded / pre-PPA |
-| **Location precision** | District / substation anchor, not parcel coordinate |
+The table below is generated from `data/solar_project_specs.csv`; it carries every field that was in the earlier hand-written table (capacity, district, substation, bidder, developer type, tariff, stage and location precision).
+
+<!-- generated:specs:start -->
+
+### Registry specifications (generated)
+
+#### Capacity & output
+
+| Parameter | Value |
+|-----------|-------|
+| Capacity (DC) | 50 MWp |
+| Capacity | 50 MW |
+| Capacity basis | source-reported-mw-ac-dc-unspecified |
+| Generation basis | not-published-in-source |
+
+#### Commercial
+
+| Parameter | Value |
+|-----------|-------|
+| Tariff | 5.21 NPR/kWh |
+| Procurement stage | loi-awarded |
+| Bidder | Rapti Urja Pvt. Ltd. |
+
+#### Location & grid
+
+| Parameter | Value |
+|-----------|-------|
+| District | Rolpa |
+| Province | Lumbini |
+| Substation | Khungri |
+| Resource zone | C4 |
+| Siting archetype | substation-adjacent |
+| Location precision | District/substation anchor, not parcel coordinate |
+| Location basis | NEA LoI row geocoded to named district or substation anchor with jitter for display |
+
+#### Ownership
+
+| Parameter | Value |
+|-----------|-------|
+| Developer type | IPP |
+
+#### Record
+
+| Parameter | Value |
+|-----------|-------|
+| Status | planned |
+| Status as of | 2024-11-12 |
+| Source note | NEA Notice of Intent to Award Solar Projects, Nov 11 2024 corrected Nov 12 2024 |
+| Source | [[nea-solar-loi-2024]] |
+| Confidence | low-medium |
+| Verified on | 2026-07-19 |
+
+<!-- generated:specs:end -->
+
+<!-- generated:grid:start -->
+
+### Grid evacuation
+
+- Interconnection substation (name as given in the solar record): Khungri
+
+_Source: the solar project registry record; not matched to a row in the substation registry._
+
+<!-- generated:grid:end -->
 
 ## Why this project matters
 
@@ -67,3 +133,7 @@ If Khungri delivers successfully, it will show that the 960 MW tender can conver
 - [[nea-solar]] — programme parent
 - [[bidur-trishuli-solar-25mwp]] — precedent, if unintentional
 - [[data-solar-fleet-inventory]]
+
+## Sources
+
+- [[nea-solar-loi-2024]]

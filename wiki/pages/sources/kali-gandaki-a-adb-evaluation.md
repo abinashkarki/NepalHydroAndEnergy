@@ -2,7 +2,7 @@
 title: Kali Gandaki A — ADB Performance Evaluation & Wikipedia
 type: source
 created: 2026-04-20
-updated: 2026-05-11
+updated: 2026-12-02
 source_type: compilation
 source_author: Asian Development Bank Performance Evaluation Report; Wikipedia; Renewable Energy World
 source_date: 2024-06-01
@@ -25,8 +25,8 @@ operational history and the recent NEA rehabilitation tender.
 
 - Installed: **144 MW** (3 × 48 MW Toshiba Francis units)
 - Gross head: 115 m
-- Design annual energy: ~860 GWh
-- Average actual output: ~592 GWh/year since commissioning
+- Design annual energy: not stated in the ADB evaluation text; NEA gives 842 GWh ([[nea-annual-report-fy2025-26]], PDF p.25) and 842.6 GWh (PDF p.187)
+- Average output: ADB (27 Dec 2012) says "producing on average close to 592 gigawatt-hours/year since commissioning" and "averaging 600 GWh/year between 2002 and 2010"; this is an early-years average, not current output
 - Construction: 1997–2002; turbines commissioned Mar / Apr / May 2002
 - Total cost: USD 354.8 million (~NPR 50 billion at the time)
 - Funding: ADB + Japan Bank for International Cooperation
@@ -46,13 +46,12 @@ India-developed export projects like [[arun-3]] and [[upper-karnali]].
 
 - Current reservoir (pondage) operation strategy
 - Full seasonal generation shape
-- Detailed explanation of the >250 GWh gap between design energy
-  (~860 GWh) and average actual output (~592 GWh)
+- Output after about 2011: the ADB evaluation is dated 27 December 2012
 
 ## Limitations
 
 - **Compilation, not primary field data.** Combines ADB post-project evaluation, Wikipedia operational history, and Renewable Energy World reporting — different levels of rigor across sources.
-- **Design-vs-actual gap unresolved.** The >250 GWh/year shortfall between design (~860 GWh) and average actual output (~592 GWh) is documented but not diagnostically explained.
+- **No documented design-vs-actual gap.** Earlier wording here described a >250 GWh/year shortfall against ~860 GWh design. The ADB text (PPER, 27 Dec 2012, summary and para. 60) gives only the ~592 GWh and ~600 GWh (2002-2010) averages; it states no design energy and no shortfall. NEA's FY 2017/18-FY 2025/26 tables show 97-116% of its 842 GWh design.
 - **Rehabilitation snapshot only.** Covers the 2024 rehabilitation tender announcement but not the subsequent procurement, contractor selection, or scope finalization.
 
 ## See also

@@ -3981,6 +3981,158 @@
         "hydropower_operating",
         "hydropower_construction"
       ]
+    },
+    "devighat": {
+      "type": "entity",
+      "category": "project",
+      "features": [
+        {
+          "layer": "hydropower_points",
+          "match": {
+            "field": "project",
+            "value": "Devighat"
+          },
+          "primary": true
+        }
+      ],
+      "layers_on": [
+        "country_outline",
+        "tributaries",
+        "hydropower_operating"
+      ]
+    },
+    "gandak": {
+      "type": "entity",
+      "category": "project",
+      "features": [
+        {
+          "layer": "hydropower_points",
+          "match": {
+            "field": "project",
+            "value": "Gandak"
+          },
+          "primary": true
+        }
+      ],
+      "layers_on": [
+        "country_outline",
+        "tributaries",
+        "hydropower_operating"
+      ]
+    },
+    "modi-khola-nea": {
+      "type": "entity",
+      "category": "project",
+      "features": [
+        {
+          "layer": "hydropower_points",
+          "match": {
+            "field": "project",
+            "value": "Modi Khola"
+          },
+          "primary": true
+        }
+      ],
+      "layers_on": [
+        "country_outline",
+        "tributaries",
+        "hydropower_operating"
+      ]
+    },
+    "sunkoshi-nea": {
+      "type": "entity",
+      "category": "project",
+      "features": [
+        {
+          "layer": "hydropower_points",
+          "match": {
+            "field": "project",
+            "value": "Sun Koshi"
+          },
+          "primary": true
+        }
+      ],
+      "layers_on": [
+        "country_outline",
+        "tributaries",
+        "hydropower_operating"
+      ]
+    },
+    "puwa-khola": {
+      "type": "entity",
+      "category": "project",
+      "features": [
+        {
+          "layer": "hydropower_points",
+          "match": {
+            "field": "project",
+            "value": "Puwa"
+          },
+          "primary": true
+        }
+      ],
+      "layers_on": [
+        "country_outline",
+        "tributaries",
+        "hydropower_operating"
+      ]
+    },
+    "panauti": {
+      "type": "entity",
+      "category": "project",
+      "features": [
+        {
+          "layer": "hydropower_points",
+          "match": {
+            "field": "project",
+            "value": "Panauti"
+          },
+          "primary": true
+        }
+      ],
+      "layers_on": [
+        "country_outline",
+        "tributaries",
+        "hydropower_operating"
+      ]
+    },
+    "seti-pokhara": {
+      "type": "entity",
+      "category": "project",
+      "features": [
+        {
+          "layer": "hydropower_points",
+          "match": {
+            "field": "project",
+            "value": "Seti"
+          },
+          "primary": true
+        }
+      ],
+      "layers_on": [
+        "country_outline",
+        "tributaries",
+        "hydropower_operating"
+      ]
+    },
+    "fewa": {
+      "type": "entity",
+      "category": "project",
+      "features": [
+        {
+          "layer": "hydropower_points",
+          "match": {
+            "field": "project",
+            "value": "Phewa"
+          },
+          "primary": true
+        }
+      ],
+      "layers_on": [
+        "country_outline",
+        "tributaries",
+        "hydropower_operating"
+      ]
     }
   },
   "tours": {

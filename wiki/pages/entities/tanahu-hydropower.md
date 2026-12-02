@@ -2,7 +2,7 @@
 title: Tanahu Hydropower Project
 type: entity
 created: 2026-04-14
-updated: 2026-11-04
+updated: 2026-12-02
 generator: specs-refresh
 page_quality: analysis
 sources: [nea-annual-report-fy2025-26, adb-tanahu-project-documents-2026, tanahu-adb-status-2025, tanahu-progress-2026, nea-annual-report-fy2024-25, nea-transmission-annual-book-2077]
@@ -113,6 +113,14 @@ extrapolating a completion date from the headline percentage.
 | Appraisal completion estimate | 31 Dec 2020 |
 | ADB Loan 2990 closing | Original: 30 Jun 2021; revised: 30 Dec 2028 |
 
+<!-- generated:owner:start -->
+
+### Ownership
+
+- Owner / developer: NEA / Tanahu Hydropower Limited
+
+<!-- generated:owner:end -->
+
 ## Current Status
 
 **As of 30 July 2026:** under construction. The ADB project remains
@@ -137,7 +145,7 @@ or infer a commercial-operation date from it.
 | Aug 2026 | NEA FY 2025/26 annual report: about 78% complete across three construction packages |
 | Jan 2026 | ADB disclosed audited project financial statements for FY 2024/25 |
 
-## Active Blockers
+## Blockers & Risks
 
 | Blocker | Prevents | Monitoring basis |
 |---|---|---|

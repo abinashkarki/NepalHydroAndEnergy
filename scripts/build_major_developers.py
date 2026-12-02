@@ -30,8 +30,16 @@ SPECS = Path("data/project_specs.csv")
 OUTPUT = Path("data/major_developers_nepse.csv")
 LAST_UPDATED = "2026-11-24"
 
-# Only tickers confirmed against NEPSE/SEBON records belong here.
-VERIFIED_TICKERS: dict[str, str] = {}
+# Only tickers that appear in data/listed_hydro_companies.csv belong here (NEPSE "Hydro Power"
+# sector listing; secondary discovery source, see wiki/pages/data/data-listed-hydro-companies.md).
+VERIFIED_TICKERS: dict[str, str] = {
+    "upper-tamakoshi-hydropower": "UPPER",
+    "chilime-hydropower": "CHCL",
+    "butawal-power": "BPCL",
+    "peoples-hydropower": "PHCL",
+    "rasuwagadhi-hydropower": "RHPL",
+    "madhya-bhotekoshi-jalbidyut": "MBJC",
+}
 
 SUFFIXES = (
     "private limited", "pvt limited", "pvt ltd", "p ltd", "pvt", "limited", "ltd",

@@ -267,6 +267,22 @@ function resolveDerivedField(props, field) {
   return props ? props[field] : undefined;
 }
 
+const PLANT_CLASS_LABEL = {
+  "hydro-operating": "Hydro · operating", "hydro-pipeline": "Hydro · pipeline",
+  "storage-candidate": "Storage · candidate", "storage-operating": "Storage · operating",
+  umbrella: "Umbrella / cascade", solar: "Solar",
+};
+const PLANT_STATUS_LABEL = {
+  operating: "Operating", "under-construction": "Under construction", licensed: "Generation licence",
+  survey: "Survey / study", "pre-construction": "Pre-construction", stalled: "Stalled",
+  cancelled: "Cancelled", conceptual: "Conceptual", planned: "Planned",
+};
+// Plant class for layers whose features have no wiki page (fallback only).
+const LAYER_PLANT_CLASS = {
+  hydropower_operating: "hydro-operating", hydropower_construction: "hydro-pipeline",
+  hydropower_survey: "hydro-pipeline", storage_shortlist: "storage-candidate", solar_plants: "solar",
+};
+
 function popupHTML(props, popupFields, opts = {}) {
   const title = escapeHtml(props.label_title || props.name || props.project || props.short_label || props.label || props.display_name || props.id || "Feature");
   const rows = (popupFields || []).map((f) => {
@@ -301,7 +317,16 @@ function popupHTML(props, popupFields, opts = {}) {
   } else if (opts.allowDraft) {
     cta = `<span class="popup-no-page" title="This feature is available on the map but does not yet have a wiki page.">Map data only · no wiki page yet</span>`;
   }
-  return `<div class="popup-title">${title}</div>${rows}${cta}`;
+  const plant = opts.plant || {};
+  const chipBits = [];
+  if (PLANT_STATUS_LABEL[plant.plant_status]) {
+    chipBits.push(`<span class="plant-chip plant-status plant-status-${escapeHtml(plant.plant_status)}" title="Project status">${escapeHtml(PLANT_STATUS_LABEL[plant.plant_status])}</span>`);
+  }
+  if (PLANT_CLASS_LABEL[plant.plant_class]) {
+    chipBits.push(`<span class="plant-chip plant-class" title="Plant class">${escapeHtml(PLANT_CLASS_LABEL[plant.plant_class])}</span>`);
+  }
+  const chips = chipBits.length ? `<div class="popup-chips">${chipBits.join("")}</div>` : "";
+  return `<div class="popup-title">${title}</div>${chips}${rows}${cta}`;
 }
 
 function tooltipHTML(props, tooltipFields) {
@@ -620,6 +645,7 @@ class LayerManager {
     const pagesWithImages = this.options.pagesWithImages || new Set();
     const stubSlugs       = this.options.stubSlugs       || new Set();
     const pageQualityBySlug = this.options.pageQualityBySlug || {};
+    const plantMetaBySlug = this.options.plantMetaBySlug || {};
     const hydropowerSlugAliases = this.options.hydropowerSlugAliases || {};
     const knownSlugs = this.options.knownSlugs || new Set();
     const slugFor = (feat) => {
@@ -640,6 +666,8 @@ class LayerManager {
         const hasImages = slug && pagesWithImages.has(slug);
         const isStub    = slug && stubSlugs.has(slug);
         const pageQuality = slug ? (pageQualityBySlug[slug] || "") : "";
+        const plantMeta = (slug && plantMetaBySlug[slug]) || null;
+        const plantClass = (plantMeta && plantMeta.plant_class) || LAYER_PLANT_CLASS[key] || "";
         // Tier classes drive both visual differentiation AND the "narrated /
         // wiki / all" filter. Only apply them to layers that opt in via
         // `tiered: true` in the manifest — i.e., the raw registry layers.
@@ -648,6 +676,7 @@ class LayerManager {
         // them; they're hand-picked and the point of surfacing them as
         // separate layers is that they must always be visible.
         const classes = ["np-marker"];
+        if (plantClass) classes.push("np-pc-" + plantClass);
         if (def.tiered) {
           if (!slug)         classes.push("np-marker-orphan");
           else if (isStub)   classes.push("np-marker-stub");
@@ -715,6 +744,7 @@ class LayerManager {
             wikiSlug: slug,
             allowDraft: def.allow_draft,
             currentSlug: getCurrentSlug(),
+            plant: slug ? plantMetaBySlug[slug] : null,
           }),
           { maxWidth: 320, autoPanPaddingTopLeft: [40, 120], autoPanPaddingBottomRight: [40, 40] }
         );

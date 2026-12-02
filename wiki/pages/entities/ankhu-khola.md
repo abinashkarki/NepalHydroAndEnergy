@@ -2,7 +2,7 @@
 title: Ankhu Khola
 type: entity
 created: 2026-04-20
-updated: 2026-05-13
+updated: 2026-12-02
 sources: [sector-financial-analysis-triple-authority-2026]
 tags: [project, under-construction, rights-issue, bailout-pattern]
 images: []
@@ -17,6 +17,19 @@ Ankhu Khola Jalvidhyut Company Limited (AKJCL) is a 42.9 MW run-of-river hydropo
 ## Summary
 
 **Ankhu Khola is a 42.9 MW under-construction run-of-river hydropower project used here as a capital-market case study.** The page focuses on the project's rights-share issuance and debt-repayment pattern alongside its registry specifications.
+
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Under construction · **Plant class:** Hydro · pipeline
+
+**Provenance**
+
+- Project specs: DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), generation licence rec 184 (holder listed as Ankhu Hydropower Pvt. Ltd; 42.9 MW); company name, construction status and rights-issue history from page sector-financial-analysis-triple-authority-2026; as of 2026-12-01
+- DoED registry overlay: Generation licence; DoED table updated 2026-07-02; exact name match (high confidence). The two sources differ on status; the curated project-specs value is shown above
+
+<!-- generated:status:end -->
 
 ## The Bailout Pattern
 
@@ -41,13 +54,6 @@ Ankhu Khola sits alongside other projects in the rights-share bailout inventory 
 
 The pattern is consistent: pre-COD or immediately post-COD IPOs, followed by rights issues within 2–10 years, with proceeds directed at debt servicing rather than capacity expansion.
 
-## See Also
-
-- [[sector-financial-analysis-triple-authority-2026]]
-- [[ipo-hydropower-bailout]]
-- [[q-design-discharge]]
-
-
 <!-- generated:specs:start -->
 
 ## Specifications
@@ -63,6 +69,15 @@ The pattern is consistent: pre-COD or immediately post-COD IPOs, followed by rig
 
 <!-- generated:specs:end -->
 
+<!-- generated:owner:start -->
+
+### Ownership
+
+- Owner / developer: Ankhu Khola Jalvidhyut Company Ltd
+- NEPSE ticker: AKJCL
+
+<!-- generated:owner:end -->
+
 ## Limitations & Controversies
 
 The page is strongest on the rights-share and debt-repayment pattern documented in [[sector-financial-analysis-triple-authority-2026]]. It does not independently verify construction progress, hydrology, final project cost, COD timing, or the downstream cascade investment beyond the existing source set.
@@ -72,6 +87,12 @@ The page is strongest on the rights-share and debt-repayment pattern documented 
 - [[q-design-discharge]]
 - [[run-of-river-hydropower]]
 - [[buildability]]
+
+## Related
+
+- [[sector-financial-analysis-triple-authority-2026]]
+- [[ipo-hydropower-bailout]]
+- [[q-design-discharge]]
 
 ## Sources
 

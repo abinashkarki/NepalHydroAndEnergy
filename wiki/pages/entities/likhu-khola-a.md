@@ -2,7 +2,7 @@
 title: Likhu Khola 'A'
 type: entity
 created: 2026-04-20
-updated: 2026-11-24
+updated: 2026-12-02
 sources: [likhu-cascade-research-compilation, doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, operating, private-ipp, solukhumbu, koshi]
 images: []
@@ -12,13 +12,26 @@ page_quality: brief
 
 # Likhu Khola 'A'
 
-29.04 MW · operating · on the Likhu Khola · in Solukhumbu district. The **smallest plant in the Likhu Cascade** (213.44 MW combined across 4 plants) and the first MV Dugar project to commission.
-
-<!-- generated:specs:start -->
-
 ## Summary
 
-**Likhu Khola A is a 29.04 MW operating run-of-river hydropower project on the Likhu Khola in Solukhumbu district.** It is the smallest plant in the Likhu Cascade and the first MV Dugar–Mogha Energy project to commission, in February 2022. The page tracks it as a cascade-financial benchmark with a two-tier PPA structure, using the current CARE Nepal credit-rating source set.
+**Likhu Khola A is a 29.04 MW (NEA annex; the DoED register and project specs list 51 MW) operating run-of-river hydropower project on the Likhu Khola in Solukhumbu district.** It is the smallest plant in the Likhu Cascade and the first MV Dugar–Mogha Energy project to commission, in February 2022. The page tracks it as a cascade-financial benchmark with a two-tier PPA structure, using the current CARE Nepal credit-rating source set.
+
+29.04 MW · operating · on the Likhu Khola · in Solukhumbu district. The **smallest plant in the Likhu Cascade** (the four plants total 235.4 MW on the DoED capacities in the project specs, 210.9 MW on NEA's annex capacities) and the first MV Dugar project to commission.
+
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Operating · **Plant class:** Hydro · operating
+
+**Provenance**
+
+- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 148, COD 2078-10-25 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 179; type, debt/equity and lead bank from Likhu cascade research compilation (entity page); NEA appendix lists 29.04 MW; Sprint 2 (2026-11-25): contracted energy 150.00 MU at 58.96% PLF for 29.04 MW and PPA 4.80/8.40 NPR/kWh from CARE Ratings Nepal, Numbur Himalaya Hydropower Ltd bank-facility ratings reaffirmed (Mar 2025); as of 2026-11-25
+- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
+
+<!-- generated:status:end -->
+
+<!-- generated:specs:start -->
 
 ## Specifications
 
@@ -34,15 +47,25 @@ page_quality: brief
 
 <!-- generated:specs:end -->
 
-<!-- generated:sources:start -->
+<!-- generated:owner:start -->
 
-## Sources
+### Ownership
 
-- [[likhu-cascade-research-compilation|Likhu Cascade Research Compilation]]
-- [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
-- [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
+- Owner / developer: Numbur Himalaya Hydropower Ltd
 
-<!-- generated:sources:end -->
+<!-- generated:owner:end -->
+
+<!-- generated:grid:start -->
+
+### Grid evacuation
+
+| Substation | kV | Line / corridor | Basis | Source |
+|---|---|---|---|---|
+| New Khimti | — | New Khimti substation into the Khimti-Dhalkebar 220 kV line — [[khimti-dhalkebar-corridor]] | Stated in source | [[likhu-cascade-research-compilation]] (Key data extracted, Cascade bullet (all four plants share New Khimti evacuation)) |
+
+_Connection points last checked 2026-12-02. Only connections stated in a cited source are shown._
+
+<!-- generated:grid:end -->
 
 ## Specifications (CARE Nepal / DoED data)
 
@@ -140,15 +163,15 @@ vulnerabilities:
 - **Single corridor dependency:** all four cascade plants evacuate through the
   New Khimti substation into the Khimti–Dhalkebar 220 kV line. The same 100 MVA
   transformer that bottlenecked [[likhu-2]] at 60% PLF in FY 2023/24 constrained
-  the entire cascade. The late-2023 upgrade to 300 MVA resolved the immediate
-  crisis, but a single substation failure returns all four plants to
+  the entire cascade. The research compilation reports a late-2023 upgrade to 300 MVA that resolved the immediate
+  crisis (NEA FY 2025/26 does not confirm that date; see [[likhu-1]]), but a single substation failure returns all four plants to
   stranded-generation status. See [[buildability]] and [[stranded-generation]].
 
 ## Limitations & Controversies
 
 The current page is strongest on credit-rating and PPA-structure context from CARE Nepal disclosures. It does not independently verify final design parameters, construction-phase quality records, current operating performance month-by-month, or environmental/social compliance status beyond the existing source set. Hydrological interdependence with downstream cascade plants is noted but not quantified.
 
-## See also
+## Related
 
 - [[likhu-1]] — upstream 77 MW cascade leader with best PPA protection
 - [[likhu-2]] — downstream 55 MW plant, stranded generation case study
@@ -158,3 +181,13 @@ The current page is strongest on credit-rating and PPA-structure context from CA
 - [[stranded-generation]] — the grid evacuation bottleneck problem
 - [[koshi-basin]] — basin context
 - [[khimti-dhalkebar-corridor]] — the 220 kV backbone
+
+<!-- generated:sources:start -->
+
+## Sources
+
+- [[likhu-cascade-research-compilation|Likhu Cascade Research Compilation]]
+- [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
+- [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
+
+<!-- generated:sources:end -->

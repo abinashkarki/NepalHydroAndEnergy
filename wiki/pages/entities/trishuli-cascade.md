@@ -2,7 +2,7 @@
 title: Trishuli Cascade
 type: entity
 created: 2026-05-04
-updated: 2026-05-13
+updated: 2026-12-02
 sources: [nea-annual-report-fy2024-25]
 tags: [project, cascade, gandaki, trishuli]
 images: []
@@ -17,6 +17,18 @@ page_quality: brief
 Trishuli Cascade is a corridor overview page for operating, under-construction, and survey-stage hydropower projects along the Trishuli River.
 
 The Trishuli River is Nepal's most heavily developed hydropower corridor, benefiting from proximity to Kathmandu's load center and well-established transmission infrastructure. Starting from the original 1967 Trishuli plant, the corridor has accumulated layers of development across different licensing eras, sponsors, and ownership models (NEA-owned, subsidiary, and private IPP).
+
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Operating · **Plant class:** Umbrella / cascade
+
+**Provenance**
+
+- Project specs: Umbrella page (no capacity to avoid double counting): members trishuli, upper-trishuli-1, upper-trishuli-3a, upper-trishuli-3b, trishuli-galchhi, super-trishuli plus unlinked survey-stage projects (member table on page, source nea-annual-report-fy2024-25); as of 2026-12-01
+
+<!-- generated:status:end -->
 
 ## Plants in the Cascade
 
@@ -52,12 +64,7 @@ The Trishuli River is a tributary of the Narayani/Gandaki system (see [[gandaki-
 
 The cascade table combines projects at different evidence levels and status stages, so it should be treated as a corridor orientation page rather than a reconciled hydrology, licensing, or cumulative-impact assessment.
 
-## Sources
-
-- [[nea-annual-report-fy2024-25]]
-- [[kathmandupost-bhotekoshi-flood-hydropower-damage-2026]]
-- [[kathmandupost-bhotekoshi-flood-sitrep-ndrrma-2026]]
-## See also
+## Related
 
 - [[upper-trishuli-3a]]
 - [[upper-trishuli-3b]] — frequently confused with 3A
@@ -68,3 +75,9 @@ The cascade table combines projects at different evidence levels and status stag
 - [[gandaki-basin]]
 - [[chilime-trishuli-220kv-transmission-line]]
 - [[bhotekoshi-trishuli-flood-2026]]
+
+## Sources
+
+- [[nea-annual-report-fy2024-25]]
+- [[kathmandupost-bhotekoshi-flood-hydropower-damage-2026]]
+- [[kathmandupost-bhotekoshi-flood-sitrep-ndrrma-2026]]

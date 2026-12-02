@@ -2,7 +2,7 @@
 title: Uttarganga Storage Hydropower Project
 type: entity
 created: 2026-04-20
-updated: 2026-07-19
+updated: 2026-12-02
 sources: [nea-transmission-annual-book-2077, moewri-ipsdp-exec-summary-2025]
 tags: [project, top-capacity, survey, baglung]
 generator: manual
@@ -33,7 +33,7 @@ Uttarganga is an 828 MW storage hydropower project in Baglung promoted by NEA. I
 
 <!-- generated:specs:end -->
 
-## Why It Matters
+## Significance
 
 Uttarganga matters because it combines two properties that rarely overlap in Nepal's project stack: very large capacity and storage. Most top-10 capacity markers are survey-stage run-of-river or peaking run-of-river concepts. Uttarganga is a direct part of the [[storage-deficit]] question.
 
@@ -44,6 +44,18 @@ Its location in Gandaki Province also makes it a counterweight to the Karnali-he
 The current map layer treats Uttarganga as survey / study stage. NEA annual-book material provides official visual references for the project site and proposed reservoir area, but the wiki evidence set does not confirm physical construction.
 
 The IPSDP milestone ladder groups **Uttarganga STO** in the **2031-2035** project window. That is the best planning-window anchor currently in the wiki.
+
+<!-- generated:status:start -->
+
+### Data (generated)
+
+**Status:** Survey / study · **Plant class:** Hydro · pipeline
+
+**Provenance**
+
+- DoED registry overlay: Generation-licence application; DoED table updated 2026-07-02; exact name match (high confidence)
+
+<!-- generated:status:end -->
 
 ## Map Interpretation
 
@@ -61,14 +73,14 @@ The page documents Uttarganga as a storage candidate with official visual refere
 
 The official annual-book record described in [[nea-transmission-annual-book-2077]] includes project-site and proposed-reservoir visuals. Those project-specific visual assets are not bundled with this public wiki release, so this page does not reproduce them.
 
-## Sources
-
-- [[nea-transmission-annual-book-2077]]
-- [[moewri-ipsdp-exec-summary-2025]]
-
-## See also
+## Related
 
 - [[buildability]]
 - [[storage-deficit]]
 - [[data-ipsdp-milestone-ladder-2022-2040]]
 - [[data-layer-top-10-capacity-projects]]
+
+## Sources
+
+- [[nea-transmission-annual-book-2077]]
+- [[moewri-ipsdp-exec-summary-2025]]

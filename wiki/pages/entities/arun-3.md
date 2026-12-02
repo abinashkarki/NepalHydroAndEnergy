@@ -2,7 +2,7 @@
 title: Arun 3
 type: entity
 created: 2026-04-20
-updated: 2026-07-10
+updated: 2026-12-02
 reviewed: 2026-11-04
 review_due: 2027-02-04
 as_of: 2026-07-10
@@ -93,6 +93,14 @@ requires separate dated milestones for the generating works and the
 | Completion | Not stated as a single current comparable figure |
 | COD target | FY 2028/29 Q3 in SJVN's May 2026 investor presentation; an announced expectation, not a firm forecast |
 
+<!-- generated:owner:start -->
+
+### Ownership
+
+- Owner / developer: SJVN Arun-3 Power Development Company
+
+<!-- generated:owner:end -->
+
 ## Current Status and Performance Provenance
 
 **As of 10 July 2026:** under construction. SJVN recorded a management
@@ -115,7 +123,7 @@ project-wide progress denominator.
 | May 2026 | SJVN's investor presentation listed FY 2028/29 Q3 as the expected commissioning schedule, superseding the earlier FY 2027/28 expectation |
 | 10 Jul 2026 | Structured record changed from a stale single percentage/COD to component-aware monitoring |
 
-## Active Blockers
+## Blockers & Risks
 
 | Blocker | Prevents | Monitoring requirement |
 |---|---|---|
@@ -180,7 +188,7 @@ headrace, surge shaft, powerhouse and tailrace alignment.
 
 Source: [SAPDC monthly progress report up to 28 February 2023 (PDF)](https://www.sapdc.com.np/public/uploads/doc/mpr-february-2023-640eb396c8a6d.pdf)
 
-## See also
+## Related
 
 - [[koshi-basin]]
 - [[upper-tamakoshi]]

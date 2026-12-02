@@ -2,32 +2,125 @@
 title: "Dharamnagar Solar Farm Project - II Kapilbastu"
 type: entity
 created: 2026-05-07
-updated: 2026-05-07
-sources: [doed-solar-power-plants-table]
+updated: 2026-12-02
+sources: [doed-solar-power-plants-table, nea-annual-report-fy2025-26]
 tags: [solar, operating, grid-tied, kapilbastu]
-generator: auto-stub
-page_quality: record
+generator: specs-refresh
+page_quality: brief
 ---
 
 # Dharamnagar Solar Farm Project - II Kapilbastu
 
-Registry-backed operating solar project from the DoED solar power-plant table.
+## Summary
+
+**Dharamnagar Solar Farm II is a 15 MW operating IPP solar plant in Kapilvastu, Lumbini, owned by Pashupati Renewables, and the largest IPP solar plant in NEA's FY 2025/26 list; NEA lists commercial operation on 11 June 2025, about 19 months after its PPA.** It follows the 10 MW [[dharamnagar-solar]] by the same company, which has the same PPA date and entered operation about two months earlier. The two together are 25 MW, about 19% of the 129.94 MW of IPP solar in NEA's FY 2025/26 list. The repo has no generation record for either plant.
+
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Operating · **Plant class:** Solar
+
+**Provenance**
+
+- Solar record: DoED Power Plants :: Solar table, updated Jan 9 2026; source [[doed-solar-power-plants-table]]; as of 2026-01-09; confidence high
+- Delivery check: Listed as operating in the DoED source snapshot; no plant-output series is included.
+
+<!-- generated:status:end -->
+
+<!-- generated:specs:start -->
 
 ## Specifications
 
-| Item | Value |
-|---|---|
-| **Capacity** | 15 MWp |
-| **Status** | Operating / commissioned |
-| **District** | Kapilbastu |
-| **Owner** | Pashupati Renewables Private Limited |
-| **Developer type** | IPP |
-| **Location precision** | DoED coordinate midpoint |
-| **Location basis** | DoED operating solar table coordinate midpoint |
-| **Source** | [[doed-solar-power-plants-table]] |
+### Capacity & output
+
+| Parameter | Value |
+|-----------|-------|
+| Capacity (DC) | 15 MWp |
+| Capacity | 15 MW |
+| Capacity basis | source-reported-mw-ac-dc-unspecified |
+| Generation basis | not-published-in-source |
+
+### Commercial
+
+| Parameter | Value |
+|-----------|-------|
+| Procurement stage | commissioned |
+
+### Location & grid
+
+| Parameter | Value |
+|-----------|-------|
+| District | Kapilbastu |
+| Province | Lumbini |
+| Resource zone | B1 |
+| Siting archetype | unknown |
+| Location precision | DoED coordinate midpoint |
+| Location basis | DoED operating solar table coordinate midpoint |
+
+### Ownership
+
+| Parameter | Value |
+|-----------|-------|
+| Owner | Pashupati Renewables Private Limited |
+| Developer type | IPP |
+
+### Record
+
+| Parameter | Value |
+|-----------|-------|
+| Status | operating |
+| Status as of | 2026-01-09 |
+| Source note | DoED Power Plants :: Solar table, updated Jan 9 2026 |
+| Source | [[doed-solar-power-plants-table]] |
+| Confidence | high |
+| Verified on | 2026-07-19 |
+
+<!-- generated:specs:end -->
+
+<!-- generated:owner:start -->
+
+### Ownership
+
+- Owner / developer: Pashupati Renewables Private Limited (IPP)
+
+<!-- generated:owner:end -->
+
+## Performance / Timeline
+
+| Date | Event | Source |
+|---|---|---|
+| 26 Nov 2023 (2080-08-10 BS) | PPA signed with NEA (same date as phase I) | [[nea-annual-report-fy2025-26]] (Appendix, solar IPP table, printed pp. 181-182) |
+| 11 Jun 2025 (2082-02-28 BS) | Commercial operation | [[nea-annual-report-fy2025-26]] (Appendix, solar IPP table, printed pp. 181-182) |
+
+PPA to commercial operation took about 19 months. At 15 MW it is the largest IPP solar entry in NEA's list; only NEA's own 25 MW plant at Bidur is larger ([[bidur-trishuli-solar-25mwp]]).
+
+## Significance
+
+The plant adds to the Kapilvastu cluster, the district with the most awarded capacity in the 960 MW tender (115 MW). Run-of-river hydro, which dominates Nepal's fleet, produces least in the dry winter months when a Terai solar plant's daytime output is strongest, so the plant helps the dry-season daytime gap described in [[seasonal-mismatch]] and [[solar-hydro-complementarity]]. That help is limited: solar output ends at sunset, before the winter evening demand peak, and the repo holds no generation series for this plant, so its actual dry-season contribution has not been measured here. Its PPA falls in FY 2080/81, when wiki tariff pages list IPP solar tariffs at NPR 5.94 to 6.50 per kWh, above the capacity-weighted NPR 5.43 awarded later in the 960 MW tender ([[nea-solar-loi-2024]]).
+
+## Limitations & Controversies
+
+**Capacity basis.** The registry does not say whether 'MW' and 'MWp' are AC or DC (its capacity basis is "source-reported-mw-ac-dc-unspecified"), and NEA lists installed capacity in kW. Both give the same figure, but neither confirms a DC rating.
+
+**Tariff.** The DoED table does not publish the plant's tariff, and the repo has no plant-specific PPA tariff. The wiki's round-level tariff pages disagree slightly on the 2023 IPP round: [[solar-lcoe-crossover]] gives NPR 5.94 to 6.50 per kWh and [[data-solar-hydro-lcoe]] gives 6.40 to 6.50.
+
+**Missing.** Generation, availability, evacuation substation (blank in the registry row) and land details.
+
 
 ## Related
 
 - [[data-solar-fleet-inventory]]
 - [[data-layer-solar-plants-nea-awards]]
 - [[nea-solar]]
+- [[solar-hydro-complementarity]]
+- [[seasonal-mismatch]]
+- [[solar-lcoe-crossover]]
+
+<!-- generated:sources:start -->
+
+## Sources
+
+- [[doed-solar-power-plants-table|DoED Power Plants: Solar Table]]
+
+<!-- generated:sources:end -->

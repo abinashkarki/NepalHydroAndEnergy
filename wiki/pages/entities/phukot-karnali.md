@@ -2,7 +2,7 @@
 title: Phukot Karnali
 type: entity
 created: 2026-04-20
-updated: 2026-11-25
+updated: 2026-12-02
 generator: specs-refresh
 page_quality: analysis
 sources: [nea-transmission-annual-book-2077, jica-ipsdp-main-report-vol2, moewri-ipsdp-exec-summary-2025]
@@ -73,17 +73,20 @@ Phukot Karnali is a 426-480 MW peaking run-of-river project on the Karnali in Ka
 
 <!-- generated:specs:end -->
 
-<!-- generated:sources:start -->
+<!-- generated:owner:start -->
 
-## Sources
+### Ownership
 
-- [[nea-transmission-annual-book-2077|NEA Transmission Annual Book 2077]]
-- [[jica-ipsdp-main-report-vol2|JICA IPSDP Final Report Annexes (Vol. 2)]]
-- [[moewri-ipsdp-exec-summary-2025|MoEWRI IPSDP Executive Summary]]
+- Owner / developer: Vidhyut Utpadan Company Limited
 
-<!-- generated:sources:end -->
+Other plants owned by this company:
 
-## Why It Matters
+- [[mugu-karnali-storage]] — 1902 MW, pre-construction
+- [[kimathanka-arun]] — 450 MW, survey / study
+
+<!-- generated:owner:end -->
+
+## Significance
 
 Phukot is a medium-large Karnali project, not a mega-reservoir like [[mugu-karnali-storage]]. That makes it strategically different: it is big enough to matter for the western generation stack, but small enough that its buildability, access, and evacuation questions are less extreme than the very largest Karnali schemes.
 
@@ -120,7 +123,7 @@ It also matters for the [[claim-mw-not-equal-value]] argument. A 426-480 MW Karn
 - VUCL PKHEP status report and current project registry
 - VUCL project-status PDF: [Phukot Karnali Project Status](https://www.vucl.org/source/Phukot%20Karnali%20PROR%20Project%20Status.pdf)
 
-## See also
+## Related
 
 - [[karnali-basin]]
 - [[stranded-generation]]
@@ -128,3 +131,13 @@ It also matters for the [[claim-mw-not-equal-value]] argument. A 426-480 MW Karn
 - [[data-ipsdp-milestone-ladder-2022-2040]]
 - [[data-layer-priority-watchlist]]
 - [[data-layer-top-10-capacity-projects]]
+
+<!-- generated:sources:start -->
+
+## Sources
+
+- [[nea-transmission-annual-book-2077|NEA Transmission Annual Book 2077]]
+- [[jica-ipsdp-main-report-vol2|JICA IPSDP Final Report Annexes (Vol. 2)]]
+- [[moewri-ipsdp-exec-summary-2025|MoEWRI IPSDP Executive Summary]]
+
+<!-- generated:sources:end -->

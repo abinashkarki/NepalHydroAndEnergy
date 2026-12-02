@@ -2,7 +2,7 @@
 title: Chainpur Seti
 type: entity
 created: 2026-04-20
-updated: 2026-11-24
+updated: 2026-12-02
 sources: [nea-transmission-annual-book-2077, doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, pre-construction, karnali, bajhang]
 images:
@@ -28,6 +28,19 @@ page_quality: record
 </figure>
 
 210 MW · pre-construction (NEA FY 2025/26 project report) · on the Seti Khola · in Bajhang district.
+
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Pre-construction · **Plant class:** Hydro · pipeline
+
+**Provenance**
+
+- Project specs: NEA Annual Report FY 2025/26 (Chainpur Seti section, PDF p.122); DoED register; Sprint 2 (2026-11-25): indicative term sheet with HIDCL (lead bank) and Sanima Bank (co-lead) for a commercial-lender consortium from NEA Annual Report FY 2025/26, Business Development Directorate Chainpur Seti section p. 113; as of 2026-11-25
+- DoED registry overlay: Generation licence; DoED table updated 2026-07-02; exact name match (high confidence). The two sources differ on status; the curated project-specs value is shown above
+
+<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -60,15 +73,37 @@ page_quality: record
 
 <!-- generated:specs:end -->
 
-<!-- generated:sources:start -->
+<!-- generated:owner:start -->
 
-## Sources
+### Ownership
 
-- [[nea-transmission-annual-book-2077|NEA Transmission Annual Book 2077]]
-- [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
-- [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
+- Owner / developer: Chainpur Seti Jalbidhyut Company Limited (NEA subsidiary)
 
-<!-- generated:sources:end -->
+<!-- generated:owner:end -->
+
+<!-- generated:timeline:start -->
+
+## Performance / Timeline
+
+### Timeline
+
+| Date | Event | Status after | Source | Confidence |
+|---|---|---|---|---|
+| 2026-07-16 (BS 2083-03-32) | **Indicative term sheet with HIDCL-led lender consortium** (financing) — CJCL entered an indicative term sheet with HIDCL (lead) and Sanima Bank (co-lead); credit rating and due-diligence appraisal are underway. Generation licence, EIA approval and grid connection agreement are already in place. | pre-construction | [NEA Annual Report FY 2025/26 (A Year in Review)](https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf) | high |
+
+_Events last verified 2026-11-25._
+
+<!-- generated:timeline:end -->
+
+<!-- generated:blockers:start -->
+
+## Blockers & Risks
+
+| Category | Status | Blocked milestone | Detail | Last verified | Source |
+|---|---|---|---|---|---|
+| finance | active | Financial close | Financing remains under due diligence with an HIDCL- and Sanima-led consortium on an indicative term sheet; financial close is not yet achieved. | 2026-07-16 | [NEA Annual Report FY 2025/26 (A Year in Review)](https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf) |
+
+<!-- generated:blockers:end -->
 
 ## Notes
 
@@ -78,7 +113,17 @@ page_quality: record
 > where public sources are strong enough; the specification table is
 > maintained from the registry.
 
-## See also
+## Related
 
 - [[karnali-basin]]
 - [[buildability]]
+
+<!-- generated:sources:start -->
+
+## Sources
+
+- [[nea-transmission-annual-book-2077|NEA Transmission Annual Book 2077]]
+- [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
+- [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
+
+<!-- generated:sources:end -->

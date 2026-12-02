@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="generator" content="scripts/build_wiki_site.js" />
   <title>Listed Hydropower Performance (Starter) · Nepal Energy Wiki</title>
-  <meta name="description" content="A strictly sourced starter table of delivered energy against design energy for public hydropower companies. It currently covers two NEA-linked companies (five…" />
+  <meta name="description" content="A strictly sourced table of delivered energy against design or contract energy and company financial results for listed hydropower companies. It now covers six…" />
   <meta name="robots" content="index,follow,max-image-preview:large" />
   <link rel="canonical" href="https://transparentgov.ai/wiki/data-nepse-hydro-performance/" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="Nepal Energy Wiki" />
   <meta property="og:title" content="Listed Hydropower Performance (Starter) · Nepal Energy Wiki" />
-  <meta property="og:description" content="A strictly sourced starter table of delivered energy against design energy for public hydropower companies. It currently covers two NEA-linked companies (five…" />
+  <meta property="og:description" content="A strictly sourced table of delivered energy against design or contract energy and company financial results for listed hydropower companies. It now covers six…" />
   <meta property="og:url" content="https://transparentgov.ai/wiki/data-nepse-hydro-performance/" />
   <meta name="twitter:card" content="summary" />
   <script>try{var t=localStorage.getItem("np-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
@@ -19,7 +19,7 @@
   <link rel="stylesheet" href="/wiki/assets/site/wiki.css" />
   <script src="/wiki/assets/site/theme.js" defer></script>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b6b57'/%3E%3C/svg%3E" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://transparentgov.ai/wiki/data-nepse-hydro-performance/#article","headline":"Listed Hydropower Performance (Starter)","name":"Listed Hydropower Performance (Starter)","description":"A strictly sourced starter table of delivered energy against design energy for public hydropower companies. It currently covers two NEA-linked companies (five…","url":"https://transparentgov.ai/wiki/data-nepse-hydro-performance/","datePublished":"2026-11-25","dateModified":"2026-11-25","publisher":{"@type":"Organization","name":"TransparentGov","url":"https://transparentgov.ai/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Nepal Energy Wiki","item":"https://transparentgov.ai/wiki/"},{"@type":"ListItem","position":2,"name":"Data","item":"https://transparentgov.ai/wiki/#data"},{"@type":"ListItem","position":3,"name":"Listed Hydropower Performance (Starter)","item":"https://transparentgov.ai/wiki/data-nepse-hydro-performance/"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://transparentgov.ai/wiki/data-nepse-hydro-performance/#article","headline":"Listed Hydropower Performance (Starter)","name":"Listed Hydropower Performance (Starter)","description":"A strictly sourced table of delivered energy against design or contract energy and company financial results for listed hydropower companies. It now covers six…","url":"https://transparentgov.ai/wiki/data-nepse-hydro-performance/","datePublished":"2026-11-25","dateModified":"2026-12-01","publisher":{"@type":"Organization","name":"TransparentGov","url":"https://transparentgov.ai/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Nepal Energy Wiki","item":"https://transparentgov.ai/wiki/"},{"@type":"ListItem","position":2,"name":"Data","item":"https://transparentgov.ai/wiki/#data"},{"@type":"ListItem","position":3,"name":"Listed Hydropower Performance (Starter)","item":"https://transparentgov.ai/wiki/data-nepse-hydro-performance/"}]}]}</script>
 </head>
 <body>
 <header class="site-header">
@@ -41,93 +41,374 @@
   <article>
     <header class="page-head">
       <h1>Listed Hydropower Performance (Starter)</h1>
-      <p class="dek">A strictly sourced starter table of delivered energy against design energy for public hydropower companies. It currently covers two NEA-linked companies (five company-years) and lists what is still missing for the rest of the listed sector.</p>
-      <dl class="facts"><div><dt>Page status</dt><dd>Working page</dd></div><div><dt>Updated</dt><dd>2026-11-25</dd></div><div><dt>Last reviewed</dt><dd>2026-11-25</dd></div><div><dt>Review due</dt><dd>2027-02-25</dd></div></dl>
+      <p class="dek">A strictly sourced table of delivered energy against design or contract energy and company financial results for listed hydropower companies. It now covers six companies and 13 company-years, each row labelled with a confidence tier (audited, regulator or unaudited-quarterly).</p>
+      <dl class="facts"><div><dt>Page status</dt><dd>Working page</dd></div><div><dt>Updated</dt><dd>2026-12-01</dd></div><div><dt>Last reviewed</dt><dd>2026-12-01</dd></div><div><dt>Review due</dt><dd>2027-03-01</dd></div></dl>
       <p class="page-actions"><a href="/wiki/explorer/?page=data-nepse-hydro-performance">Open in the interactive explorer and map</a></p>
     </header>
-    <aside class="callout callout-warning"><div class="callout-label">Caveat</div><div class="callout-body"><p>This is a two-company sample, not a sector census. Company-year rows appear only where NEA&#39;s annual report or a company filing states the figure. Net profit and total debt are blank because no primary annual figure was located on disk.</p></div></aside>
+    <aside class="callout callout-warning"><div class="callout-label">Caveat</div><div class="callout-body"><p>This is a six-company sample of the pilot 15, not a sector census. Rows appear only where an annual report, quarterly report or NEA report states the figure; blanks mean the figure was not found.</p></div></aside>
     <div class="prose"><h2>Summary</h2>
-<p><a href="../../../data/nepse_hydro_performance.csv">nepse_hydro_performance.csv</a> records how much energy public hydropower companies actually delivered compared with their design or contracted energy, together with financial results where a primary document states them. NEA&#39;s annual report gives design energy for every project but does not itemise actual output for independent power producers, so company disclosures are needed to fill the gap.</p>
-<p>The starter covers <strong>two companies and five company-years</strong>. Every value carries a page-level locator.</p>
+<p><a href="../../../data/nepse_hydro_performance.csv">nepse_hydro_performance.csv</a> records how much energy listed hydropower companies delivered compared with design or contract energy, together with financial results, where a primary document states them. NEA&#39;s annual report gives design energy for every project but does not itemise actual output for independent power producers, so company disclosures fill the gap.</p>
+<p>Coverage is <strong>33 company-years for 15 pilot companies</strong>. By tier: 6 audited (Api Power 2, Butwal Power 2, Chilime 2), 4 unaudited-quarterly (Sanima Mai, Sahas Urja), 5 regulator (Upper Tamakoshi 4, Middle Bhotekoshi 1) and 18 secondary. Upper Tamakoshi FY 2079/80-2080/81 financial columns are from UTKHPL audited statements and its FY 2081/82-2082/83 columns and the Middle Bhotekoshi FY 2082/83 financial columns are mirrored, as the row notes say. The secondary rows are the final-quarter FY 2082/83 filings and their year-end comparatives as reproduced by an aggregator (<a href="/wiki/nepse-q4-fy2082-83-filing-mirrors/">NEPSE Final-Quarter Filings FY 2082/83, via NEPSE Trading Mirrors</a>), for Chilime, Sanjen, Rasuwagadhi, Middle Bhotekoshi, Arun Valley, Ridi, Barun, National Hydro, Khanikhola and Himalayan Power Partner. Secondary rows should be replaced by audited annual reports as the companies publish them.</p>
 <h2>What This Shows</h2>
 <div class="table-wrap"><table>
 <thead>
 <tr>
 <th>Company</th>
-<th>Fiscal year</th>
-<th align="right">Design / contracted GWh</th>
-<th align="right">Delivered GWh</th>
-<th align="right">Delivered vs. design</th>
-<th align="right">Electricity revenue</th>
+<th>FY</th>
+<th align="right">Delivered vs design or contract</th>
+<th align="right">Revenue (NPR m)</th>
+<th align="right">Net profit (NPR m)</th>
+<th align="right">EPS</th>
+<th>Tier</th>
 </tr>
 </thead>
 <tbody><tr>
-<td>Upper Tamakoshi Hydropower Ltd, <a href="/wiki/upper-tamakoshi/">Upper Tamakoshi</a> (456 MW)</td>
+<td>Upper Tamakoshi Hydropower, <a href="/wiki/upper-tamakoshi/">Upper Tamakoshi</a></td>
 <td>2079/80</td>
-<td align="right">2,281</td>
-<td align="right">1,945.83</td>
 <td align="right">85.3%</td>
 <td align="right">—</td>
+<td align="right">—</td>
+<td align="right">—</td>
+<td>regulator</td>
 </tr>
 <tr>
 <td></td>
 <td>2080/81</td>
-<td align="right">2,281</td>
-<td align="right">2,058.37</td>
 <td align="right">90.2%</td>
-<td align="right">NPR 8,679 m</td>
+<td align="right">8,679</td>
+<td align="right">—</td>
+<td align="right">—</td>
+<td>regulator</td>
 </tr>
 <tr>
 <td></td>
 <td>2081/82</td>
-<td align="right">2,281</td>
-<td align="right">1,527.77</td>
 <td align="right">67.0%</td>
 <td align="right">—</td>
+<td align="right">—</td>
+<td align="right">—</td>
+<td>regulator</td>
 </tr>
 <tr>
 <td></td>
 <td>2082/83</td>
-<td align="right">2,281</td>
-<td align="right">2,388.02</td>
 <td align="right">104.7%</td>
-<td align="right">≈ NPR 10,660 m</td>
+<td align="right">≈ 10,660</td>
+<td align="right">—</td>
+<td align="right">—</td>
+<td>regulator</td>
 </tr>
 <tr>
-<td>Madhya Bhotekoshi Jalavidhyut Co., <a href="/wiki/madhya-bhotekoshi/">Madhya Bhotekoshi</a> (102 MW)</td>
-<td>2082/83 (from COD, 6 Oct 2025)</td>
-<td align="right">not printed</td>
-<td align="right">&gt; 413.75</td>
-<td align="right">103.24% of deemed target</td>
+<td>Madhya Bhotekoshi Jalavidhyut, <a href="/wiki/madhya-bhotekoshi/">Madhya Bhotekoshi</a></td>
+<td>2082/83 (from COD)</td>
+<td align="right">&gt; 103.2% of deemed target</td>
 <td align="right">—</td>
+<td align="right">—</td>
+<td align="right">—</td>
+<td>regulator</td>
+</tr>
+<tr>
+<td>Api Power, <a href="/wiki/upper-chameliya/">Upper Chameliya</a> (40 MW plant)</td>
+<td>2082/83</td>
+<td align="right">75.97% of contract energy</td>
+<td align="right">1,766.56</td>
+<td align="right">901.31</td>
+<td align="right">14.13</td>
+<td>audited</td>
+</tr>
+<tr>
+<td></td>
+<td>2081/82</td>
+<td align="right">—</td>
+<td align="right">1,650.10</td>
+<td align="right">334.71</td>
+<td align="right">5.25</td>
+<td>audited</td>
+</tr>
+<tr>
+<td>Butwal Power</td>
+<td>2081/82</td>
+<td align="right">—</td>
+<td align="right">733.79</td>
+<td align="right">217.34</td>
+<td align="right">6.38</td>
+<td>audited</td>
+</tr>
+<tr>
+<td></td>
+<td>2080/81</td>
+<td align="right">—</td>
+<td align="right">693.64</td>
+<td align="right">193.99</td>
+<td align="right">5.69</td>
+<td>audited</td>
+</tr>
+<tr>
+<td>Sanima Mai, <a href="/wiki/mai/">Mai</a></td>
+<td>2082/83</td>
+<td align="right">—</td>
+<td align="right">512.74</td>
+<td align="right">293.45</td>
+<td align="right">7.85</td>
+<td>unaudited-quarterly</td>
+</tr>
+<tr>
+<td></td>
+<td>2081/82</td>
+<td align="right">—</td>
+<td align="right">684.80</td>
+<td align="right">320.42</td>
+<td align="right">8.57</td>
+<td>unaudited-quarterly</td>
+</tr>
+<tr>
+<td>Sahas Urja, <a href="/wiki/sahas-urja/">Sahas Urja — Solu Khola (Dudh Koshi) Hydroelectric Project</a></td>
+<td>2082/83</td>
+<td align="right">—</td>
+<td align="right">2,844.53</td>
+<td align="right">1,359.16</td>
+<td align="right">29.72</td>
+<td>unaudited-quarterly</td>
+</tr>
+<tr>
+<td></td>
+<td>2081/82</td>
+<td align="right">—</td>
+<td align="right">2,648.17</td>
+<td align="right">895.13</td>
+<td align="right">23.68 (computed)</td>
+<td>unaudited-quarterly</td>
+</tr>
+<tr>
+<td>Chilime (standalone)</td>
+<td>2082/83</td>
+<td align="right">—</td>
+<td align="right">1,167.63</td>
+<td align="right">720.06</td>
+<td align="right">7.59</td>
+<td>secondary</td>
+</tr>
+<tr>
+<td></td>
+<td>2081/82</td>
+<td align="right">—</td>
+<td align="right">1,125.71</td>
+<td align="right">676.52</td>
+<td align="right">7.70</td>
+<td>audited</td>
+</tr>
+<tr>
+<td></td>
+<td>2080/81</td>
+<td align="right">—</td>
+<td align="right">1,115.92</td>
+<td align="right">678.55</td>
+<td align="right">8.50</td>
+<td>audited</td>
+</tr>
+<tr>
+<td>Sanjen Jalavidhyut</td>
+<td>2082/83</td>
+<td align="right">—</td>
+<td align="right">1,641.57</td>
+<td align="right">81.98</td>
+<td align="right">2.25</td>
+<td>secondary</td>
+</tr>
+<tr>
+<td></td>
+<td>2081/82</td>
+<td align="right">—</td>
+<td align="right">878.45</td>
+<td align="right">-278.94</td>
+<td align="right">-7.63</td>
+<td>secondary</td>
+</tr>
+<tr>
+<td>Rasuwagadhi Hydropower</td>
+<td>2082/83</td>
+<td align="right">—</td>
+<td align="right">1,266.67</td>
+<td align="right">-1,445.89</td>
+<td align="right">-21.13</td>
+<td>secondary</td>
+</tr>
+<tr>
+<td></td>
+<td>2081/82</td>
+<td align="right">—</td>
+<td align="right">1,147.76</td>
+<td align="right">-429.54</td>
+<td align="right">—</td>
+<td>secondary</td>
+</tr>
+<tr>
+<td>Middle Bhotekoshi (financials)</td>
+<td>2082/83</td>
+<td align="right">—</td>
+<td align="right">2,144.67</td>
+<td align="right">169.58</td>
+<td align="right">2.83</td>
+<td>secondary</td>
+</tr>
+<tr>
+<td></td>
+<td>2081/82</td>
+<td align="right">—</td>
+<td align="right">—</td>
+<td align="right">-41.70</td>
+<td align="right">—</td>
+<td>secondary</td>
+</tr>
+<tr>
+<td>Arun Valley</td>
+<td>2082/83</td>
+<td align="right">—</td>
+<td align="right">—</td>
+<td align="right">137.9</td>
+<td align="right">3.41</td>
+<td>secondary</td>
+</tr>
+<tr>
+<td></td>
+<td>2081/82</td>
+<td align="right">—</td>
+<td align="right">—</td>
+<td align="right">448.1</td>
+<td align="right">11.65</td>
+<td>secondary</td>
+</tr>
+<tr>
+<td>Ridi Power</td>
+<td>2082/83</td>
+<td align="right">—</td>
+<td align="right">—</td>
+<td align="right">47.3</td>
+<td align="right">2.04</td>
+<td>secondary</td>
+</tr>
+<tr>
+<td></td>
+<td>2081/82</td>
+<td align="right">—</td>
+<td align="right">355.75</td>
+<td align="right">106.81</td>
+<td align="right">4.60</td>
+<td>secondary</td>
+</tr>
+<tr>
+<td>Barun Hydropower</td>
+<td>2082/83</td>
+<td align="right">—</td>
+<td align="right">109.24</td>
+<td align="right">23.37</td>
+<td align="right">2.08</td>
+<td>secondary</td>
+</tr>
+<tr>
+<td></td>
+<td>2081/82</td>
+<td align="right">—</td>
+<td align="right">97.02</td>
+<td align="right">19.86</td>
+<td align="right">—</td>
+<td>secondary</td>
+</tr>
+<tr>
+<td>National Hydro Power</td>
+<td>2082/83</td>
+<td align="right">—</td>
+<td align="right">137.27</td>
+<td align="right">-22.93</td>
+<td align="right">—</td>
+<td>secondary</td>
+</tr>
+<tr>
+<td></td>
+<td>2081/82</td>
+<td align="right">—</td>
+<td align="right">162.89</td>
+<td align="right">3.22</td>
+<td align="right">—</td>
+<td>secondary</td>
+</tr>
+<tr>
+<td>Khanikhola Hydropower</td>
+<td>2082/83</td>
+<td align="right">—</td>
+<td align="right">101.37</td>
+<td align="right">-28.01</td>
+<td align="right">-3.01</td>
+<td>secondary</td>
+</tr>
+<tr>
+<td></td>
+<td>2081/82</td>
+<td align="right">—</td>
+<td align="right">107.71</td>
+<td align="right">-34.99</td>
+<td align="right">-7.51</td>
+<td>secondary</td>
+</tr>
+<tr>
+<td>Himalayan Power Partner</td>
+<td>2082/83</td>
+<td align="right">—</td>
+<td align="right">—</td>
+<td align="right">200.9</td>
+<td align="right">12.57</td>
+<td>secondary</td>
+</tr>
+<tr>
+<td></td>
+<td>2081/82</td>
+<td align="right">—</td>
+<td align="right">—</td>
+<td align="right">72.6</td>
+<td align="right">6.82</td>
+<td>secondary</td>
+</tr>
+<tr>
+<td>Upper Tamakoshi (financial columns)</td>
+<td>2080/81</td>
+<td align="right">—</td>
+<td align="right">8,679</td>
+<td align="right">-2,523.32</td>
+<td align="right">-11.91</td>
+<td>audited (UTKHPL annual report)</td>
 </tr>
 </tbody></table></div>
-<aside class="callout callout-finding"><div class="callout-label">Finding</div><div class="callout-body"><p>Upper Tamakoshi delivered more than its 2,281 GWh design energy for the first time in FY 2082/83 (2,388.02 GWh, 104.7%). The year before, which included the shutdown after the September 2024 flood, it delivered 67% of design.</p></div></aside>
-<aside class="callout callout-finding"><div class="callout-label">Finding</div><div class="callout-body"><p>From commercial operation on 6 October 2025 to the end of Ashadh 2083 (mid-July 2026), Middle Bhotekoshi beat its deemed energy target by 3.24%, according to NEA.</p></div></aside>
+<aside class="callout callout-finding"><div class="callout-label">Finding</div><div class="callout-body"><p>Upper Tamakoshi delivered more than its 2,281 GWh design energy for the first time in FY 2082/83 (2,388.02 GWh, 104.7%), yet ICRA Nepal rated it D on 27 May 2026 for delayed debt service (see <a href="/wiki/icra-nepal-hydropower-ratings-2026/">ICRA Nepal and CARE Ratings Nepal Hydropower Rating Rationales (2015-2026)</a>).</p></div></aside>
+<aside class="callout callout-finding"><div class="callout-label">Finding</div><div class="callout-body"><p>Api Power&#39;s 40 MW Upper Chameliya plant delivered 75.97% of contract energy in FY 2082/83. The company&#39;s audited profit for FY 2081/82 was NPR 334.71 m after restatement, against projected EPS of NPR 16.62 for that year in its 2023 rights-issue prospectus (EPS 5.25 actual; see <a href="/wiki/data-listed-hydro-companies/">Listed Hydropower Companies, Offering Promises and Credit Ratings</a>).</p></div></aside>
+<aside class="callout callout-finding"><div class="callout-label">Finding</div><div class="callout-body"><p>Rasuwagadhi (111 MW, Chilime-group) lost NPR 1,445.89 m in FY 2082/83 on NPR 1,266.67 m of revenue: finance cost (NPR 1,326 m) and depreciation (NPR 984 m) exceed gross profit (NPR 956 m). Debt of about NPR 17.8 bn against equity of NPR 4.6 bn. Sanjen turned profitable (NPR 82 m), Chilime itself earned NPR 720 m standalone with no debt, and Chilime&#39;s FY 2081/82 group profit (NPR 358 m) was roughly half its standalone profit because of its share of losses in the three subsidiaries. See <a href="/wiki/chilime-disclosures/">Chilime Hydropower Company Disclosures (FY 2080/81-2082/83)</a>.</p></div></aside>
+<aside class="callout callout-finding"><div class="callout-label">Finding</div><div class="callout-body"><p>Sanima Mai&#39;s two plants were shut from 18 Ashwin to 10 Falgun 2082 after headworks damage, and revenue fell 25% to NPR 512.74 m.</p></div></aside>
 <h2>Method and Coverage</h2>
 <ul>
-<li><strong>Delivered energy</strong> is NEA&#39;s published figure for energy delivered to NEA (<a href="/wiki/nea-annual-report-fy2025-26/">NEA Annual Report FY 2025/26</a>, PDF p.111 for Upper Tamakoshi and PDF p.117 for Middle Bhotekoshi). For FY 2081/82, NEA&#39;s previous report gives 1,529.07 GWh <em>generated</em> (PDF p.92); the table keeps the later report&#39;s delivered series and records the difference in the CSV notes.</li>
-<li><strong>Delivered vs. design</strong> is calculated as delivered ÷ design energy. For Middle Bhotekoshi, NEA states the percentage against a &quot;deemed energy generation target&quot; that it does not print, so the contracted column is left blank.</li>
-<li><strong>Revenue.</strong> FY 2080/81 comes from UTKHPL&#39;s annual statements (<a href="/wiki/utkhpl-disclosures-2026/">Upper Tamakoshi Hydropower Limited Disclosures (2026)</a>). FY 2082/83 is NEA&#39;s rounded statement (&quot;approximately 10.66 Arab&quot;), not an audited figure.</li>
-<li><strong>Tickers</strong> are left blank because neither source states a NEPSE trading symbol.</li>
+<li><strong>Delivered energy</strong> is NEA&#39;s figure for energy delivered to NEA (<a href="/wiki/nea-annual-report-fy2025-26/">NEA Annual Report FY 2025/26</a>, PDF p.111 for Upper Tamakoshi and PDF p.117 for Middle Bhotekoshi) or, for Api Power, the monthly contract-versus-delivered tables in its audited annual report (<a href="/wiki/api-power-disclosures/">Api Power Company Limited Disclosures (FY 2081/82-2082/83)</a>, PDF p.50). Delivered vs contract is delivered ÷ contract (or design) energy.</li>
+<li><strong>Financials</strong> come from audited annual reports (<a href="/wiki/api-power-disclosures/">Api Power Company Limited Disclosures (FY 2081/82-2082/83)</a>, <a href="/wiki/butwal-power-disclosures/">Butwal Power Company Disclosures (FY 2081/82)</a>) or unaudited fourth-quarter reports (<a href="/wiki/sanima-mai-disclosures/">Sanima Mai Hydropower Disclosures (Q4 FY 2082/83)</a>, <a href="/wiki/sahas-urja-disclosures/">Sahas Urja Limited Disclosures (Q4 FY 2082/83)</a>). Comparatives printed in a later report keep the tier of that report.</li>
+<li><strong>Confidence tiers</strong> (<code>confidence_tier</code>): <code>audited</code> (annual report with auditor&#39;s report), <code>regulator</code> (NEA/DoED/SEBON), <code>unaudited-quarterly</code> (company Q4 statement), <code>rating-rationale</code>, <code>secondary</code>. The older <code>confidence</code> column (high/medium/low) is retained.</li>
+<li><strong>Ratios.</strong> Interest coverage is computed as (profit before tax + finance costs) ÷ finance costs. Book value per share is printed by the company where available, otherwise computed from total equity and shares, as the row notes say. Accumulated profit is the retained-earnings balance where the report splits it out.</li>
+<li><strong>Capital actions.</strong> <code>dividend_cash_pct</code>, <code>bonus_share_pct</code> and <code>right_share_ratio</code> are filled only where a report states them for that fiscal year; most are blank. Rights-issue ratios are in <a href="../../../data/ipo_promises.csv">ipo_promises.csv</a>.</li>
+<li><strong>Tickers</strong> are filled from <a href="../../../data/listed_hydro_companies.csv">listed_hydro_companies.csv</a>, a secondary-tier listing.</li>
 </ul>
 <h2>Not Yet Covered</h2>
-<p>Primary figures were not found on disk for the following companies, and the public web results checked were unaudited quarterly summaries that disagree with each other, so they are excluded:</p>
 <ul>
-<li><strong>Chilime Hydropower Company</strong> — NEA&#39;s report confirms the NEPSE listing but gives no annual generation.</li>
-<li><strong>Sanjen Jalavidhyut Company</strong> — NEA gives only cumulative generation since COD (90.79 GWh and 96.96 GWh to Ashadh 2082), not annual figures.</li>
-<li><strong>Rasuwagadhi Hydropower Company</strong> — output was interrupted by flood damage, and NEA gives restart dates but no annual GWh.</li>
-<li><strong>Private listed IPPs</strong> (for example Sahas Urja, Sanima Mai, Butwal Power, Arun Valley) — need audited annual reports or rating rationales. The ICRA-based compilation in <a href="/wiki/sahas-urja-benchmark-icra-2026/">Mission 1: Sahas Urja (Solu Khola, 86 MW) — Benchmark IPP Success</a> is a secondary research summary and has not been used here.</li>
+<li><strong>Audited annual reports</strong> for Sanjen, Rasuwagadhi, Middle Bhotekoshi, Arun Valley, Ridi, Barun, National Hydro, Khanikhola and Himalayan Power Partner were not retrievable: the company sites are script-rendered or blocked, and SEBON&#39;s annual-report submission lists give status only. Their rows are therefore <code>secondary</code> mirrors of unaudited Q4 filings.</li>
+<li><strong>Arun Valley, Ridi and Himalayan Power Partner</strong> have only rounded net profit, EPS and net worth (revenue and debt were not readable); <strong>Upper Tamakoshi FY 2081/82 and 2082/83</strong> financial columns are likewise partial.</li>
+<li><strong>FY 2080/81</strong> is filled only for Chilime and Upper Tamakoshi; no FY 2080/81 statements were retrieved for the others.</li>
+<li><strong>Chilime&#39;s FY 2082/83 final-quarter report</strong> is not on the company site; its row is a mirror.</li>
+<li>Aggregator figures are labelled <code>secondary</code> and are never presented as primary data.</li>
 </ul>
 <h2>Limitations</h2>
 <ul>
-<li>Two companies are not a sample of the listed sector. Both are NEA-linked, so they may not represent private IPPs.</li>
-<li>Delivered energy reflects grid curtailment and outages as well as hydrology.</li>
-<li>Net profit and total debt are blank throughout. Quarterly unaudited results were not used.</li>
+<li>Fifteen pilot companies are not a sample of the listed sector, and most of their rows are unaudited aggregator mirrors. Delivered energy reflects grid curtailment and outages as well as hydrology.</li>
+<li>Unaudited figures can be restated: Api Power&#39;s FY 2081/82 profit was reported higher before audit restatement.</li>
+<li>Revenue for multi-plant companies is company-level, while generation is for one named plant.</li>
 </ul>
 <h2>Related</h2>
 <ul>
-<li><a href="/wiki/data-plant-annual-generation/">Plant Annual Generation FY 2024/25–2025/26</a></li>
+<li><a href="/wiki/data-listed-hydro-companies/">Listed Hydropower Companies, Offering Promises and Credit Ratings</a></li>
+<li><a href="/wiki/data-plant-annual-generation/">Plant Annual Generation FY 2017/18–2025/26</a></li>
 <li><a href="/wiki/data-major-developers/">Major Hydropower Developers Registry</a></li>
 <li><a href="/wiki/upper-tamakoshi/">Upper Tamakoshi</a></li>
 <li><a href="/wiki/madhya-bhotekoshi/">Madhya Bhotekoshi</a></li>
@@ -136,7 +417,7 @@
 </div>
 
   </article>
-  <aside class="backlinks" aria-label="Pages that link here"><h2>Pages that link here <span>1</span></h2><ul><li><a href="/wiki/data-open-data-catalog/">Open Data Catalog</a><span>Data</span></li></ul></aside>
+  <aside class="backlinks" aria-label="Pages that link here"><h2>Pages that link here <span>9</span></h2><ul><li><a href="/wiki/api-power-disclosures/">Api Power Company Limited Disclosures (FY 2081/82-2082/83)</a><span>Sources</span></li><li><a href="/wiki/butwal-power-disclosures/">Butwal Power Company Disclosures (FY 2081/82)</a><span>Sources</span></li><li><a href="/wiki/chilime-disclosures/">Chilime Hydropower Company Disclosures (FY 2080/81-2082/83)</a><span>Sources</span></li><li><a href="/wiki/nepse-q4-fy2082-83-filing-mirrors/">NEPSE Final-Quarter Filings FY 2082/83, via NEPSE Trading Mirrors</a><span>Sources</span></li><li><a href="/wiki/sahas-urja-disclosures/">Sahas Urja Limited Disclosures (Q4 FY 2082/83)</a><span>Sources</span></li><li><a href="/wiki/sanima-mai-disclosures/">Sanima Mai Hydropower Disclosures (Q4 FY 2082/83)</a><span>Sources</span></li><li><a href="/wiki/listed-hydropower-promised-vs-delivered/">Promised vs. Delivered: Nepal&#39;s Listed Hydropower</a><span>Analysis</span></li><li><a href="/wiki/data-listed-hydro-companies/">Listed Hydropower Companies, Offering Promises and Credit Ratings</a><span>Data</span></li><li><a href="/wiki/data-open-data-catalog/">Open Data Catalog</a><span>Data</span></li></ul></aside>
 </main>
 <footer class="site-footer">
   <p>Nepal Energy Wiki is a citizen-led evidence project by <a href="https://transparentgov.ai/">TransparentGov</a>. Every page links to its sources; confidence ratings and caveats are part of the answer.</p>

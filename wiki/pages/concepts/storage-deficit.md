@@ -17,7 +17,7 @@ page_quality: flagship
 
 Nepal’s energy crisis is often narrated as a shortage of projects. At the water–energy interface, the sharper truth is often a shortage of **seasonal inventory**: **storage deficit**—the gap between the impoundment capacity needed to re-time monsoon water to dry-season scarcity and what actually exists on the ground.
 
-In FY 2025/26 Nepal's only operating reservoir cascade, Kulekhani, generated 92 GWh across the year, while Nepal imported 1,155 GWh, most of it between Poush and Chaitra ([[nea-annual-report-fy2025-26]], PDF pp.175–176). The gap between those two numbers is the storage deficit in its plainest form.
+In FY 2025/26 Nepal's only operating reservoir cascade, Kulekhani, generated 92 GWh across the year, while Nepal imported 1,155 GWh, most of it between Poush and Chaitra ([[nea-annual-report-fy2025-26]], PDF pp.175–176). The gap between those two numbers is the storage deficit in its plainest form. The fall from about 280 GWh the year before is partly explained: the reservoir did not fill in 2025, the units were shut for 55 days for automation, and NEA appears to have held water back for the end of the dry season ([[kulekhani-i]]).
 
 ## Simple Explanation
 

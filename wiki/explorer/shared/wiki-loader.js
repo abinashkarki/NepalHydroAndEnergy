@@ -160,13 +160,45 @@ const MATURITY_HELP = {
   "registry-record": "Basic factual record; inclusion does not mean every status or technical field has been independently verified.",
 };
 
+// Plant class + status chips (values come from wiki-page-meta-slim.json: pc / ps).
+const PLANT_CLASS_LABEL = {
+  "hydro-operating": "Hydro · operating",
+  "hydro-pipeline": "Hydro · pipeline",
+  "storage-candidate": "Storage · candidate",
+  "storage-operating": "Storage · operating",
+  umbrella: "Umbrella / cascade",
+  solar: "Solar",
+};
+
+const PLANT_STATUS_LABEL = {
+  operating: "Operating",
+  "under-construction": "Under construction",
+  licensed: "Generation licence",
+  survey: "Survey / study",
+  "pre-construction": "Pre-construction",
+  stalled: "Stalled",
+  cancelled: "Cancelled",
+  conceptual: "Conceptual",
+  planned: "Planned",
+};
+
+function renderPlantChips(plant) {
+  if (!plant) return "";
+  const cls = PLANT_CLASS_LABEL[plant.plant_class];
+  const st = PLANT_STATUS_LABEL[plant.plant_status];
+  const chips = [];
+  if (st) chips.push(`<span class="plant-chip plant-status plant-status-${escapeHtml(plant.plant_status)}" title="Project status">${escapeHtml(st)}</span>`);
+  if (cls) chips.push(`<span class="plant-chip plant-class plant-class-${escapeHtml(plant.plant_class)}" title="Plant class">${escapeHtml(cls)}</span>`);
+  return chips.join("");
+}
+
 function todayIsoDate() {
   const now = new Date();
   const local = new Date(now.getTime() - now.getTimezoneOffset() * 60000);
   return local.toISOString().slice(0, 10);
 }
 
-function renderPageStatus(frontmatter) {
+function renderPageStatus(frontmatter, plant) {
   const maturity = publicMaturity(frontmatter);
   const updated = frontmatterScalar(frontmatter, "updated");
   const asOf = frontmatterScalar(frontmatter, "as_of");
@@ -184,6 +216,7 @@ function renderPageStatus(frontmatter) {
   const line = `<div class="wiki-page-status">
     ${facts.length ? `<span class="wiki-status-dates">${facts.join(" · ")}</span>` : ""}
     <span class="maturity-chip maturity-${maturity}" title="${escapeHtml(MATURITY_HELP[maturity])}">${MATURITY_LABEL[maturity]}</span>
+    ${renderPlantChips(plant)}
     ${overdue ? `<span class="freshness-alert">Review overdue</span>` : ""}
   </div>`;
   const caveatHtml = caveat
@@ -490,7 +523,7 @@ async function renderPage(slug, opts = {}) {
     </aside>`;
   }
 
-  const pageStatus = renderPageStatus(frontmatter);
+  const pageStatus = renderPageStatus(frontmatter, opts.plant);
   const categoryLabel = READER_CATEGORY_LABEL[category] || category;
   const catWithFreshness = `<div class="wiki-page-identity">${escapeHtml(categoryLabel)}</div>${pageStatus.line}`;
   // Stash images on the page element via a data attribute so the lightbox
@@ -514,6 +547,6 @@ async function renderPage(slug, opts = {}) {
 }
 
 window.NepalExplorer = window.NepalExplorer || {};
-Object.assign(window.NepalExplorer, { buildPageIndex, fetchPageMarkdown, renderPage, splitFrontmatter, rewriteWikilinks, renderCallouts, parseImagesFromFrontmatter, frontmatterScalar, frontmatterList, publicMaturity, renderPageStatus, renderSourceProvenance, renderClaimGovernance, decorateHeadingsAndBuildToc, loadBacklinks, loadClaimGovernance, wikiPageHref, wikiPageLinkAttrs });
+Object.assign(window.NepalExplorer, { buildPageIndex, fetchPageMarkdown, renderPage, splitFrontmatter, rewriteWikilinks, renderCallouts, parseImagesFromFrontmatter, frontmatterScalar, frontmatterList, publicMaturity, renderPageStatus, renderPlantChips, renderSourceProvenance, renderClaimGovernance, decorateHeadingsAndBuildToc, loadBacklinks, loadClaimGovernance, wikiPageHref, wikiPageLinkAttrs });
 window.NepalExplorer._wikiLoaderLoaded = true;
 })();

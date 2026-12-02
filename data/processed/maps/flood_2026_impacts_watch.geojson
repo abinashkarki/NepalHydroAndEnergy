@@ -63,14 +63,14 @@
     ]
    },
    "properties": {
-    "project": "Sanjen Khola (Upper)",
+    "project": "Sanjen Khola",
     "capacity_mw": "78",
     "phase": "operating",
     "river": "Sanjen",
     "district": "Rasuwa",
     "status_tier": "exposed_watch",
     "confidence": "watch_market_signal",
-    "impact_summary": "No project-level damage statement located as of 2026-08-30; upper Sanjen development near the border ridge above the Bhote Koshi valley.",
+    "impact_summary": "No project-level damage statement located as of 2026-08-30. This is the 78 MW Sanjen Khola (Salasungi Power; NEA annex PPA 2072.12.02, commercial operation 2081.10.29 BS), not the 14.8 MW SJCL plant that NEA's FY 2025/26 report calls 'Sanjen (Upper)' (listed in this register as Upper Sanjen).",
     "people_note": "",
     "sources": "kathmandupost-bhotekoshi-flood-hydropower-damage-2026",
     "event": "bhotekoshi-trishuli-flood-2026",

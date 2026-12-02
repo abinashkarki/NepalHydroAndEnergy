@@ -2,8 +2,8 @@
 title: Khimti -I
 type: entity
 created: 2026-04-20
-updated: 2026-11-24
-sources: [jica-ipsdp-main-report-vol2, doed-hydropower-registry, nea-annual-report-fy2025-26]
+updated: 2026-12-02
+sources: [jica-ipsdp-main-report-vol2, doed-hydropower-registry, nea-annual-report-fy2025-26, nea-annual-report-fy2024-25, khimti-i-project-research]
 tags: [project, operating, private-ipp, dolakha, ramechhap, first-ipp, koshi]
 images:
   - src: khimti-i/ipsdpv2-p278-img00.png
@@ -12,14 +12,27 @@ images:
     license: gov-permissive
     source_url: "../../../data/raw/corridor_tracing/jica/jica_ipsdp_main_report_vol2.pdf"
 generator: specs-refresh
-page_quality: brief
+page_quality: analysis
 ---
 
 # Khimti -I
 
 ## Summary
 
-60 MW · operating · on the Khimti Khola · in Dolakha and Ramechhap districts. **Nepal's first large private IPP.** Commissioned July 2000 under a January 15, 1996 BOOT PPA.
+**Khimti-I is Nepal's first large private hydropower plant (60 MW, Himal Power Limited), in service since 11 July 2000 under a 20-year build-own-operate-transfer PPA dated 15 January 1996, and its owners report about 9,000 GWh generated over 25 years, an average near 360 GWh a year or about 103% of its 350 GWh contract energy.** It is the only plant in the wiki whose tariff was set in US dollars with US inflation indexing and no seasonal split. The PPA's 20-year term ended on 11 July 2020, and in September 2025 Butwal Power Company bought out the Norwegian shareholders. The generation evidence comes from the company and a Statkraft press release, not from annual figures, and the plant's commercial terms after 2020 are not stated in any source in the wiki.
+
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Operating · **Plant class:** Hydro · operating
+
+**Provenance**
+
+- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 1, COD 2057-03-27 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 178; BOOT PPA structure per Khimti-I research note (entity page); Butwal Power Company reported as 100% owner after Sept 2025; Sprint 2 (2026-11-25): gross head 684 m, 7,885 m HRT, 1,000 m inclined penstock, 1,433 m tailrace, underground powerhouse, 5 x 12.5 MW Pelton, catchment 358 km2 from Himal Power Ltd 'Khimti Power Plant' technical specification page; ~USD 142 M cost, 75% loan / 25% equity from HPL 'Project Generation and Cost' page (hpl.com.np); cost per MW derived; as of 2026-11-25
+- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
+
+<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -37,17 +50,27 @@ page_quality: brief
 
 <!-- generated:specs:end -->
 
-<!-- generated:sources:start -->
+<!-- generated:owner:start -->
 
-## Sources
+### Ownership
 
-- [[jica-ipsdp-main-report-vol2|JICA IPSDP Final Report Annexes (Vol. 2)]]
-- [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
-- [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
+- Owner / developer: Himal Power Limited
 
-<!-- generated:sources:end -->
+<!-- generated:owner:end -->
 
-## Specifications (HPL project data)
+<!-- generated:grid:start -->
+
+### Grid evacuation
+
+| Substation | kV | Line / corridor | Basis | Source |
+|---|---|---|---|---|
+| Lamosangu | 132 | Lamosangu-Khimti P/S, single circuit, 46 km | Stated in source | [[nea-transmission-annual-book-2077]] (Appendix, Existing High Voltage Transmission Lines, 132 kV list no. 12, printed p.240) |
+
+_Connection points last checked 2026-12-02. Only connections stated in a cited source are shown._
+
+<!-- generated:grid:end -->
+
+### Specifications (HPL project data)
 
 | Parameter | Value |
 |-----------|-------|
@@ -63,127 +86,105 @@ page_quality: brief
 | Lifetime generation | ~9,000 GWh |
 | Evacuation | Khimti–Dhalkebar 220 kV line |
 
-## The PPA That Broke the Template
+The specs record a 684 m gross head, a 7.885 km headrace tunnel, a 1,000 m inclined penstock, an underground powerhouse with five 12.5 MW Pelton units, a 358 km2 catchment and a cost of about USD 142 million (USD 2.37 million per MW, derived) financed 75:25 debt to equity, all from Himal Power's own technical pages. NEA's annex lists the PPA date as 2052.10.01 BS (15 January 1996) and commercial operation on 2057.03.27 BS (11 July 2000), so the plant took four and a half years from PPA to operation.
 
-Khimti-I was built under a Power Purchase Agreement signed on **January 15, 1996** —
-before Nepal had a standardised PPA regime, before the Electricity Regulation
-Commission existed, and before the NPR 4.80/8.40 wet/dry tariff structure that now
-governs every new private IPP. Himal Power Limited (HPL) negotiated on a blank
-slate.
+### The PPA that broke the template
 
-The result was structurally different from anything signed since:
+Khimti-I was built under a PPA signed before Nepal had a standard PPA regime or the Electricity Regulation Commission, and before the NPR 4.80/8.40 wet/dry tariff structure that now governs private plants. The terms differ from every later PPA in the wiki:
 
 | Parameter | Khimti-I (1996 PPA) | Standard IPP PPA (post-2010) |
 |---|---|---|
-| Tariff | Initially US$0.052/kWh → US$0.059/kWh | NPR 4.80/kWh wet, NPR 8.40/kWh dry |
-| Currency | **USD-denominated** | NPR |
+| Tariff | Initially US$0.052/kWh, revised to US$0.059/kWh | NPR 4.80/kWh wet, NPR 8.40/kWh dry |
+| Currency | USD-denominated | NPR |
 | Escalation | US CPI index | ~3% annual (first 8 years only) |
-| Seasonal split | None (flat take-or-pay demand charge) | Yes (wet/dry differential) |
-| PPA structure | BOOT — 50% equity to NEA for NPR 1 at year 20 | Standard PPA, no equity transfer |
-| Term | 20 years | 25–30 years |
+| Seasonal split | None (flat take-or-pay demand charge) | Yes |
+| Structure | BOOT; 50% of equity to NEA for NPR 1 at year 20 | Standard PPA, no equity transfer |
+| Term | 20 years | 25-30 years |
 
-The USD denomination was the critical difference. As the NPR depreciated over two
-decades against the dollar, Khimti-I's effective rupee tariff rose passively — without
-any renegotiation. During the same period, projects signed under the NPR regime
-watched their real tariffs erode with inflation. Khimti-I's developers were protected
-from exactly the currency risk that makes Nepal's standard PPA regime structurally
-inadequate for long-tenor debt. See [[ppa-pricing]].
+The USD denomination was the critical difference. As the rupee weakened against the dollar over two decades, the plant's rupee tariff rose without renegotiation, while plants on NPR tariffs saw real rates erode ([[ppa-pricing]]). The research compilation puts NEA's payments for Khimti and Bhote Koshi together at about US$33 million a year, from an older secondary source ([[khimti-i-project-research]]). That is not a Khimti-only figure.
 
-## Generation — 103% of Contracted Over 25 Years
+### Ownership history
 
-HPL's contracted energy is approximately **350 GWh/year**. Over the 25 years from
-commissioning (2000) to 2025, total generation reached approximately **9,000 GWh** —
-an average of **~360 GWh/year**, or **~103% of contracted energy**.
+HPL was founded in 1993 by Butwal Power Company with Norwegian partners. Until September 2025 the holdings were roughly BPC 17%, Statkraft 57% and Eviny 26%. Statkraft and Eviny sold all their shares to BPC, which the company's and Statkraft's releases describe as bringing BPC to 100% ([[khimti-i-project-research]]; ShareSansar, 26 September 2025). Earlier text on this page called BPC "state-adjacent"; no source in the wiki says who owns BPC, so that description is removed.
+
+<!-- generated:timeline:start -->
+
+## Performance / Timeline
+
+### Timeline
+
+| Date | Event | Status after | Source | Confidence |
+|---|---|---|---|---|
+| 2025-09-26 (BS 2082-06-10) | **Butwal Power Company to acquire Statkraft and Eviny stakes in HPL** (ownership) — ShareSansar reports BPC acquiring Statkraft's and Eviny's shareholdings in Himal Power Limited, which owns Khimti-I. | operating | [ShareSansar: Butwal Power Company to acquire major shares in Himal Power Limited](https://www.sharesansar.com/newsdetail/butwal-power-company-to-acquire-major-shares-in-himal-power-limited-2025-09-26) | medium |
+
+_Events last verified 2026-11-25._
+
+<!-- generated:timeline:end -->
+
+### Generation: about 103% of contract over 25 years
+
+The company reports a contracted energy of about 350 GWh a year. Statkraft's 2025 sale announcement gives total generation of about 9,000 GWh over 2000-2025, which is about 360 GWh a year, or about 103% of contract (our arithmetic: 9,000 divided by 25 years).
 
 | Metric | Value |
 |---|---|
 | Design (contracted) annual energy | ~350 GWh/yr |
-| Actual total (2000–2025) | ~9,000 GWh |
+| Actual total (2000-2025) | ~9,000 GWh |
 | Average annual actual | ~360 GWh/yr |
-| Average % of contracted | ~103% |
+| Average share of contract | ~103% |
 
-Source: HPL official project data; Statkraft press release (2025).
+Source: HPL project data (design energy) and a Statkraft press release (total), via [[khimti-i-project-research]]. The research note adds that the 350 GWh is typically stated per calendar year while Nepal's fiscal year runs mid-July to mid-July, so the match is approximate. No annual series is in the wiki and NEA's reports do not break out Khimti's output ([[data-plant-annual-generation]]).
 
-This places Khimti-I in a category occupied by very few Nepali private IPPs: a plant
-that has met or exceeded contracted energy over a multi-decade operating life. The
-Urja Khabar/MoEWRI audit finding — that zero of 100+ small IPPs exceeded 80% of
-design energy — does not apply to Khimti-I, a larger plant on a more reliable river
-system in a different generation era. The Khimti Khola, a Sun Koshi tributary in
-Dolakha, appears to have been accurately hydrologically characterized for the 1996
-design study. See [[q-design-discharge]].
+This is the best long-run record among private plants in the wiki, but it is a 25-year average from a secondary release, so it cannot show whether any single year fell short. It also does not by itself prove the design hydrology was accurate: a flat-rate take-or-pay PPA pays the plant a capacity charge for contracted availability, so delivered energy and revenue are less tightly linked than under an energy-only tariff ([[q-design-discharge]]).
 
-## Ownership — Repatriation in September 2025
+**Revenue after the PPA term.** The research compilation notes that BPC's filings cited by a CARE Ratings release allude to HPL revenue of about NPR 1.31 billion in FY 2077/78, a year that began after the PPA's 11 July 2020 expiry. Against about 360 GWh that would imply an average near NPR 3.6 per kWh (our arithmetic, assuming the year's output was near the long-run average). That is well below the standard NPR 4.80 wet rate and far below a US$0.059 tariff at 2020 exchange rates. The figure is not from HPL's own accounts and the year's output is unknown, so it is an indication that post-2020 pricing may be much lower, not a finding.
 
-HPL was founded in 1993 by Butwal Power Company (Nepal) alongside Norwegian
-partners. Until September 2025, the ownership structure was:
+### Khimti-Dhalkebar line and corridor consequences
 
-| Shareholder | Stake (pre-2025) | Stake (post-2025) |
-|---|---|---|
-| Statkraft SF (Norway) | ~57% | 0% |
-| Eviny AS (Norway) | ~26% | 0% |
-| Butwal Power Company (Nepal) | ~17% | **100%** |
+The research compilation describes the World Bank-financed Khimti-Dhalkebar 220 kV double-circuit line (Kirnetar to Dhalkebar, about 75 km, 2016) as built to carry Khimti's 60 MW and Bhote Koshi's 36 MW. NEA's transmission appendix lists the plant's own link as the single-circuit 132 kV Lamosangu-Khimti line (46 km), as in the grid block above. The two descriptions are of different parts of the network; the wiki does not say which carries the plant's output at what share.
 
-In **September 2025**, Statkraft and Eviny sold all shares to BPC. Himal Power
-Limited is now fully owned by Butwal Power Company — a Nepali state-adjacent
-entity. The repatriation has a structural implication: the original high-tariff USD PPA
-that made the project commercially viable for Norwegian investors expired in July 2020.
-BPC acquired a **25-year-old, debt-free, cash-generating asset** at whatever price
-Statkraft and Eviny accepted to exit.
 
-Whether BPC is now operating under the original PPA terms, a renegotiated successor
-PPA, or a new standard-form agreement is not confirmed in public sources. Given that
-the BOOT period ended in 2020 with NEA acquiring 50% equity for NPR 1, and BPC
-subsequently acquired the Norwegian stakes, the current commercial structure of HPL
-is materially different from the 1996 BOOT arrangement.
+## Blockers & Risks
 
-## The Khimti–Dhalkebar Line — Corridor Consequences
+| Risk | Evidence |
+|---|---|
+| Unclear post-2020 commercial terms | PPA term ended 11 July 2020; the current tariff, whether a successor PPA exists, and what the NEA equity transfer became are not in any source ([[khimti-i-project-research]]) |
+| Shared evacuation node | New Khimti serves Upper Tamakoshi, the four Likhu plants (see [[likhu-cascade]] for capacity bases) and Madhya Bhotekoshi; NEA describes the Khimti-Barhabise-Lapsiphedi 400 kV project as built to evacuate them ([[nea-annual-report-fy2025-26]]) and the date of the New Khimti transformer capacity increase is not established: NEA FY 2025/26 shows about 300 MVA installed and the 100 to 200 MVA upgrade still in progress in July 2026 ([[likhu-1]]) |
+| Ageing plant | In service since 2000; no overhaul or rehabilitation record in the wiki. The sediment-handling design (stone trap, gravel trap, multi-chamber desanders) is praised as best practice in [[sediment-as-design-constraint]] |
 
-Khimti-I's output is evacuated via the **Khimti–Dhalkebar 220 kV double-circuit
-line** (~75 km), financed by the World Bank and commissioned in 2016. This line was
-built specifically to evacuate Khimti's 60 MW (and Bhote Koshi's 36 MW) to eastern
-Nepal's load centres and the Dhalkebar interconnect with India.
+## Significance
 
-By 2023, this corridor had become critically congested. The rapid commissioning of
-the Likhu cascade (Likhu-1, Likhu-2, Likhu-4, Likhu Khola A — combined ~213 MW),
-all routing through the New Khimti substation at the head of the Khimti–Dhalkebar
-line, saturated the corridor. Likhu-2 alone lost ~40% of its contracted generation
-in FY 2023/24 to stranded generation because the substation transformer was
-undersized. The line that was built for Khimti-I's 60 MW was trying to carry over
-300 MW. See [[buildability]] for the broader grid-planning failure pattern.
+Khimti-I is the origin point of Nepal's private hydropower sector. Later PPAs, including their take-or-pay clauses and penalty formulas, were written after its 1996 agreement and the political argument around it. Critics said the USD-denominated take-or-pay structure was too favourable to foreign developers; supporters said it was the only way to attract capital to a country with no IPP record. The plant's reported delivery over 25 years supports the second view on reliability. The wiki has no figure for total payments to HPL, so it cannot test the first view on cost to NEA.
 
-## Historical Significance
-
-Khimti-I is the **origin point of Nepal's private hydropower sector**. Every
-subsequent IPP PPA — every take-or-pay clause, every AD penalty formula, every
-wet/dry tariff differential — was written in the shadow of the 1996 Khimti PPA
-and the political controversy it generated. Critics argued that the USD-denominated
-take-or-pay structure was too favourable to foreign developers; supporters argued it
-was the only way to attract capital into a country with no IPP track record.
-
-Both arguments were partially correct. Khimti-I delivered: 9,000 GWh over 25 years,
-103% of contracted energy, zero recorded AD penalty disputes in public sources.
-What the post-Khimti standard PPA regime corrected — USD denomination, take-or-pay
-across the full contract, no seasonal rate differential — it may have over-corrected.
-The current NPR flat-rate structure with 3% escalation for eight years leaves projects
-exposed to exactly the long-tenor financial risks that Khimti's currency indexing
-and demand-charge structure protected against. See [[ppa-pricing]].
+The post-Khimti standard PPA removed USD denomination and the flat demand charge in favour of NPR rates with a wet/dry split and a short escalation window. Whether that over-corrected is an argument the wiki makes elsewhere ([[ppa-pricing]]); this plant is the contrast case. The plant is also the benchmark for sediment handling, with the multi-stage settling design described in [[sediment-as-design-constraint]].
 
 ## Limitations & Controversies
 
-**PPA expired — post-2020 commercial structure unclear.** The 20-year BOOT PPA expired in July 2020. NEA acquired 50% equity for NPR 1. BPC then bought out Norwegian partners in September 2025. Whether BPC now operates under the original terms, a renegotiated PPA, or a new standard-form agreement is not confirmed in public sources.
+- **Generation evidence is a single average.** About 9,000 GWh over 25 years from a press release; no annual data.
+- **Ownership conflict.** The research note says 50% of HPL's equity was to pass to NEA for NPR 1 at the end of the PPA and also says BPC now owns 100%. These cannot both hold unless the transfer did not occur or was renegotiated; no source resolves it.
+- **Post-2020 terms unknown.** There is no source for the current tariff or contract.
+- **Revenue implication is indirect.** The NPR 1.31 billion figure is a second-hand reference to BPC filings and a CARE release for a different company.
+- **Corridor description mixes lines.** The 220 kV and 132 kV descriptions are not reconciled.
+- **Earlier "40% stranded" statement removed.** The earlier page stated that Likhu-2 lost about 40% of its contracted energy to this corridor in FY 2023/24. CARE attributes the shortfall to stabilisation and a transformer problem without a split ([[likhu-2]]).
 
-**Corridor congestion.** The Khimti–Dhalkebar 220 kV line that was built for Khimti-I's 60 MW is now trying to carry over 300 MW from the Likhu cascade. Likhu-2 lost ~40% of its generation in FY 2023/24 to this bottleneck. The line built for one plant has become a shared chokepoint.
-
-**Non-replicable PPA terms.** The USD-denominated, CPI-indexed 1996 PPA was a product of a specific era — before standardized tariffs, before the ERC, before the current NPR regime. No modern IPP can replicate these terms, making Khimti-I a historical outlier rather than a sector benchmark.
-
-**Post-BOOT governance ambiguity.** With NEA holding 50% equity and BPC holding the remaining 50%, the plant's governance straddles the public-private boundary. How NEA's triple-authority role interacts with BPC's private ownership of a strategic corridor asset is not documented in public sources.
-
-## See also
+## Related
 
 - [[ppa-pricing]] — the tariff evolution from Khimti's 1996 USD PPA to the current NPR regime
-- [[q-design-discharge]] — why Khimti's 103% matters against the sector baseline
+- [[q-design-discharge]] — design energy versus delivered energy
 - [[ad-penalties]] — the penalty regime Khimti's PPA predates
-- [[nea-triple-authority]] — NEA as regulator, shareholder (post-2020), and off-taker
-- [[buildability]] — the Khimti–Dhalkebar corridor congestion as grid planning failure
+- [[nea-triple-authority]] — NEA as regulator, shareholder and off-taker
+- [[buildability]] — the corridor congestion as a grid-planning failure
 - [[khimti-dhalkebar-corridor]] — the 220 kV line built to evacuate this plant
+- [[khimti-cascade]] — the Khimti cascade
+- [[likhu-1]] and [[likhu-2]] — plants that share the New Khimti node
+- [[upper-tamakoshi]] — the largest plant using the New Khimti node
 - [[koshi-basin]] — basin context for the Khimti Khola / Sun Koshi system
+
+<!-- generated:sources:start -->
+
+## Sources
+
+- [[jica-ipsdp-main-report-vol2|JICA IPSDP Final Report Annexes (Vol. 2)]]
+- [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
+- [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
+
+<!-- generated:sources:end -->

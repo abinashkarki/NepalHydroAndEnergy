@@ -9,8 +9,12 @@ Output: wiki/explorer/shared/wiki-page-meta.json
 from __future__ import annotations
 import json
 import re
+import sys
 from collections import Counter
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import plant_classify  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 WIKI_PAGES = ROOT / "wiki" / "pages"
@@ -163,6 +167,8 @@ def parse_tags(fm: str) -> list[str]:
 
 
 def main() -> None:
+    specs_rows = plant_classify.load_slug_rows(ROOT / "data" / "project_specs.csv")
+    solar_rows = plant_classify.load_slug_rows(ROOT / "data" / "solar_project_specs.csv")
     pages: list[dict] = []
     df: Counter[str] = Counter()  # document frequency for IDF
 
@@ -203,6 +209,14 @@ def main() -> None:
                             "")
             is_stub = (gen_m.group(1).strip() == "auto-stub") if gen_m else False
             maturity = public_maturity(frontmatter_scalar(maturity_m), page_quality, is_stub)
+            plant_class, plant_status = "", ""
+            if cat == "entities":
+                is_plant = slug in specs_rows or slug in solar_rows or "project" in tags
+                if is_plant:
+                    plant_class = plant_classify.derive_plant_class(
+                        slug, tags, specs_rows.get(slug), solar_rows.get(slug))
+                    plant_status = plant_classify.derive_status(
+                        tags, specs_rows.get(slug), solar_rows.get(slug))
             pages.append({
                 "slug": slug,
                 "title": frontmatter_scalar(title_m) or slug,
@@ -225,6 +239,8 @@ def main() -> None:
                 "as_of": frontmatter_scalar(as_of_m) or None,
                 "verified_on": frontmatter_scalar(verified_on_m) or None,
                 "superseded_by": sup_m.group(1).strip() if sup_m else None,
+                "plant_class": plant_class or None,
+                "plant_status": plant_status or None,
             })
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
@@ -256,6 +272,8 @@ def main() -> None:
             "v": p["verified_on"],
             "b": p["superseded_by"],
             "sc": p.get("subcategory", ""),
+            "pc": p.get("plant_class"),
+            "ps": p.get("plant_status"),
         }
         # Strip None values and empty strings to save bytes
         slim[p["slug"]] = {k: v for k, v in entry.items() if v is not None and v != ""}

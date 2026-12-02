@@ -2,7 +2,7 @@
 title: Trishuli
 type: entity
 created: 2026-04-20
-updated: 2026-11-24
+updated: 2026-12-02
 sources: [nea-transmission-annual-book-2077, nea-annual-report-fy2024-25, jica-ipsdp-main-report-vol2, doed-hydropower-registry, nea-annual-report-fy2025-26, kathmandupost-bhotekoshi-flood-hydropower-damage-2026]
 tags: [project, operating, gandaki, nuwakot]
 images:
@@ -41,6 +41,19 @@ page_quality: brief
 
 24 MW · operating · on the Trishuli · in Nuwakot district.
 
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Operating · **Plant class:** Hydro · operating
+
+**Provenance**
+
+- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 1_gtd, COD 2024-01-01 BS; NEA FY 2025/26 Annual Report, Generation Directorate "Summary of NEA Owned Power Plants" appendix p. 178 (type, design generation, runner, year); affected by the 26 Aug 2026 Bhotekoshi flood (Kathmandu Post, 30 Aug 2026), post-flood output not verified; num_units=7 (nea-annual-report-fy2025-26 PDF p.28: six 3.5 MW units and one 3 MW unit, so unit_capacity_mw left blank); design_discharge_m3s=7.8 m3/s x 3 + 8.35 m3/s x 4 units = 56.8 (nea-annual-report-fy2025-26 PDF p.187); gross_head_m left blank: only an unlabelled 51.4 m head is printed; as of 2026-12-02
+- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
+
+<!-- generated:status:end -->
+
 <!-- generated:specs:start -->
 
 ## Specifications
@@ -57,18 +70,47 @@ page_quality: brief
 
 <!-- generated:specs:end -->
 
-<!-- generated:sources:start -->
+<!-- generated:owner:start -->
 
-## Sources
+### Ownership
 
-- [[nea-transmission-annual-book-2077|NEA Transmission Annual Book 2077]]
-- [[nea-annual-report-fy2024-25|NEA Annual Report FY 2024/25]]
-- [[jica-ipsdp-main-report-vol2|JICA IPSDP Final Report Annexes (Vol. 2)]]
-- [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
-- [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
-- [[kathmandupost-bhotekoshi-flood-hydropower-damage-2026|Kathmandu Post — Flood damage to Nepal's hydropower sector could run into billions (2026)]]
+- Owner / developer: [[nea|Nepal Electricity Authority]]
 
-<!-- generated:sources:end -->
+Other plants owned by this company:
+
+- [[tamor-storage]] — 200 MW, survey / study
+- [[kali-gandaki-a]] — 144 MW, operating
+- [[madhya-marsyangdi]] — 70 MW, operating
+- [[marsyangdi]] — 69 MW, operating
+- [[kulekhani-i]] — 60 MW, operating
+- [[upper-trishuli-3a]] — 60 MW, operating
+- [[kulekhani-ii]] — 32 MW, operating
+- [[chameliya-hydropower]] — 30 MW, operating
+- [[devighat]] — 15 MW, operating
+- [[gandak]] — 15 MW, operating
+- [[modi-khola-nea]] — 14.8 MW, operating
+- [[kulekhani-iii]] — 14 MW, operating
+- [[sunkoshi-nea]] — 10.05 MW, operating
+- [[puwa-khola]] — 6.2 MW, operating
+- [[chatara]] — 3.2 MW, operating
+- [[panauti]] — 2.4 MW, operating
+- [[seti-pokhara]] — 1.5 MW, operating
+- [[fewa]] — 1 MW, operating
+- [[sundarijal]] — 0.97 MW, operating
+
+<!-- generated:owner:end -->
+
+<!-- generated:grid:start -->
+
+### Grid evacuation
+
+| Substation | kV | Line / corridor | Basis | Source |
+|---|---|---|---|---|
+| Balaju | 66 | Trisuli P/S-Balaju, double circuit, 58 km | Stated in source | [[nea-annual-report-fy2025-26]] (Appendix, Existing High Voltage Transmission Lines, 66 kV list no. 2, printed p.199) |
+
+_Connection points last checked 2026-12-02. Only connections stated in a cited source are shown._
+
+<!-- generated:grid:end -->
 
 ## Specifications (NEA FY 2081/82)
 
@@ -150,6 +192,44 @@ decades of normal wear. Both end up in the same place: a generation asset
 that delivers substantially below what the nameplate promises. See
 [[claim-mw-not-equal-value]].
 
+<!-- generated:performance:start -->
+
+## Performance / Timeline
+
+### Performance
+
+| Fiscal year | Design (GWh) | Delivered (GWh) | % of design | Implied PLF | Source |
+|---|---|---|---|---|---|
+| FY 2017/18 | 163 | 121.32 | 74.4% | 57.7% | [[nea-annual-report-fy2019-20]] |
+| FY 2018/19 | 163 | 123.74 | 75.9% | 58.9% | [[nea-annual-report-fy2020-21]] |
+| FY 2019/20 | 163 | 128.97 | 79.1% | 61.3% | [[nea-annual-report-fy2020-21]] |
+| FY 2020/21 | 163 | 121.21 | 74.4% | 57.7% | [[nea-annual-report-fy2020-21]] |
+| FY 2021/22 | 163.8 | 137.11 | 83.7% | 65.2% | [[nea-annual-report-fy2023-24]] |
+| FY 2022/23 | 163.8 | 123.15 | 75.2% | 58.6% | [[nea-annual-report-fy2023-24]] |
+| FY 2023/24 | 163.8 | 117.04 | 71.5% | 55.7% | [[nea-annual-report-fy2023-24]] |
+| FY 2024/25 | 163.8† | 97.7 | 59.6% | 46.5% | [[nea-annual-report-fy2024-25]] |
+| FY 2025/26 | 163 | 80.35 | 49.3% | 38.2% | [[nea-annual-report-fy2025-26]] |
+
+- † Design energy taken from the project specs table, not the source row.
+- Locators: FY 2017/18: PDF p.43 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2074/75; design generation column same row · FY 2018/19: PDF p.44 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2075/76; design generation column same row · FY 2019/20: PDF p.44 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2076/77; design generation column same row · FY 2020/21: PDF p.44 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2077/78; design generation column same row · FY 2021/22: PDF p.200 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2078/79; design generation column same row · FY 2022/23: PDF p.200 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2079/80; design generation column same row · FY 2023/24: PDF p.200 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2080/81; design generation column same row · FY 2024/25: PDF p.155 Generation Directorate monthly energy generation table (Total Actual, MWh); capacity p.154 · FY 2025/26: PDF p.186 Generation Directorate monthly energy generation table (Total Actual, MWh); capacity p.185; design generation plant fact-sheet p.28
+
+<!-- generated:performance:end -->
+
+<!-- generated:hazards:start -->
+
+## Blockers & Risks
+
+### Hazard exposure
+
+| Date | Hazard | Impact | Confidence | Source |
+|---|---|---|---|---|
+| 2026-11-25 (BS 2083-08-09) | GLOF lake upstream (downstream on the river network; derived, HydroRIVERS) | ICIMOD-listed potentially dangerous lake GL085630E28162N (Gandaki/Trishuli, rank I); indicative river-network proximity, not a flood-routing result | high | [[icimod-glacial-lake-inventory-2020]] |
+| 2026-08-30 (BS 2083-05-14) | Flood (Aug 2026 register) | **damaged** — Named among affected operational projects in NEA-IPPAN damage reporting; historic NEA plant on the Trishuli mainstem. | confirmed_media | [[kathmandupost-bhotekoshi-flood-hydropower-damage-2026]] |
+
+_Sources: the 2026 flood impact register and the infrastructure hazard register. Glacial-lake links are derived by tracing the river network downstream of each ICIMOD-listed lake (HydroRIVERS, 150 km) and are indicative only._
+
+<!-- generated:hazards:end -->
+
 ## Limitations & Controversies
 
 **Aging-fleet extreme case.** At 58 years, Trishuli is Nepal's oldest operating hydropower plant. The 1995 rehabilitation raised capacity from 21 to 24 MW, but FY 2081/82 generation was only 60% of design (97.7 GWh vs 163 GWh). The current rehab addresses electrical infrastructure but not the hydraulic core — turbine runners, guide vanes, penstock lining — where 58 years of sediment-laden Himalayan flow accumulates wear.
@@ -160,7 +240,7 @@ that delivers substantially below what the nameplate promises. See
 
 **Rehab does not address hydraulic wear.** New transformers, switchgear, and digital governors improve reliability and safety but do not restore the turbine hydraulic efficiency lost to decades of sediment abrasion. This is a fundamental limitation of electrical-only rehabilitation on aging Himalayan plants.
 
-## See also
+## Related
 
 - [[kali-gandaki-a]] — the next plant in the aging-fleet trajectory
 - [[marsyangdi]] — 36-year-old fleet anchor, approaching its own rehab decision
@@ -169,3 +249,16 @@ that delivers substantially below what the nameplate promises. See
 - [[buildability]] — execution risk across the project lifecycle
 - [[gandaki-basin]] — basin context; the Trishuli feeds the Narayani
 - [[run-of-river-hydropower]]
+
+<!-- generated:sources:start -->
+
+## Sources
+
+- [[nea-transmission-annual-book-2077|NEA Transmission Annual Book 2077]]
+- [[nea-annual-report-fy2024-25|NEA Annual Report FY 2024/25]]
+- [[jica-ipsdp-main-report-vol2|JICA IPSDP Final Report Annexes (Vol. 2)]]
+- [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
+- [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
+- [[kathmandupost-bhotekoshi-flood-hydropower-damage-2026|Kathmandu Post — Flood damage to Nepal's hydropower sector could run into billions (2026)]]
+
+<!-- generated:sources:end -->

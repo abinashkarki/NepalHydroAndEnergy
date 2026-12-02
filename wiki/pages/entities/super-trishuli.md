@@ -2,7 +2,7 @@
 title: Super Trishuli
 type: entity
 created: 2026-04-20
-updated: 2026-11-24
+updated: 2026-12-02
 sources: [nea-annual-report-fy2024-25, doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, under-construction, gandaki, trishuli-cascade]
 images: []
@@ -20,6 +20,19 @@ Super Trishuli is a 100 MW run-of-river hydropower project under construction on
 
 > [!note] **Disambiguation**
 > "Super" is the official Nepal DoED/MoE registry tier — distinct from "Upper". The Trishuli corridor hosts multiple named tiers: [[upper-trishuli-3a]] (60 MW), [[upper-trishuli-3b]] (37 MW), [[upper-trishuli-1]] (216 MW), [[trishuli]] (Devighat), and Super Trishuli (100 MW). Each is a separate asset with its own promoter, PPA, and status. See [[trishuli-cascade]] for the corridor overview.
+
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Under construction · **Plant class:** Hydro · pipeline
+
+**Provenance**
+
+- Project specs: DoED generation-licence table (snapshot 2026-07-02); NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Under Construction) as of FY 2082/83 (Financial Closure concluded projects)" p. 186; project_type: wiki page text; as of 2026-11-24
+- DoED registry overlay: Generation licence; DoED table updated 2026-07-02; exact name match (high confidence). The two sources differ on status; the curated project-specs value is shown above
+
+<!-- generated:status:end -->
 
 ## Trishuli System
 
@@ -49,11 +62,19 @@ The 100 MW mark represents a significant threshold: projects at this scale are l
 
 <!-- generated:specs:end -->
 
+<!-- generated:owner:start -->
+
+### Ownership
+
+- Owner / developer: Blue Energy Pvt. Ltd.
+
+<!-- generated:owner:end -->
+
 ## Limitations & Controversies
 
 The page frames Super Trishuli within the Trishuli cascade and standard IPP model, but does not independently confirm latest construction progress, COD, project cost, hydrological energy split, or downstream coordination arrangements.
 
-## See Also
+## Related
 
 - [[run-of-river-hydropower]]
 - [[buildability]]

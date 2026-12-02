@@ -2,7 +2,7 @@
 title: Trishuli Galchhi
 type: entity
 created: 2026-04-20
-updated: 2026-05-13
+updated: 2026-12-02
 sources: [nea-annual-report-fy2024-25, doed-licensing-directive-2075]
 tags: [project, under-construction, private-ipp, gandaki, nuwakot]
 images: []
@@ -17,6 +17,18 @@ page_quality: brief
 Trishuli Galchhi is a 75 MW under-construction low-head run-of-river project on the Trishuli River in Nuwakot, developed by Siddhakali Power within Api Power's portfolio.
 
 75 MW · generation licence recorded · on the Trishuli River · in Nuwakot district. Construction status is tracked separately from the regulatory licence. Nepal's densest river corridor, less than two hours from Kathmandu.
+
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Under construction · **Plant class:** Hydro · pipeline
+
+**Provenance**
+
+- Project specs: Page text (Developer / regulatory data table; sources nea-annual-report-fy2024-25, doed-licensing-directive-2075): developer, PPA signed 2016-06-02, rates NPR 4.80 wet / 8.40 dry, contract energy ~430 GWh/yr, RCOD May 2020, debt:equity ~70:30; not matched to a DoED registry row so licence expiry blank; as of 2026-12-01
+
+<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -33,14 +45,13 @@ Trishuli Galchhi is a 75 MW under-construction low-head run-of-river project on 
 
 <!-- generated:specs:end -->
 
-<!-- generated:sources:start -->
+<!-- generated:owner:start -->
 
-## Sources
+### Ownership
 
-- [[nea-annual-report-fy2024-25]]
-- [[doed-licensing-directive-2075]]
+- Owner / developer: Siddhakali Power Ltd
 
-<!-- generated:sources:end -->
+<!-- generated:owner:end -->
 
 ## Specifications (Developer / regulatory data)
 
@@ -178,11 +189,25 @@ low-head barrages (Trishuli Galchhi) to medium-head plants (3A/3B). This diversi
 is a strength in normal operations but a coordination challenge during extreme
 hydrological events where upstream gates affect downstream head.
 
+<!-- generated:hazards:start -->
+
+## Blockers & Risks
+
+### Hazard exposure
+
+| Date | Hazard | Impact | Confidence | Source |
+|---|---|---|---|---|
+| 2026-08-30 (BS 2083-05-14) | Flood (Aug 2026 register) | **exposed_watch** — No project-level damage statement located as of 2026-08-30; Trishuli Jal Vidyut share fell 12.95% on NEPSE on 26 Aug; site on the Trishuli mainstem downstream of the worst-hit reach. | watch_market_signal | [[kathmandupost-bhotekoshi-flood-hydropower-damage-2026]] |
+
+_Sources: the 2026 flood impact register and the infrastructure hazard register._
+
+<!-- generated:hazards:end -->
+
 ## Limitations & Controversies
 
 The page draws together developer, rating, PPA, and registry context, but public progress disclosures are limited; current construction percentage, revised COD, contractor status, and updated financing position remain unverified here.
 
-## See also
+## Related
 
 - [[trishuli-cascade]] — corridor overview and cumulative capacity context
 - [[upper-trishuli-1]] — upstream 216 MW cascade leader
@@ -190,3 +215,12 @@ The page draws together developer, rating, PPA, and registry context, but public
 - [[upper-trishuli-3b]] — 37 MW project in the same reach
 - [[trishuli]] — 1967 original plant, 24 MW NEA-operated pioneer
 - [[gandaki-basin]] — basin context
+
+<!-- generated:sources:start -->
+
+## Sources
+
+- [[nea-annual-report-fy2024-25]]
+- [[doed-licensing-directive-2075]]
+
+<!-- generated:sources:end -->

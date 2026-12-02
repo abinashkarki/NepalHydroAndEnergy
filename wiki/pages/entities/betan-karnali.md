@@ -2,7 +2,7 @@
 title: Betan Karnali HP
 type: entity
 created: 2026-04-20
-updated: 2026-11-24
+updated: 2026-12-02
 sources: [moewri-ipsdp-exec-summary-2025, doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, watchlist, top-capacity, generation, karnali, achham, semi-reservoir]
 images: []
@@ -34,7 +34,15 @@ Betan Karnali is a large semi-reservoir hydropower project on the Karnali, histo
 
 <!-- generated:specs:end -->
 
-## Why It Matters
+<!-- generated:owner:start -->
+
+### Ownership
+
+- Owner / developer: Betan Karnali Sanchayakarta Hydropower Company Ltd
+
+<!-- generated:owner:end -->
+
+## Significance
 
 Betan Karnali is one of the clearest examples of why the wiki separates registry capacity from strategic value. The map's top-10 layer uses the older 688 MW registry record because that is the source field used to rank the display set. Current public project reporting, however, describes a **439 MW semi-reservoir** scheme with an estimated cost around NPR 93-93.4 billion.
 
@@ -71,10 +79,7 @@ The second question is finance and sequencing. Betan's institutional-investor mo
 - Current reporting: [Fiscal Nepal on generation licence, July 2025](https://www.fiscalnepal.com/2025/07/13/21301/)
 - Current reporting: [The Rising Nepal on IBN investment approval, November 2025](https://risingnepaldaily.com/news/71448)
 
-## Sources
-
-- [[moewri-ipsdp-exec-summary-2025]]
-## See also
+## Related
 
 - [[karnali-basin]]
 - [[stranded-generation]]
@@ -83,3 +88,7 @@ The second question is finance and sequencing. Betan's institutional-investor mo
 - [[data-ipsdp-milestone-ladder-2022-2040]]
 - [[data-layer-priority-watchlist]]
 - [[data-layer-top-10-capacity-projects]]
+
+## Sources
+
+- [[moewri-ipsdp-exec-summary-2025]]

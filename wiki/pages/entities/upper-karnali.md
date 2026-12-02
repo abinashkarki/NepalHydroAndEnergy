@@ -2,7 +2,7 @@
 title: Upper Karnali
 type: entity
 created: 2026-04-20
-updated: 2026-07-10
+updated: 2026-12-02
 reviewed: 2026-11-04
 review_due: 2027-02-04
 as_of: 2026-07-10
@@ -96,6 +96,14 @@ and physical works—not through deadline-extension announcements.
 | Completion | ~0% |
 | Construction | Not started |
 
+<!-- generated:owner:start -->
+
+### Ownership
+
+- Owner / developer: GMR Upper Karnali Hydropower Limited
+
+<!-- generated:owner:end -->
+
 ## Current Status and Performance Provenance
 
 **As of 10 July 2026:** stalled / pre-construction. The partner
@@ -116,7 +124,7 @@ proceed.
 |---|---|---|
 | 29 Jun 2026 | ICRA recorded the current proposed ownership split and described the project as very early stage | [ICRA rating rationale](https://www.icra.in/Rating/GetRationalReportFilePdf?id=143894) |
 
-## Active Blockers
+## Blockers & Risks
 
 | Blocker | Prevents | Verification rule |
 |---|---|---|
@@ -215,7 +223,7 @@ Tracked official references:
 - [Investment Board Nepal factsheet page](https://ibn.gov.np/resources/details/upper-karnali-factsheet-english-version-3751)
 - [GMR Upper Karnali project page](https://www.gmrgroup.in/energy/upper-karnali/)
 
-## See also
+## Related
 
 - [[karnali-basin]]
 - [[arun-3]]

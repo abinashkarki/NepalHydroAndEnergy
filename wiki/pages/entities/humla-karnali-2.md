@@ -2,7 +2,7 @@
 title: Humla Karnali 2 HPP
 type: entity
 created: 2026-04-20
-updated: 2026-05-06
+updated: 2026-12-02
 sources: []
 tags: [project, survey, karnali, humla]
 images: []
@@ -13,6 +13,19 @@ page_quality: record
 # Humla Karnali 2 HPP
 
 335 MW · survey / study · on the Humla Karnali · in Humla district.
+
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Survey / study · **Plant class:** Hydro · pipeline
+
+**Provenance**
+
+- Project specs: DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), generation application rec 6020 (335 MW, applied 2079-12-26 BS); as of 2026-12-01
+- DoED registry overlay: Generation-licence application; DoED table updated 2026-07-02; exact name match (high confidence)
+
+<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -29,13 +42,17 @@ page_quality: record
 
 <!-- generated:specs:end -->
 
-<!-- generated:sources:start -->
+<!-- generated:owner:start -->
 
-## Sources
+### Ownership
 
-_No primary sources have been linked yet._
+- Owner / developer: Ruru Jalbidyut Pariyojana Ltd.
 
-<!-- generated:sources:end -->
+Other plants owned by this company:
+
+- [[humla-karnali-1]] — 235 MW, survey / study
+
+<!-- generated:owner:end -->
 
 ## Notes
 
@@ -45,7 +62,15 @@ _No primary sources have been linked yet._
 > where public sources are strong enough; the specification table is
 > maintained from the registry.
 
-## See also
+## Related
 
 - [[karnali-basin]]
 - [[buildability]]
+
+<!-- generated:sources:start -->
+
+## Sources
+
+_No primary sources have been linked yet._
+
+<!-- generated:sources:end -->

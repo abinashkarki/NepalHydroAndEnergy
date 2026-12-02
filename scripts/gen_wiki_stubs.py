@@ -118,6 +118,7 @@ BASIN_BY_RIVER: list[tuple[str, str]] = [
     ("mahakali",     "mahakali-basin"),
 ]
 
+CAPACITY_LEGACY_LABEL = "Legacy map capacity"
 SPEC_START = "<!-- generated:specs:start -->"
 SPEC_END = "<!-- generated:specs:end -->"
 SOURCES_START = "<!-- generated:sources:start -->"
@@ -280,6 +281,7 @@ def status_human(status: str | None) -> str:
     """Normalized CSV status to human-readable display label."""
     m = {
         "operating": "Operating",
+        "out-of-service": "Out of service",
         "under-construction": "Under construction",
         "licensed": "Generation licence",
         "survey": "Survey / study",
@@ -298,6 +300,8 @@ def status_normalized(raw: str | None) -> str | None:
     s = raw.lower().strip()
     if s in {"operating", "operational", "operation", "commissioned", "generating"}:
         return "operating"
+    if s in {"out-of-service", "out of service", "destroyed"}:
+        return "out-of-service"
     if s in {"under-construction", "under construction", "construction"}:
         return "under-construction"
     if s in {"generation", "generation licence", "generation license", "licensed"}:
@@ -452,14 +456,49 @@ def _render_sectioned_specs(slug: str, specs_lookup: dict[str, dict[str, str]]) 
     return "\n\n".join(blocks) if blocks else None
 
 
+def capacity_rows(props: dict, csv_row: dict[str, str]) -> list[tuple[str, str]]:
+    """Capacity rows for a spec table, following the repo's capacity-authority convention.
+
+    The map's ``capacity_mw`` is the legacy Naxa snapshot (see
+    data/capacity_authority_decisions.csv). The curated project-specs capacity
+    is the wiki's authority: it is shown as "Capacity" and, where it differs
+    from the legacy snapshot, the snapshot (and the current DoED record, when
+    the dual-value decision published one) is kept in a second row.
+    """
+    legacy = fmt_capacity(props.get("capacity_mw") or props.get("installed_mw"))
+    curated = fmt_capacity(csv_row.get("capacity_mw"))
+    if not curated or not legacy or curated == legacy:
+        cap = curated or legacy
+        return [("Capacity", cap)] if cap else []
+    note = f"{legacy} (Naxa registry snapshot, retained on the map; superseded here by the curated project-specs value"
+    official = fmt_capacity(props.get("current_official_capacity_mw"))
+    if official:
+        note += f"; current DoED record {official}"
+    return [("Capacity", curated), (CAPACITY_LEGACY_LABEL, note + ")")]
+
+
+def _norm_name(value: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "", (value or "").lower())
+
+
+def promoter_row(props: dict, csv_row: dict[str, str]) -> tuple[str, str] | None:
+    """Promoter row: the curated developer (DoED registry name) leads; an older map-snapshot name is noted."""
+    snapshot = (props.get("promoter") or "").strip()
+    curated = (csv_row.get("developer") or "").strip()
+    if curated and snapshot and _norm_name(curated) != _norm_name(snapshot):
+        return ("Promoter", f"{curated} (DoED registry; the older map snapshot names {snapshot})")
+    if snapshot or curated:
+        return ("Promoter", snapshot or curated)
+    return None
+
+
 def render_spec_block(entry: dict, specs_lookup: dict[str, dict[str, str]] | None = None) -> str:
     p = entry["props"]
     rows: list[tuple[str, str]] = []
-    cap = fmt_capacity(p.get("capacity_mw") or p.get("installed_mw"))
-    if cap: rows.append(("Capacity", cap))
-    # Status: use CSV curated status if available, otherwise derive from license_type
     slug = slugify(clean_project_name(entry["name"]))
     csv_row = (specs_lookup or {}).get(slug, {})
+    rows.extend(capacity_rows(p, csv_row))
+    # Status: use CSV curated status if available, otherwise derive from license_type
     csv_status = csv_row.get("status", "").strip()
     if csv_status:
         rows.append(("Status", status_human(csv_status)))
@@ -493,8 +532,9 @@ def render_spec_block(entry: dict, specs_lookup: dict[str, dict[str, str]] | Non
         rows.append(("Total storage", f"{p['total_storage_mcm']} MCM"))
     if p.get("effective_storage_mcm"):
         rows.append(("Effective storage", f"{p['effective_storage_mcm']} MCM"))
-    if p.get("promoter"):
-        rows.append(("Promoter", p["promoter"]))
+    prow = promoter_row(p, csv_row)
+    if prow:
+        rows.append(prow)
 
     lines = [SPEC_START, "", "## Specifications", "", "| Parameter | Value |", "|-----------|-------|"]
     for k, v in rows:
@@ -665,7 +705,7 @@ def render_stub(slug: str, entry: dict, specs_lookup: dict[str, dict[str, str]] 
             fm_lines.append("")
 
     if sa_ordered:
-        fm_lines += ["## See also", ""]
+        fm_lines += ["## Related", ""]
         for s in sa_ordered:
             fm_lines.append(f"- [[{s}]]")
         fm_lines.append("")
@@ -777,25 +817,134 @@ def is_auto_stub(md_path: Path) -> bool:
     return re.search(r"^generator:\s*(auto-stub|specs-refresh)\s*$", text[4:end], re.MULTILINE) is not None
 
 
+SPEC_HEADING_RE = re.compile(r"^## Specifications\s*$", re.MULTILINE)
+
+
+def hoist_stray_sections(text: str) -> str:
+    """Move any hand-written content found between the specs start marker and the
+    "## Specifications" heading out in front of the marker.
+
+    The generator only ever writes "## Specifications" (and its H3 tables) inside
+    the markers. Anything else there (e.g. a hand-written "## Summary") is
+    prose that was pasted inside the block; rewriting the block would silently
+    delete it, and leaving it in place makes the page render a second Summary
+    inside the specs block. Hoisting keeps the prose and the markers clean.
+    """
+    if SPEC_START not in text or SPEC_END not in text:
+        return text
+    start = text.index(SPEC_START)
+    end = text.index(SPEC_END, start)
+    block = text[start + len(SPEC_START):end]
+    m = SPEC_HEADING_RE.search(block)
+    if not m:
+        return text
+    stray = block[:m.start()].strip()
+    if not stray:
+        return text
+    return text[:start] + stray + "\n\n" + SPEC_START + "\n\n" + block[m.start():] + text[end:]
+
+
 def refresh_spec_block(md_path: Path, entry: dict, specs_lookup: dict[str, dict[str, str]] | None = None) -> bool:
-    text = md_path.read_text(encoding="utf-8")
+    original = md_path.read_text(encoding="utf-8")
+    text = hoist_stray_sections(original)
     new_block = render_spec_block(entry, specs_lookup)
     if SPEC_START in text and SPEC_END in text:
         pattern = re.compile(re.escape(SPEC_START) + r".*?" + re.escape(SPEC_END), re.DOTALL)
-        new_text = pattern.sub(new_block, text, count=1)
+        new_text = pattern.sub(lambda m: new_block, text, count=1)
         # also bump `updated:` in frontmatter if present
         new_text = re.sub(r"^updated:\s*.+$", f"updated: {dt.date.today().isoformat()}", new_text, count=1, flags=re.MULTILINE)
-        if new_text != text:
+        if new_text != original:
             md_path.write_text(new_text, encoding="utf-8")
             return True
     return False
 
 
+CAPACITY_ROW_RE = re.compile(r"^\| Capacity \|.*\|[ \t]*\n(?:\| " + re.escape(CAPACITY_LEGACY_LABEL) + r" \|.*\|[ \t]*\n)?", re.MULTILINE)
+
+
+PROMOTER_ROW_RE = re.compile(r"^\| Promoter \|.*\|[ \t]*\n", re.MULTILINE)
+
+
+def capacity_refresh_text(original: str, props: dict, csv_row: dict[str, str]) -> str:
+    """Page text with only the Capacity, legacy-capacity and Promoter rows of the specs block rewritten."""
+    if SPEC_START not in original or SPEC_END not in original:
+        return original
+    text = hoist_stray_sections(original)
+    start = text.index(SPEC_START)
+    end = text.index(SPEC_END, start)
+    block = text[start:end]
+    new_block = block
+    rows = capacity_rows(props, csv_row)
+    if rows and CAPACITY_ROW_RE.search(block):
+        new_rows = "".join(f"| {k} | {v} |\n" for k, v in rows)
+        new_block = CAPACITY_ROW_RE.sub(lambda m: new_rows, new_block, count=1)
+    existing = re.search(r"^\| Promoter \| (.*?) \|[ \t]*$", new_block, re.MULTILINE)
+    if existing and "DoED registry" not in existing.group(1):
+        props = {**props, "promoter": existing.group(1)}
+    prow = promoter_row(props, csv_row)
+    if prow and PROMOTER_ROW_RE.search(new_block):
+        new_block = PROMOTER_ROW_RE.sub(lambda m: f"| {prow[0]} | {prow[1]} |\n", new_block, count=1)
+    return text[:start] + new_block + text[end:]
+
+
+def refresh_capacity_rows(md_path: Path, props: dict, csv_row: dict[str, str]) -> bool:
+    original = md_path.read_text(encoding="utf-8")
+    new_text = capacity_refresh_text(original, props, csv_row)
+    if new_text == original:
+        return False
+    new_text = re.sub(r"^updated:\s*.+$", f"updated: {dt.date.today().isoformat()}", new_text, count=1, flags=re.MULTILINE)
+    md_path.write_text(new_text, encoding="utf-8")
+    return True
+
+
+def refresh_capacity_all(specs_lookup: dict[str, dict[str, str]], write: bool, include: frozenset[str] = frozenset()) -> list[str]:
+    """Apply the capacity and promoter rows to every auto-stub/specs-refresh page that has a map display point."""
+    path = ROOT / "data" / "processed" / "maps" / "hydropower_project_display_points.geojson"
+    data = json.loads(path.read_text(encoding="utf-8"))
+    changed = []
+    # Several map features can share a slug; use the one whose capacity differs most from the curated value.
+    chosen: dict[str, dict] = {}
+    for ft in data["features"]:
+        props = ft.get("properties") or {}
+        name = props.get("project") or props.get("label_title") or ""
+        slug = slugify(clean_project_name(name))
+        if not (ENTITIES / f"{slug}.md").exists() and (ENTITIES / f"{slugify(name)}.md").exists():
+            slug = slugify(name)
+        if not slug or slug not in specs_lookup:
+            continue
+        try:
+            gap = abs(float(specs_lookup[slug]["capacity_mw"]) - float(props.get("capacity_mw")))
+        except (KeyError, TypeError, ValueError):
+            gap = 0.0
+        if slug not in chosen or gap > chosen[slug]["_gap"]:
+            chosen[slug] = {"props": props, "_gap": gap}
+    for slug, item in sorted(chosen.items()):
+        props = item["props"]
+        md = ENTITIES / f"{slug}.md"
+        if not md.exists() or not (is_auto_stub(md) or slug in include):
+            continue
+        if write:
+            if refresh_capacity_rows(md, props, specs_lookup[slug]):
+                changed.append(slug)
+        else:
+            original = md.read_text(encoding="utf-8")
+            if capacity_refresh_text(original, props, specs_lookup[slug]) != original:
+                changed.append(slug)
+    return changed
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--include-slugs", default="", help="With --refresh-capacity: also refresh these hand-maintained (generator: manual) pages, comma-separated")
+    ap.add_argument("--refresh-capacity", action="store_true", help="Rewrite only the Capacity rows in generated spec blocks of auto-stub/specs-refresh pages (curated specs value first, legacy map snapshot second)")
     ap.add_argument("--write", action="store_true", help="Actually write files (default: dry-run)")
     ap.add_argument("--refresh-specs", action="store_true", help="Also refresh generated spec blocks in existing auto-stubs")
     args = ap.parse_args()
+
+    if args.refresh_capacity:
+        changed = refresh_capacity_all(load_specs_csv(), args.write, frozenset(x for x in args.include_slugs.split(",") if x))
+        print(("rewrote" if args.write else "would rewrite") + f" Capacity rows on {len(changed)} pages: {', '.join(changed)}")
+        return
 
     manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
     bindings = json.loads(BINDINGS.read_text(encoding="utf-8"))

@@ -2,10 +2,20 @@
 title: Kulekhani II
 type: entity
 created: 2026-05-04
-updated: 2026-05-13
+updated: 2026-12-02
 sources: [nea-annual-report-fy2024-25]
 tags: [project, operating, cascade, makawanpur]
-images: []
+images:
+  - src: kulekhani-ii/kulekhani-hydropower-dam.jpg
+    caption: Kulekhani Hydropower Dam
+    credit: Bhisma Rimal
+    license: CC BY-SA 4.0
+    source_url: "https://commons.wikimedia.org/wiki/File%3AKulekhani_Hydropower_Dam.jpg"
+  - src: kulekhani-ii/kulekhani-cloud-in-water.jpg
+    caption: This is reservoir of kulekhani hydropower in nepal
+    credit: आभास
+    license: CC BY-SA 4.0
+    source_url: "https://commons.wikimedia.org/wiki/File%3AKulekhani_cloud_in_water.jpg"
 generator: specs-refresh
 page_quality: brief
 ---
@@ -20,6 +30,19 @@ page_quality: brief
 ## Summary
 
 **Kulekhani II is the 32 MW middle plant in Nepal's only operating reservoir-fed hydropower cascade.** The page tracks its dependence on Kulekhani I releases, supplementary inflows, FY 2081/82 performance, and aging-infrastructure role.
+
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Operating · **Plant class:** Hydro · operating
+
+**Provenance**
+
+- Project specs: NEA Annual Report FY 2024/25 (Generation Directorate station summary table and station narratives pp. 13-14); NEA Annual Report FY 2025/26 Generation O&M section; cascade plant commissioned 1986 using Kulekhani I tailrace plus Mandu and Rapti inflows; 104.6 GWh annual generation; gross head 310 m (NEA station table). Discharge not entered (NEA table value 8.325 m3/s may be per unit).; design_discharge_m3s, unit_capacity_mw, turbine_type=nea-annual-report-fy2025-26 PDF p.187 (NEA power-station salient table): 8.325 m3/s per unit x 2 units, 32 MW / 2 units, vertical Francis; as of 2026-12-01
+- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
+
+<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -36,13 +59,48 @@ page_quality: brief
 
 <!-- generated:specs:end -->
 
-<!-- generated:sources:start -->
+<!-- generated:owner:start -->
 
-## Sources
+### Ownership
 
-- [[nea-annual-report-fy2024-25|NEA Annual Report FY 2024/25]]
+- Owner / developer: [[nea|Nepal Electricity Authority]]
 
-<!-- generated:sources:end -->
+Other plants owned by this company:
+
+- [[tamor-storage]] — 200 MW, survey / study
+- [[kali-gandaki-a]] — 144 MW, operating
+- [[madhya-marsyangdi]] — 70 MW, operating
+- [[marsyangdi]] — 69 MW, operating
+- [[kulekhani-i]] — 60 MW, operating
+- [[upper-trishuli-3a]] — 60 MW, operating
+- [[chameliya-hydropower]] — 30 MW, operating
+- [[trishuli]] — 24 MW, operating
+- [[devighat]] — 15 MW, operating
+- [[gandak]] — 15 MW, operating
+- [[modi-khola-nea]] — 14.8 MW, operating
+- [[kulekhani-iii]] — 14 MW, operating
+- [[sunkoshi-nea]] — 10.05 MW, operating
+- [[puwa-khola]] — 6.2 MW, operating
+- [[chatara]] — 3.2 MW, operating
+- [[panauti]] — 2.4 MW, operating
+- [[seti-pokhara]] — 1.5 MW, operating
+- [[fewa]] — 1 MW, operating
+- [[sundarijal]] — 0.97 MW, operating
+
+<!-- generated:owner:end -->
+
+<!-- generated:grid:start -->
+
+### Grid evacuation
+
+| Substation | kV | Line / corridor | Basis | Source |
+|---|---|---|---|---|
+| Matatirtha | 132 | Matatirtha-KL2 P/S-Hetauda, double circuit, 80 km | Stated in source | [[nea-annual-report-fy2025-26]] (Appendix, Existing High Voltage Transmission Lines, 132 kV list no. 10, printed p.197) |
+| Hetauda | 132 | Matatirtha-KL2 P/S-Hetauda, double circuit, 80 km | Stated in source | [[nea-annual-report-fy2025-26]] (Appendix, Existing High Voltage Transmission Lines, 132 kV list no. 10, printed p.197) |
+
+_Connection points last checked 2026-12-02. Only connections stated in a cited source are shown._
+
+<!-- generated:grid:end -->
 
 ## Specifications (NEA FY 2081/82)
 
@@ -104,11 +162,33 @@ automatically — it has no independent water source. Both plants are
 vintage, both have NEA as sole owner/operator, and both are essential
 to the dry-season grid. There is no redundancy. See [[storage-deficit]].
 
+<!-- generated:performance:start -->
+
+## Performance / Timeline
+
+### Performance
+
+| Fiscal year | Design (GWh) | Delivered (GWh) | % of design | Implied PLF | Source |
+|---|---|---|---|---|---|
+| FY 2017/18 | 104.6 | 31.75 | 30.4% | 11.3% | [[nea-annual-report-fy2019-20]] |
+| FY 2018/19 | 104.6 | 44.68 | 42.7% | 15.9% | [[nea-annual-report-fy2020-21]] |
+| FY 2019/20 | 104.6 | 81.48 | 77.9% | 29.1% | [[nea-annual-report-fy2020-21]] |
+| FY 2020/21 | 104.6 | 95.23 | 91.0% | 34.0% | [[nea-annual-report-fy2020-21]] |
+| FY 2022/23 | 104.6 | 60.09 | 57.4% | 21.4% | [[nea-annual-report-fy2023-24]] |
+| FY 2023/24 | 104.6 | 48.14 | 46.0% | 17.2% | [[nea-annual-report-fy2023-24]] |
+| FY 2024/25 | 104.6† | 74.95 | 71.7% | 26.7% | [[nea-annual-report-fy2024-25]] |
+| FY 2025/26 | 104.6 | 26.39 | 25.2% | 9.4% | [[nea-annual-report-fy2025-26]] |
+
+- † Design energy taken from the project specs table, not the source row.
+- Locators: FY 2017/18: PDF p.43 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2074/75; design generation column same row · FY 2018/19: PDF p.44 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2075/76; design generation column same row · FY 2019/20: PDF p.44 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2076/77; design generation column same row · FY 2020/21: PDF p.44 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2077/78; design generation column same row · FY 2022/23: PDF p.200 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2079/80; design generation column same row · FY 2023/24: PDF p.200 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2080/81; design generation column same row · FY 2024/25: PDF p.155 Generation Directorate monthly energy generation table (Total Actual, MWh); capacity p.154 · FY 2025/26: PDF p.186 Generation Directorate monthly energy generation table (Total Actual, MWh); capacity p.185; design generation plant fact-sheet p.27
+
+<!-- generated:performance:end -->
+
 ## Limitations & Controversies
 
 Kulekhani II's performance cannot be evaluated independently of Kulekhani I reservoir operation. The page relies on NEA annual-report operating data and does not separately verify plant-level outage history, remaining equipment life, Rapti/Mandu supplementary-flow reliability, or rehabilitation needs.
 
-## See also
+## Related
 
 - [[kulekhani-cascade]] — full three-plant system overview (106 MW combined)
 - [[kulekhani-i]] — upstream reservoir plant (60 MW, anchor of the cascade)
@@ -116,3 +196,11 @@ Kulekhani II's performance cannot be evaluated independently of Kulekhani I rese
 - [[firm-power]] — what stored-water generation provides that RoR cannot
 - [[seasonal-mismatch]] — the cycle the cascade partially addresses
 - [[sediment-as-design-constraint]] — what decades of sedimentation mean for reservoir life
+
+<!-- generated:sources:start -->
+
+## Sources
+
+- [[nea-annual-report-fy2024-25|NEA Annual Report FY 2024/25]]
+
+<!-- generated:sources:end -->

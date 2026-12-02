@@ -21,6 +21,8 @@ from collections import Counter, defaultdict
 from pathlib import Path
 from typing import Any, Iterable
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import report_spec_completeness  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "processed" / "dashboard" / "control-room.json"
@@ -192,6 +194,27 @@ def spec_completeness(row: dict[str, str]) -> dict[str, Any]:
         "pct": pct,
         "tier": tier_for(pct),
         "sections": sections,
+    }
+
+
+def plant_class_completeness(specs: list[dict[str, str]]) -> dict[str, Any]:
+    """Per-plant-class completeness summary (see scripts/report_spec_completeness.py)."""
+    summary = report_spec_completeness.summarize_by_class(
+        specs, report_spec_completeness.load_side_tables(ROOT / "data")
+    )
+    return {
+        plant_class: {
+            "pages": s["pages"],
+            "expected_fields": s["expected_fields"],
+            "average_pct": s["average_pct"],
+            "weakest_fields": [
+                {"field": f["field"], "pct": f["pct"]} for f in s["field_rates"][:3]
+            ],
+            "weakest_pages": [
+                {"slug": r["slug"], "pct": r["pct"]} for r in s["weakest"][:3]
+            ],
+        }
+        for plant_class, s in summary.items()
     }
 
 
@@ -545,6 +568,7 @@ def build_payload() -> dict[str, Any]:
                 "projects": len(specs),
                 "tier_counts": dict(sorted(tier_counts.items())),
                 "average_completeness_pct": round(sum(row["completeness"]["pct"] for row in coverage) / max(len(coverage), 1), 1),
+                "by_plant_class": plant_class_completeness(specs),
             },
             "monitoring": {
                 "projects": len(monitors),

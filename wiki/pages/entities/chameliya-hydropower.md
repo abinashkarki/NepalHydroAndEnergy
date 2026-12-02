@@ -2,7 +2,7 @@
 title: Chameliya Hydropower
 type: entity
 created: 2026-05-02
-updated: 2026-05-11
+updated: 2026-12-02
 sources: [nea-generation-directorate-2081, kathmandu-post-chameliya, myrepublica-pac-chameliya]
 tags: [project, operating, NEA-owned, PROR, darchula, sudurpaschim, case-study]
 generator: manual
@@ -14,6 +14,19 @@ page_quality: brief
 ## Summary
 
 30 MW Peaking Run-of-River (PROR) project on the Chameliya River, Darchula District, Sudurpashchim Province. Directly owned and operated by the Nepal Electricity Authority — not an independent corporate entity. This page exists as the wiki's primary case study in state capital inefficiency and the structural asymmetry between NEA's internal cost accounting for its own assets versus the rigid PPA caps it imposes on private developers.
+
+<!-- generated:status:start -->
+
+## Status & Provenance
+
+**Status:** Operating · **Plant class:** Hydro · operating
+
+**Provenance**
+
+- Project specs: NEA Generation Directorate report; num_units=2, unit_capacity_mw=15, turbine_type=Francis: nea-annual-report-fy2025-26 PDF p.28; gross head 103.70 m (net 94 m) confirmed by nea-annual-report-fy2025-26 PDF p.187; design_discharge_m3s kept at 36 from the earlier NEA generation report: p.187 prints 17.5 m3/s per unit x 2 = 35, an unresolved 1 m3/s difference; as of 2026-12-02
+- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
+
+<!-- generated:status:end -->
 
 ## Specifications
 
@@ -61,6 +74,49 @@ Eleven years from civil works start (2007) to COD (2018), against an original ta
 | Original COD target | June 2011 |
 
 
+<!-- generated:owner:start -->
+
+### Ownership
+
+- Owner / developer: [[nea|Nepal Electricity Authority]]
+
+Other plants owned by this company:
+
+- [[tamor-storage]] — 200 MW, survey / study
+- [[kali-gandaki-a]] — 144 MW, operating
+- [[madhya-marsyangdi]] — 70 MW, operating
+- [[marsyangdi]] — 69 MW, operating
+- [[kulekhani-i]] — 60 MW, operating
+- [[upper-trishuli-3a]] — 60 MW, operating
+- [[kulekhani-ii]] — 32 MW, operating
+- [[trishuli]] — 24 MW, operating
+- [[devighat]] — 15 MW, operating
+- [[gandak]] — 15 MW, operating
+- [[modi-khola-nea]] — 14.8 MW, operating
+- [[kulekhani-iii]] — 14 MW, operating
+- [[sunkoshi-nea]] — 10.05 MW, operating
+- [[puwa-khola]] — 6.2 MW, operating
+- [[chatara]] — 3.2 MW, operating
+- [[panauti]] — 2.4 MW, operating
+- [[seti-pokhara]] — 1.5 MW, operating
+- [[fewa]] — 1 MW, operating
+- [[sundarijal]] — 0.97 MW, operating
+
+<!-- generated:owner:end -->
+
+<!-- generated:grid:start -->
+
+### Grid evacuation
+
+| Substation | kV | Line / corridor | Basis | Source |
+|---|---|---|---|---|
+| Syaule | 132 | Chameliya-Syaule-Attaria, double circuit, 262 km — [[chameliya-attariya-132]] | Stated in source | [[nea-annual-report-fy2025-26]] (Appendix, Existing High Voltage Transmission Lines, 132 kV list no. 36, printed p.197) |
+| Attaria | 132 | Chameliya-Syaule-Attaria, double circuit, 262 km — [[chameliya-attariya-132]] | Stated in source | [[nea-annual-report-fy2025-26]] (Appendix, Existing High Voltage Transmission Lines, 132 kV list no. 36, printed p.197) |
+
+_Connection points last checked 2026-12-02. Only connections stated in a cited source are shown._
+
+<!-- generated:grid:end -->
+
 ## The Decade-Long Construction Crisis
 
 Chameliya represents one of the most troubled infrastructure developments in Nepal's modern history:
@@ -97,6 +153,29 @@ If a private developer faced the geological squeezing and multi-year delays seen
 
 This duality — **socializing the massive capital failures of public projects while strictly capping the revenue potential of private, highly efficient projects** — is the quantitative core of the [[nea-triple-authority]] governance problem. The same institution that cannot deliver a 30 MW project on budget in a decade sets the revenue terms for the entire private sector.
 
+<!-- generated:performance:start -->
+
+## Performance / Timeline
+
+### Performance
+
+| Fiscal year | Design (GWh) | Delivered (GWh) | % of design | Implied PLF | Source |
+|---|---|---|---|---|---|
+| FY 2017/18 | 184.2 | 52.46 | 28.5% | 20.0% | [[nea-annual-report-fy2019-20]] |
+| FY 2018/19 | 184.2 | 161.4 | 87.6% | 61.4% | [[nea-annual-report-fy2020-21]] |
+| FY 2019/20 | 184.2 | 160.81 | 87.3% | 61.2% | [[nea-annual-report-fy2020-21]] |
+| FY 2020/21 | 184.2 | 151.25 | 82.1% | 57.6% | [[nea-annual-report-fy2020-21]] |
+| FY 2021/22 | 184.2 | 153.98 | 83.6% | 58.6% | [[nea-annual-report-fy2023-24]] |
+| FY 2022/23 | 184.2 | 134.93 | 73.3% | 51.3% | [[nea-annual-report-fy2023-24]] |
+| FY 2023/24 | 184.2 | 133.97 | 72.7% | 51.0% | [[nea-annual-report-fy2023-24]] |
+| FY 2024/25 | 184.2† | 142.39 | 77.3% | 54.2% | [[nea-annual-report-fy2024-25]] |
+| FY 2025/26 | 184.2 | 136.18 | 73.9% | 51.8% | [[nea-annual-report-fy2025-26]] |
+
+- † Design energy taken from the project specs table, not the source row.
+- Locators: FY 2017/18: PDF p.43 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2074/75; design generation column same row · FY 2018/19: PDF p.44 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2075/76; design generation column same row · FY 2019/20: PDF p.44 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2076/77; design generation column same row · FY 2020/21: PDF p.44 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2077/78; design generation column same row · FY 2021/22: PDF p.200 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2078/79; design generation column same row · FY 2022/23: PDF p.200 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2079/80; design generation column same row · FY 2023/24: PDF p.200 Generation Directorate 'Generation Related Statistics and Performance Factors' table, Actual Generation (MWh) FY 2080/81; design generation column same row · FY 2024/25: PDF p.155 Generation Directorate monthly energy generation table (Total Actual, MWh); capacity p.154 · FY 2025/26: PDF p.186 Generation Directorate monthly energy generation table (Total Actual, MWh); capacity p.185; design generation plant fact-sheet p.28
+
+<!-- generated:performance:end -->
+
 ## Limitations & Controversies
 
 **Capital inefficiency.** Built at USD 226 million for 30 MW — $7.5 million/MW, roughly 3–5× the global benchmark and 5× [[sahas-urja]]'s ~$1.3–1.4M/MW. The headrace tunnel collapse and decade-long delay drove costs to levels no private developer could survive.
@@ -115,6 +194,12 @@ Chameliya (30 MW, NEA-owned, COD 2018) must not be confused with **Upper Chameli
 
 Earlier research cycles carried an erroneous PPA rate of NPR 8.85/kWh (wet) and NPR 5.40/kWh (dry) for Chameliya. These figures are a **data hallucination** — they derive from misattributed retail consumer tariffs (NEA Annual Report FY2016/17: "Street Light" at NPR 8.80, "Other Water Supply" at NPR 5.40) and a growth metric text reference ("8.85% activities"). The figures were algorithmically stripped of context and assigned as PPA rates without understanding Nepal's hydro-economic framework, where the dry-season rate must always exceed the wet-season rate. Chameliya has no PPA and never did. These figures have been retracted from the wiki.
 
+## Related
+
+- [[ppa-pricing]] — the rate comparison table and internal generation cost analysis
+- [[nea-triple-authority]] — the institutional governance framework this case exposes
+- [[chilime]] — the NEA subsidiary with favorable PPA billing architecture (contrast case)
+- [[upper-tamakoshi]] — the NEA subsidiary facing financial distress despite subsidiary status
 
 <!-- generated:sources:start -->
 
@@ -125,10 +210,3 @@ Earlier research cycles carried an erroneous PPA rate of NPR 8.85/kWh (wet) and 
 - [[myrepublica-pac-chameliya|"My Republica — PAC Chameliya Investigation"]]
 
 <!-- generated:sources:end -->
-
-## See also
-
-- [[ppa-pricing]] — the rate comparison table and internal generation cost analysis
-- [[nea-triple-authority]] — the institutional governance framework this case exposes
-- [[chilime]] — the NEA subsidiary with favorable PPA billing architecture (contrast case)
-- [[upper-tamakoshi]] — the NEA subsidiary facing financial distress despite subsidiary status
