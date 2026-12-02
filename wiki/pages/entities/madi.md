@@ -85,6 +85,12 @@ A 2028 COD target is not credible against this record: in December 2026 the site
 | Type | Storage |
 | Catchment area | 674.0 km² |
 
+### Financial
+
+| Parameter | Value |
+|-----------|-------|
+| Total cost | 637.3 million USD |
+
 <!-- generated:specs:end -->
 
 ### Basis of the figures above

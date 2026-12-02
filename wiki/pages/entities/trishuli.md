@@ -67,6 +67,35 @@ page_quality: brief
 | River | Trishuli ([[gandaki-basin]]) |
 | District | Nuwakot |
 | Province | Bagmati Pradesh |
+| Promoter | Nepal Electricity Authority |
+
+### Engineering
+
+| Parameter | Value |
+|-----------|-------|
+| Design discharge | 56.8 m³/s |
+| Units | 7 |
+| Turbine type | Francis |
+
+### Output
+
+| Parameter | Value |
+|-----------|-------|
+| Annual design energy | 163.8 GWh |
+| Type | PROR |
+
+### Governance
+
+| Parameter | Value |
+|-----------|-------|
+| Developer | Nepal Electricity Authority |
+
+### Schedule
+
+| Parameter | Value |
+|-----------|-------|
+| Commercial operation | 1967 |
+| Completion | 100 % |
 
 <!-- generated:specs:end -->
 

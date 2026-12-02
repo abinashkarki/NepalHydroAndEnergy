@@ -41,6 +41,13 @@ page_quality: record
 | River | Hewa Khola |
 | District | Panchthar |
 | Province | Province No 1 |
+| Promoter | Mountain Hydro Nepal (P.) Ltd |
+
+### Output
+
+| Parameter | Value |
+|-----------|-------|
+| Type | RoR |
 
 ### Governance
 

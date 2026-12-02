@@ -40,6 +40,13 @@ page_quality: record
 | River | Nilgiri |
 | District | Myagdi |
 | Province | Gandaki Pradesh |
+| Promoter | Nilgiri Khola Hydropower Company Pvt. Ltd. |
+
+### Output
+
+| Parameter | Value |
+|-----------|-------|
+| Type | RoR |
 
 ### Governance
 

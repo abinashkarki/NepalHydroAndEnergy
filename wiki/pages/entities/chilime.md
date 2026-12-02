@@ -77,6 +77,20 @@ page_quality: brief
 | River | Chilime |
 | District | Rasuwa |
 | Province | Bagmati Pradesh |
+| Promoter | Chilime Hydropower Company Limited |
+
+### Engineering
+
+| Parameter | Value |
+|-----------|-------|
+| Gross head | 351.5 m |
+| Design discharge | 7.5 m³/s |
+| Headrace tunnel | 2.8265 km |
+| Units | 2 |
+| Unit capacity | 11.05 MW |
+| Turbine type | Pelton |
+| Penstock length | 635.5 m |
+| Tailrace length | 243 m |
 
 ### Output
 
@@ -247,5 +261,7 @@ Chilime's subsequent role as a holding company — spinning off subsidiaries (Ra
 
 - [[nea-transmission-annual-book-2077|NEA Transmission Annual Book 2077]]
 - [[nea-annual-report-fy2024-25|NEA Annual Report FY 2024/25]]
+- [[kathmandupost-bhotekoshi-flood-hydropower-damage-2026|Kathmandu Post — Flood damage to Nepal's hydropower sector could run into billions (2026)]]
+- [[kathmandupost-bhotekoshi-flood-tunnel-rescues-2026|Kathmandu Post — Hundreds feared trapped in hydropower tunnels after Bhotekoshi flood (2026)]]
 
 <!-- generated:sources:end -->

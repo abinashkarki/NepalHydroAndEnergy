@@ -44,6 +44,37 @@ page_quality: brief
 | River | Likhu Khola (eastern [[koshi-basin]]) |
 | District | Solukhumbu |
 | Province | Province No 1 |
+| Promoter | Numbur Himalaya Hydropower Ltd |
+
+### Output
+
+| Parameter | Value |
+|-----------|-------|
+| Annual design energy | 150 GWh |
+| Plant load factor | 58.96 % |
+| Type | RoR |
+
+### Financial
+
+| Parameter | Value |
+|-----------|-------|
+| PPA rate (wet) | 4.8 NPR/kWh |
+| PPA rate (dry) | 8.4 NPR/kWh |
+| Debt/equity | 75/25 |
+
+### Governance
+
+| Parameter | Value |
+|-----------|-------|
+| Developer | Numbur Himalaya Hydropower Ltd |
+| Lead financier | Laxmi Bank (consortium lead) |
+
+### Schedule
+
+| Parameter | Value |
+|-----------|-------|
+| Commercial operation | 2022 |
+| Completion | 100 % |
 
 <!-- generated:specs:end -->
 

@@ -56,6 +56,37 @@ page_quality: brief
 | River | Kulekhani |
 | District | Makawanpur |
 | Province | Bagmati Pradesh |
+| Promoter | Nepal Electricity Authority |
+
+### Engineering
+
+| Parameter | Value |
+|-----------|-------|
+| Gross head | 310 m |
+| Design discharge | 16.65 m³/s |
+| Units | 2 |
+| Unit capacity | 16 MW |
+| Turbine type | Francis |
+
+### Output
+
+| Parameter | Value |
+|-----------|-------|
+| Annual design energy | 104.6 GWh |
+| Type | Storage-fed cascade |
+
+### Governance
+
+| Parameter | Value |
+|-----------|-------|
+| Developer | Nepal Electricity Authority |
+
+### Schedule
+
+| Parameter | Value |
+|-----------|-------|
+| Commercial operation | 1986 |
+| Completion | 100 % |
 
 <!-- generated:specs:end -->
 

@@ -35,10 +35,18 @@ page_quality: record
 |-----------|-------|
 | Capacity | 20 MW |
 | Status | Operating |
+| Registry licence | Survey |
 | DoED register | Operating record no. 278; commercial operation 2082-06-25 BS (about AD 2025) |
 | River | Sangu Khola ([[koshi-basin]]) |
 | District | Dolakha |
+| Province | Bagmati Pradesh |
 | Promoter | Him Parbat Hydropower Pvt. Ltd. |
+
+### Output
+
+| Parameter | Value |
+|-----------|-------|
+| Type | RoR |
 
 ### Governance
 

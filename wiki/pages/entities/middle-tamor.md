@@ -43,6 +43,55 @@ page_quality: brief
 | River | Tamor (eastern [[koshi-basin]]) |
 | District | Taplejung |
 | Province | Province No 1 |
+| Dry share | 15.1% |
+| Promoter | Sanima Middle Tamor Hydropower Ltd |
+
+### Engineering
+
+| Parameter | Value |
+|-----------|-------|
+| Gross head | 132 m |
+| Design discharge | 73.71 m³/s |
+| Headrace tunnel | 3.367 km |
+| Dam height | 10.5 m |
+| Dam type | Gravity |
+| Units | 4 |
+| Unit capacity | 18.25 MW |
+| Turbine type | Francis |
+| Underground powerhouse | partial |
+| Penstock length | 452.04 m |
+| Tailrace length | 75 m |
+
+### Output
+
+| Parameter | Value |
+|-----------|-------|
+| Annual design energy | 429.409 GWh |
+| Dry-season energy | 64.9 GWh |
+| Dry-season share | 15.1 % |
+| Plant load factor | 67.15 % |
+| Type | RoR |
+| Catchment area | 2002.32 km² |
+
+### Financial
+
+| Parameter | Value |
+|-----------|-------|
+| Debt/equity | 76/24 |
+
+### Governance
+
+| Parameter | Value |
+|-----------|-------|
+| Developer | Sanima Middle Tamor Hydropower Ltd |
+| Lead financier | NIBL (8-bank consortium) |
+
+### Schedule
+
+| Parameter | Value |
+|-----------|-------|
+| Commercial operation | 2024 |
+| Completion | 100 % |
 
 <!-- generated:specs:end -->
 
@@ -155,5 +204,6 @@ It is also a test case for the listed-company layer. TAMOR is a listed company w
 - [[urja-khabar-generation-audit|Urja Khabar Generation Audit — IPP Generation vs Contracted]]
 - [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
 - [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
+- [[nepse-listed-hydropower-discovery-2026|NEPSE Hydro Power Sector Listing (Discovery Snapshot, 2026-12-01)]]
 
 <!-- generated:sources:end -->

@@ -47,6 +47,52 @@ page_quality: analysis
 | River | Khimti Khola |
 | District | Dolakha |
 | Province | Bagmati Pradesh |
+| Promoter | Himal Power Limited |
+
+### Engineering
+
+| Parameter | Value |
+|-----------|-------|
+| Gross head | 684 m |
+| Headrace tunnel | 7.885 km |
+| Units | 5 |
+| Unit capacity | 12.5 MW |
+| Turbine type | Pelton |
+| Underground powerhouse | yes |
+| Penstock length | 1000 m |
+| Tailrace length | 1433 m |
+
+### Output
+
+| Parameter | Value |
+|-----------|-------|
+| Annual design energy | 350 GWh |
+| Plant load factor | 66.6 % |
+| Type | RoR |
+| Catchment area | 358 km² |
+
+### Financial
+
+| Parameter | Value |
+|-----------|-------|
+| Total cost | 142 million USD |
+| Cost per MW | 2.37 million USD/MW |
+| Debt/equity | 75/25 |
+
+### Governance
+
+| Parameter | Value |
+|-----------|-------|
+| Developer | Himal Power Limited |
+| Concession type | BOOT |
+| Concession period | 20 years |
+
+### Schedule
+
+| Parameter | Value |
+|-----------|-------|
+| Commercial operation | 2000 |
+| Completion | 100 % |
 
 <!-- generated:specs:end -->
 
@@ -186,5 +232,7 @@ The post-Khimti standard PPA removed USD denomination and the flat demand charge
 - [[jica-ipsdp-main-report-vol2|JICA IPSDP Final Report Annexes (Vol. 2)]]
 - [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
 - [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
+- [[nea-annual-report-fy2024-25|NEA Annual Report FY 2024/25]]
+- [[khimti-i-project-research|Khimti-I Project Research — PPA, Generation, Finance, Ownership]]
 
 <!-- generated:sources:end -->

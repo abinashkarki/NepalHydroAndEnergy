@@ -39,6 +39,13 @@ page_quality: record
 | River | Humla Karnali ([[karnali-basin]]) |
 | District | Humla |
 | Province | Karnali Pradesh |
+| Promoter | Ruru Jalbidyut Pariyojana Ltd. |
+
+### Governance
+
+| Parameter | Value |
+|-----------|-------|
+| Developer | Ruru Jalbidyut Pariyojana Ltd. |
 
 <!-- generated:specs:end -->
 

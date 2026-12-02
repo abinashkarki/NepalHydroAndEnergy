@@ -34,11 +34,18 @@ page_quality: record
 | Parameter | Value |
 |-----------|-------|
 | Capacity | 420 MW |
-| Status | Survey / study |
+| Status | Pre-construction |
 | Registry licence | Survey |
 | River | Budhi Gandaki ([[gandaki-basin]]) |
 | District | Gorkha |
 | Province | Gandaki Pradesh |
+| Promoter | Chilime Hydropower Company Limited |
+
+### Governance
+
+| Parameter | Value |
+|-----------|-------|
+| Developer | Chilime Hydropower Company Limited |
 
 <!-- generated:specs:end -->
 

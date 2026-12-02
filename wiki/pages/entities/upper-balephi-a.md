@@ -40,6 +40,13 @@ page_quality: record
 | River | Balephi (eastern [[koshi-basin]]) |
 | District | Sindhupalchok |
 | Province | Bagmati Pradesh |
+| Promoter | Balephi Hydropower Ltd. |
+
+### Output
+
+| Parameter | Value |
+|-----------|-------|
+| Type | RoR |
 
 ### Governance
 

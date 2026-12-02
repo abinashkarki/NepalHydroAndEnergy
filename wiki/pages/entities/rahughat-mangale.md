@@ -40,6 +40,13 @@ page_quality: record
 | River | Rahughat |
 | District | Myagdi |
 | Province | Gandaki Pradesh |
+| Promoter | Tundi Power Company P.Ltd. |
+
+### Output
+
+| Parameter | Value |
+|-----------|-------|
+| Type | RoR |
 
 ### Governance
 

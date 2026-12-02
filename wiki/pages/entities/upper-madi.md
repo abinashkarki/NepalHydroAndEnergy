@@ -40,6 +40,13 @@ page_quality: record
 | River | Madi Khola ([[gandaki-basin]]) |
 | District | Kaski |
 | Province | Gandaki Pradesh |
+| Promoter | Madi Power Pvt Ltd. |
+
+### Output
+
+| Parameter | Value |
+|-----------|-------|
+| Type | RoR |
 
 ### Governance
 

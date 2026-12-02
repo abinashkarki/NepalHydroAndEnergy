@@ -62,7 +62,8 @@ PY_TESTS := \
 	tests.test_build_storage_comparison \
 	tests.test_plant_performance_data \
 	tests.test_listed_hydro_layer \
-	tests.test_build_promised_vs_delivered
+	tests.test_build_promised_vs_delivered \
+	tests.test_project_binding_layers
 
 test:
 	$(PYTHON) -m unittest $(PY_TESTS)

@@ -40,6 +40,33 @@ page_quality: record
 | River | Dordi |
 | District | Lamjung |
 | Province | Gandaki Pradesh |
+| Promoter | Liberty Energy Hydropower Pvt. Ltd. |
+
+### Engineering
+
+| Parameter | Value |
+|-----------|-------|
+| Gross head | 325 m |
+| Design discharge | 9.3 m³/s |
+| Units | 2 |
+| Unit capacity | 12.5 MW |
+
+### Output
+
+| Parameter | Value |
+|-----------|-------|
+| Annual design energy | 137 GWh |
+| Plant load factor | 62 % |
+| Q-design | Q40 |
+| Type | RoR |
+| Catchment area | 192 km² |
+
+### Financial
+
+| Parameter | Value |
+|-----------|-------|
+| PPA rate (wet) | 4.8 NPR/kWh |
+| PPA rate (dry) | 8.4 NPR/kWh |
 
 ### Governance
 

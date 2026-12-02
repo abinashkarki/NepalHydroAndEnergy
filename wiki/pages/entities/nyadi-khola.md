@@ -40,6 +40,22 @@ page_quality: record
 | River | Nyadi |
 | District | Lamjung |
 | Province | Gandaki Pradesh |
+| Promoter | Nyadi Hydropower Limited |
+
+### Engineering
+
+| Parameter | Value |
+|-----------|-------|
+| Gross head | 334.4 m |
+| Design discharge | 11.08 m³/s |
+| Headrace tunnel | 3.84 km |
+
+### Output
+
+| Parameter | Value |
+|-----------|-------|
+| Annual design energy | 168.5 GWh |
+| Type | RoR |
 
 ### Governance
 

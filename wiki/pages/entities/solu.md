@@ -40,6 +40,30 @@ page_quality: record
 | River | Solu Khola |
 | District | Solukhumbu |
 | Province | Province No 1 |
+| Promoter | Upper Solu Hydroelectric Company Pvt Ltd |
+
+### Engineering
+
+| Parameter | Value |
+|-----------|-------|
+| Units | 2 |
+| Unit capacity | 11.75 MW |
+| Turbine type | Francis |
+
+### Output
+
+| Parameter | Value |
+|-----------|-------|
+| Q-design | Q40 |
+| Type | RoR |
+
+### Financial
+
+| Parameter | Value |
+|-----------|-------|
+| PPA rate (wet) | 4.8 NPR/kWh |
+| PPA rate (dry) | 8.4 NPR/kWh |
+| Debt/equity | 73/27 |
 
 ### Governance
 

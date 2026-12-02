@@ -40,6 +40,20 @@ page_quality: record
 | River | Kalanga Gad |
 | District | Bajhang |
 | Province | Sudurpashchim Pradesh |
+| Promoter | Sani Gad Hydro pvt. Ltd |
+
+### Engineering
+
+| Parameter | Value |
+|-----------|-------|
+| Units | 3 |
+| Unit capacity | 12.82 MW |
+
+### Output
+
+| Parameter | Value |
+|-----------|-------|
+| Type | RoR |
 
 ### Governance
 
