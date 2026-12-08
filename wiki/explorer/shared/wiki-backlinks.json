@@ -1,7 +1,7 @@
 {
   "generated": "auto",
   "total_targets": 464,
-  "total_refs": 4220,
+  "total_refs": 4221,
   "backlinks": {
     "buildability": [
       {
@@ -2044,7 +2044,7 @@
         "slug": "unresolved-questions",
         "title": "Unresolved Questions",
         "category": "syntheses",
-        "context": "…cement, ecological, downstream effects of budhigandaki, dudhkoshi-storage | **PARTIALLY FILLED** — Budhigandaki resettlement (8,117 h…",
+        "context": "…cement, ecological, downstream effects of budhigandaki, dudhkoshi-storage | **PARTIALLY FILLED** — aiib-dudhkoshi-project-2026 pr…",
         "target_exists": true
       },
       {
@@ -8963,7 +8963,7 @@
         "slug": "budhigandaki",
         "title": "Budhigandaki Hydroelectric Project",
         "category": "entities",
-        "context": "…ch a social infrastructure project as a hydropower one. See sediment-as-design-constraint for the engineering challenges of a dam on the sediment-hea…",
+        "context": "…ring class from every operating plant in Nepal's fleet. See sediment-as-design-constraint for the engineering challenges of a dam on the sediment-hea…",
         "target_exists": true
       },
       {
@@ -20309,7 +20309,7 @@
         "slug": "budhigandaki",
         "title": "Budhigandaki Hydroelectric Project",
         "category": "entities",
-        "context": "Budhigandaki Jalbidhyut Company Project Record and Notices (2026)",
+        "context": "| Reservoir surface area at full supply level | 63 km² (BGJCL Salient Features, §1) |",
         "target_exists": true
       }
     ],
@@ -24060,6 +24060,13 @@
         "title": "Storage Deficit",
         "category": "concepts",
         "context": "…n AIIB financing still listed as proposed in November 2026 (aiib-dudhkoshi-project-2026) |",
+        "target_exists": true
+      },
+      {
+        "slug": "unresolved-questions",
+        "title": "Unresolved Questions",
+        "category": "syntheses",
+        "context": "…higandaki]], dudhkoshi-storage | **PARTIALLY FILLED** — aiib-dudhkoshi-project-2026 provides impact and resettlement evidence for Dudhkoshi. Bu…",
         "target_exists": true
       },
       {

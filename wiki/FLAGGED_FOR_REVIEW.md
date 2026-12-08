@@ -6,6 +6,10 @@ Review this file monthly. Resolve items by editing the wiki, merging pages, or u
 
 ## Open Items
 
+- **[2026-12-08]** Budhigandaki resettlement and compensation evidence
+  - Verify dated counts of affected and displaced households separately, compensation paid by category, and resettlement completion against the project company's or government's underlying records. The 2025 ministry figures quoted in press reporting need a primary record.
+  - The project company's Salient Features table identifies reservoir area at full supply level. Reconcile its total-storage figure with the separate value in the entity record before updating the storage-volume specification.
+
 - **[2026-08-27]** GLOF ontology definition is narrower than the vetted event evidence
   - The current ontology describes a GLOF only as failure of a moraine-dammed lake, while the 2024 Thame investigation documents a cascade involving bedrock-dammed lakes and the 2025 Rasuwa situation report identifies rapid discharge from a supraglacial lake.
   - Proposed action: human-review a broader canonical definition covering glacier-related lakes and moraine, ice and bedrock controls, while retaining a clear boundary from ice avalanches, rock-ice avalanches and other high-mountain floods that do not involve a lake outburst.

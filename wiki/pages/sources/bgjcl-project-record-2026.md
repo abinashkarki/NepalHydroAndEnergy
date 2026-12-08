@@ -2,7 +2,7 @@
 title: Budhigandaki Jalbidhyut Company Project Record and Notices (2026)
 type: source
 created: 2026-07-10
-updated: 2026-07-10
+updated: 2026-12-08
 source_url: https://bgjcl.com/
 publisher: Budhigandaki Jalbidhyut Company Limited
 source_date: 2026-07-08
@@ -23,6 +23,7 @@ identity, procurement notices and an annual-report section.
 - Published capacity: 1,200 MW.
 - Published annual energy: 3,338 GWh.
 - Published dam height: 263 m.
+- The [Salient Features](https://bgjcl.com/pages/salient-features) table lists a reservoir surface area of 63 km² at full supply level in section 1, “Reservoir.” The section was checked on 2026-12-08.
 - The company describes the project as a storage project on the Budhi
   Gandaki River.
 - Notices visible in June and July 2026 included financial-bid opening,

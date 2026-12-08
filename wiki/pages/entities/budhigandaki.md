@@ -2,7 +2,7 @@
 title: Budhigandaki Hydroelectric Project
 type: entity
 created: 2026-04-14
-updated: 2026-12-02
+updated: 2026-12-08
 reviewed: 2026-11-04
 review_due: 2027-02-04
 as_of: 2026-07-10
@@ -63,13 +63,15 @@ close.
 | Districts | Gorkha / Dhading |
 
 ### Engineering
-A 263 m double-curvature arch dam — Nepal's largest planned dam structure — with a reservoir volume of ~3.3 km³. This is a different engineering class from every operating plant in Nepal's fleet. The reservoir area (~63 km²) and displacement footprint (8,117 households) make this as much a social infrastructure project as a hydropower one. See [[sediment-as-design-constraint]] for the engineering challenges of a dam on the sediment-heavy Gandaki system.
+A 263 m double-curvature arch dam — Nepal's largest planned dam structure — with a reservoir volume of ~3.3 km³. This is a different engineering class from every operating plant in Nepal's fleet. See [[sediment-as-design-constraint]] for the engineering challenges of a dam on the sediment-heavy Gandaki system.
+
+Budhigandaki’s resettlement programme still needs dated project or government records to verify the number of affected households, the number displaced, and how much compensation has been paid.
 
 | Parameter | Value |
 |-----------|-------|
 | Dam height | 263 m |
 | Dam type | Double-curvature Arch |
-| Reservoir area | ~63 km² |
+| Reservoir surface area at full supply level | 63 km² ([[bgjcl-project-record-2026|BGJCL Salient Features, §1]]) |
 | Total storage | 3,300 MCM |
 | Type | Storage / Reservoir |
 

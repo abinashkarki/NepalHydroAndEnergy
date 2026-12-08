@@ -2600,3 +2600,11 @@ OK: 378 wiki pages, caches valid, map manifest valid, tracked hygiene clean
   - `madhya-bhotekoshi` entity prose still says "under construction"; `project_specs.csv` and NEA FY2025/26 (PDF p.117) record COD 6 Oct 2025. Needs a normal writing session.
   - NEPSE cohort is 2 companies vs. the 15–20 target; private listed IPPs need audited annual reports (unaudited aggregator quarterlies were rejected).
   - Production deploys only `wiki/` and `data/processed/maps/`, so `../../../data/*.csv` download links on wiki pages (catalog and older data pages) resolve only in the repo, not on transparentgov.ai.
+
+## 2026-12-08 — Budhigandaki resettlement provenance
+
+- **Session type:** Bounded evidence correction.
+- **Pages touched:** Budhigandaki, BGJCL Project Record and Notices, Storage Shortlist Compared, and Unresolved Questions.
+- **Changes:** Removed unverified household and compensation totals from the entity and research register. Linked the company’s reservoir surface area to the full-supply-level row of its published Salient Features table. Retained Dudhkoshi’s documented preliminary impacts in the register.
+- **Validation:** Claim diff, static site build and check, repository validation, and 321 Python tests and five Node suites passed. Desktop and mobile Chrome checks covered the static and Explorer readers.
+- **Flags raised:** Primary records for household counts, compensation and resettlement completion, plus reconciliation of separately published storage volumes.
