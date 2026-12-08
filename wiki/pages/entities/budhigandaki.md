@@ -65,13 +65,13 @@ close.
 ### Engineering
 A 263 m double-curvature arch dam — Nepal's largest planned dam structure — with a reservoir volume of ~3.3 km³. This is a different engineering class from every operating plant in Nepal's fleet. See [[sediment-as-design-constraint]] for the engineering challenges of a dam on the sediment-heavy Gandaki system.
 
-Budhigandaki’s resettlement programme still needs dated project or government records to verify the number of affected households, the number displaced, and how much compensation has been paid.
+Dated project or government records are needed to establish how many households were affected, how many were displaced, and how much compensation was paid. The [[bgjcl-project-record-2026|BGJCL Salient Features table]], section 1, gives the reservoir surface area at full supply level.
 
 | Parameter | Value |
 |-----------|-------|
 | Dam height | 263 m |
 | Dam type | Double-curvature Arch |
-| Reservoir surface area at full supply level | 63 km² ([[bgjcl-project-record-2026|BGJCL Salient Features, §1]]) |
+| Reservoir surface area at full supply level | 63 km² |
 | Total storage | 3,300 MCM |
 | Type | Storage / Reservoir |
 

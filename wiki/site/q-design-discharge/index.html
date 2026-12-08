@@ -19,7 +19,7 @@
   <link rel="stylesheet" href="/wiki/assets/site/wiki.css" />
   <script src="/wiki/assets/site/theme.js" defer></script>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b6b57'/%3E%3C/svg%3E" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://transparentgov.ai/wiki/q-design-discharge/#article","headline":"Q-Design Discharge","name":"Q-Design Discharge","description":"Q-design discharge is the regulatory parameter that determines a hydropower project's installed capacity and its Power Purchase Agreement contracted energy…","url":"https://transparentgov.ai/wiki/q-design-discharge/","datePublished":"2026-05-02","dateModified":"2026-11-04","publisher":{"@type":"Organization","name":"TransparentGov","url":"https://transparentgov.ai/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Nepal Energy Wiki","item":"https://transparentgov.ai/wiki/"},{"@type":"ListItem","position":2,"name":"Explainers","item":"https://transparentgov.ai/wiki/#concepts"},{"@type":"ListItem","position":3,"name":"Q-Design Discharge","item":"https://transparentgov.ai/wiki/q-design-discharge/"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://transparentgov.ai/wiki/q-design-discharge/#article","headline":"Q-Design Discharge","name":"Q-Design Discharge","description":"Q-design discharge is the regulatory parameter that determines a hydropower project's installed capacity and its Power Purchase Agreement contracted energy…","url":"https://transparentgov.ai/wiki/q-design-discharge/","datePublished":"2026-05-02","dateModified":"2026-12-09","publisher":{"@type":"Organization","name":"TransparentGov","url":"https://transparentgov.ai/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Nepal Energy Wiki","item":"https://transparentgov.ai/wiki/"},{"@type":"ListItem","position":2,"name":"Explainers","item":"https://transparentgov.ai/wiki/#concepts"},{"@type":"ListItem","position":3,"name":"Q-Design Discharge","item":"https://transparentgov.ai/wiki/q-design-discharge/"}]}]}</script>
 </head>
 <body>
 <header class="site-header">
@@ -42,7 +42,7 @@
     <header class="page-head">
       <h1>Q-Design Discharge</h1>
 
-      <dl class="facts"><div><dt>Page status</dt><dd>Verified core</dd></div><div><dt>Updated</dt><dd>2026-11-04</dd></div><div><dt>Last reviewed</dt><dd>2026-11-04</dd></div><div><dt>Review due</dt><dd>2027-02-04</dd></div></dl>
+      <dl class="facts"><div><dt>Page status</dt><dd>Verified core</dd></div><div><dt>Updated</dt><dd>2026-12-09</dd></div><div><dt>Last reviewed</dt><dd>2026-11-04</dd></div><div><dt>Review due</dt><dd>2027-02-04</dd></div></dl>
       <p class="page-actions"><a href="/wiki/explorer/?page=q-design-discharge">Open in the interactive explorer and map</a></p>
     </header>
 
@@ -53,7 +53,7 @@
 <h2>Common Misunderstandings</h2>
 <ul>
 <li><strong>&quot;Q-design is just a technical detail.&quot;</strong> It is not. It is the regulatory parameter that mechanically links hydrology assumptions to financial viability.</li>
-<li><strong>&quot;Higher Q-design always means a better project.&quot;</strong> Higher Q-design (e.g., Q40 vs Q65) means larger turbines and higher contracted energy — but also higher risk of underperformance if the river does not deliver.</li>
+<li><strong>&quot;A larger design discharge always means a better project.&quot;</strong> On the same flow-duration curve, Q40 is at least as large as Q65. Sizing for that higher flow can support larger turbines, but promised annual energy still depends on flows across the year and the plant’s operating assumptions.</li>
 <li><strong>&quot;Q-design failure is always the developer&#39;s fault.&quot;</strong> The WECS/DHM 1990 methodology used for ungauged rivers assumes hydrological stationarity that climate change has invalidated. Some &quot;failures&quot; are methodological, not fraudulent.</li>
 </ul>
 <p><strong>Q-design discharge</strong> is the regulatory parameter that mechanically determines a hydropower project&#39;s installed capacity and its Power Purchase Agreement (PPA) contracted energy obligation. A design discharge set too high — based on optimistic or outdated hydrology — inflates both the turbine size and the annual generation promise, locking the developer into performance targets that the river cannot sustain.</p>
@@ -69,7 +69,7 @@
 </li>
 <li><p><strong>Contracted energy (GWh/year):</strong> Modeled by routing Q_design through the historical 12-month hydrograph. In months where river flow meets or exceeds Q_design, the plant is assumed to generate at 100% rated capacity. In dry months, output drops proportionally to available flow. The sum of monthly yields minus auxiliary consumption and transmission losses (typically 5–8%) equals the <strong>contracted energy</strong> written into the PPA.</p>
 </li>
-<li><p><strong>Plant load factor:</strong> The annual plant load factor is annual generation divided by the energy the plant would generate at rated power for the full year. Q45 means the design flow was equaled or exceeded 45% of the time in the flow record; it does not cap annual plant load factor at 45%. A turbine can generate below rated power when flow is below design discharge but above its minimum operating flow. Estimating annual generation requires summing output over time using available flow, net head, turbine efficiency and outages. See the <a href="https://www.publications.usace.army.mil/Portals/76/Users/182/86/2486/EM_1110-2-1420.pdf#page=130">US Army Corps of Engineers hydropower design guidance, Chapter 11</a>.</p>
+<li><p><strong>Plant load factor:</strong> The annual plant load factor is annual generation divided by the energy the plant would generate at rated power for the full year. Q45 means the design flow was equaled or exceeded 45% of the time in the flow record; it does not cap annual plant load factor at 45%. A turbine can generate below rated power when flow is below design discharge but above its minimum operating flow. Estimating annual generation requires summing output over time using available flow, net head, turbine efficiency and downtime, including interruptions for sediment flushing. See <a href="https://www.publications.usace.army.mil/Portals/76/Users/182/86/2486/EM_1110-2-1420.pdf#page=130">US Army Corps of Engineers, Hydrologic Engineering Requirements for Reservoirs, Chapter 11</a>.</p>
 </li>
 </ol>
 <p>In other words: <strong>the PPA promises the river will deliver what the Q-design parameter assumes.</strong> If that assumption is wrong — because the data is old, the model is optimistic, or the climate has changed — the project is structurally incapable of meeting its contracted obligation.</p>

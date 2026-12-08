@@ -6899,15 +6899,15 @@
       }
     ]
   },
-  "data_as_of": "2026-12-08",
+  "data_as_of": "2026-12-09",
   "inputs": [
     {
       "path": "wiki/explorer/shared/wiki-page-meta.json",
-      "sha256": "836ccb54d48533e74fdc646e63b8018adab34a30912df78430903dbb4fc41d06"
+      "sha256": "d1a1f1fa173a2421fff133f476e383a0009a98ce3fb970d603e0da76f554e7cb"
     },
     {
       "path": "wiki/explorer/shared/wiki-backlinks.json",
-      "sha256": "40ab1e134e977bb9ad46456e9fc6cedc3f57e8dd39a7623236fac36463d0699d"
+      "sha256": "5e6dc244472e72b0841f07c13432c2cbcbb52377af8c76136aca7175ffe59778"
     },
     {
       "path": "wiki/explorer/shared/wiki-fact-index.json",
@@ -6963,7 +6963,7 @@
     },
     {
       "path": "wiki/FLAGGED_FOR_REVIEW.md",
-      "sha256": "34e2cb2cd38e3869e8040577303dc1c9e080a2d8110d4ed1ec1688c4a935b6a9"
+      "sha256": "748ef50d298a5d29de697a459ecfb92f535338b80fa5dea789d8d6737810338e"
     }
   ],
   "monitoring": {
@@ -12223,7 +12223,7 @@
         "view": "reconciliation"
       },
       {
-        "count": 2,
+        "count": 3,
         "id": "open-flags",
         "severity": "high",
         "title": "Open evidence and ontology review groups",
@@ -14922,9 +14922,17 @@
     ],
     "open_flags": [
       {
+        "date": "2026-12-08",
+        "detail": "- Verify dated counts of affected and displaced households separately, compensation paid by category, and resettlement completion against the project company's or government's underlying records. The 2025 ministry figures quoted in press reporting need a primary record. - The project company's Salient Features table identifies reservoir area at full supply level. Reconcile its total-storage figure with the separate value in the entity record before updating the storage-volume specification.",
+        "id": "flag-1",
+        "severity": "medium",
+        "source_path": "wiki/FLAGGED_FOR_REVIEW.md",
+        "title": "Budhigandaki resettlement and compensation evidence"
+      },
+      {
         "date": "2026-08-27",
         "detail": "- The current ontology describes a GLOF only as failure of a moraine-dammed lake, while the 2024 Thame investigation documents a cascade involving bedrock-dammed lakes and the 2025 Rasuwa situation report identifies rapid discharge from a supraglacial lake. - Proposed action: human-review a broader canonical definition covering glacier-related lakes and moraine, ice and bedrock controls, while retaining a clear boundary from ice avalanches, rock-ice avalanches and other high-mountain floods that do not involve a lake outburst. - Flagged by: Codex — historical GLOF evidence pass",
-        "id": "flag-1",
+        "id": "flag-2",
         "severity": "medium",
         "source_path": "wiki/FLAGGED_FOR_REVIEW.md",
         "title": "GLOF ontology definition is narrower than the vetted event evidence"
@@ -14932,7 +14940,7 @@
       {
         "date": "2026-07-10",
         "detail": "- Approved-prospectus use-of-proceeds extraction is complete for the bounded four-issuer cohort: Ankhu Khola, Joshi Hydropower, People's Power and Terhathum Power. Every issuer assigns some rights proceeds to financing liabilities, but the expansion, repair, promoter-advance and bank-repayment mixes differ materially. - Post-offer evidence now shows audited rights issuance and debt reduction for Ankhu Khola, issuer-reported capital completion and long-term debt falling to zero for People's Power, and an issuer statement that Terhathum completed its rights issue and used proceeds to repay long-term bank borrowing. People's Power and Terhathum evidence remains unaudited at the current reporting cutoff. - Proposed action: obtain Joshi's final allotment and post-offer balance sheet, trace Ankhu Khola's full planned NPR 800 million Ankhu Khola-2 investment, obtain audited FY 2082/83 confirmation for People's Power and Terhathum, and declare a broader sampling rule before making any sector-wide \"bailout rate\" finding. - Flagged by: Codex — capital-markets evidence pass",
-        "id": "flag-2",
+        "id": "flag-3",
         "severity": "medium",
         "source_path": "wiki/FLAGGED_FOR_REVIEW.md",
         "title": "Capital-markets evidence: IPO and rights-share claims need issuer-level primary-document reconciliation"
@@ -15010,7 +15018,7 @@
         "source_url": "https://www.aiib.org/en/projects/details/2026/proposed/nepal-dudhkoshi-storage-hydroelectric-project.html",
         "title": "AIIB Dudhkoshi Storage Hydroelectric Project Summary (2026)",
         "updated": "2026-07-10",
-        "used_by_count": 3,
+        "used_by_count": 4,
         "wiki_url": "/wiki/explorer/?page=aiib-dudhkoshi-project-2026"
       },
       {
@@ -15093,7 +15101,7 @@
         "source_href": "https://bgjcl.com/",
         "source_url": "https://bgjcl.com/",
         "title": "Budhigandaki Jalbidhyut Company Project Record and Notices (2026)",
-        "updated": "2026-07-10",
+        "updated": "2026-12-08",
         "used_by_count": 1,
         "wiki_url": "/wiki/explorer/?page=bgjcl-project-record-2026"
       },

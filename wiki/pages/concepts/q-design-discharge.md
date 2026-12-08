@@ -2,7 +2,7 @@
 title: Q-Design Discharge
 type: concept
 created: 2026-05-02
-updated: 2026-11-04
+updated: 2026-12-09
 reviewed: 2026-11-04
 review_due: 2027-02-04
 sources: [doed-licensing-directive-2075, wecs-dhm-1990-methodology, urja-khabar-generation-audit, chilime-annual-report-fy2078-79, care-ratings-sanima-mai, ukhl-annual-report]
@@ -23,7 +23,7 @@ When a developer proposes a hydro plant, regulators require them to pick a river
 ## Common Misunderstandings
 
 - **"Q-design is just a technical detail."** It is not. It is the regulatory parameter that mechanically links hydrology assumptions to financial viability.
-- **"Higher Q-design always means a better project."** Higher Q-design (e.g., Q40 vs Q65) means larger turbines and higher contracted energy — but also higher risk of underperformance if the river does not deliver.
+- **"A larger design discharge always means a better project."** On the same flow-duration curve, Q40 is at least as large as Q65. Sizing for that higher flow can support larger turbines, but promised annual energy still depends on flows across the year and the plant’s operating assumptions.
 - **"Q-design failure is always the developer's fault."** The WECS/DHM 1990 methodology used for ungauged rivers assumes hydrological stationarity that climate change has invalidated. Some "failures" are methodological, not fraudulent.
 
 **Q-design discharge** is the regulatory parameter that mechanically determines a hydropower project's installed capacity and its Power Purchase Agreement (PPA) contracted energy obligation. A design discharge set too high — based on optimistic or outdated hydrology — inflates both the turbine size and the annual generation promise, locking the developer into performance targets that the river cannot sustain.
@@ -46,7 +46,7 @@ The chosen Q_design flows through a deterministic chain:
 
 2. **Contracted energy (GWh/year):** Modeled by routing Q_design through the historical 12-month hydrograph. In months where river flow meets or exceeds Q_design, the plant is assumed to generate at 100% rated capacity. In dry months, output drops proportionally to available flow. The sum of monthly yields minus auxiliary consumption and transmission losses (typically 5–8%) equals the **contracted energy** written into the PPA.
 
-3. **Plant load factor:** The annual plant load factor is annual generation divided by the energy the plant would generate at rated power for the full year. Q45 means the design flow was equaled or exceeded 45% of the time in the flow record; it does not cap annual plant load factor at 45%. A turbine can generate below rated power when flow is below design discharge but above its minimum operating flow. Estimating annual generation requires summing output over time using available flow, net head, turbine efficiency and outages. See the [US Army Corps of Engineers hydropower design guidance, Chapter 11](https://www.publications.usace.army.mil/Portals/76/Users/182/86/2486/EM_1110-2-1420.pdf#page=130).
+3. **Plant load factor:** The annual plant load factor is annual generation divided by the energy the plant would generate at rated power for the full year. Q45 means the design flow was equaled or exceeded 45% of the time in the flow record; it does not cap annual plant load factor at 45%. A turbine can generate below rated power when flow is below design discharge but above its minimum operating flow. Estimating annual generation requires summing output over time using available flow, net head, turbine efficiency and downtime, including interruptions for sediment flushing. See [US Army Corps of Engineers, Hydrologic Engineering Requirements for Reservoirs, Chapter 11](https://www.publications.usace.army.mil/Portals/76/Users/182/86/2486/EM_1110-2-1420.pdf#page=130).
 
 In other words: **the PPA promises the river will deliver what the Q-design parameter assumes.** If that assumption is wrong — because the data is old, the model is optimistic, or the climate has changed — the project is structurally incapable of meeting its contracted obligation.
 
