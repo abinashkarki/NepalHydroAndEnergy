@@ -84,13 +84,13 @@ PPA to commercial operation took about 19 months. At 15 MW it is the largest IPP
 
 ## Significance
 
-The plant adds to the Kapilvastu cluster, the district with the most awarded capacity in the 960 MW tender (115 MW). Run-of-river hydro, which dominates Nepal's fleet, produces least in the dry winter months when a Terai solar plant's daytime output is strongest, so the plant helps the dry-season daytime gap described in [[seasonal-mismatch]] and [[solar-hydro-complementarity]]. That help is limited: solar output ends at sunset, before the winter evening demand peak, and the repo holds no generation series for this plant, so its actual dry-season contribution has not been measured here. Its PPA falls in FY 2080/81, when wiki tariff pages list IPP solar tariffs at NPR 5.94 to 6.50 per kWh, above the capacity-weighted NPR 5.43 awarded later in the 960 MW tender ([[nea-solar-loi-2024]]).
+The plant adds to the Kapilvastu cluster, the district with the most awarded capacity in the 960 MW tender (115 MW). Run-of-river hydro, which dominates Nepal's fleet, produces least in the dry winter months when a Terai solar plant's daytime output is strongest, so the plant helps the dry-season daytime gap described in [[seasonal-mismatch]] and [[solar-hydro-complementarity]]. That help is limited: solar output ends at sunset, before the winter evening demand peak, and no generation series for this plant is in the cited sources, so its actual dry-season contribution has not been measured. Its PPA falls in FY 2080/81, when the cited tariff sources list IPP solar tariffs at NPR 5.94 to 6.50 per kWh, above the capacity-weighted NPR 5.43 awarded later in the 960 MW tender ([[nea-solar-loi-2024]]).
 
 ## Limitations & Controversies
 
 **Capacity basis.** The registry does not say whether 'MW' and 'MWp' are AC or DC (its capacity basis is "source-reported-mw-ac-dc-unspecified"), and NEA lists installed capacity in kW. Both give the same figure, but neither confirms a DC rating.
 
-**Tariff.** The DoED table does not publish the plant's tariff, and the repo has no plant-specific PPA tariff. The wiki's round-level tariff pages disagree slightly on the 2023 IPP round: [[solar-lcoe-crossover]] gives NPR 5.94 to 6.50 per kWh and [[data-solar-hydro-lcoe]] gives 6.40 to 6.50.
+**Tariff.** The DoED table does not publish the plant's tariff, and no plant-specific PPA tariff is in the cited sources. The round-level tariff sources disagree slightly on the 2023 IPP round: [[solar-lcoe-crossover]] gives NPR 5.94 to 6.50 per kWh and [[data-solar-hydro-lcoe]] gives 6.40 to 6.50.
 
 **Missing.** Generation, availability, evacuation substation (blank in the registry row) and land details.
 

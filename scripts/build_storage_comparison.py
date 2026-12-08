@@ -59,7 +59,7 @@ def render(rows: list[dict[str, str]]) -> str:
                 stage=short_category(r["study_stage"]),
             )
         )
-    lines += ["", f"{len(rows)} storage plants from [[hydropower-system]] specs. Full source locators, notes and verification dates are in `data/storage_comparison.csv`.", "", END]
+    lines += ["", f"{len(rows)} storage plants from [[hydropower-system]] specs. Full source locators, notes and verification dates are in [[data-storage-comparison]].", "", END]
     return "\n".join(lines)
 
 

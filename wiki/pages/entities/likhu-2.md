@@ -14,7 +14,7 @@ page_quality: analysis
 
 ## Summary
 
-**Likhu-2 is a 55 MW run-of-river plant on the Likhu Khola (52.465 MW in NEA's register) that began commercial operation on 31 July 2023 and delivered about 60% of its 242.37 GWh contracted energy in FY 2023/24 and about 91% in FY 2024/25.** CARE Ratings Nepal attributes the weak first year to stabilisation after start-up and to transformer problems at NEA's New Khimti substation, without saying how much each cost. The wiki's earlier statement that the plant "wasted 40%" of its energy to a grid bottleneck goes further than that source does. The plant is highly leveraged (NPR 8,534 million of debt, gearing 3.60 times, interest coverage 1.66 times at the end of FY 2024/25) and carries an issuer rating of CARE-NP BBB- (Is) from March 2026. It is part of the 213 MW Likhu cascade.
+**Likhu-2 is a 55 MW run-of-river plant on the Likhu Khola (52.465 MW in NEA's register) that began commercial operation on 31 July 2023 and delivered about 60% of its 242.37 GWh contracted energy in FY 2023/24 and about 91% in FY 2024/25.** CARE Ratings Nepal attributes the weak first year to stabilisation after start-up and to transformer problems at NEA's New Khimti substation, without saying how much each cost. A claim that the plant "wasted 40%" of its energy to a grid bottleneck goes further than that source does. The plant is highly leveraged (NPR 8,534 million of debt, gearing 3.60 times, interest coverage 1.66 times at the end of FY 2024/25) and carries an issuer rating of CARE-NP BBB- (Is) from March 2026. It is part of the 213 MW Likhu cascade.
 
 <!-- generated:specs:start -->
 
@@ -111,11 +111,11 @@ _Connection points last checked 2026-12-02. Only connections stated in a cited s
 
 > [!note] **Registry status resolved (24 Nov 2026).** The DoED operating-plants register (snapshot 2 July 2026) lists this plant as operating (record 146). Older registry fields that carried it as under construction are retired.
 
-> [!warning] **Capacity basis.** NEA's operating-IPP annex lists Likhu-2 at 52.465 MW; the cascade compilation and CARE use 55 MW. On 52.465 MW the contracted 242.37 GWh is a 52.7% load factor; on 55 MW it is 50.3% (the specs row uses 50.3%). Cost per MW is about NPR 214 million on 52.465 MW and 204 million on 55 MW (our arithmetic).
+> [!warning] **Capacity basis.** NEA's operating-IPP annex lists Likhu-2 at 52.465 MW; the cascade compilation and CARE use 55 MW. On 52.465 MW the contracted 242.37 GWh is a 52.7% load factor; on 55 MW it is 50.3% (the specs row uses 50.3%). Cost per MW is about NPR 214 million on 52.465 MW and 204 million on 55 MW (derived).
 
 ### Ownership, cost and financing
 
-Global Hydropower Associate Ltd is an MV Dugar Group company with equity from Mogha Energy DMCC of the UAE; Butwal Power Company holds no equity and only its subsidiary Hydro Consult Engineering supplied consulting ([[likhu-cascade-research-compilation]]). The project was originally budgeted at NPR 9,313 million for a 33.4 MW design. The design was raised to 55 MW, and interest during construction pushed the final cost to NPR 10,968-11,246 million, 18-21% above the original figure (our arithmetic). The comparison is not like-for-like because the original budget covered the smaller scheme.
+Global Hydropower Associate Ltd is an MV Dugar Group company with equity from Mogha Energy DMCC of the UAE; Butwal Power Company holds no equity and only its subsidiary Hydro Consult Engineering supplied consulting ([[likhu-cascade-research-compilation]]). The project was originally budgeted at NPR 9,313 million for a 33.4 MW design. The design was raised to 55 MW, and interest during construction pushed the final cost to NPR 10,968-11,246 million, 18-21% above the original figure (derived). The comparison is not like-for-like because the original budget covered the smaller scheme.
 
 Long-term bank debt is NPR 8,534 million, about 78% of capital, from a six-bank consortium led by Machhapuchchhre Bank (with Mega Bank, Nepal SBI, Nepal Bangladesh Bank, Everest Bank and Vibor Society Development Bank). The PPA is dated 2071-11-19 BS (about 3 March 2015); commercial operation came on 2080-04-15 BS (31 July 2023), 8.4 years later. CARE records that the required commercial operation date was extended to 31 July 2023, which kept all eight tariff escalations. NEA's annex gives no earlier required date, so the slip against the original PPA target cannot be stated; the "on time" status is against an amended date.
 
@@ -145,7 +145,7 @@ The GWh figures are the compilation's arithmetic from CARE's percentages (60% an
 
 **What CARE says caused the shortfall.** CARE cites "stabilization issues following the recent startup of operations and problems with the transformer at the NEA New Khimti substation". The research compilation reads this as stranded generation and states that the plant "threw away" 40% of viable energy. The CARE wording supports two causes with no split, so the grid share of the 40% is unknown. Treat the plant as a probable example of [[stranded-generation]], not as a measured one.
 
-**The transformer timeline does not fit neatly.** The compilation says a 200 MVA auto-transformer was charged at New Khimti in late 2023, lifting capacity from 100 to 300 MVA, and links the FY 2024/25 recovery to it. If so, about seven of FY 2023/24's twelve months came after the fix, yet the year closed at 60%. NEA's FY 2025/26 report ([[nea-annual-report-fy2025-26]]) gives three pieces of evidence. (1) Its substation appendix (PDF p.221) lists four 220/132 kV units at New Khimti, three of 66.67 MVA and one of 100 MVA, about 300 MVA in all, with no increase in FY 2082/83. (2) The Transmission Directorate narrative (PDF p.43, printed p.32) says the 45 km New Khimti-Lamosangu line was reconductored with HTLS conductor, "completed and operational since December 2023", and that the existing 220/132 kV, 100 MVA transformer is being upgraded to a 200 MVA auto-transformer; "as of July 2026" works are "in an advanced stage", with transformer manufacturing progressing and core/coil inspection nearing completion. (3) The transformer plan table (PDF p.223) lists a 200 MVA bank (single-phase, 3 x 66.67 MVA) at New Khimti for 2026/27. NEA therefore does not say that a 200 MVA transformer was charged in late 2023; the only late-2023 item it names is the HTLS reconductoring of the Lamosangu line. The research compilation's late-2023 date may be a conflation of the two, but the wiki cannot confirm that, and the 300 MVA in the appendix does not date any increase. Either the transformer upgrade was later than the compilation says, or stabilisation explains more of the FY 2023/24 shortfall than the compilation allows. The wiki cannot decide which.
+**The transformer timeline does not fit neatly.** The compilation says a 200 MVA auto-transformer was charged at New Khimti in late 2023, lifting capacity from 100 to 300 MVA, and links the FY 2024/25 recovery to it. If so, about seven of FY 2023/24's twelve months came after the fix, yet the year closed at 60%. NEA's FY 2025/26 report ([[nea-annual-report-fy2025-26]]) gives three pieces of evidence. (1) Its substation appendix (PDF p.221) lists four 220/132 kV units at New Khimti, three of 66.67 MVA and one of 100 MVA, about 300 MVA in all, with no increase in FY 2082/83. (2) The Transmission Directorate narrative (PDF p.43, printed p.32) says the 45 km New Khimti-Lamosangu line was reconductored with HTLS conductor, "completed and operational since December 2023", and that the existing 220/132 kV, 100 MVA transformer is being upgraded to a 200 MVA auto-transformer; "as of July 2026" works are "in an advanced stage", with transformer manufacturing progressing and core/coil inspection nearing completion. (3) The transformer plan table (PDF p.223) lists a 200 MVA bank (single-phase, 3 x 66.67 MVA) at New Khimti for 2026/27. NEA therefore does not say that a 200 MVA transformer was charged in late 2023; the only late-2023 item it names is the HTLS reconductoring of the Lamosangu line. The research compilation's late-2023 date may be a conflation of the two, but the cited sources cannot confirm that, and the 300 MVA in the appendix does not date any increase. Either the transformer upgrade was later than the compilation says, or stabilisation explains more of the FY 2023/24 shortfall than the compilation allows. The cited sources do not settle which.
 
 **Hydrology.** The 91% in FY 2024/25 coincided with what CARE calls better dry-season generation, so part of the recovery may be water, not wires. The two effects are not separated.
 
@@ -160,7 +160,7 @@ The GWh figures are the compilation's arithmetic from CARE's percentages (60% an
 | [[likhu-4]] | 52.4 | Green Ventures Ltd | Nov 2021 | Triveni Group + Bhilwara Energy (India) |
 | Likhu Khola A | 29.04 (51 in DoED and the specs) | Numbur Himalaya Hydropower Ltd | Feb 2022 | MV Dugar Group + Mogha Energy (UAE) |
 
-All four use the New Khimti evacuation route. The compilation reports that India's Central Electricity Authority approved wheeling of Likhu-2 and Likhu-4 power over the Dhalkebar-Muzaffarpur 400 kV link into the Indian day-ahead market. That is a secondary report of a regulatory approval; the wiki holds no export volume for either plant.
+All four use the New Khimti evacuation route. The compilation reports that India's Central Electricity Authority approved wheeling of Likhu-2 and Likhu-4 power over the Dhalkebar-Muzaffarpur 400 kV link into the Indian day-ahead market. That is a secondary report of a regulatory approval; no export volume is recorded for either plant.
 
 
 <!-- generated:blockers:start -->
@@ -178,9 +178,21 @@ All four use the New Khimti evacuation route. The compilation reports that India
 
 About 25% of Likhu-2's contracted energy (the 19.065 MW added in June 2022) is take-and-pay: NEA buys it only if the grid needs it. In the monsoon, when run-of-river plants peak together and exports are saturated, NEA can curtail that share. This is a structural revenue risk that remains after any transformer fix. About 64% of installed capacity (33.4 of 52.465 MW) is take-or-pay, yet the energy share is 75%; the two shares differ because they are measured differently.
 
+<!-- generated:hazards:start -->
+
+### Hazard exposure
+
+| Date | Hazard | Impact | Confidence | Source |
+|---|---|---|---|---|
+| 2024-09-27 (BS 2081-06-11) | Flood | Listed among projects with partial or complete damage after the late-September 2024 rains (NEA spokesperson, via NewBusiness Age). | medium | [NewBusiness Age, 'Incessant rainfall causes damage to powerhouses and transmission lines of hydropower projects' (29 Sep 2024), citing NEA spokesperson Chandan Kumar Ghosh](https://newbusinessage.com/article/incessant-rainfall-causes-damage-to-powerhouses-and-transmission-lines-of-hydropower-projects) |
+
+_Sources: the 2026 flood impact register and the infrastructure hazard register._
+
+<!-- generated:hazards:end -->
+
 ## Significance
 
-Likhu-2 is the wiki's most detailed case of a private plant whose first-year energy was reduced by factors outside the developer's control. It shows the value of rating-agency disclosures for accountability: without CARE's wording, the 60% figure would read as a design-energy failure ([[q-design-discharge]]). It also shows the limit of those disclosures, since a causal story built on two named causes can drift into a single-cause story in later summaries.
+Likhu-2 is a detailed case of a private plant whose first-year energy was reduced by factors outside the developer's control. It shows the value of rating-agency disclosures for accountability: without CARE's wording, the 60% figure would read as a design-energy failure ([[q-design-discharge]]). It also shows the limit of those disclosures, since a causal story built on two named causes can drift into a single-cause story in later summaries.
 
 It matters for the system because it shares one evacuation node with the 456 MW [[upper-tamakoshi]]. The node's capacity is a constraint on the dry-season energy that the cascade is paid most for. The plant's leverage means that each percentage point of lost energy has a large effect on its debt service.
 
@@ -190,7 +202,7 @@ It matters for the system because it shares one evacuation node with the 456 MW 
 - **Transformer timing conflicts.** The compilation (200 MVA charged late 2023) is not supported by NEA FY 2025/26: its appendix shows about 300 MVA (PDF p.221), its narrative shows the 100 to 200 MVA upgrade still in progress in July 2026 (PDF p.43), and only the Lamosangu HTLS reconductoring is dated December 2023.
 - **Capacity.** 55 MW (CARE) against 52.465 MW (NEA), which moves the load factor and cost per MW.
 - **Generation figures are derived.** The GWh values come from percentages, not from published generation.
-- **Single source chain.** Most numbers come from CARE releases as summarised in one research compilation that was not independently verified; the PDFs are not in the repository.
+- **Single source chain.** Most numbers come from CARE releases as summarised in one research compilation that was not independently verified; the CARE PDFs were not available for checking.
 - **Extended COD.** Escalations were kept because CARE records the required date as extended to the actual date; the reason and approval are not in the sources.
 
 ## Related

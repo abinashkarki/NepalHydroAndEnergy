@@ -484,7 +484,7 @@ def capacity_rows(props: dict, csv_row: dict[str, str]) -> list[tuple[str, str]]
     if not curated or not legacy or curated == legacy:
         cap = curated or legacy
         return [("Capacity", cap)] if cap else []
-    note = f"{legacy} (Naxa registry snapshot, retained on the map; superseded here by the curated project-specs value"
+    note = f"{legacy} (Naxa registry snapshot, retained on the map; superseded by the curated capacity above"
     official = fmt_capacity(props.get("current_official_capacity_mw"))
     if official:
         note += f"; current DoED record {official}"
@@ -520,7 +520,10 @@ def render_spec_block(entry: dict, specs_lookup: dict[str, dict[str, str]] | Non
         derived_status = status_normalized(str(p.get("license_type")))
         rows.append(("Status", status_human(derived_status) if derived_status else license_human(p.get("license_type"))))
     if p.get("license_type"):
-        rows.append(("Registry licence", str(p["license_type"])))
+        # The map layer's licence type is a legacy snapshot; label it as such
+        # when the curated CSV status supersedes it.
+        value = str(p["license_type"])
+        rows.append(("Registry licence", f"{value} (legacy map snapshot)" if csv_status else value))
     if "storage_shortlist" in entry["layers"] and p.get("category"):
         rows.append(("Category", str(p["category"]).replace("_", " ")))
     if p.get("river"):
@@ -965,7 +968,7 @@ def refresh_spec_block(md_path: Path, entry: dict, specs_lookup: dict[str, dict[
     slug = slugify(clean_project_name(entry["name"]))
     overrides = {"Capacity", CAPACITY_LEGACY_LABEL}
     if (specs_lookup or {}).get(slug, {}).get("status"):
-        overrides.add("Status")
+        overrides.update({"Status", "Registry licence"})
     new_block = merge_spec_blocks(found.group(0), render_spec_block(entry, specs_lookup), overrides)
     new_text = pattern.sub(lambda _m: new_block, text, count=1)
     if new_text == original:

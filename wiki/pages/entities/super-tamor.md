@@ -24,7 +24,7 @@ page_quality: record
 | Parameter | Value |
 |-----------|-------|
 | Capacity | 166 MW |
-| Legacy map capacity | 155 MW (Naxa registry snapshot, retained on the map; superseded here by the curated project-specs value; current DoED record 166 MW) |
+| Legacy map capacity | 155 MW (Naxa registry snapshot, retained on the map; superseded by the curated capacity above; current DoED record 166 MW) |
 | Status | Under construction |
 | Status basis | NEA FY 2025/26 appendix, under-construction (financial closure concluded) list, p. 189 |
 | River | Tamor (eastern [[koshi-basin]]) |

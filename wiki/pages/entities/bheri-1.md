@@ -14,11 +14,11 @@ page_quality: brief
 
 ## Summary
 
-**Bheri-1 HEP is a survey-stage project on the Bheri in Rukum West whose capacity is disputed: the map carries 440 MW, while the DoED generation-licence application is for 270 MW.** The developer is Gezhouba Group Power Investment Nepal Pvt. Ltd. The wiki treats it as a capacity-ranking and basin-context marker, not a near-term project; the IPSDP places it in the 2036-2040 window.
+**Bheri-1 HEP is a survey-stage project on the Bheri in Rukum West whose capacity is disputed: the map carries 440 MW, while the DoED generation-licence application is for 270 MW.** The developer is Gezhouba Group Power Investment Nepal Pvt. Ltd. It serves as a capacity-ranking and basin-context marker, not a near-term project; the IPSDP places it in the 2036-2040 window.
 
 ## Status & Provenance
 
-The DoED registry snapshot of 2 July 2026 carries record 8997, a generation-licence application for 270 MW by Gezhouba Group Power Investment Nepal. The 440 MW figure is the legacy Naxa map value; the repo's capacity decision keeps both and publishes them as a dual value ([[doed-hydropower-registry]]).
+The DoED registry snapshot of 2 July 2026 carries record 8997, a generation-licence application for 270 MW by Gezhouba Group Power Investment Nepal. The 440 MW figure is the legacy Naxa map value; the published capacity keeps both figures as a dual value ([[doed-hydropower-registry]]).
 
 <!-- generated:specs:start -->
 
@@ -27,7 +27,7 @@ The DoED registry snapshot of 2 July 2026 carries record 8997, a generation-lice
 | Parameter | Value |
 |-----------|-------|
 | Capacity | 270 MW |
-| Legacy map capacity | 440 MW (Naxa registry snapshot, retained on the map; superseded here by the curated project-specs value; current DoED record 270 MW) |
+| Legacy map capacity | 440 MW (Naxa registry snapshot, retained on the map; superseded by the curated capacity above; current DoED record 270 MW) |
 | Status | Survey / study |
 | Registry licence | Survey |
 | River | Bheri ([[karnali-basin]]) |
@@ -47,7 +47,7 @@ The DoED registry snapshot of 2 July 2026 carries record 8997, a generation-lice
 
 ## Performance / Timeline
 
-No rows exist for Bheri-1 in `data/project_milestones.csv`, `data/project_cost_revisions.csv`, `data/project_events.csv` or `data/project_blockers.csv`, so there is no schedule or cost history. The only dated reference is the IPSDP 2036-2040 planning window, shared with Betan Karnali, Mugu Karnali STO, [[tamakoshi-3]] and other later-stage projects ([[moewri-ipsdp-exec-summary-2025]]).
+No dated milestones, cost revisions, events or blockers are recorded for Bheri-1 in the cited sources, so there is no schedule or cost history. The only dated reference is the IPSDP 2036-2040 planning window, shared with Betan Karnali, Mugu Karnali STO, [[tamakoshi-3]] and other later-stage projects ([[moewri-ipsdp-exec-summary-2025]]).
 
 | Question | Current read |
 |----------|--------------|
@@ -67,7 +67,7 @@ It also tests [[claim-mw-not-equal-value]]. A 440 MW marker can look decisive on
 
 ## Limitations & Controversies
 
-**Capacity conflict.** 440 MW (legacy map and top-10 layer) against 270 MW (DoED application 8997). Following the capacity-authority convention, the project specs and the table above use the DoED 270 MW and list 440 MW as the legacy map capacity. The gap is logged in `data/capacity_authority_decisions.csv` and `data/electricity_system_data_gaps.csv`; no source here explains it.
+**Capacity conflict.** 440 MW (legacy map and top-10 layer) against 270 MW (DoED application 8997). Following the capacity-authority convention, the project specs and the table above use the DoED 270 MW and list 440 MW as the legacy map capacity. The gap is logged in [[data-electricity-system-evidence-gaps]]; no cited source explains it.
 
 **Location.** The top-10 layer labels Bheri-1 a low-confidence registry reference, even though the point sits close to the mapped Bheri reach. It shows that a large Bheri candidate exists in the inventory, not where the works would be.
 

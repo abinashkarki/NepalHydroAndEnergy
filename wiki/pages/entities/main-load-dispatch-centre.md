@@ -3,7 +3,7 @@ title: Main Load Dispatch Centre
 type: entity
 category: system-operations
 created: 2026-04-20
-updated: 2026-05-13
+updated: 2026-12-08
 sources: [nea-transmission-annual-book-2077]
 tags: [dispatch, control-centre, system-operations, ldc]
 images:
@@ -34,7 +34,7 @@ grid dispatch and contingency management.
 
 ## Summary
 
-**The Main Load Dispatch Centre is NEA's primary system-operations node in Kathmandu**, paired with the Emergency Control Center at Hetauda as the backup facility for national grid dispatch and contingency management. The page tracks it as a system-operations entity using the NEA transmission annual book source set.
+**The Main Load Dispatch Centre is NEA's primary system-operations node in Kathmandu**, paired with the Emergency Control Center at Hetauda as the backup facility for national grid dispatch and contingency management. It is documented through NEA's transmission annual book.
 
 ## Why It Matters
 

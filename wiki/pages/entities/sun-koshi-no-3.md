@@ -22,7 +22,7 @@ images:
 
 ### Where the project stands
 
-NEA holds the survey licence for the 683 MW scheme on the Sun Koshi at the Kavre and Ramechhap district boundary. The DoED registry (snapshot of 2026-07-02) shows survey licence 1255 granted on 2080-08-25 BS (2023-12-11) and valid to **2083-08-24 BS (2026-12-10)**; this is the date the page's blocker table below carries, from the same registry record ([[doed-hydropower-registry]]). The registry gives one validity date per licence and no extension history, so the repo cannot say whether NEA has applied for or received a renewal. As of 2 December 2026 the licence has eight days left.
+NEA holds the survey licence for the 683 MW scheme on the Sun Koshi at the Kavre and Ramechhap district boundary. The DoED registry (snapshot of 2026-07-02) shows survey licence 1255 granted on 2080-08-25 BS (2023-12-11) and valid to **2083-08-24 BS (2026-12-10)**; this is the date the blocker table below carries, from the same registry record ([[doed-hydropower-registry]]). The registry gives one validity date per licence and no extension history, so the cited sources do not show whether NEA has applied for or received a renewal. As of 2 December 2026 the licence has eight days left.
 
 The milestones in the order the sources give them:
 
@@ -100,7 +100,7 @@ The specifications are the JICA/NEA 2014 salient features for the 536 MW scheme 
 
 ### Cost estimates
 
-There is one cost estimate in the repo: **USD 1,690.5 million** (2014 prices, 536 MW), from the JICA/NEA master plan; it appears again in IPSDP Annex 4 Table 4.1-1 ([[jica-storage-master-plan-vol2]]; `data/project_cost_revisions.csv`). JICA gave a unit generation cost of 9.0 US cents per kWh and economic and financial returns of 13.1% and 19.4%. There is no later estimate. NEA's reports for FY 2023/24 to FY 2025/26 give no cost for the 683 MW scheme, so the cost series has one point and it is a decade old. The page cannot say how the estimate has moved.
+There is one cost estimate on record: **USD 1,690.5 million** (2014 prices, 536 MW), from the JICA/NEA master plan; it appears again in IPSDP Annex 4 Table 4.1-1 ([[jica-storage-master-plan-vol2]]). JICA gave a unit generation cost of 9.0 US cents per kWh and economic and financial returns of 13.1% and 19.4%. There is no later estimate. NEA's reports for FY 2023/24 to FY 2025/26 give no cost for the 683 MW scheme, so the cost series has one point and it is a decade old. How the estimate has moved is not known.
 
 <!-- generated:blockers:start -->
 
@@ -146,9 +146,9 @@ The licence date is a separate, near-term test: if the 2026-12-10 expiry passes 
 
 - **Three different capacities.** The JICA 2014 design is 536 MW; the DoED licence and NEA say 683 MW; MoEWRI's priority list says 680 MW. Cost, energy and resettlement figures exist only for 536 MW.
 - **Desk estimates.** Reservoir area, resettlement and forest figures come from the 2014 master plan's desk study, not from an environmental assessment.
-- **No extension history.** The registry does not show whether the survey licence has been renewed; the repo's gap register lists this as an open data gap.
+- **No extension history.** The registry does not show whether the survey licence has been renewed; [[data-electricity-system-evidence-gaps]] lists this as an open data gap.
 - **Source conflict on procurement.** NEA's FY 2024/25 and FY 2025/26 reports describe the DED procurement differently (see above).
-- **Map marker.** The marker is a river anchor, not a dam-axis or reservoir boundary.
+- **Map marker.** The map marker is a river anchor, not a dam-axis or reservoir boundary.
 
 ## Related
 

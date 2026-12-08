@@ -40,6 +40,20 @@ page_quality: record
 
 <!-- generated:owner:end -->
 
+<!-- generated:hazards:start -->
+
+## Blockers & Risks
+
+### Hazard exposure
+
+| Date | Hazard | Impact | Confidence | Source |
+|---|---|---|---|---|
+| 2024-09-27 (BS 2081-06-11) | Flood | Dam and transmission line damaged in the late-September 2024 floods (IPPAN-reported list). | medium | [Khabarhub, 'Monsoon disasters damage 16 hydropower projects' (29 Sep 2024), citing IPPAN and NEA](https://english.khabarhub.com/2024/29/402393/) |
+
+_Sources: the 2026 flood impact register and the infrastructure hazard register._
+
+<!-- generated:hazards:end -->
+
 ## Notes
 
 > [!note] This is a registry-backed project record. Capacity, location,

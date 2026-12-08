@@ -114,7 +114,7 @@ Other plants owned by this company:
 
 ## Significance
 
-FY 2082/83 generation was 75.41 GWh, 82.9 percent of design. Not to be confused with the private [[lower-modi-khola]] (20 MW) downstream, or the Upper Modi projects under development. The page slug carries an `-nea` suffix to keep it separate.
+FY 2082/83 generation was 75.41 GWh, 82.9 percent of design. Not to be confused with the private [[lower-modi-khola]] (20 MW) downstream, or the Upper Modi projects under development. The `-nea` suffix in the name distinguishes the NEA plant from the private one.
 
 ## Related
 

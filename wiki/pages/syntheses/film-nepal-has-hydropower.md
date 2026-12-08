@@ -2,21 +2,21 @@
 title: "Film Evidence: Nepal Has Hydropower. Why Isn't It Enough?"
 type: synthesis
 created: 2026-11-04
-updated: 2026-11-04
+updated: 2026-12-08
 reviewed: 2026-11-04
 review_due: 2027-02-04
 as_of: 2026-10-02
 sources: [nea-annual-report-fy2024-25, wecs-hydropower-potential-2019, wecs-river-basin-plan-2024, wb-country-economic-memo-2025, wb-esmap-solar-resource-assessment, erc-eca-storage-ppa-discussion-paper-2025, erc-reservoir-ppa-directive-2082, adb-tanahu-project-documents-2026, jica-ipsdp-main-report-vol2]
 tags: [film, documentary, evidence, seasonal-mismatch, storage, ppa]
-excerpt: Companion evidence page for TransparentGov's film on why Nepal exports electricity in the monsoon and imports it in the dry season, mapping each spoken claim to its wiki page, claim ID and primary source.
-caveat: This page records what the film said on 2 October 2026 and the sources shown on screen; it does not re-verify later changes in trade, project status or regulation.
+excerpt: Companion evidence page for TransparentGov's film on why Nepal exports electricity in the monsoon and imports it in the dry season, mapping each spoken claim to the page that covers it, its claim ID and primary source.
+caveat: This record covers what the film said on 2 October 2026 and the sources shown on screen; it does not re-verify later changes in trade, project status or regulation.
 page_quality: brief
 maturity: working-page
 ---
 
 # Film Evidence: Nepal Has Hydropower. Why Isn't It Enough?
 
-*[Nepal Has Hydropower. Why Isn't It Enough?](https://www.youtube.com/watch?v=_35zVh1yD1U)* is a 16-minute TransparentGov film published on 2 October 2026. It asks why one electricity system exported about 552 GWh to India in Bhadra and imported about 357 GWh in Falgun of the same fiscal year, 2024/25. This page lists every factual claim the film makes, where the wiki covers it, and the primary source shown on screen.
+Nepal's electricity system exported about 552 GWh to India in Bhadra and imported about 357 GWh in Falgun of the same fiscal year, 2024/25. *[Nepal Has Hydropower. Why Isn't It Enough?](https://www.youtube.com/watch?v=_35zVh1yD1U)*, a 16-minute TransparentGov film published on 2 October 2026, asks why. The film's factual claims are listed below, each with its linked explainer and the primary source shown on screen.
 
 ## The argument in brief
 
@@ -71,7 +71,7 @@ maturity: working-page
 
 ## Related
 
-- [[master-thesis]]: the wiki's full argument
+- [[master-thesis]]: TransparentGov's full argument
 - [[state-of-the-system]]: the neutral, dated baseline
 - [[storage-deficit]]
 - [[unresolved-questions]]: evidence gaps the film depends on

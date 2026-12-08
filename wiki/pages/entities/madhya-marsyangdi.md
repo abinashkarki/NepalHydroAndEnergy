@@ -24,7 +24,7 @@ page_quality: analysis
 
 ## Summary
 
-**Madhya Marsyangdi (Middle Marsyangdi) is a 70 MW peaking run-of-river plant on the Marsyangdi river in Lamjung, owned by NEA, that has delivered more than its 398 GWh design energy in every one of the nine fiscal years on record, from 100.2% to 118.4%, and reached 451.58 GWh (113.5%) in FY 2025/26.** That record is the strongest in the wiki's fleet table and suggests the design figure is conservative for a glacier-fed river. NEA's own generation targets are higher than design (about 441-443 GWh), and the plant met 97% of target in FY 2024/25 and 101.9% in FY 2025/26. Its risks are the ordinary ones of an 18-year-old plant: overhauls, desander and spillway repairs, and a single-circuit 132 kV evacuation line.
+**Madhya Marsyangdi (Middle Marsyangdi) is a 70 MW peaking run-of-river plant on the Marsyangdi river in Lamjung, owned by NEA, that has delivered more than its 398 GWh design energy in every one of the nine fiscal years on record, from 100.2% to 118.4%, and reached 451.58 GWh (113.5%) in FY 2025/26.** That record is the strongest in the fleet table of NEA plants and suggests the design figure is conservative for a glacier-fed river. NEA's own generation targets are higher than design (about 441-443 GWh), and the plant met 97% of target in FY 2024/25 and 101.9% in FY 2025/26. Its risks are the ordinary ones of an 18-year-old plant: overhauls, desander and spillway repairs, and a single-circuit 132 kV evacuation line.
 
 ### Marsyangdi valley context
 
@@ -105,7 +105,7 @@ Middle Marsyangdi (MMHPS) is a **70 MW peaking run-of-river** plant in Lamjung D
 | Cumulative lifetime generation | 7,091.1 GWh |
 | District | Lamjung, Gandaki Province |
 
-NEA says the plant was inaugurated on 14 December 2008 and began commercial operation a month later ([[nea-annual-report-fy2024-25]]); the DoED register gives a COD of 2065-07-16 BS (1 November 2008). The two do not agree, and the earlier text of "December 2008" matched neither. Cumulative generation reached 7,542.39 GWh by the end of FY 2082/83 ([[nea-annual-report-fy2025-26]]).
+NEA says the plant was inaugurated on 14 December 2008 and began commercial operation a month later ([[nea-annual-report-fy2024-25]]); the DoED register gives a COD of 2065-07-16 BS (1 November 2008). The two do not agree. Cumulative generation reached 7,542.39 GWh by the end of FY 2082/83 ([[nea-annual-report-fy2025-26]]).
 
 <!-- generated:performance:start -->
 
@@ -132,9 +132,9 @@ NEA says the plant was inaugurated on 14 December 2008 and began commercial oper
 
 ### Reading the record
 
-**A consistent surplus over design.** The nine delivered-to-design ratios are 109.9%, 118.4%, 112.2%, 100.2%, 117.8%, 107.7%, 111.0%, 107.6% and 113.5%, an average of about 110.9% (our arithmetic). The lowest year (FY 2020/21, 100.2%) is also the lowest-output year at the plant, and it was the weakest year in the generation table for both [[kali-gandaki-a]] and [[marsyangdi]]. Three plants on different rivers dipping in the same year is consistent with a common cause such as low water or system-wide outages, though the sources do not say which. The most likely reading is that the 398 GWh design figure is a conservative estimate: it is a design number from the 2000s, and the river has delivered more than it in each year since at least FY 2017/18. The wiki has no hydrology study to confirm this. The comparison with [[chilime]], where conservative design flow in a snow-fed basin produces generation above contract, is suggestive but not proved ([[q-design-discharge]]).
+**A consistent surplus over design.** The nine delivered-to-design ratios are 109.9%, 118.4%, 112.2%, 100.2%, 117.8%, 107.7%, 111.0%, 107.6% and 113.5%, an average of about 110.9% (derived from NEA's reported generation and design energy). The lowest year (FY 2020/21, 100.2%) is also the lowest-output year at the plant, and it was the weakest year in the generation table for both [[kali-gandaki-a]] and [[marsyangdi]]. Three plants on different rivers dipping in the same year is consistent with a common cause such as low water or system-wide outages, though the sources do not say which. The most likely reading is that the 398 GWh design figure is a conservative estimate: it is a design number from the 2000s, and the river has delivered more than it in each year since at least FY 2017/18. No hydrology study is cited to confirm this. The comparison with [[chilime]], where conservative design flow in a snow-fed basin produces generation above contract, is suggestive but not proved ([[q-design-discharge]]).
 
-**NEA's targets are higher than design.** In FY 2024/25 the plant's 427.91 GWh was 97% of NEA's target ([[nea-annual-report-fy2024-25]]); in FY 2025/26 its 451.58 GWh was 101.92% of target and 5.53% above the previous year ([[nea-annual-report-fy2025-26]]). Backing out the targets gives about 441 GWh and 443 GWh, 11% above design (our arithmetic). Hitting design is therefore not what NEA expects of this plant.
+**NEA's targets are higher than design.** In FY 2024/25 the plant's 427.91 GWh was 97% of NEA's target ([[nea-annual-report-fy2024-25]]); in FY 2025/26 its 451.58 GWh was 101.92% of target and 5.53% above the previous year ([[nea-annual-report-fy2025-26]]). Backing out the targets gives about 441 GWh and 443 GWh, 11% above design (derived from NEA's reported output and percent-of-target). Hitting design is therefore not what NEA expects of this plant.
 
 **Seasonal shape.** NEA's monthly table for FY 2082/83 shows output ranging from 52.12 GWh in Ashar (mid-June to mid-July) to 21.92 GWh in Falgun (mid-February to mid-March), about 2.4 to 1. Output from Poush to Chaitra is between 21.9 and 30.5 GWh a month, under 60% of the monsoon peak. Five hours of daily peaking moves energy within a day but does not narrow that spread ([[seasonal-mismatch]], [[claim-pror-not-storage]]).
 
@@ -149,11 +149,11 @@ NEA says the plant was inaugurated on 14 December 2008 and began commercial oper
 | Ageing equipment | Work scope has shifted from routine overhaul to desander, spillway and control-system replacement; NEA's FY 2024/25 report names Kulekhani I and II, Marsyangdi and Kali Gandaki A as plants with frequent tripping from obsolete relay logic and manual gate control; the automation project began in FY 2079/80 ([[nea-annual-report-fy2024-25]]). Middle Marsyangdi is not named, but it has the same kind of control equipment upgrade in its recent work. |
 | Sediment | Desander restoration and baffle-plate repair in two consecutive years point to abrasion and deposition; see [[sediment-as-design-constraint]]. |
 | Single evacuation line | The plant's own link to Bhulbhule is a single-circuit 132 kV line (22 km) |
-| Cascade water use | Plants upstream and downstream draw on the same river; the wiki has no operating-conflict record |
+| Cascade water use | Plants upstream and downstream draw on the same river; no operating-conflict record is cited |
 
 ## Significance
 
-Madhya Marsyangdi is the best-documented case in the wiki of a state-owned run-of-river plant that outperforms its design. With nine consecutive years above 100% of design, it counters the claim that all Nepali run-of-river plants fall short of their design energy: where the design hydrology was conservative and the basin is glacier-fed, output exceeds design ([[q-design-discharge]]). It is also a plant that must now be kept in service as it ages. NEA's annual reports show the plant generating 451.58 GWh, about 16% of the 2,763.73 GWh produced by all NEA plants that year (our arithmetic from NEA's department totals).
+Madhya Marsyangdi is the best-documented case of a state-owned run-of-river plant that outperforms its design. With nine consecutive years above 100% of design, it counters the claim that all Nepali run-of-river plants fall short of their design energy: where the design hydrology was conservative and the basin is glacier-fed, output exceeds design ([[q-design-discharge]]). It is also a plant that must now be kept in service as it ages. NEA's annual reports show the plant generating 451.58 GWh, about 16% of the 2,763.73 GWh produced by all NEA plants that year (derived from NEA's department totals).
 
 Its surplus does not remove the seasonal problem. The plant still produces less than half its monsoon peak in the dry months, when Nepal's system is tightest ([[seasonal-mismatch]]).
 
@@ -164,7 +164,7 @@ Its surplus does not remove the seasonal problem. The plant still produces less 
 - **Commissioning date conflict.** NEA says inaugurated 14 December 2008 with commercial operation a month later; DoED says 1 November 2008.
 - **Cascade list incomplete.** The earlier "170 MW cascade" counted Marsyangdi Besi as under construction; the specs record it as pre-construction, and the list omitted the 69 MW downstream Marsyangdi plant.
 - **Not an independent hydrology test.** The conservative-design reading is an inference.
-- **Maintenance cost unknown.** No source in the wiki gives overhaul or rehabilitation costs, or remaining life.
+- **Maintenance cost unknown.** No cited source gives overhaul or rehabilitation costs, or remaining life.
 
 ## Related
 

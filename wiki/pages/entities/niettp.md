@@ -3,7 +3,7 @@ title: Nepal–India Electricity Transmission and Trade Project (NIETTP)
 type: entity
 category: transmission-program
 created: 2026-04-20
-updated: 2026-05-13
+updated: 2026-12-08
 sources: [nea-transmission-annual-book-2077, nea-annual-report-fy2024-25]
 tags: [transmission, program, india, world-bank, cross-border, niettp]
 images:
@@ -65,9 +65,9 @@ and the [[hetauda-bharatpur-bardaghat-corridor]] reinforcement works.
 
 ## Limitations & Controversies
 
-This page summarizes NIETTP from NEA annual-book framing and does not independently reconcile each linked asset's latest completion status, financing closeout, commissioning history, or realized transfer capacity.
+NIETTP is described here from NEA's annual-book framing. That framing does not reconcile each linked asset's latest completion status, financing closeout, commissioning history or realised transfer capacity; the linked pages carry the current status of [[hetauda-dhalkebar-inaruwa-backbone]] and [[hetauda-bharatpur-bardaghat-corridor]].
 
-## See also
+## Related
 
 - [[dhalkebar-muzaffarpur]]
 - [[india-energy-relationship]]

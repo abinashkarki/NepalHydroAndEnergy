@@ -59,6 +59,20 @@ page_quality: record
 
 <!-- generated:owner:end -->
 
+<!-- generated:hazards:start -->
+
+## Blockers & Risks
+
+### Hazard exposure
+
+| Date | Hazard | Impact | Confidence | Source |
+|---|---|---|---|---|
+| 2021-06-15 (BS 2078-03-01) | Flood | A 27 MW project developed by Himalayan Power Partner Ltd on the Dordi River was damaged in the June 2021 floods; extent not given. | low | [Spotlight Nepal, 'Flood And Landslide Damaged Eight Hydro Power Projects' (18 Jul 2021)](https://spotlightnepal.com/2021/07/18/flood-and-landslide-damaged-eight-hydro-power-projects) |
+
+_Sources: the 2026 flood impact register and the infrastructure hazard register._
+
+<!-- generated:hazards:end -->
+
 ## Notes
 
 > [!note] This is a registry-backed project record. Capacity, location,

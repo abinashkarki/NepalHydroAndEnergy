@@ -175,7 +175,7 @@ NEA's own explanations, year by year, are about water management rather than fau
 
 ### Why output fell in FY 2025/26
 
-The three Kulekhani plants generated 92.4 GWh in FY 2025/26 against 279.8 GWh the year before. Kulekhani I alone fell from 170.56 to 53.05 GWh, which NEA reports as a 68.90% decrease and 25.14% of design ([[nea-annual-report-fy2025-26]], printed p.16). The report does not give a cause for the drop, and it prints no reservoir levels for the year. The wiki's earlier note, that the drop was unexplained, is therefore correct as far as NEA's own report goes. Three sources fit together to explain most of it.
+The three Kulekhani plants generated 92.4 GWh in FY 2025/26 against 279.8 GWh the year before. Kulekhani I alone fell from 170.56 to 53.05 GWh, which NEA reports as a 68.90% decrease and 25.14% of design ([[nea-annual-report-fy2025-26]], printed p.16). The report does not give a cause for the drop, and it prints no reservoir levels for the year. NEA's own report therefore leaves the drop unexplained. Three sources fit together to explain most of it.
 
 **The reservoir did not fill.** The 2025 monsoon was weak in the Kulekhani catchment. By 28 September 2025 the level was 1,504.21 masl, about 26 m below the 1,530 masl full level, and rising about 20 cm a day against a normal 50 to 75 cm. A year earlier the reservoir was full and spilling. The plant's chief said there was barely any rain in the catchment, and the plant was holding water for the dry season ([[kathmandupost-kulekhani-reservoir-fails-to-fill-2025]]). The generation limit is 1,484 masl, so a reservoir that starts a dry season at about 1,504 masl has far less usable water than one that starts at 1,530 masl.
 
@@ -236,6 +236,18 @@ A **~24% gross capacity loss over ~30 years** (20.4 MCM of 85.3 MCM, per DGPS ba
 
 Following the flood damage, Japan-supported disaster prevention projects added a sediment control dam upstream and at the river mouth, and a sloping intake structure so that water can still be withdrawn as sediment builds up. A Hydrosuction Sediment Removal System was under examination. No measure deployed to date has reversed the loss.
 
+<!-- generated:hazards:start -->
+
+### Hazard exposure
+
+| Date | Hazard | Impact | Confidence | Source |
+|---|---|---|---|---|
+| 2015-04-25 (BS 2072-01-12) | Earthquake | PDNA reports a deep crack developed in the Kulekhani dam, going 0.8 m deep to the clay core, and cracks in the shaft bearing block; Japan was asked to assess the damage. NEA plants other than Sunkoshi were reported still operating. | high | [Government of Nepal / National Planning Commission, Nepal Earthquake 2015 PDNA, Vol. B Sector Reports, Energy chapter (printed p. 218)](https://documents1.worldbank.org/curated/en/546211467998818313/pdf/97501-WP-PUBLIC-Box391481B-nepal-post-disaster-needs-assessment-report-PUBLIC.pdf) |
+
+_Sources: the 2026 flood impact register and the infrastructure hazard register._
+
+<!-- generated:hazards:end -->
+
 ## Significance
 
 **System role.** In dry-season months, when run-of-river output falls to 25–40% of its monsoon peak, Kulekhani I is the only facility that can shift water across months. NEA states the plant "stores monsoon water and operates mainly during the dry season to meet peak electricity demand" ([[nea-annual-report-fy2024-25]]). Its role is different from the 4–6 hours of pondage at peaking run-of-river plants like Marsyangdi and Kali Gandaki A, which cannot store water across months: when the river drops in January, so does their output. NEA also describes it as often operated for voltage improvement and system stability ([[nea-annual-report-fy2022-23]]); see [[kulekhani-cascade]] for the grid-services discussion.
@@ -251,8 +263,8 @@ Following the flood damage, Japan-supported disaster prevention projects added a
 ## Limitations & Controversies
 
 - **Cause of the FY 2025/26 drop is only partly established.** NEA's report gives no cause or reservoir levels. The press reports on the failed fill and the automation outage are consistent with the monthly pattern, but no source gives the share of each cause, and no source states NEA's dispatch intent.
-- **Conflicting turbine description.** NEA's FY 2025/26 fact sheet says Francis; the station table lists a 550 m rated head, which the specs treat as Pelton. The wiki does not resolve this.
-- **Storage-loss figures come from different measurement frames** (DGPS bathymetry in 2009/10 versus catchment modelling) and should not be merged. The newest bathymetry in the source set is from 2009/2010. Current live storage, operating rule curves and dredging feasibility need updated technical verification before the page is used for design benchmarking.
+- **Conflicting turbine description.** NEA's FY 2025/26 fact sheet says Francis; the station table lists a 550 m rated head, which the specs treat as Pelton. No cited source resolves this.
+- **Storage-loss figures come from different measurement frames** (DGPS bathymetry in 2009/10 versus catchment modelling) and should not be merged. The newest bathymetry in the source set is from 2009/2010. Current live storage, operating rule curves and dredging feasibility need updated technical verification before use in design benchmarking.
 - **Design energy.** The 211 GWh design figure (165 primary plus 46 secondary) is the same in NEA tables from FY 2017/18 to FY 2025/26. The FY 2024/25 value in the performance table is taken from the specs, not the report row.
 
 ## Related

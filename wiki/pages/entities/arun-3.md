@@ -2,7 +2,7 @@
 title: Arun 3
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 reviewed: 2026-11-04
 review_due: 2027-02-04
 as_of: 2026-07-10
@@ -28,8 +28,7 @@ caveat: Public progress percentages use different dates and denominators; this w
 Nepal's **single largest project under construction** — a 900 MW
 peaking run-of-river scheme on the Arun River in Sankhuwasabha,
 developed by India's state utility SJVN through SAPDC. The project is
-under construction, but the wiki no longer presents September 2026 as
-a firm commissioning date: public percentages and schedule statements
+under construction, but September 2026 is not a firm commissioning date: public percentages and schedule statements
 use different dates and scopes, and the 217 km evacuation line must be
 tracked separately from the generating works.
 

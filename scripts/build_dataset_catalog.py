@@ -177,6 +177,10 @@ OPTIONAL_DATASETS: list[tuple[str, str, str, str, str, str, str]] = [
      "Audited generation and financial results for a starter cohort of listed hydropower companies."),
     ("map-clean-industry-siting", "data/processed/maps/clean_industry_siting.geojson", "Clean-industry siting layer", "grid-substations", "data-clean-industry-and-compute-siting", "",
      "Map points for the siting-readiness hubs."),
+    ("river-geography-facts", "data/river_geography_facts.csv", "Downstream river geography facts", "hazards-climate", "data-river-geography-facts", "",
+     "Sourced lengths, catchment areas, flows, barrages and treaties for Nepal-linked rivers from the Himalaya to the Bay of Bengal."),
+    ("grid-route-confidence", "data/grid_route_confidence.csv", "Grid route confidence", "grid-substations", "data-grid-route-confidence", "",
+     "How well each mapped transmission line or substation location is established by public sources, with the basis for each."),
 ]
 
 

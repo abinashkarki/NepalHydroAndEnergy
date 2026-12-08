@@ -2,7 +2,7 @@
 title: NEA Triple-Authority Conflict
 type: concept
 created: 2026-05-02
-updated: 2026-11-04
+updated: 2026-12-08
 reviewed: 2026-11-04
 review_due: 2027-02-04
 as_of: 2026-10-02
@@ -106,7 +106,7 @@ See [[intervention-nea-structural-separation]] for the evidence-led Decision Dos
 - **A structural conflict is not proof of misconduct.** The institutional arrangement creates a risk that needs controls and evidence.
 - **A complaint recorded in an academic or industry report is not a dispatch audit.** It can identify an issue for investigation without establishing its frequency or cause.
 - **Secondary standard-PPA analysis is not a signed-contract census.** Clause wording and enforcement may vary.
-- **Barahi is not currently an audited case in this wiki.** The primary filing and adjudication trail are missing.
+- **Barahi is not currently an audited case.** The primary filing and adjudication trail are missing.
 
 ## What Would Change Our Mind
 

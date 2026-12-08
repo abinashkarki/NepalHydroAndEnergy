@@ -128,7 +128,7 @@ _Connection points last checked 2026-12-02. Only connections stated in a cited s
 
 ## August 2026 Flood Damage
 
-The plant is classed as **out of service** in the wiki's project specs from 26 August 2026. The sources describe it as buried, with a mud-filled tunnel and a damaged powerhouse; none reports generation or restoration since, and none states outright that generation stopped, so the classification is an inference from the reported physical damage.
+The plant is classed as **out of service** from 26 August 2026. The sources describe it as buried, with a mud-filled tunnel and a damaged powerhouse; none reports generation or restoration since, and none states outright that generation stopped, so the classification is an inference from the reported physical damage.
 
 On 26 August 2026, the Bhote Koshi avalanche flood on the adjacent Trishuli corridor buried the plant. NEA's spokesperson reported the project "buried"; the company's executive director described a tunnel filled with mud — impossible to enter — and damage to the tunnel and powerhouse, with eight people including employees out of contact (six believed inside the tunnel) and a rock-climbing rescue team being mobilised. Chilime shares fell 10.12 percent on NEPSE on 26 August. See [[kathmandupost-bhotekoshi-flood-hydropower-damage-2026]], [[kathmandupost-bhotekoshi-flood-tunnel-rescues-2026]] and [[bhotekoshi-trishuli-flood-2026]].
 
@@ -143,6 +143,7 @@ The Chilime group's subsidiary structure concentrates this exposure: Rasuwagadhi
 | Date | Hazard | Impact | Confidence | Source |
 |---|---|---|---|---|
 | 2026-08-30 (BS 2083-05-14) | Flood (Aug 2026 register) | **severe** — NEA spokesperson: project buried. Company executive director: tunnel filled with mud and impossible to enter; tunnel and powerhouse damaged; rescue attempting rock-climbing team access. | confirmed_official | [[kathmandupost-bhotekoshi-flood-hydropower-damage-2026]], [[kathmandupost-bhotekoshi-flood-tunnel-rescues-2026]] |
+| 2015-04-25 (BS 2072-01-12) | Earthquake | PDNA lists Chilime among affected private-sector plants; the text says Chilime, an NEA subsidiary, was 'already in operation' while other affected IPPs needed 4-12 months of reconstruction. | high | [Government of Nepal / National Planning Commission, Nepal Earthquake 2015 Post Disaster Needs Assessment, Vol. B Sector Reports, Energy chapter, Table 3 'List of Affected Hydropower Plants in Operation' (printed p. 219)](https://documents1.worldbank.org/curated/en/546211467998818313/pdf/97501-WP-PUBLIC-Box391481B-nepal-post-disaster-needs-assessment-report-PUBLIC.pdf) |
 
 _Sources: the 2026 flood impact register and the infrastructure hazard register._
 

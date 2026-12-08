@@ -2,7 +2,7 @@
 title: State of Nepal's Electricity System
 type: synthesis
 created: 2026-07-19
-updated: 2026-11-04
+updated: 2026-12-08
 reviewed: 2026-11-04
 review_due: 2027-02-04
 as_of: 2026-07-16
@@ -16,7 +16,7 @@ page_quality: analysis
 
 # State of Nepal's Electricity System
 
-This page is the factual landing point for this wiki. It separates the latest consolidated operating snapshot in the public corpus from policy targets and from TransparentGov's editorial interpretation.
+Nepal's electricity system had 4,120.252 MW of installed generation, about 95% of it hydropower, at the end of FY 2025/26, and moved from chronic load shedding to net annual exports of 2,794 GWh, while remaining seasonal and dependent on dry-season imports. The latest consolidated operating snapshot in the public record is kept separate here from official policy targets and from TransparentGov's editorial interpretation.
 
 ## Current snapshot
 
@@ -78,7 +78,7 @@ These are maintained as evidence gaps in [[unresolved-questions]], not silently 
 
 ## From facts to interpretation
 
-[[master-thesis]] is the explicitly editorial synthesis. It argues for a way of interpreting the system; it should be read after this page, not mistaken for a neutral status report.
+[[master-thesis]] is the explicitly editorial synthesis. It argues for a way of interpreting the system; it should be read after this factual account, not mistaken for a neutral status report.
 
 ## Related
 

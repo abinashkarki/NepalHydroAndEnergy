@@ -2,7 +2,7 @@
 title: Nepal Oil Corporation (NOC)
 type: entity
 created: 2026-11-24
-updated: 2026-11-24
+updated: 2026-12-08
 sources: [wecs-energy-synopsis-2024, nepal-energy-institution-websites-2026, indian-embassy-motihari-amlekhgunj-pipeline-2019]
 tags: [institution, petroleum, noc, fossil-fuel, state-owned-company]
 generator: manual
@@ -40,7 +40,7 @@ WECS notes that NOC lacks LPG sales data for some provinces because LPG depots h
 
 ## Limitations & Controversies
 
-All figures here are second-hand, through WECS. Table 4.4 has no diesel (HSD) column and states no unit. The WECS import text gives petrol and diesel imports in "kL" at magnitudes that look like thousand-kL values. NOC's own website could not be read, so this page records no establishment date or ownership. The pipeline figures come from the Indian side's release.
+All figures here are second-hand, through WECS. Table 4.4 has no diesel (HSD) column and states no unit. The WECS import text gives petrol and diesel imports in "kL" at magnitudes that look like thousand-kL values. NOC's own website could not be read, so no establishment date or ownership. The pipeline figures come from the Indian side's release.
 
 ## Sources
 

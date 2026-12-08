@@ -54,7 +54,7 @@ These are the JICA/NEA 2014 salient features (Table 10.2.1.1-3): dam height 186 
 
 ### Cost estimates
 
-One estimate exists: **USD 576.9 million** at 2014 prices for 148.7 MW (about USD 3.88 million per MW), with an EIRR of 12.6% and an FIRR of 17.8% ([[jica-storage-master-plan-vol2]]; `data/project_cost_revisions.csv`). No later estimate exists, and none is likely while the site is on the cancelled list.
+One estimate exists: **USD 576.9 million** at 2014 prices for 148.7 MW (about USD 3.88 million per MW), with an EIRR of 12.6% and an FIRR of 17.8% ([[jica-storage-master-plan-vol2]]). No later estimate exists, and none is likely while the site is on the cancelled list.
 
 ## Blockers & Risks
 
@@ -82,7 +82,7 @@ It is a small plant on every measure and holds the least water per MW after Nals
 ### What would change the decision
 
 1. **The downstream project.** If a downstream scheme on the Bheri system is built or relicensed in a way that either needs Chera-1's regulation or drowns its tailwater, the case for Chera-1 changes in either direction. The one candidate named in the sources, Bheri 4, has a cancelled survey licence.
-2. **A combined design.** An integrated study that values the regulated flow to downstream plants would count a benefit the standalone figures omit; the repo has no downstream-regulation estimate for any Nepali cascade.
+2. **A combined design.** An integrated study that values the regulated flow to downstream plants would count a benefit the standalone figures omit; no downstream-regulation estimate is published for any Nepali cascade.
 3. **Resettlement.** A site survey that finds fewer than the 566 households in the 2014 desk estimate would remove its worst feature.
 4. **A sponsor.** No developer or licence exists. Without one the IPSDP's cancelled status stands.
 
@@ -91,8 +91,8 @@ It is a small plant on every measure and holds the least water per MW after Nals
 - **Old design basis.** The 2014 figures rest on a 2002 desk study; resettlement and reservoir area are desk estimates.
 - **Two capacities.** JICA's 148.7 MW and DoED's 176 MW are not reconciled.
 - **Reason for cancellation not stated.** The IPSDP text held gives the status but not the analysis behind it.
-- **Basin.** The page places the site in the Karnali (Bheri) system, from the IPSDP's Bheri 4 remark and the registry coordinates in Jajarkot; the storage comparison table lists a Rapti-Ghaghara downstream system for it.
-- **Map marker.** The marker is a river-aligned reference, not a dam axis.
+- **Basin.** The site sits in the Karnali (Bheri) system, from the IPSDP's Bheri 4 remark and the registry coordinates in Jajarkot; the storage comparison table lists a Rapti-Ghaghara downstream system for it.
+- **Map location.** The mapped point is a river-aligned reference, not a dam axis.
 
 ## Related
 

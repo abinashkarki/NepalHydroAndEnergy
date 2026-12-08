@@ -16,7 +16,7 @@ The Likhu Khola is a hydropower-rich tributary in the [[koshi-basin]], straddlin
 
 ## Summary
 
-**The Likhu Cascade is a cluster of four operating run-of-river hydropower plants on the Likhu Khola in the Koshi basin, spanning Solukhumbu and Ramechhap districts.** Its capacity is 235.4 MW on the project-specs (DoED register) capacities of 77, 55, 52.4 and 51 MW, or 210.9 MW on the NEA operating-IPP annex capacities of 77, 52.465, 52.4 and 29.04 MW; an older 213 MW figure mixed the two bases. The page tracks the cascade as a single-corridor generation cluster with shared transmission infrastructure and mixed developer equity, using the current wiki source set.
+**The Likhu Cascade is a cluster of four operating run-of-river hydropower plants on the Likhu Khola in the Koshi basin, spanning Solukhumbu and Ramechhap districts.** Its capacity is 235.4 MW on the project-specs (DoED register) capacities of 77, 55, 52.4 and 51 MW, or 210.9 MW on the NEA operating-IPP annex capacities of 77, 52.465, 52.4 and 29.04 MW; an older 213 MW figure mixed the two bases. It operates as a single-corridor generation cluster with shared transmission infrastructure and mixed developer equity.
 
 ## Plants in the Cascade
 

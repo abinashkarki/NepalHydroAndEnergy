@@ -22,6 +22,10 @@
         "title": "AIIB Dudhkoshi Storage Hydroelectric Project Summary (2026)"
       },
       {
+        "slug": "andritz-hydronews-nepal",
+        "title": "ANDRITZ Hydro Local News Nepal (Hydronews Items)"
+      },
+      {
         "slug": "annapurna-express-karnali-chisapani-2023",
         "title": "The Annapurna Express \u2014 Karnali Chisapani Project back in news (2023)"
       },
@@ -34,12 +38,28 @@
         "title": "Arun-3 Project Status & PDA Summary (2025)"
       },
       {
+        "slug": "banglapedia-ganges-padma-meghna",
+        "title": "Banglapedia entries on the Ganges, Padma, Meghna, Farakka, Delta and Bay of Bengal"
+      },
+      {
         "slug": "bgjcl-project-record-2026",
         "title": "Budhigandaki Jalbidhyut Company Project Record and Notices (2026)"
       },
       {
+        "slug": "bihar-wrd-fmis-river-basins",
+        "title": "Bihar Water Resources Department - FMIS River Basin Pages"
+      },
+      {
+        "slug": "bshpc-valmikinagar-gandak-project",
+        "title": "BSHPC Eastern Gandak Canal HE Project, Valmikinagar (3 x 5 MW)"
+      },
+      {
         "slug": "butwal-power-disclosures",
         "title": "Butwal Power Company Disclosures (FY 2081/82)"
+      },
+      {
+        "slug": "care-ratings-nepal-rationales",
+        "title": "CARE Ratings Nepal Rating Rationales (Hydropower Issuers)"
       },
       {
         "slug": "care-ratings-sanima-mai",
@@ -78,6 +98,18 @@
         "title": "Dudhkoshi Storage \u2014 NEA Proposal & Feasibility Record"
       },
       {
+        "slug": "eeas-efficient-transmission-nepal",
+        "title": "Efficient Transmission of Electricity from Renewable Energy Sources in Nepal (EU Delegation to Nepal)"
+      },
+      {
+        "slug": "eib-marsyangdi-corridor-cia-2023",
+        "title": "Cumulative Impact Assessment: Marsyangdi Corridor (Manang-Udipur and Udipur-New Bharatpur) 220 kV Transmission Line Project"
+      },
+      {
+        "slug": "eib-nepal-power-system-expansion-project",
+        "title": "EIB project 20130599: Nepal Power System Expansion Project"
+      },
+      {
         "slug": "eib-rural-solar-phase2",
         "title": "EIB Promotion of Solar Energy in Rural and Semi-Urban Regions II"
       },
@@ -102,6 +134,22 @@
         "title": "ERC Reservoir-Based Generating Station Electricity Purchase and Sale Directive 2082"
       },
       {
+        "slug": "fao-aquastat-gbm-basin-2011",
+        "title": "FAO AQUASTAT Transboundary River Basin Overview: Ganges-Brahmaputra-Meghna (2011)"
+      },
+      {
+        "slug": "gandak-agreement-1959",
+        "title": "Gandak Agreement 1959 (India-Nepal)"
+      },
+      {
+        "slug": "ganges-water-treaty-1996",
+        "title": "Ganges Water Treaty 1996 (India-Bangladesh, Farakka)"
+      },
+      {
+        "slug": "global-energy-monitor-wiki",
+        "title": "Global Energy Monitor Wiki: Nepal Hydropower Plant Entries"
+      },
+      {
         "slug": "global-solar-atlas-nepal",
         "title": "Global Solar Atlas (Nepal coverage)"
       },
@@ -124,6 +172,10 @@
       {
         "slug": "icimod-koshi-basin",
         "title": "ICIMOD Koshi Basin Programme"
+      },
+      {
+        "slug": "icimod-koshi-sediment-management-brief-2021",
+        "title": "ICIMOD Policy Brief: Sediment Management in the Koshi Basin (2021)"
       },
       {
         "slug": "icimod-koshi-sediment-threats",
@@ -218,6 +270,10 @@
         "title": "Kathmandu Post \u2014 Kulekhani reservoir fails to fill (2025)"
       },
       {
+        "slug": "kathmandupost-nepal-india-jsc-pokhara-2026-07",
+        "title": "Nepal to export 550MW more electricity to India under new agreement (Kathmandu Post, 15 July 2026)"
+      },
+      {
         "slug": "kathmandupost-nvvn-200mw-five-year-deal-2023",
         "title": "Kathmandu Post \u2014 Nepal to sell 200MW under 5-year deal (2023)"
       },
@@ -226,12 +282,24 @@
         "title": "Khimti-I Project Research \u2014 PPA, Generation, Finance, Ownership"
       },
       {
+        "slug": "kosi-agreement-1954",
+        "title": "Kosi Agreement 1954 (India-Nepal)"
+      },
+      {
         "slug": "laganinews-ghising-karnali-chisapani-2025",
         "title": "Lagani News \u2014 Minister Ghising on the 10,800 MW Karnali Chisapani project (2025)"
       },
       {
         "slug": "likhu-cascade-research-compilation",
         "title": "Likhu Cascade Research Compilation"
+      },
+      {
+        "slug": "mahakali-treaty-1996",
+        "title": "Mahakali Treaty 1996 (Nepal-India)"
+      },
+      {
+        "slug": "mca-nepal-transmission-construction-reports-2025-26",
+        "title": "MCA-Nepal Electricity Transmission Project: Contract and Construction Reports, 2025-2026"
       },
       {
         "slug": "moewri-ipsdp-exec-summary-2025",
@@ -290,6 +358,18 @@
         "title": "NEA Hetauda\u2013Dhalkebar Construction Notices, July 2026"
       },
       {
+        "slug": "nea-kabeli-corridor-iee",
+        "title": "IEE Study of Kabeli Corridor 132 kV Transmission Line Project"
+      },
+      {
+        "slug": "nea-marsyangdi-corridor-rap-manang-udipur-2021",
+        "title": "Resettlement Action Plan: Marsyangdi Corridor (Manang-Khudi-Udipur) 220 kV Transmission Line"
+      },
+      {
+        "slug": "nea-marsyangdi-corridor-rap-udipur-bharatpur-2021",
+        "title": "Updated Resettlement Action Plan: Marsyangdi Corridor (Udipur-Markichowk-Bharatpur) 220 kV Transmission Line"
+      },
+      {
         "slug": "nea-operational-reporting-portals-2026",
         "title": "NEA Operational-Reporting Portals (2026)"
       },
@@ -330,8 +410,20 @@
         "title": "NEPSE Final-Quarter Filings FY 2082/83, via NEPSE Trading Mirrors"
       },
       {
+        "slug": "nhpc-tanakpur-power-station",
+        "title": "NHPC Tanakpur Power Station project page"
+      },
+      {
+        "slug": "nwr-map",
+        "title": "NWR Map (Nepal Water Resources Portal) Project Pages"
+      },
+      {
         "slug": "pancheshwar-official-project-record",
         "title": "Pancheshwar Official Project Records \u2014 Nepal and India"
+      },
+      {
+        "slug": "paszkowski-gbm-delta-geomorphic-change-2021",
+        "title": "Geomorphic change in the Ganges-Brahmaputra-Meghna delta (2021 review)"
       },
       {
         "slug": "powergrid-gorakhpur-butwal-fy2024-25",
@@ -348,6 +440,10 @@
       {
         "slug": "reuters-bhotekoshi-flood-climate-attribution-2026",
         "title": "Reuters \u2014 Climate change boosted risk of devastating Himalayan flood, experts say (2026)"
+      },
+      {
+        "slug": "rpgcl-nepal-transmission-network-map-2021",
+        "title": "RPGCL Nepal Power Transmission Network Map (Revised, November 2021)"
       },
       {
         "slug": "rss-karnali-chisapani-cost-estimate-2023",
@@ -388,6 +484,14 @@
       {
         "slug": "sjvn-arun-3-project-record",
         "title": "SJVN Arun III HEP Project Record"
+      },
+      {
+        "slug": "spotlightnepal-hetauda-dhalkebar-completed-2026-12",
+        "title": "Hetauda-Dhalkebar 400 kV transmission line completed (Spotlight Nepal, 1 December 2026)"
+      },
+      {
+        "slug": "spotlightnepal-kathmandu-valley-underground-2026-10",
+        "title": "Ninety Percent Work of underground electricity distribution lines Completed in the Kathmandu Valley: NEA (Spotlight Nepal, 19 October 2026)"
       },
       {
         "slug": "spotlightnepal-nea-594mw-iex-approval-2026",
@@ -460,6 +564,10 @@
       {
         "slug": "wb-niettp-load-shedding-gdp-cost",
         "title": "World Bank NIETTP Load-Shedding GDP-Cost Estimate"
+      },
+      {
+        "slug": "wb-nietttp-hdd-vcdp-2016",
+        "title": "Nepal India Electricity Transmission and Trade Project: Hetauda-Dhalkebar-Duhabi 400 kV Line, Vulnerable Community Development Plan"
       },
       {
         "slug": "wb-water-sector-diagnostic",
@@ -1756,12 +1864,16 @@
         "title": "Hydropower Fleet Composition"
       },
       {
+        "slug": "data-grid-route-confidence",
+        "title": "Grid Route Confidence (Transmission Lines and Substations)"
+      },
+      {
         "slug": "data-industrial-electricity-consumers",
         "title": "Industrial Electricity Consumers in Nepal"
       },
       {
         "slug": "data-infrastructure-hazard-register",
-        "title": "Infrastructure Hazard Register (2023-2026) and Dangerous Glacial Lakes"
+        "title": "Infrastructure Hazard Register (1993-2026) and Dangerous Glacial Lakes"
       },
       {
         "slug": "data-ipsdp-milestone-ladder-2022-2040",
@@ -1988,6 +2100,10 @@
         "title": "NEA Standard PPA Rate Schedule"
       },
       {
+        "slug": "data-river-geography-facts",
+        "title": "Downstream River Geography Facts (Nepal to the Bay of Bengal)"
+      },
+      {
         "slug": "data-rooftop-shs-deployment",
         "title": "Rooftop and Solar Home System Deployment"
       },
@@ -2053,11 +2169,16 @@
     "adb-tanahu-project-documents-2026",
     "aepc-renewable-framework",
     "aiib-dudhkoshi-project-2026",
+    "andritz-hydronews-nepal",
     "annapurna-express-karnali-chisapani-2023",
     "api-power-disclosures",
     "arun-3-project-status-2025",
+    "banglapedia-ganges-padma-meghna",
     "bgjcl-project-record-2026",
+    "bihar-wrd-fmis-river-basins",
+    "bshpc-valmikinagar-gandak-project",
     "butwal-power-disclosures",
+    "care-ratings-nepal-rationales",
     "care-ratings-sanima-mai",
     "chilime-annual-report-fy2078-79",
     "chilime-disclosures",
@@ -2067,18 +2188,26 @@
     "doed-licensing-directive-2075",
     "doed-solar-power-plants-table",
     "dudhkoshi-nea-proposal-2024",
+    "eeas-efficient-transmission-nepal",
+    "eib-marsyangdi-corridor-cia-2023",
+    "eib-nepal-power-system-expansion-project",
     "eib-rural-solar-phase2",
     "ekantipur-additional-80mw-export-approval-2025",
     "erc-eca-storage-ppa-discussion-paper-2025",
     "erc-nea-consumer-tariff-order-2078",
     "erc-open-access-directive-2082",
     "erc-reservoir-ppa-directive-2082",
+    "fao-aquastat-gbm-basin-2011",
+    "gandak-agreement-1959",
+    "ganges-water-treaty-1996",
+    "global-energy-monitor-wiki",
     "global-solar-atlas-nepal",
     "green-hydrogen-roadmap-nepal",
     "himalayan-capital-analysis",
     "icimod-glacial-lake-inventory-2020",
     "icimod-hkh-glacier-change",
     "icimod-koshi-basin",
+    "icimod-koshi-sediment-management-brief-2021",
     "icimod-koshi-sediment-threats",
     "icimod-ndrrma-thame-glof-2024",
     "icra-nepal-hydropower-ratings-2026",
@@ -2102,10 +2231,14 @@
     "kathmandupost-karnali-chisapani-2023",
     "kathmandupost-kulekhani-automation-2025",
     "kathmandupost-kulekhani-reservoir-fails-to-fill-2025",
+    "kathmandupost-nepal-india-jsc-pokhara-2026-07",
     "kathmandupost-nvvn-200mw-five-year-deal-2023",
     "khimti-i-project-research",
+    "kosi-agreement-1954",
     "laganinews-ghising-karnali-chisapani-2025",
     "likhu-cascade-research-compilation",
+    "mahakali-treaty-1996",
+    "mca-nepal-transmission-construction-reports-2025-26",
     "moewri-ipsdp-exec-summary-2025",
     "mugu-karnali-feasibility-2025",
     "myrepublica-pac-chameliya",
@@ -2120,6 +2253,9 @@
     "nea-engineering-annual-report-2081-82",
     "nea-generation-directorate-2081",
     "nea-hddi-construction-notices-july-2026",
+    "nea-kabeli-corridor-iee",
+    "nea-marsyangdi-corridor-rap-manang-udipur-2021",
+    "nea-marsyangdi-corridor-rap-udipur-bharatpur-2021",
     "nea-operational-reporting-portals-2026",
     "nea-solar-loi-2024",
     "nea-standard-ppa-clauses",
@@ -2130,11 +2266,15 @@
     "nepal-transmission-landscape-2025",
     "nepse-listed-hydropower-discovery-2026",
     "nepse-q4-fy2082-83-filing-mirrors",
+    "nhpc-tanakpur-power-station",
+    "nwr-map",
     "pancheshwar-official-project-record",
+    "paszkowski-gbm-delta-geomorphic-change-2021",
     "powergrid-gorakhpur-butwal-fy2024-25",
     "ppa-data-retrieval-icra-care-2026",
     "ratopati-karnali-chisapani-ded-shortlist-2024",
     "reuters-bhotekoshi-flood-climate-attribution-2026",
+    "rpgcl-nepal-transmission-network-map-2021",
     "rss-karnali-chisapani-cost-estimate-2023",
     "saarc-energy-centre-karnali-chisapani-review-2018",
     "sahas-urja-benchmark-icra-2026",
@@ -2145,6 +2285,8 @@
     "sebon-hydropower-offering-records",
     "sector-financial-analysis-triple-authority-2026",
     "sjvn-arun-3-project-record",
+    "spotlightnepal-hetauda-dhalkebar-completed-2026-12",
+    "spotlightnepal-kathmandu-valley-underground-2026-10",
     "spotlightnepal-nea-594mw-iex-approval-2026",
     "tanahu-adb-status-2025",
     "tanahu-progress-2026",
@@ -2163,6 +2305,7 @@
     "wb-household-electric-cooking-nepal-2025",
     "wb-nepal-power-sector-reform-2022",
     "wb-niettp-load-shedding-gdp-cost",
+    "wb-nietttp-hdd-vcdp-2016",
     "wb-water-sector-diagnostic",
     "wecs-dhm-1990-methodology",
     "wecs-energy-synopsis-2024",
@@ -2484,6 +2627,7 @@
     "data-erc-retail-tariffs",
     "data-final-energy-mix",
     "data-fleet-composition",
+    "data-grid-route-confidence",
     "data-industrial-electricity-consumers",
     "data-infrastructure-hazard-register",
     "data-ipsdp-milestone-ladder-2022-2040",
@@ -2542,6 +2686,7 @@
     "data-plant-annual-generation",
     "data-potential-pyramid",
     "data-ppa-standard-rates",
+    "data-river-geography-facts",
     "data-rooftop-shs-deployment",
     "data-solar-fleet-inventory",
     "data-solar-hydro-complementarity-profile",
@@ -2563,11 +2708,16 @@
     "adb-tanahu-project-documents-2026": "sources",
     "aepc-renewable-framework": "sources",
     "aiib-dudhkoshi-project-2026": "sources",
+    "andritz-hydronews-nepal": "sources",
     "annapurna-express-karnali-chisapani-2023": "sources",
     "api-power-disclosures": "sources",
     "arun-3-project-status-2025": "sources",
+    "banglapedia-ganges-padma-meghna": "sources",
     "bgjcl-project-record-2026": "sources",
+    "bihar-wrd-fmis-river-basins": "sources",
+    "bshpc-valmikinagar-gandak-project": "sources",
     "butwal-power-disclosures": "sources",
+    "care-ratings-nepal-rationales": "sources",
     "care-ratings-sanima-mai": "sources",
     "chilime-annual-report-fy2078-79": "sources",
     "chilime-disclosures": "sources",
@@ -2577,18 +2727,26 @@
     "doed-licensing-directive-2075": "sources",
     "doed-solar-power-plants-table": "sources",
     "dudhkoshi-nea-proposal-2024": "sources",
+    "eeas-efficient-transmission-nepal": "sources",
+    "eib-marsyangdi-corridor-cia-2023": "sources",
+    "eib-nepal-power-system-expansion-project": "sources",
     "eib-rural-solar-phase2": "sources",
     "ekantipur-additional-80mw-export-approval-2025": "sources",
     "erc-eca-storage-ppa-discussion-paper-2025": "sources",
     "erc-nea-consumer-tariff-order-2078": "sources",
     "erc-open-access-directive-2082": "sources",
     "erc-reservoir-ppa-directive-2082": "sources",
+    "fao-aquastat-gbm-basin-2011": "sources",
+    "gandak-agreement-1959": "sources",
+    "ganges-water-treaty-1996": "sources",
+    "global-energy-monitor-wiki": "sources",
     "global-solar-atlas-nepal": "sources",
     "green-hydrogen-roadmap-nepal": "sources",
     "himalayan-capital-analysis": "sources",
     "icimod-glacial-lake-inventory-2020": "sources",
     "icimod-hkh-glacier-change": "sources",
     "icimod-koshi-basin": "sources",
+    "icimod-koshi-sediment-management-brief-2021": "sources",
     "icimod-koshi-sediment-threats": "sources",
     "icimod-ndrrma-thame-glof-2024": "sources",
     "icra-nepal-hydropower-ratings-2026": "sources",
@@ -2612,10 +2770,14 @@
     "kathmandupost-karnali-chisapani-2023": "sources",
     "kathmandupost-kulekhani-automation-2025": "sources",
     "kathmandupost-kulekhani-reservoir-fails-to-fill-2025": "sources",
+    "kathmandupost-nepal-india-jsc-pokhara-2026-07": "sources",
     "kathmandupost-nvvn-200mw-five-year-deal-2023": "sources",
     "khimti-i-project-research": "sources",
+    "kosi-agreement-1954": "sources",
     "laganinews-ghising-karnali-chisapani-2025": "sources",
     "likhu-cascade-research-compilation": "sources",
+    "mahakali-treaty-1996": "sources",
+    "mca-nepal-transmission-construction-reports-2025-26": "sources",
     "moewri-ipsdp-exec-summary-2025": "sources",
     "mugu-karnali-feasibility-2025": "sources",
     "myrepublica-pac-chameliya": "sources",
@@ -2630,6 +2792,9 @@
     "nea-engineering-annual-report-2081-82": "sources",
     "nea-generation-directorate-2081": "sources",
     "nea-hddi-construction-notices-july-2026": "sources",
+    "nea-kabeli-corridor-iee": "sources",
+    "nea-marsyangdi-corridor-rap-manang-udipur-2021": "sources",
+    "nea-marsyangdi-corridor-rap-udipur-bharatpur-2021": "sources",
     "nea-operational-reporting-portals-2026": "sources",
     "nea-solar-loi-2024": "sources",
     "nea-standard-ppa-clauses": "sources",
@@ -2640,11 +2805,15 @@
     "nepal-transmission-landscape-2025": "sources",
     "nepse-listed-hydropower-discovery-2026": "sources",
     "nepse-q4-fy2082-83-filing-mirrors": "sources",
+    "nhpc-tanakpur-power-station": "sources",
+    "nwr-map": "sources",
     "pancheshwar-official-project-record": "sources",
+    "paszkowski-gbm-delta-geomorphic-change-2021": "sources",
     "powergrid-gorakhpur-butwal-fy2024-25": "sources",
     "ppa-data-retrieval-icra-care-2026": "sources",
     "ratopati-karnali-chisapani-ded-shortlist-2024": "sources",
     "reuters-bhotekoshi-flood-climate-attribution-2026": "sources",
+    "rpgcl-nepal-transmission-network-map-2021": "sources",
     "rss-karnali-chisapani-cost-estimate-2023": "sources",
     "saarc-energy-centre-karnali-chisapani-review-2018": "sources",
     "sahas-urja-benchmark-icra-2026": "sources",
@@ -2655,6 +2824,8 @@
     "sebon-hydropower-offering-records": "sources",
     "sector-financial-analysis-triple-authority-2026": "sources",
     "sjvn-arun-3-project-record": "sources",
+    "spotlightnepal-hetauda-dhalkebar-completed-2026-12": "sources",
+    "spotlightnepal-kathmandu-valley-underground-2026-10": "sources",
     "spotlightnepal-nea-594mw-iex-approval-2026": "sources",
     "tanahu-adb-status-2025": "sources",
     "tanahu-progress-2026": "sources",
@@ -2673,6 +2844,7 @@
     "wb-household-electric-cooking-nepal-2025": "sources",
     "wb-nepal-power-sector-reform-2022": "sources",
     "wb-niettp-load-shedding-gdp-cost": "sources",
+    "wb-nietttp-hdd-vcdp-2016": "sources",
     "wb-water-sector-diagnostic": "sources",
     "wecs-dhm-1990-methodology": "sources",
     "wecs-energy-synopsis-2024": "sources",
@@ -2994,6 +3166,7 @@
     "data-erc-retail-tariffs": "data",
     "data-final-energy-mix": "data",
     "data-fleet-composition": "data",
+    "data-grid-route-confidence": "data",
     "data-industrial-electricity-consumers": "data",
     "data-infrastructure-hazard-register": "data",
     "data-ipsdp-milestone-ladder-2022-2040": "data",
@@ -3052,6 +3225,7 @@
     "data-plant-annual-generation": "data",
     "data-potential-pyramid": "data",
     "data-ppa-standard-rates": "data",
+    "data-river-geography-facts": "data",
     "data-rooftop-shs-deployment": "data",
     "data-solar-fleet-inventory": "data",
     "data-solar-hydro-complementarity-profile": "data",
@@ -3073,11 +3247,16 @@
     "adb-tanahu-project-documents-2026": "ADB Tanahu Hydropower Project Documents (2026)",
     "aepc-renewable-framework": "AEPC Renewable Framework and Progress Reports",
     "aiib-dudhkoshi-project-2026": "AIIB Dudhkoshi Storage Hydroelectric Project Summary (2026)",
+    "andritz-hydronews-nepal": "ANDRITZ Hydro Local News Nepal (Hydronews Items)",
     "annapurna-express-karnali-chisapani-2023": "The Annapurna Express \u2014 Karnali Chisapani Project back in news (2023)",
     "api-power-disclosures": "Api Power Company Limited Disclosures (FY 2081/82-2082/83)",
     "arun-3-project-status-2025": "Arun-3 Project Status & PDA Summary (2025)",
+    "banglapedia-ganges-padma-meghna": "Banglapedia entries on the Ganges, Padma, Meghna, Farakka, Delta and Bay of Bengal",
     "bgjcl-project-record-2026": "Budhigandaki Jalbidhyut Company Project Record and Notices (2026)",
+    "bihar-wrd-fmis-river-basins": "Bihar Water Resources Department - FMIS River Basin Pages",
+    "bshpc-valmikinagar-gandak-project": "BSHPC Eastern Gandak Canal HE Project, Valmikinagar (3 x 5 MW)",
     "butwal-power-disclosures": "Butwal Power Company Disclosures (FY 2081/82)",
+    "care-ratings-nepal-rationales": "CARE Ratings Nepal Rating Rationales (Hydropower Issuers)",
     "care-ratings-sanima-mai": "CARE Ratings Nepal \u2014 Sanima Mai Hydropower Credit Assessments",
     "chilime-annual-report-fy2078-79": "Chilime Hydropower Company Limited Annual Report FY 2078/79",
     "chilime-disclosures": "Chilime Hydropower Company Disclosures (FY 2080/81-2082/83)",
@@ -3087,18 +3266,26 @@
     "doed-licensing-directive-2075": "DoED Licensing Directive 2075 \u2014 Hydropower Project Licensing",
     "doed-solar-power-plants-table": "DoED Power Plants: Solar Table",
     "dudhkoshi-nea-proposal-2024": "Dudhkoshi Storage \u2014 NEA Proposal & Feasibility Record",
+    "eeas-efficient-transmission-nepal": "Efficient Transmission of Electricity from Renewable Energy Sources in Nepal (EU Delegation to Nepal)",
+    "eib-marsyangdi-corridor-cia-2023": "Cumulative Impact Assessment: Marsyangdi Corridor (Manang-Udipur and Udipur-New Bharatpur) 220 kV Transmission Line Project",
+    "eib-nepal-power-system-expansion-project": "EIB project 20130599: Nepal Power System Expansion Project",
     "eib-rural-solar-phase2": "EIB Promotion of Solar Energy in Rural and Semi-Urban Regions II",
     "ekantipur-additional-80mw-export-approval-2025": "Kantipur \u2014 Approval to sell an additional 80 MW of electricity in India (2025)",
     "erc-eca-storage-ppa-discussion-paper-2025": "ERC/ECA Discussion Paper on Storage Hydro PPA Pricing (2025)",
     "erc-nea-consumer-tariff-order-2078": "ERC \u2014 NEA Electricity Consumer Tariff Determination 2078",
     "erc-open-access-directive-2082": "ERC Open Access Directive 2082",
     "erc-reservoir-ppa-directive-2082": "ERC Reservoir-Based Generating Station Electricity Purchase and Sale Directive 2082",
+    "fao-aquastat-gbm-basin-2011": "FAO AQUASTAT Transboundary River Basin Overview: Ganges-Brahmaputra-Meghna (2011)",
+    "gandak-agreement-1959": "Gandak Agreement 1959 (India-Nepal)",
+    "ganges-water-treaty-1996": "Ganges Water Treaty 1996 (India-Bangladesh, Farakka)",
+    "global-energy-monitor-wiki": "Global Energy Monitor Wiki: Nepal Hydropower Plant Entries",
     "global-solar-atlas-nepal": "Global Solar Atlas (Nepal coverage)",
     "green-hydrogen-roadmap-nepal": "Green Hydrogen Roadmap for Nepal",
     "himalayan-capital-analysis": "Himalayan Capital \u2014 Sahas Urja Analysis",
     "icimod-glacial-lake-inventory-2020": "ICIMOD & UNDP Glacial Lake Inventory and Potentially Dangerous Lakes (2020)",
     "icimod-hkh-glacier-change": "ICIMOD HKH Glacier Change Summary",
     "icimod-koshi-basin": "ICIMOD Koshi Basin Programme",
+    "icimod-koshi-sediment-management-brief-2021": "ICIMOD Policy Brief: Sediment Management in the Koshi Basin (2021)",
     "icimod-koshi-sediment-threats": "ICIMOD Threats to the Koshi River Basin",
     "icimod-ndrrma-thame-glof-2024": "Thame Valley GLOF 2024 \u2014 Causes, Impacts and Future Risks",
     "icra-nepal-hydropower-ratings-2026": "ICRA Nepal and CARE Ratings Nepal Hydropower Rating Rationales (2015-2026)",
@@ -3122,10 +3309,14 @@
     "kathmandupost-karnali-chisapani-2023": "Kathmandu Post \u2014 Nepal gears up for 10,800MW Karnali Chisapani project (2023)",
     "kathmandupost-kulekhani-automation-2025": "Kathmandu Post \u2014 Kulekhani units now run fully automated (2025)",
     "kathmandupost-kulekhani-reservoir-fails-to-fill-2025": "Kathmandu Post \u2014 Kulekhani reservoir fails to fill (2025)",
+    "kathmandupost-nepal-india-jsc-pokhara-2026-07": "Nepal to export 550MW more electricity to India under new agreement (Kathmandu Post, 15 July 2026)",
     "kathmandupost-nvvn-200mw-five-year-deal-2023": "Kathmandu Post \u2014 Nepal to sell 200MW under 5-year deal (2023)",
     "khimti-i-project-research": "Khimti-I Project Research \u2014 PPA, Generation, Finance, Ownership",
+    "kosi-agreement-1954": "Kosi Agreement 1954 (India-Nepal)",
     "laganinews-ghising-karnali-chisapani-2025": "Lagani News \u2014 Minister Ghising on the 10,800 MW Karnali Chisapani project (2025)",
     "likhu-cascade-research-compilation": "Likhu Cascade Research Compilation",
+    "mahakali-treaty-1996": "Mahakali Treaty 1996 (Nepal-India)",
+    "mca-nepal-transmission-construction-reports-2025-26": "MCA-Nepal Electricity Transmission Project: Contract and Construction Reports, 2025-2026",
     "moewri-ipsdp-exec-summary-2025": "MoEWRI IPSDP Executive Summary",
     "mugu-karnali-feasibility-2025": "Mugu Karnali Storage \u2014 Feasibility, Bids & EOI Record (2024\u20132025)",
     "myrepublica-pac-chameliya": "My Republica \u2014 PAC Chameliya Investigation",
@@ -3140,6 +3331,9 @@
     "nea-engineering-annual-report-2081-82": "NEA Engineering Company Annual Report FY 2081/82",
     "nea-generation-directorate-2081": "NEA Generation Directorate Data \u2014 FY 2080/81",
     "nea-hddi-construction-notices-july-2026": "NEA Hetauda\u2013Dhalkebar Construction Notices, July 2026",
+    "nea-kabeli-corridor-iee": "IEE Study of Kabeli Corridor 132 kV Transmission Line Project",
+    "nea-marsyangdi-corridor-rap-manang-udipur-2021": "Resettlement Action Plan: Marsyangdi Corridor (Manang-Khudi-Udipur) 220 kV Transmission Line",
+    "nea-marsyangdi-corridor-rap-udipur-bharatpur-2021": "Updated Resettlement Action Plan: Marsyangdi Corridor (Udipur-Markichowk-Bharatpur) 220 kV Transmission Line",
     "nea-operational-reporting-portals-2026": "NEA Operational-Reporting Portals (2026)",
     "nea-solar-loi-2024": "NEA Notice of Intent to Award Solar Projects (2024)",
     "nea-standard-ppa-clauses": "NEA Standard Hydropower PPA Clauses \u2014 AD Penalty, Reserve Margin, and Curtailment",
@@ -3150,11 +3344,15 @@
     "nepal-transmission-landscape-2025": "Nepal Transmission System \u2014 400 kV Landscape & Cross-Border Plan (2025)",
     "nepse-listed-hydropower-discovery-2026": "NEPSE Hydro Power Sector Listing (Discovery Snapshot, 2026-12-01)",
     "nepse-q4-fy2082-83-filing-mirrors": "NEPSE Final-Quarter Filings FY 2082/83, via NEPSE Trading Mirrors",
+    "nhpc-tanakpur-power-station": "NHPC Tanakpur Power Station project page",
+    "nwr-map": "NWR Map (Nepal Water Resources Portal) Project Pages",
     "pancheshwar-official-project-record": "Pancheshwar Official Project Records \u2014 Nepal and India",
+    "paszkowski-gbm-delta-geomorphic-change-2021": "Geomorphic change in the Ganges-Brahmaputra-Meghna delta (2021 review)",
     "powergrid-gorakhpur-butwal-fy2024-25": "POWERGRID FY 2024/25 \u2014 Gorakhpur\u2013New Butwal Joint Venture Record",
     "ppa-data-retrieval-icra-care-2026": "Investigative Report: PPA Data Retrieval from ICRA & CARE Ratings Nepal",
     "ratopati-karnali-chisapani-ded-shortlist-2024": "Ratopati \u2014 Irregularities at NEA, Karnali Chisapani design shortlist (2024)",
     "reuters-bhotekoshi-flood-climate-attribution-2026": "Reuters \u2014 Climate change boosted risk of devastating Himalayan flood, experts say (2026)",
+    "rpgcl-nepal-transmission-network-map-2021": "RPGCL Nepal Power Transmission Network Map (Revised, November 2021)",
     "rss-karnali-chisapani-cost-estimate-2023": "RSS \u2014 NEA advances study for Karnali Chisapani, estimated cost Rs 1.147 trillion (2023)",
     "saarc-energy-centre-karnali-chisapani-review-2018": "SAARC Energy Centre Review of the Karnali Chisapani Feasibility Study (2018)",
     "sahas-urja-benchmark-icra-2026": "Mission 1: Sahas Urja (Solu Khola, 86 MW) \u2014 Benchmark IPP Success",
@@ -3165,6 +3363,8 @@
     "sebon-hydropower-offering-records": "SEBON Hydropower Offering Records (Selected Issuers, 2018\u20132025)",
     "sector-financial-analysis-triple-authority-2026": "Systemic Risk and Triple-Authority Research Compilation (2026)",
     "sjvn-arun-3-project-record": "SJVN Arun III HEP Project Record",
+    "spotlightnepal-hetauda-dhalkebar-completed-2026-12": "Hetauda-Dhalkebar 400 kV transmission line completed (Spotlight Nepal, 1 December 2026)",
+    "spotlightnepal-kathmandu-valley-underground-2026-10": "Ninety Percent Work of underground electricity distribution lines Completed in the Kathmandu Valley: NEA (Spotlight Nepal, 19 October 2026)",
     "spotlightnepal-nea-594mw-iex-approval-2026": "Spotlight Nepal \u2014 NEA secures approval from India to sell 594 MW (2026)",
     "tanahu-adb-status-2025": "Tanahu Hydropower Project Status (ADB, 2024\u20132026)",
     "tanahu-progress-2026": "Tanahu Hydropower Progress Update (April 2026)",
@@ -3183,6 +3383,7 @@
     "wb-household-electric-cooking-nepal-2025": "World Bank Economics of Household Cooking Using Electricity in Nepal",
     "wb-nepal-power-sector-reform-2022": "World Bank Nepal Power-Sector Evidence Record (2018\u20132025)",
     "wb-niettp-load-shedding-gdp-cost": "World Bank NIETTP Load-Shedding GDP-Cost Estimate",
+    "wb-nietttp-hdd-vcdp-2016": "Nepal India Electricity Transmission and Trade Project: Hetauda-Dhalkebar-Duhabi 400 kV Line, Vulnerable Community Development Plan",
     "wb-water-sector-diagnostic": "World Bank Nepal Water Sector Diagnostic",
     "wecs-dhm-1990-methodology": "WECS/DHM Methodology \u2014 Hydrological Estimation for Ungauged Locations (1990)",
     "wecs-energy-synopsis-2024": "WECS Energy Sector Synopsis Report 2024",
@@ -3504,8 +3705,9 @@
     "data-erc-retail-tariffs": "NEA Retail Electricity Tariff Schedule",
     "data-final-energy-mix": "Nepal Final Energy Mix",
     "data-fleet-composition": "Hydropower Fleet Composition",
+    "data-grid-route-confidence": "Grid Route Confidence (Transmission Lines and Substations)",
     "data-industrial-electricity-consumers": "Industrial Electricity Consumers in Nepal",
-    "data-infrastructure-hazard-register": "Infrastructure Hazard Register (2023-2026) and Dangerous Glacial Lakes",
+    "data-infrastructure-hazard-register": "Infrastructure Hazard Register (1993-2026) and Dangerous Glacial Lakes",
     "data-ipsdp-milestone-ladder-2022-2040": "IPSDP Milestone Ladder 2022-2040",
     "data-layer-basin-seasonality": "Layer: Basin Seasonality",
     "data-layer-carto-positron": "Layer: Carto Positron Basemap",
@@ -3562,6 +3764,7 @@
     "data-plant-annual-generation": "Plant Annual Generation FY 2017/18\u20132025/26",
     "data-potential-pyramid": "Hydropower Potential Pyramid",
     "data-ppa-standard-rates": "NEA Standard PPA Rate Schedule",
+    "data-river-geography-facts": "Downstream River Geography Facts (Nepal to the Bay of Bengal)",
     "data-rooftop-shs-deployment": "Rooftop and Solar Home System Deployment",
     "data-solar-fleet-inventory": "Solar Fleet Inventory",
     "data-solar-hydro-complementarity-profile": "Solar\u2013Hydro Complementarity Profile",
@@ -3577,5 +3780,5 @@
     "intervention-sebon-data-transparency": "Decision Dossier \u2014 Hydropower Securities Disclosure",
     "intervention-transmission-completion": "Decision Dossier \u2014 Hetauda\u2013Dhalkebar Completion and Community Resolution"
   },
-  "totalPages": 508
+  "totalPages": 537
 }

@@ -2,7 +2,7 @@
 title: Bhotekoshi–Trishuli Flood 2026
 type: synthesis
 created: 2026-08-30
-updated: 2026-08-30
+updated: 2026-12-08
 sources: [kathmandupost-bhotekoshi-flood-hydropower-damage-2026, kathmandupost-bhotekoshi-flood-tunnel-rescues-2026, kathmandupost-bhotekoshi-flood-barrier-lake-2026, kathmandupost-bhotekoshi-flood-sitrep-ndrrma-2026, reuters-bhotekoshi-flood-climate-attribution-2026]
 tags: [bhotekoshi, trishuli, rasuwa, nuwakot, dhading, chitwan, flood-2026, hazards, GLOF, transboundary, corridor, developing-event]
 page_quality: brief
@@ -10,7 +10,7 @@ page_quality: brief
 
 # Bhotekoshi–Trishuli Flood 2026
 
-**Status: developing event.** This page records the 26 August 2026 flood while rescue operations and damage assessment are still under way. Every figure carries an as-of date of **30 August 2026** unless stated otherwise, and every damage classification carries an explicit confidence tier. Preliminary numbers here *will* be revised by official assessments; the register behind the map layers (`data/flood_2026_08_impact_register.csv`) is the artifact that gets updated, and this page tracks it.
+**Status: developing event.** The 26 August 2026 flood ran from a Langtang Lirung ice-rock avalanche through the Bhote Koshi (Rasuwa) and the full Trishuli–Narayani system to the Indian border, while rescue operations and damage assessment are still under way. Every figure carries an as-of date of **30 August 2026** unless stated otherwise, and every damage classification carries an explicit confidence tier. Preliminary numbers *will* be revised by official assessments; the hand-curated impact register behind the map layers ([[data-infrastructure-hazard-register]]) is the record that gets updated.
 
 ## The Event
 
@@ -64,7 +64,7 @@ Sanjen (42.5 MW), Upper Sanjen (14.8 MW), Sanjen Khola (78 MW) and Trishuli Galc
 
 ### Critical disambiguation
 
-Two different rivers in Nepal are called Bhote Koshi. The flooded one is the Rasuwa Bhote Koshi (Lende), upper tributary of the Trishuli in the **Gandaki** system. The **Sindhupalchok** Bhote Koshi (Chaku, Upper Bhotekoshi 45 MW, Madhya Bhotekoshi 102 MW) is a separate **Koshi**-system river roughly 60 km east and was **not** flooded. Registry points tagged "Bhotekoshi" in Sindhupalchok are correctly excluded from the flood layers. This distinction matters: some of our own registry records carry the same ambiguity — see the Rasuwagadhi river-basin correction noted below.
+Two different rivers in Nepal are called Bhote Koshi. The flooded one is the Rasuwa Bhote Koshi (Lende), upper tributary of the Trishuli in the **Gandaki** system. The **Sindhupalchok** Bhote Koshi (Chaku, Upper Bhotekoshi 45 MW, Madhya Bhotekoshi 102 MW) is a separate **Koshi**-system river about 65 km to the south-east (straight-line distance derived from DoED registry coordinates, [[data-river-geography-facts]]) and was **not** flooded. Registry points tagged "Bhotekoshi" in Sindhupalchok are correctly excluded from the flood layers. This distinction matters: some registry records carry the same ambiguity — see the Rasuwagadhi river-basin correction noted below.
 
 ## Secondary Hazard — The Barrier Lake
 
@@ -82,7 +82,7 @@ Three events in 26 months on one corridor: **September 2024** monsoon floods (11
 - Nepal sought advance power imports from India against the lost 430 MW; no immediate shortage was expected because domestic generation exceeds demand.
 - Rescue physics as buildability evidence: underground powerhouses and tunnels both trapped workers (19 tunnels in Army search operations) and offered survival space — the same double-edged design logic documented on [[buildability]].
 
-## What Would Change This Page
+## What Would Change This Assessment
 
 - NDRRMA/NEA consolidated damage assessments (project-level engineering damage, final loss figures).
 - Independent satellite reconstructions of flood extent (Sentinel-1/2) — would convert Tier 3 geometric exposure into evidence for or against.
@@ -91,8 +91,8 @@ Three events in 26 months on one corridor: **September 2024** monsoon floods (11
 
 ## Data Artifacts
 
-- `data/flood_2026_08_impact_register.csv` — hand-curated register (18 rows, confidence-tiered, as-of stamped)
-- `data/processed/maps/flood_2026_*.geojson` — route, impact, corridor and hazard layers (build report: `flood_2026_build_report.json`)
+- Flood impact register ([[data-infrastructure-hazard-register]]) — hand-curated (18 rows, confidence-tiered, as-of stamped)
+- Flood 2026 map layers — route, impact, corridor and hazard layers
 - Explorer preset **Flood 2026** — all layers with per-reach alignment confidence
 
 ## See Also

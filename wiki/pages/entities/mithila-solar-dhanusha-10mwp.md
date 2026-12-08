@@ -17,8 +17,6 @@ page_quality: analysis
 
 ## Specifications
 
-The table below is generated from `data/solar_project_specs.csv`.
-
 <!-- generated:specs:start -->
 
 ### Registry Specifications
@@ -95,7 +93,7 @@ The table below is generated from `data/solar_project_specs.csv`.
 | 31 Dec 2018 | PPA signed with NEA | [[nea-annual-report-fy2025-26]] (Appendix, solar IPP table, printed pp. 181-182) |
 | 6 Mar 2021 | Commercial operation | [[nea-annual-report-fy2025-26]] (Appendix, solar IPP table, printed pp. 181-182) |
 
-PPA to commercial operation took about 26 months, against about 17 months for the later [[dharamnagar-solar]] plant. No generation series exists for Mithila in the repo, so there is no performance table.
+PPA to commercial operation took about 26 months, against about 17 months for the later [[dharamnagar-solar]] plant. No generation series for Mithila is in the cited sources, so there is no performance table.
 
 ## Significance
 
@@ -108,15 +106,15 @@ Mithila Solar's siting is the clearest first-round validation of the **grid-adja
 
 Mithila Solar is the pattern match for dozens of 960 MW tender awards in Dhanusha, Mahottari, Sarlahi and Bara; its operational record is the evidence base IPPs would cite when bidding in later rounds.
 
-**Hydro-solar complementarity.** Run-of-river hydro, which dominates Nepal's fleet, produces least in the dry winter months when this plant's daytime output is strongest, so a Terai solar plant helps the dry-season daytime gap described in [[seasonal-mismatch]] and [[solar-hydro-complementarity]]. That help is limited: solar output ends at sunset, before the winter evening demand peak, and the repo holds no plant-level generation series, so the plant's actual dry-season contribution has not been measured here.
+**Hydro-solar complementarity.** Run-of-river hydro, which dominates Nepal's fleet, produces least in the dry winter months when this plant's daytime output is strongest, so a Terai solar plant helps the dry-season daytime gap described in [[seasonal-mismatch]] and [[solar-hydro-complementarity]]. That help is limited: solar output ends at sunset, before the winter evening demand peak, and no plant-level generation series is in the cited sources, so the plant's actual dry-season contribution is not measured.
 
 **Tariff context.** The first-round tariff band is far above what the 960 MW tender awarded (NPR 4.99 to 5.54 per kWh, capacity-weighted about 5.43; [[nea-solar-loi-2024]]), so Mithila is a legacy-price plant whose PPA is locked in. The plant-specific rate is not published in the sources used here.
 
 ## Limitations & Controversies
 
-**Round dating.** Wiki tariff pages describe a "2016-17 first round" with three plants reaching COD in 2019-20 ([[solar-lcoe-crossover]], [[nea-solar]]). NEA's FY 2025/26 appendix instead shows PPAs in 2017 and 2018 and commercial operation in 2018 (Bishnu Priya), 2020 (Butwal) and 2021 (Mithila). The appendix dates are used on this page.
+**Round dating.** NEA's FY 2025/26 appendix shows PPAs in 2017 and 2018 and commercial operation in 2018 (Bishnu Priya), 2020 (Butwal) and 2021 (Mithila). This differs from the "2016-17 first round" with three plants reaching COD in 2019-20 described in [[solar-lcoe-crossover]] and [[nea-solar]]; the appendix dates are used here.
 
-**Unverified rows.** Interconnection, elevation and expected generation come from the earlier version of this page and have no document behind them; the generation figure is a planning estimate, not a verified output. The registry gives no capacity basis, so the "MWp" in the title and the registry's 10 MW should not be read as a confirmed DC or AC rating. The distance and resource figures in Significance are likewise earlier entries.
+**Unverified rows.** Interconnection, elevation and expected generation have no source document; the generation figure is a planning estimate, not a verified output. The registry gives no capacity basis, so the "MWp" in the title and the registry's 10 MW should not be read as a confirmed DC or AC rating. The distance and resource figures in Significance are likewise unsourced.
 
 **What is missing.** Monthly generation, availability, degradation, land tenure, O&M terms and the actual tariff.
 

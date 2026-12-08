@@ -2,7 +2,7 @@
 title: Bottleneck Hierarchy
 type: synthesis
 created: 2026-04-14
-updated: 2026-04-24
+updated: 2026-12-08
 sources: []
 tags: [synthesis, bottlenecks, ranking, strategy]
 page_quality: record
@@ -10,9 +10,9 @@ page_quality: record
 
 # Bottleneck Hierarchy
 
-This page ranks Nepal's energy system bottlenecks by bindingness, showing that the answer changes depending on whether you ask about deep structural cause or immediate practical blocker.
+Nepal's most binding electricity constraint is transmission and delivery readiness, including solar interconnection, ahead of the deep structural storage deficit and seasonal mismatch, with solar land and short-cycle buildability third. The ranking changes depending on whether the question is the deep structural cause (storage and seasonal mismatch) or the immediate practical blocker (transmission and delivery).
 
-Ranked bottlenecks for Nepal's hydropower system, synthesized across the source notes, data pages, and system-analysis pages. The ranking carries an important nuance: the answer changes depending on whether you ask about deep structural cause or immediate practical blocker.
+The ranking covers Nepal's hydropower system and is synthesized across the source notes, data pages, and system-analysis pages.
 
 ## Tier 1 — Binding Constraints
 

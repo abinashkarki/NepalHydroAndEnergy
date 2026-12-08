@@ -16,13 +16,13 @@ page_quality: analysis
 
 **Tamakoshi 3 is a 650 MW peaking run-of-river (PRoR, per the registry project name) project on the Tama Koshi in Dolakha that holds only a survey licence, and that licence's listed validity ended on 31 May 2026.** The project has no construction start, financing or offtake in the evidence collected here. It matters mainly because NEA's grid plans already name it as a node on a planned 400 kV line, and because it would deepen the concentration of large projects around [[upper-tamakoshi]].
 
-The DoED registry lists the developer as T. Three Hydro Company Private Limited, which this page now uses; the older map snapshot and earlier wiki pages named TBI Holding Co. Ltd. as promoter, and the link between the two companies is not documented in the sources used here.
+The DoED registry lists the developer as T. Three Hydro Company Private Limited, which is used here; the older map snapshot named TBI Holding Co. Ltd. as promoter, and the link between the two companies is not documented in the sources used here.
 
 ## Status & Provenance
 
 The DoED registry snapshot of 2 July 2026 lists a survey licence issued on 18 Jestha 2081 BS (31 May 2024) for "Tamakoshi 3 PRoR", with a listed validity date of 17 Jestha 2083 BS (31 May 2026), which falls before the snapshot date. Whether the licence was renewed, extended or left to lapse is not shown, so the current legal status is unconfirmed ([[doed-hydropower-registry]]).
 
-The IPSDP milestone ladder groups Tamakoshi 3 in the 2036-2040 window ([[moewri-ipsdp-exec-summary-2025]]). No construction start is confirmed in the wiki evidence set.
+The IPSDP milestone ladder groups Tamakoshi 3 in the 2036-2040 window ([[moewri-ipsdp-exec-summary-2025]]). No construction start is confirmed in the cited sources.
 
 <!-- generated:specs:start -->
 
@@ -50,7 +50,7 @@ The IPSDP milestone ladder groups Tamakoshi 3 in the 2036-2040 window ([[moewri-
 
 ## Performance / Timeline
 
-Schedule and cost: `data/project_milestones.csv`, `data/project_cost_revisions.csv`, `data/project_events.csv` and `data/project_blockers.csv` hold no rows for Tamakoshi 3, so there is no original-versus-current COD or cost series to report. The only dated facts are the survey licence dates above and the IPSDP planning window, which is a planning bucket and not a developer schedule.
+Schedule and cost: the project milestone, cost-revision, event and blocker datasets ([[data-open-data-catalog]]) hold no rows for Tamakoshi 3, so there is no original-versus-current COD or cost series to report. The only dated facts are the survey licence dates above and the IPSDP planning window, which is a planning bucket and not a developer schedule.
 
 ## Blockers & Risks
 
@@ -60,7 +60,7 @@ Schedule and cost: `data/project_milestones.csv`, `data/project_cost_revisions.c
 
 ## Significance
 
-Tamakoshi 3 is a scale comparator. At 650 MW it is larger than the already-commissioned [[upper-tamakoshi]], but the two are at very different delivery stages, which helps the wiki keep capacity and execution separate.
+Tamakoshi 3 is a scale comparator. At 650 MW it is larger than the already-commissioned [[upper-tamakoshi]], but the two are at very different delivery stages, which keeps capacity and execution separate.
 
 It also bears on basin concentration. Dolakha and the Tama Koshi corridor already carry major hydropower infrastructure; adding Tamakoshi 3 would deepen that eastern-central concentration and raise the importance of evacuation through the Khimti/Tamakoshi grid path. The map marker is a river-aligned reference derived from a registry point, suitable for capacity comparison and not for final engineering.
 

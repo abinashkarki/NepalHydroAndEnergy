@@ -2,7 +2,7 @@
 title: NEA 960 MW National Solar Tender
 type: entity
 created: 2026-04-23
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [nea-annual-report-fy2024-25, wb-grid-solar-ee-project, nea-solar-loi-2024, nea-annual-report-fy2025-26]
 tags: [nea, solar, tender, 960mw, ipp, ppa, terai, competitive-bid]
 generator: manual
@@ -19,7 +19,7 @@ The awards are a letter-of-intent list (NEA's corrected notice of 12 November 20
 
 ## Status & Provenance
 
-Status as of the sources used here: **awarded, pre-PPA for the LoI rows; PPA-signed for 49 projects (675 MW) in NEA's FY 2025/26 report**. All 63 rows in `data/solar_project_specs.csv` carry the stage "loi-awarded", from [[nea-solar-loi-2024]]. The NEA FY 2025/26 annual report ([[nea-annual-report-fy2025-26]], FY 2082/83 power trade section and solar PPA tables) is the later source for PPA signing; the solar entries in its operating-plant appendix all have PPA dates before the November 2024 LoI notice, so no tender project had reached commercial operation when it was compiled. The repo has not matched individual LoI rows to PPA records.
+Status as of the sources used here: **awarded, pre-PPA for the LoI rows; PPA-signed for 49 projects (675 MW) in NEA's FY 2025/26 report**. All 63 rows of the LoI list carry the stage "loi-awarded", from [[nea-solar-loi-2024]]. The NEA FY 2025/26 annual report ([[nea-annual-report-fy2025-26]], FY 2082/83 power trade section and solar PPA tables) is the later source for PPA signing; the solar entries in its operating-plant appendix all have PPA dates before the November 2024 LoI notice, so no tender project had reached commercial operation when it was compiled. Individual LoI rows have not been matched individual LoI rows to PPA records.
 
 ## Key Facts
 
@@ -39,7 +39,7 @@ Status as of the sources used here: **awarded, pre-PPA for the LoI rows; PPA-sig
 
 ## Tender structure by province
 
-Totals below are summed from the 63 LoI rows in `data/solar_project_specs.csv` ([[nea-solar-loi-2024]]). Provinces come from the district or substation anchor in each row, not from parcel coordinates.
+Totals below are summed from the 63 LoI rows ([[nea-solar-loi-2024]]). Provinces come from the district or substation anchor in each row, not from parcel coordinates.
 
 | Province | Awards | MW | Share | Mean tariff (NPR/kWh, unweighted) |
 |---|---:|---:|---:|---:|
@@ -51,7 +51,7 @@ Totals below are summed from the 63 LoI rows in `data/solar_project_specs.csv` (
 | Bagmati | 2 | 15 | 2% | 5.00 |
 | **Total** | **63** | **960** | | |
 
-The largest districts by awarded MW are Kapilvastu (115 MW), Nawalparasi (105), Sunsari (95), Dhanusha (69), and Banke and Bardiya (55 each). An earlier version of this page gave approximate provincial ranges that put Madhesh first and Lumbini at 200-250 MW; the row-level data do not support that, so those ranges were replaced. Every awarded row is anchored to a named substation, so the tender is a grid-adjacent programme by construction, including mid-hill nodes such as [[khungri-solar-hybrid-50mw]] in Rolpa.
+The largest districts by awarded MW are Kapilvastu (115 MW), Nawalparasi (105), Sunsari (95), Dhanusha (69), and Banke and Bardiya (55 each). Every awarded row is anchored to a named substation, so the tender is a grid-adjacent programme by construction, including mid-hill nodes such as [[khungri-solar-hybrid-50mw]] in Rolpa.
 
 ## Blockers & Risks
 
@@ -86,7 +86,7 @@ The first awarded projects will surface which land-acquisition model works at sc
 
 ### 5. It is the largest single lever on the dry-season daytime gap.
 
-Run-of-river output falls to a fraction of its monsoon peak in January and February ([[seasonal-mismatch]]), while dry-season days are the clearest of the year. [[solar-hydro-complementarity]] sets out why solar fills that gap: strong seasonal complementarity, but only a partial answer to the winter evening peak, which still needs storage, batteries or demand shifting. The 960 MW of awards would matter for that argument only if they reach operation, and nothing in the repo yet measures how a Nepali plant's output tracks the hydro shortfall, because no plant-level generation series exists for any operating solar plant.
+Run-of-river output falls to a fraction of its monsoon peak in January and February ([[seasonal-mismatch]]), while dry-season days are the clearest of the year. [[solar-hydro-complementarity]] sets out why solar fills that gap: strong seasonal complementarity, but only a partial answer to the winter evening peak, which still needs storage, batteries or demand shifting. The 960 MW of awards would matter for that argument only if they reach operation, and no cited source measures how a Nepali plant's output tracks the hydro shortfall, because no plant-level generation series exists for any operating solar plant.
 
 ## Tariff context
 
@@ -104,9 +104,9 @@ Each MW in this tender is already materially cheaper than equivalent small RoR h
 
 ## Limitations & Controversies
 
-- **Award is not delivery.** The 63 rows are LoI awards. The NEA FY 2025/26 report gives 49 PPAs (675 MW) signed in the year, but the repo has not matched them to LoI rows, so the conversion rate from awards to PPAs is not established here.
+- **Award is not delivery.** The 63 rows are LoI awards. The NEA FY 2025/26 report gives 49 PPAs (675 MW) signed in the year, but the cited sources do not match them to LoI rows, so the conversion rate from awards to PPAs is not established.
 - **Earlier regional ranges were wrong.** Approximate province ranges previously shown here conflicted with the row data (see the province table).
-- **Scenario figures are unsourced extrapolation.** The "70% conversion" and full-portfolio COD of FY 2028/29 in the key facts are planning assumptions from earlier versions of this page, not NEA commitments.
+- **Scenario figures are unsourced extrapolation.** The "70% conversion" and full-portfolio COD of FY 2028/29 in the key facts are planning assumptions, not NEA commitments.
 - **Land acquisition delays.** Terai agricultural land politics may stall >30% of awards if fee-simple purchase becomes contentious. Agrivoltaic lease templates are not yet in tender documents.
 - **Grid integration at scale.** Cumulative Grid Impact Study completed, but actual penetration levels and forecast management at 960 MW+ are untested in Nepal's grid.
 - **Financial close risk.** Local-currency long-tenor debt availability remains partial; FX risk persists for imported components.

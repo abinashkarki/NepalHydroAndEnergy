@@ -2,7 +2,7 @@
 title: Bidur / Trishuli 25 MWp Solar Farm
 type: entity
 created: 2026-04-23
-updated: 2026-05-13
+updated: 2026-12-08
 sources: [nea-annual-report-fy2024-25, wb-grid-solar-ee-project]
 tags: [solar, NEA, bidur, trishuli, nuwakot, 25mwp, grid-solar-ee, flagship]
 generator: manual
@@ -17,7 +17,7 @@ The plant that moved Nepal from "solar demonstration" to "utility solar." Every 
 
 ## Summary
 
-**Bidur / Trishuli is a 25 MWp NEA-owned utility-scale solar plant in Nuwakot commissioned in 2022.** The page tracks its role as Nepal's first NEA-EPC utility solar precedent and as an early near-hydro, grid-adjacent solar siting case.
+**Bidur / Trishuli is a 25 MWp NEA-owned utility-scale solar plant in Nuwakot commissioned in 2022.** It is Nepal's first NEA-EPC utility solar precedent and as an early near-hydro, grid-adjacent solar siting case.
 
 ## Specifications
 
@@ -88,7 +88,7 @@ The ~30% monsoon penalty means a Zone C plant like Bidur/Trishuli produces ~10% 
 
 ## Limitations & Controversies
 
-The page combines published source context with internal or aggregate operating references, so plant-level generation, availability, and O&M performance should be checked against NEA project records before citation. The mid-hill siting discussion is useful as a precedent but should not be read as a full least-cost siting analysis.
+The sources combine published context with internal or aggregate operating references, so plant-level generation, availability, and O&M performance should be checked against NEA project records before citation. The mid-hill siting discussion is useful as a precedent but should not be read as a full least-cost siting analysis.
 
 ## Related
 

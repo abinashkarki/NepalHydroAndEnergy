@@ -2,7 +2,7 @@
 title: PPA Pricing
 type: concept
 created: 2026-05-02
-updated: 2026-07-25
+updated: 2026-12-08
 sources: [erc-eca-storage-ppa-discussion-paper-2025, erc-reservoir-ppa-directive-2082, chilime-annual-report-fy2078-79, care-ratings-sanima-mai, care-ratings-nyadi, icra-nepal-sahas-urja, nea-generation-directorate-2081, ukhl-annual-report, fenner-school-nepal-state-of-knowledge-renewables-psh]
 tags: [PPA, pricing, tariff, NEA, IPP, ERC, regulation]
 page_quality: brief
@@ -89,7 +89,7 @@ The tariff regime's evolution is best understood through two bookend cases. [[kh
 
 The [[erc-eca-storage-ppa-discussion-paper-2025|2025 ERC/ECA discussion paper]] records NEA's April 2017 standard tariffs for RoR, PRoR, and reservoir projects in NPR per kilowatt-hour. It says ERC understood the reservoir schedule to have been intended for Kulekhani I and subsequently withdrawn. The paper then examines a reservoir-specific approach that could distinguish fixed or available-capacity recovery from generated-energy recovery while addressing construction, financing, foreign-exchange, and volume risks.
 
-The [[erc-reservoir-ppa-directive-2082|Reservoir-Based Generating Station Electricity Purchase and Sale Directive 2082]] is the current official framework. The original Nepali text was approved by ERC's 299th meeting on 2082/10/20 BS and published on ERC's site. For this page, issuance establishes regulatory status only. The earlier claims that it imposed a simple size split and two universal tariff caps are removed pending a project-level legal and implementation review of the official text.
+The [[erc-reservoir-ppa-directive-2082|Reservoir-Based Generating Station Electricity Purchase and Sale Directive 2082]] is the current official framework. The original Nepali text was approved by ERC's 299th meeting on 2082/10/20 BS and published on ERC's site. Issuance establishes regulatory status only. Whether it imposes a simple size split or two universal tariff caps is not established without a project-level legal and implementation review of the official text.
 
 The directive's practical effect remains a record-by-record question. ERC applications, tariff decisions, signed PPAs, financing close, construction milestones, and operating obligations are needed before the framework can be described as having delivered reservoir capacity or dependable service.
 

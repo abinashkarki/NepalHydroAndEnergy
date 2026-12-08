@@ -2,7 +2,7 @@
 title: Rastriya Prasaran Grid Company Limited (RPGCL)
 type: entity
 created: 2026-11-24
-updated: 2026-11-24
+updated: 2026-12-08
 sources: [nepal-energy-institution-websites-2026, nea-annual-report-fy2025-26]
 tags: [institution, transmission, rpgcl, state-owned-company]
 generator: manual
@@ -51,7 +51,7 @@ NEA's FY 2025/26 annual report says a separate SPV has been set up to take over 
 
 ## Limitations & Controversies
 
-The website does not publish ownership percentages, project costs or completion status on its homepage. This page does not verify the progress of any listed line.
+RPGCL's website does not publish ownership percentages, project costs or completion status on its homepage. The progress of the listed lines is not reported in the cited sources.
 
 ## Sources
 

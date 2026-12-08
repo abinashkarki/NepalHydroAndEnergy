@@ -13,7 +13,7 @@ page_quality: brief
 
 ## Summary
 
-30 MW Peaking Run-of-River (PROR) project on the Chameliya River, Darchula District, Sudurpashchim Province. Directly owned and operated by the Nepal Electricity Authority — not an independent corporate entity. This page exists as the wiki's primary case study in state capital inefficiency and the structural asymmetry between NEA's internal cost accounting for its own assets versus the rigid PPA caps it imposes on private developers.
+30 MW Peaking Run-of-River (PROR) project on the Chameliya River, Darchula District, Sudurpashchim Province. Directly owned and operated by the Nepal Electricity Authority — not an independent corporate entity. It is the primary case study in state capital inefficiency and the structural asymmetry between NEA's internal cost accounting for its own assets versus the rigid PPA caps it imposes on private developers.
 
 ## Specifications
 
@@ -43,7 +43,7 @@ Annual design generation of 184.2 GWh. Actual generation for FY2080/81: 133,968 
 | FY2080/81 actual | 133,968 MWh |
 
 ### Financial
-Chameliya is the wiki's primary case study in state capital inefficiency. Built at USD 226 million for 30 MW — **$7.5 million/MW**, roughly 3–5× the global benchmark. For context, [[sahas-urja]] (86 MW, private IPP) was built at ~NPR 172–175 million/MW (~$1.3–1.4 million/MW). The headrace tunnel collapse and decade-long delay drove costs to levels no private developer could survive.
+Chameliya is a primary case study in state capital inefficiency. Built at USD 226 million for 30 MW — **$7.5 million/MW**, roughly 3–5× the global benchmark. For context, [[sahas-urja]] (86 MW, private IPP) was built at ~NPR 172–175 million/MW (~$1.3–1.4 million/MW). The headrace tunnel collapse and decade-long delay drove costs to levels no private developer could survive.
 
 | Parameter | Value |
 |-----------|-------|
@@ -132,7 +132,7 @@ Source: NEA Generation Directorate Report 2080/2081 (16th Issue, 2024).
 
 The NPR 3.04/kWh internal generation cost is an accounting artifact, not an economic price. The allocated annual depreciation of NPR 321.27M is mathematically insufficient to amortize a ~NPR 15 billion asset over a 25–30 year lifecycle without substantial unrecorded impairments, sovereign bailouts, or aggressive debt write-downs. The NEA's sovereign backing absorbs the capital failure while the utility's internal books present a deceptively low unit cost.
 
-## Why Chameliya Matters to This Wiki
+## Why Chameliya Matters
 
 Chameliya is the structural mirror-image of [[ppa-pricing]]: a state utility that tolerates $7.5M/MW capital costs on its own projects — and records the resulting energy at NPR 3.04/kWh — simultaneously enforces NPR 4.80/8.40 PPA caps on private IPPs that must fully amortize commercial debt at double-digit interest rates.
 
@@ -179,7 +179,7 @@ Chameliya (30 MW, NEA-owned, COD 2018) must not be confused with **Upper Chameli
 
 ## Prior Research Error — Retracted
 
-Earlier research cycles carried an erroneous PPA rate of NPR 8.85/kWh (wet) and NPR 5.40/kWh (dry) for Chameliya. These figures are a **data hallucination** — they derive from misattributed retail consumer tariffs (NEA Annual Report FY2016/17: "Street Light" at NPR 8.80, "Other Water Supply" at NPR 5.40) and a growth metric text reference ("8.85% activities"). The figures were algorithmically stripped of context and assigned as PPA rates without understanding Nepal's hydro-economic framework, where the dry-season rate must always exceed the wet-season rate. Chameliya has no PPA and never did. These figures have been retracted from the wiki.
+Chameliya is an NEA-owned plant and has never had a power purchase agreement, so no PPA rate applies to it. NPR 8.85/kWh (wet) and NPR 5.40/kWh (dry) are not Chameliya PPA rates; the closest matches in NEA's FY 2016/17 report are retail tariffs (Street Light at NPR 8.80, Other Water Supply at NPR 5.40).
 
 ## Related
 

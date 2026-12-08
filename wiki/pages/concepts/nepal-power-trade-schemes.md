@@ -2,7 +2,7 @@
 title: Nepal Power Trade Schemes
 type: concept
 created: 2026-04-22
-updated: 2026-05-12
+updated: 2026-12-08
 sources: [moewri-ipsdp-exec-summary-2025]
 tags: [trade, export, ppa, india, bangladesh, nea, ipsdp]
 page_quality: analysis
@@ -44,7 +44,7 @@ That is why the section reads as more than a simple "three-scheme" menu. The
 PDF clearly names three buyer categories, but it also makes room for multiple
 price-setting and dispatch arrangements inside them.
 
-## Why this matters to the wiki
+## Why this matters
 
 - It clarifies that Nepal is not moving from one monolithic single-buyer system
   to one monolithic export system. The IPSDP is imagining a mixed commercial
@@ -58,14 +58,14 @@ price-setting and dispatch arrangements inside them.
 
 ## Confidence boundary
 
-This page sticks to what the executive summary says explicitly on pages 24-26.
+The account here sticks to what the executive summary says explicitly on pages 24-26.
 It does **not** claim that Nepal has already implemented this market structure.
 The document is a planning frame, not proof of execution.
 
 ## Common Misunderstandings
 
 - **Trade schemes are not the same as transmission corridors.** Lines enable trade, but buyer structure and contract mode determine how trade works.
-- **Direct overseas trade is not already normal practice.** In this page it is an IPSDP planning category, not proof of implementation.
+- **Direct overseas trade is not already normal practice.** Here it is an IPSDP planning category, not proof of implementation.
 - **Market-linked sales and long-term PPAs are different commercial modes.** They should not be collapsed into one generic export bucket.
 
 ## Related

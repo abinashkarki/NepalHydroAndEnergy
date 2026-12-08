@@ -14,7 +14,9 @@ page_quality: brief
 
 ## Summary
 
-**Upper Trishuli-1 is a 216 MW under-construction hydropower project on the Trishuli River in Rasuwa district.** Sitting in the central-north Trishuli corridor, its output depends directly on evacuation capacity into Kathmandu and the wider national grid.
+**Upper Trishuli-1 is a 216 MW under-construction run-of-river hydropower project on the Trishuli River in Rasuwa district, Bagmati Pradesh, developed by Nepal Water & Energy Development Company Pvt. Ltd. under a 35-year BOOT concession.** It has three 72 MW units, a 9.7 km headrace tunnel and a total cost of USD 647.4 million, with an AIIB senior loan of up to USD 90 million ([AIIB Project Summary Information P000085, updated October 2025](https://aiib.org/en/projects/details/2025/_download/Nepal/PSI-P000085-Nepal-Upper-Trishuli-1-Hydropower-updated-Oct-2025-v2.pdf)). It appears on NEA's list of under-construction projects with financial closure concluded ([[nea-annual-report-fy2025-26]], [[doed-hydropower-registry]]).
+
+The project was named among the hydropower projects damaged by the August 2026 Bhotekoshi flood, with Army rescue footage from inside its headrace tunnel ([[kathmandupost-bhotekoshi-flood-hydropower-damage-2026]]). The IPSDP milestone ladder places it in the ~2025 project bucket ([[moewri-ipsdp-exec-summary-2025]]).
 
 <!-- generated:specs:start -->
 
@@ -32,18 +34,6 @@ page_quality: brief
 
 <!-- generated:specs:end -->
 
-## Significance
-
-Upper Trishuli-1 is not a top-10 capacity project, but it is strategically important because of location. Trishuli projects sit close to the country's central load geography and to transmission corridors that matter immediately for domestic reliability. A 216 MW project in this corridor can be more system-relevant than a larger but remote survey marker if it reaches commissioning and evacuates cleanly.
-
-The project also helps explain why the priority watchlist is not just a biggest-MW layer. Upper Trishuli-1 is included for corridor and buildout relevance.
-
-## Status And Timing
-
-The generated spec classifies the project as under construction / generation licence. The IPSDP milestone ladder places Upper Trishuli-1 in the **~2025** project bucket, alongside other near-term projects such as Rasuwagadhi, Sanjen, Upper Trishuli 3B, Madhya Bhotekoshi, and Arun 3.
-
-The practical watch items are physical progress, commissioning schedule, grid-connection readiness, and whether output is constrained by the central transmission network.
-
 <!-- generated:owner:start -->
 
 ### Ownership
@@ -51,10 +41,6 @@ The practical watch items are physical progress, commissioning schedule, grid-co
 - Owner / developer: Nepal Water & Energy Development Company Pvt. Ltd.
 
 <!-- generated:owner:end -->
-
-## Map Interpretation
-
-The marker is a river-aligned project reference derived from the registry point. It is suitable for corridor reading, but not a final engineering coordinate.
 
 <!-- generated:timeline:start -->
 
@@ -85,24 +71,26 @@ _Sources: the 2026 flood impact register and the infrastructure hazard register.
 
 <!-- generated:hazards:end -->
 
+## Significance
+
+Upper Trishuli-1 is not a top-10 capacity project, but it is strategically important because of location. Trishuli projects sit close to the country's central load geography and to transmission corridors that matter immediately for domestic reliability. A 216 MW project in this corridor can be more system-relevant than a larger but remote survey-stage project if it reaches commissioning and evacuates cleanly.
+
 ## Limitations & Controversies
 
-The page uses registry and IPSDP timing context and does not independently verify latest physical progress, final commissioning schedule, financing status, offtake terms, or grid-connection readiness.
-
-## Registry note
-
-- Naxa / DoED-linked public hydropower project dataset
+Public sources cited here do not give the project's latest physical progress, final commissioning schedule, financing drawdown status, offtake terms, or grid-connection readiness. Watch items are physical progress, commissioning schedule, grid-connection readiness, and whether output is constrained by the central transmission network.
 
 ## Related
 
 - [[gandaki-basin]]
 - [[stranded-generation]]
 - [[data-ipsdp-milestone-ladder-2022-2040]]
-- [[data-layer-priority-watchlist]]
 
 ## Sources
 
 - [[moewri-ipsdp-exec-summary-2025]]
+- [[doed-hydropower-registry]]
+- [[nea-annual-report-fy2025-26]]
+- [[kathmandupost-bhotekoshi-flood-hydropower-damage-2026]]
 
 <!-- generated:status:start -->
 

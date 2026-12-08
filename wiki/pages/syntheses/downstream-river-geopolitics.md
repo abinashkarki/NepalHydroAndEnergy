@@ -2,7 +2,7 @@
 title: Downstream River Geopolitics
 type: synthesis
 created: 2026-04-29
-updated: 2026-04-29
+updated: 2026-12-08
 sources: [national-water-plan-nepal, wb-ganges-strategic-basin-assessment, wecs-river-basin-plan-2024, icimod-koshi-basin, wb-water-sector-diagnostic]
 tags: [synthesis, geopolitics, downstream, ganges, india, bangladesh, storage, hydrology]
 page_quality: brief
@@ -10,26 +10,26 @@ page_quality: brief
 
 # Downstream River Geopolitics
 
-This page explains how Nepal-origin rivers connect to downstream life-support systems across the Ganges basin — and why upstream storage, regulation, and climate decisions matter far beyond Nepal's borders.
+Nepal-origin rivers connect to downstream life-support systems across the Ganges basin, which is why upstream storage, regulation, and climate decisions in Nepal matter far beyond its borders.
 
-The geopolitics preset should answer a larger question than "where do the rivers go?" It should show how Nepal-origin rivers connect Himalayan water, future hydropower buildout, downstream agriculture, flood risk, dry-season scarcity, and regional bargaining power.
+The question is larger than "where do the rivers go?" Nepal-origin rivers connect Himalayan water, future hydropower buildout, downstream agriculture, flood risk, dry-season scarcity, and regional bargaining power.
 
-Nepal is not the sole author of the Ganges system, but it is an unusually important upstream contributor. Strategic basin literature commonly frames Nepal as only about **13% of the Ganges basin area**, while contributing roughly **40-45% of mean annual flow** and **70-80% of dry-season flow** in older Farakka-style accounting. Those figures need careful sourcing and caveats, but the strategic direction is clear: Nepal matters most when timing matters most.
+Nepal is not the sole author of the Ganges system, but it is an unusually important upstream contributor. Nepal holds only **12–14% of the Ganges basin area**, yet the World Bank's strategic basin assessment puts its contribution at about **70% of the river's low flows**. The often-quoted **40–45% of mean annual flow** is not stated there; a ratio derived from FAO AQUASTAT gives about 40% but mixes gauge bases ([[wb-ganges-strategic-basin-assessment]], [[fao-aquastat-gbm-basin-2011]], [[data-river-geography-facts]]). The strategic direction is clear: Nepal matters most when timing matters most.
 
 ## Core Claim
 
 Nepal's rivers are not just hydropower inputs. They are part of a downstream life-support system for the northern Gangetic plains and, through the Ganges, Bangladesh. The same water that appears in Nepal as turbines, storage projects, sediment loads, GLOF exposure, and monsoon surplus appears downstream as irrigation reliability, flood hazard, dry-season flow, political sensitivity, and treaty pressure.
 
-## What The Map Should Make Visible
+## Four Relationships
 
-The geopolitics map should keep four relationships visible at once:
+Four relationships have to be read together:
 
 1. **Origin and routing** - which major systems pass through Nepal before entering the plains.
 2. **Contribution and timing** - how much annual and dry-season flow Nepal-linked systems contribute.
 3. **Downstream dependence** - where irrigation, dense settlement, and fertile plains depend on regulated flow.
 4. **Future regulation** - how storage hydropower and basin control could change dry-season releases, flood attenuation, sediment trapping, and bargaining dynamics.
 
-Without all four, the map under-explains the issue. Rivers become blue lines rather than political infrastructure.
+Without all four, the issue is under-explained. Rivers become blue lines rather than political infrastructure.
 
 The current explorer now separates that story into readable layers: [[data-layer-nepal-origin-ocean-routes]] traces Koshi, Gandaki, Karnali, and Mahakali/Sharda to the Bay of Bengal; [[data-layer-nepal-origin-route-callouts]] marks the major downstream handoffs; [[data-layer-downstream-dependency-zones]] shows broad exposure zones; [[data-layer-downstream-population-anchors]] places city and delta context; and [[data-layer-future-regulation-scenario]] asks which storage projects could alter timing.
 

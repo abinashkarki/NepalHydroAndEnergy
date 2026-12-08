@@ -2,7 +2,7 @@
 title: Solar's Role in the Winter Deficit
 type: synthesis
 created: 2026-04-23
-updated: 2026-11-04
+updated: 2026-12-08
 reviewed: 2026-11-04
 review_due: 2027-02-04
 as_of: 2026-07-19
@@ -16,9 +16,9 @@ page_quality: brief
 
 # Solar's Role in the Winter Deficit
 
-This page argues that Nepal's 2035 winter deficit is solvable not by storage hydro alone, but by a four-lever portfolio of storage hydro, utility solar, demand-shaping, and BESS — and it quantifies each lever's contribution.
+Nepal's 2035 winter deficit is solvable not by storage hydro alone, but by a four-lever portfolio of storage hydro, utility solar, demand-shaping, and BESS, each with a quantified contribution.
 
-The wiki's existing framing treats Nepal's winter deficit as a **storage problem** ([[storage-deficit]], [[seasonal-mismatch]]). The honest 2026 framing is: **part-storage, part-solar, part-demand-shaping**. This synthesis is an argument for the updated framing, with quantified contribution shares for each lever.
+Nepal's winter deficit has usually been framed as a **storage problem** ([[storage-deficit]], [[seasonal-mismatch]]). The more accurate 2026 framing is **part-storage, part-solar, part-demand-shaping**, with a quantified contribution share for each lever.
 
 ## The problem, tightened
 
@@ -29,8 +29,8 @@ Nepal's **Dec–Feb dry-season energy gap** is approximately:
 | Current domestic demand | ~2,130 | NEA FY 2024/25, baseline_fy2025 scenario |
 | Current hydro output | ~1,551 | Same |
 | Current gap (covered by imports) | **~550** | Same |
-| Projected demand 2030 (at 8%/yr growth) | ~3,128 | 2030_baseline scenario, build_winter_deficit_model.py |
-| Projected demand 2035 (at 7%/yr growth) | ~4,188 | 2035_full scenario, build_winter_deficit_model.py |
+| Projected demand 2030 (at 8%/yr growth) | ~3,128 | 2030_baseline scenario, [[data-winter-deficit-model]] |
+| Projected demand 2035 (at 7%/yr growth) | ~4,188 | 2035_full scenario, [[data-winter-deficit-model]] |
 
 The 2030 gap more than doubles from today’s ~550 GWh baseline; by 2035, demand growth at 7% CAGR adds roughly 2,000 GWh to the problem if supply does not keep pace. The lever-ranking below addresses the 2030 and 2035 gaps, not the 2024 gap.
 
@@ -50,9 +50,9 @@ The 2030 gap more than doubles from today’s ~550 GWh baseline; by 2035, demand
 
 **Mechanism:** Exploit the ~55% dry-season-share of solar generation (Terai, [[data-solar-hydro-lcoe]]) to fill the daytime energy component of the winter gap.
 
-**Illustrative 2035 scenario input:** the model tests **5,000 MWp** of solar. This is not a verified pipeline forecast. The public evidence in this wiki establishes roughly 142 MW in the operating snapshot and 960 MW of LoI awards whose subsequent delivery status is unknown; see [[solar-system]].
+**Illustrative 2035 scenario input:** the model tests **5,000 MWp** of solar. This is not a verified pipeline forecast. Public evidence establishes roughly 142 MW in the operating snapshot and 960 MW of LoI awards whose subsequent delivery status is unknown; see [[solar-system]].
 
-At 5 GW of Terai solar with CF 16.5% (empirical GIZ/AEPC measurement for Terai fixed-tilt), Dec–Feb dry-season generation ~**966 GWh** (2035_full model output at 16.5% CF); the full dry-season (Nov–Mar) contribution is higher. Source: build_winter_deficit_model.py, 2035_full scenario.
+At 5 GW of Terai solar with CF 16.5% (empirical GIZ/AEPC measurement for Terai fixed-tilt), Dec–Feb dry-season generation ~**966 GWh** (2035_full model output at 16.5% CF); the full dry-season (Nov–Mar) contribution is higher. Source: [[data-winter-deficit-model]], 2035_full scenario.
 
 **Potential advantage:** solar avoids tunnelling and major waterway works and can therefore have a shorter development cycle than many hydro projects. Nepal's current public corpus does not contain a representative award-to-commissioning cohort that establishes a universal build duration. Tariff comparisons also depend on service scope and firmness; see [[claim-solar-cheaper-than-small-hydro]].
 
@@ -96,7 +96,7 @@ Assuming all four levers work at realistic-ambition (not best-case) levels:
 | 2035 Dec–Feb demand | ~4,188 | |
 | **Net position** | **+425 GWh surplus** | **Gap closed; surplus is headroom** |
 
-Source: `scripts/build_winter_deficit_model.py`, `2035_full` scenario. Demand CAGR 7% (2030–35), solar CF 16.5% Terai fixed-tilt and the storage sequence are model assumptions, not observed outcomes.
+Source: [[data-winter-deficit-model]], `2035_full` scenario. Demand CAGR 7% (2030–35), solar CF 16.5% Terai fixed-tilt and the storage sequence are model assumptions, not observed outcomes.
 
 ## The Budhigandaki distinction
 
@@ -104,7 +104,7 @@ The model clarifies a distinction the narrative math obscured: Budhigandaki is n
 
 Under the model's assumptions, the combined portfolio closes the 2035 winter energy deficit. That is a conditional scenario result, not a delivery forecast. No single lever closes the modelled gap alone.
 
-## The re-ranking this argues for
+## The re-ranking the four-lever portfolio argues for
 
 The existing [[bottleneck-hierarchy]] ranks:
 
@@ -116,7 +116,7 @@ The existing [[bottleneck-hierarchy]] ranks:
 6. Governance
 7. Geopolitics
 
-The updated ranking, if this synthesis holds:
+The updated ranking, if the four-lever argument holds:
 
 | Rank | Bottleneck | Change |
 |---:|---|---|
@@ -130,7 +130,7 @@ The updated ranking, if this synthesis holds:
 
 The biggest change: **storage** is no longer a pure reservoir-hydro question, and **solar-land-politics** becomes a top-tier national constraint it was not before.
 
-## Three policy moves this synthesis implies
+## Three policy moves the four-lever portfolio implies
 
 ### 1. Tender integration — mandate solar-plus-BESS in the next round.
 
@@ -148,7 +148,7 @@ Creates the demand-side incentive for lever 3. Also structures the right price s
 
 [[master-thesis]] argues: Nepal is failing to convert hydrological advantage into firm, deliverable, resilient power.
 
-This synthesis adds: **The fleet that delivers firm winter power in 2035 is not predominantly hydro. It is a hydro + solar + BESS + demand-shaping portfolio. The mastery Nepal needs is not in hydrological conversion alone; it is in sequencing a four-lever portfolio, and in the institutional capacity to deliver all four on overlapping timelines.**
+The four-lever view adds: **The fleet that delivers firm winter power in 2035 is not predominantly hydro. It is a hydro + solar + BESS + demand-shaping portfolio. The mastery Nepal needs is not in hydrological conversion alone; it is in sequencing a four-lever portfolio, and in the institutional capacity to deliver all four on overlapping timelines.**
 
 That is a more complex master strategy than "build reservoirs." But it is also a more achievable one — the four levers are partial substitutes, so slippage in any one does not collapse the whole.
 
@@ -164,5 +164,5 @@ That is a more complex master strategy than "build reservoirs." But it is also a
 - [[storage-deficit]], [[seasonal-mismatch]] — the problems
 - [[data-solar-hydro-complementarity-profile]] — the hour-by-hour numbers
 - [[bottleneck-hierarchy]] — the ranking to patch
-- [[data-winter-deficit-model]] — the reproducible monthly energy-balance model backing this synthesis
-- [[claim-timing-not-volume]], [[claim-storage-physical-fix]] — the claims this synthesis extends
+- [[data-winter-deficit-model]] — the reproducible monthly energy-balance model behind the four-lever argument
+- [[claim-timing-not-volume]], [[claim-storage-physical-fix]] — the claims the four-lever argument extends

@@ -2,7 +2,7 @@
 title: Environmental and Social Impacts
 type: synthesis
 created: 2026-07-19
-updated: 2026-07-19
+updated: 2026-12-08
 reviewed: 2026-11-04
 review_due: 2027-02-04
 as_of: 2026-07-19
@@ -24,7 +24,7 @@ These are not external details added after engineering. Unresolved safeguards ca
 
 ## Project-specific evidence
 
-This wiki links claims to current project instruments where available. [[budhigandaki]] and [[dudhkoshi-storage]] illustrate reservoir-scale resettlement and safeguard questions. [[hetauda-dhalkebar-inaruwa-backbone]] and the Bharatpur–Bardaghat comparison illustrate land and transmission-settlement questions. One project's outcome is not treated as a universal template.
+Claims are linked to current project instruments where available. [[budhigandaki]] and [[dudhkoshi-storage]] illustrate reservoir-scale resettlement and safeguard questions. [[hetauda-dhalkebar-inaruwa-backbone]] and the Bharatpur–Bardaghat comparison illustrate land and transmission-settlement questions. One project's outcome is not treated as a universal template.
 
 ## How to read comparable cases
 

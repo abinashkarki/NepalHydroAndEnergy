@@ -2,7 +2,7 @@
 title: Upper Karnali
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 reviewed: 2026-11-04
 review_due: 2027-02-04
 as_of: 2026-07-10
@@ -56,7 +56,7 @@ Upper Karnali is a run-of-river diversion scheme on the Karnali main stem — th
 ### Output
 Design annual energy is reported at approximately 3,466 GWh, with a
 large export orientation. Public statements have cited several possible
-Bangladesh volumes, but the wiki has not verified an executed, bankable
+Bangladesh volumes, but no source verifies an executed, bankable
 offtake agreement and the approvals needed to wheel that electricity
 through India.
 
@@ -215,7 +215,7 @@ The comparison isolates the variables: same basin (Koshi vs Karnali), same era (
 
 Upper Karnali is still unusually thin on stable public document figures. The Investment Board Nepal project and factsheet pages remain visible in search indexes, but the live page and factsheet download currently resolve to 404s, while the active GMR project page exposes basic project text without a reusable layout plate or site figure.
 
-This page avoids generic valley scenery in both the top strip and body until a durable brochure, E&S disclosure, or layout PDF is recovered from the official source stack.
+No project-specific imagery is shown: a durable brochure, E&S disclosure, or layout PDF has not been recovered from the official sources.
 
 Tracked official references:
 

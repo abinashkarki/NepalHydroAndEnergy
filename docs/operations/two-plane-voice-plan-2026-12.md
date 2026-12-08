@@ -16,10 +16,10 @@ Update this table at the end of every session. Most recent first in the §7 log.
 | P0 | Branch, fix exemplar, release-check, commit foundation | done | Opus 2026-12-08 | foundation commit on `feat/two-plane-voice`, `release-check` green |
 | P1 | Tooling: linter v2, claim-diff script, tracker, Step 0 calibration | done | Opus + Sonnet 2026-12-08 | tracker CSV generated; claim-diff runs on a sample; tests pass |
 | — | **PR A** (P0+P1) opened and merged | opened, awaiting review | Opus 2026-12-08 | merged to `main` |
-| P2 | Data intake: river facts, plant outage/damage events, NWR Map source, corridor route sources, data-gap register | todo | – | new rows carry source slug + locator + verified_on; validators green |
-| P3 | Pass 1 rewrites (front-door leads, 5 watchlist plants, 7 river explainers) | todo | – | tracker rows `done`, claim-diff clean or every flag resolved |
-| P4 | Pass 2 cleanup (grid pages, leaks, body-level fourth-wall) | todo | – | linter warnings = 0 |
-| P5 | Lock gate (`fail()`), regenerate, release-check, **PR B** | todo | – | PR B merged |
+| P2 | Data intake: river facts, plant outage/damage events, NWR Map source, corridor route sources, data-gap register | done | Opus + 4 Sonnet research agents 2026-12-08 | new rows carry source slug + locator + verified_on; validators green |
+| P3 | Pass 1 rewrites (front-door leads, 5 watchlist plants, 7 river explainers) | done | Sonnet agents, Opus review 2026-12-08 | tracker rows `done`, claim-diff clean or every flag resolved |
+| P4 | Pass 2 cleanup (grid pages, leaks, body-level fourth-wall) | done | Sonnet agents, Opus review 2026-12-08 | linter warnings = 0 |
+| P5 | Lock gate (`fail()`), regenerate, release-check, **PR B** | PR B opened (stacked on PR A) | Opus 2026-12-08 | PR B merged |
 
 ---
 
@@ -107,5 +107,6 @@ Parallelism: P2 streams run concurrently (independent outputs). P3/P4 batches ru
 
 ## 7. Session log
 
+- **2026-12-08 (Opus, P2–P5):** Ran P2–P5 end to end with 18 Sonnet agents (4 research, 14 rewrite/cleanup) and integrated. P2 used existing datasets where they fit: outage history went into `infrastructure_hazard_events.csv` (+39 rows) and gaps link to `electricity_system_data_gaps.csv`, so no separate gap register. New: `river_geography_facts.csv` (104 rows), `grid_route_confidence.csv` (26 rows), 27 source pages, 2 data pages. The linter was widened twice (any "this/the page/wiki/marker", "the repo", changelog phrasing) and the corpus reached 0 findings (441 tracked, all done). `validate_voice_hygiene()` now fails the build. Report and follow-ups: `two-plane-voice-report-2026-12.md`. Next: merge PR A then PR B; work the follow-up list (Ganges treaty term ends 2026-12-12).
 - **2026-12-08 (Opus, P0+P1):** Foundation committed on `feat/two-plane-voice` with the corrected exemplar. Linter v2: every match with line numbers, new `fourth-wall-body` rule, `voice_lint_skip`, `sources/` exempt from the CSV-path rule, two meta syntheses tagged. Baseline is now **242 findings / 115 pages** (the old 142 was a first-match undercount). Built `scripts/claim_diff.py` (Sonnet) and `scripts/voice_tracker.py`; tracker has P3 = 47 findings / 25 pages, P4 = 195 / 90 (23 grid pages). Next: merge PR A, then P2 research streams.
 - **2026-12-08 (Opus):** Reviewed the foundation and the handoff. Found unsourced claims in the exemplar and the linter's first-match/lead-only undercount. Wrote this plan. Next: P0.

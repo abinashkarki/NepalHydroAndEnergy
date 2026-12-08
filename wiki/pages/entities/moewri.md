@@ -2,7 +2,7 @@
 title: Ministry of Energy, Water Resources and Irrigation (MoEWRI)
 type: entity
 created: 2026-11-24
-updated: 2026-11-24
+updated: 2026-12-08
 sources: [nepal-energy-institution-websites-2026, moewri-ipsdp-exec-summary-2025]
 tags: [institution, ministry, moewri, government, policy]
 generator: manual
@@ -19,7 +19,7 @@ The **Ministry of Energy, Water Resources and Irrigation (ऊर्जा, ज�
 
 | Field | Value | Basis |
 |---|---|---|
-| Formed | Merger of former Ministries of Energy and Irrigation; no date given on the page | MoEWRI introduction page |
+| Formed | Merger of former Ministries of Energy and Irrigation; no date given in the cited source | MoEWRI introduction page |
 | Functional basis | Government of Nepal (Allocation of Business) Rules 2083 | MoEWRI introduction page |
 | Location | Singha Durbar, Kathmandu | MoEWRI website |
 | Website | https://moewri.gov.np/ | — |
@@ -50,7 +50,7 @@ The ministry also issued the 2025 integrated power-system plan summarised in [[m
 
 ## Limitations & Controversies
 
-The website gives no formation date. This page does not assess how the ministry coordinates with, or oversees, the bodies listed above.
+The website gives no formation date. The website does not describe how the ministry coordinates with, or oversees, the bodies listed above.
 
 ## Sources
 

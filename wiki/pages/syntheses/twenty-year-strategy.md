@@ -2,7 +2,7 @@
 title: Twenty-Year Strategy
 type: synthesis
 created: 2026-04-14
-updated: 2026-05-21
+updated: 2026-12-08
 sources: [wecs-energy-synopsis-2024, wb-household-electric-cooking-nepal-2025, nea-annual-report-fy2024-25]
 tags: [synthesis, strategy, phased, planning]
 page_quality: brief
@@ -10,9 +10,7 @@ page_quality: brief
 
 # Twenty-Year Strategy
 
-This page lays out a rational 20-year phased strategy for Nepal's water-and-energy system, prioritizing transmission, storage, solar, and institutional reform in sequence.
-
-A rational 20-year water-and-energy strategy for Nepal, synthesized from the strategy and evidence pages.
+A rational 20-year strategy for Nepal's water-and-energy system proceeds in phases, prioritizing transmission, storage, solar, and institutional reform in sequence. The phases below are synthesized from the strategy and evidence pages.
 
 ## Phase 1: 2024–2030 — Complete and Connect
 
@@ -42,7 +40,7 @@ A rational 20-year water-and-energy strategy for Nepal, synthesized from the str
 
 The deepest value-capture move in Phase 2 is not better export contracts. It is electrifying cooking, industrial heat, and transport at scale — turning Nepal from a seasonal kWh exporter into a country where electricity is the backbone of economic productivity.
 
-The evidence from [[data-domestic-demand]] is stark: only about **0.5% of Nepali households** used electricity for cooking in the World Bank's 2021 estimate, still below 1% in 2025 ([[wb-household-electric-cooking-nepal-2025]]). In a scenario where 20–30% of cooking shifts to electricity, the wiki's demand model estimates roughly **50–75 PJ** of new electric demand — a magnitude larger than any plausible export contract. The per-unit economics favour domestic absorption, but not as a single magic ratio: the current [[energy-substitution-pathway]] model estimates roughly **2.1-2.6× export value for LPG cooking** and **4.3-6.6× for diesel mechanical displacement**, while biomass depends on whether health and time costs are counted. The system captures more value per kWh when it displaces imported or unhealthy fuels at home than when it exports surplus during glut hours.
+The evidence from [[data-domestic-demand]] is stark: only about **0.5% of Nepali households** used electricity for cooking in the World Bank's 2021 estimate, still below 1% in 2025 ([[wb-household-electric-cooking-nepal-2025]]). In a scenario where 20–30% of cooking shifts to electricity, the [[data-domestic-demand]] model estimates roughly **50–75 PJ** of new electric demand — a magnitude larger than any plausible export contract. The per-unit economics favour domestic absorption, but not as a single magic ratio: the current [[energy-substitution-pathway]] model estimates roughly **2.1-2.6× export value for LPG cooking** and **4.3-6.6× for diesel mechanical displacement**, while biomass depends on whether health and time costs are counted. The system captures more value per kWh when it displaces imported or unhealthy fuels at home than when it exports surplus during glut hours.
 
 This does not mean exports are unimportant. Bangladesh contracts, IEX real-time sales, and bilateral arrangements remain valuable revenue sources. But the sequencing matters: **domestic demand first, export optimization second.** A grid that electrifies cooking, industrial heat, and transport creates a tax base, jobs, and foreign-exchange savings that dwarf the marginal gain from negotiating slightly better export terms. See [[domestic-led-hydro-strategy]] for the structural argument and [[energy-substitution-pathway]] for the full substitution logic.
 

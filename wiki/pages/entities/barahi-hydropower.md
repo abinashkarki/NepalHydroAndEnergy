@@ -9,8 +9,8 @@ as_of: 2026-07-19
 sources: [sector-financial-analysis-triple-authority-2026]
 tags: [project, research-lead, AD-penalties, NEA, ERC, governance]
 generator: manual
-excerpt: A retained research lead concerning a reported availability-declaration dispute; the current corpus does not contain the primary audited statement, PPA or adjudication record needed to establish the case.
-caveat: Project capacity, operating status, the reported deduction and its regulatory treatment are not independently established by a primary record linked in the wiki.
+excerpt: Barahi Hydropower Pvt Ltd (DoED operating record 140, Theule Khola HPP, 1.5 MW, Baglung) is cited in secondary research as a possible availability-declaration dispute, without primary audited or regulatory records.
+caveat: Project identity linkage, the reported availability-declaration deduction, and its regulatory treatment are not independently established by primary records in the cited sources.
 page_quality: brief
 maturity: working-page
 ---
@@ -19,9 +19,9 @@ maturity: working-page
 
 ## Summary
 
-This slug is retained because legacy research identified Barahi Hydropower as a possible project-level case concerning availability-declaration deductions. The current source set does not contain the underlying audited financial statement, the applicable PPA, an ERC decision or a court record.
+**Barahi Hydropower Pvt Ltd holds the DoED operating record for Theule Khola HPP (1.5 MW, Baglung; COD 2075-03-24 BS), and secondary sector research cites a Barahi Hydropower project as a possible case involving availability-declaration deductions.** However, the cited secondary compilation does not confirm whether that dispute concerns the Theule Khola plant or include the underlying audited financial statement, applicable PPA, ERC decision, or court record.
 
-The page must not be cited as an audited demonstration of the [[nea-triple-authority]] conflict.
+Because those primary records are absent from public filings on record, Barahi cannot be cited as an audited demonstration of the [[nea-triple-authority]] conflict.
 
 <!-- generated:owner:start -->
 
@@ -55,7 +55,7 @@ Until those records are available, no amount, legal conclusion or institutional 
 
 ## Limitations & Controversies
 
-The absence of a primary record in this corpus does not establish that the reported dispute did not occur. It means the wiki cannot presently identify the exact entity, reproduce the accounting treatment, test the contractual interpretation or report an outcome. If the underlying company and filing cannot be located, this page should remain a research lead rather than a project dossier.
+The absence of a primary record in this corpus does not establish that the reported dispute did not occur. It means the cited sources do not identify the exact entity, reproduce the accounting treatment, test the contractual interpretation or report an outcome. If the underlying company and filing cannot be located, this remains a research lead rather than a project dossier.
 
 ## Related
 

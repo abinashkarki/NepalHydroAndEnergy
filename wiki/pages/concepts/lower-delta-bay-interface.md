@@ -2,7 +2,7 @@
 title: Lower Delta And Bay Interface
 type: concept
 created: 2026-04-30
-updated: 2026-05-12
+updated: 2026-12-08
 sources: [data-layer-downstream-dependency-zones, downstream-river-geopolitics]
 tags: [geopolitics, downstream, delta, sediment, bay-of-bengal]
 page_quality: brief
@@ -12,29 +12,25 @@ page_quality: brief
 
 ## Summary
 
-This dependency zone marks the coastal-delta context where river timing, sediment, salinity, and Bay of Bengal exposure meet.
+The lower delta and Bay of Bengal interface is the coastal transition of the Ganges–Brahmaputra–Meghna system, where freshwater river flows and Himalayan sediment meet tidal intrusion, coastal salinity, and cyclone-driven storm exposure.
 
 ## Simple Explanation
 
-It is the map layer for the place where upstream river behavior meets coastal risk. The concept connects Nepal-linked route tracing to the lower delta, where flow timing and sediment delivery matter alongside sea, storm, and salinity pressures.
+At the southern edge of Bangladesh, the combined Padma–Meghna discharge spreads across tidal channels before reaching the Bay of Bengal. Upstream seasonal river timing and sediment delivery interact here with coastal tides, dry-season salinity intrusion, and storm surges, linking Himalayan hydrology to coastal resilience far downstream of Nepal.
 
 ## Why It Matters
 
-The lower delta is not just the end of a river. It is where upstream flow timing interacts with sediment delivery, coastal risk, storm exposure, and salinity pressure. That makes it relevant to a strategic map of Nepal-linked routes, even though it is far outside Nepal.
-
-## How To Read The Zone
-
-Read it after [[padma-meghna-delta-dependency]] and before [[bay-of-bengal-terminal]]. The route reaches the ocean; the dependency zone explains why the coastal endpoint is more than a cartographic endpoint.
+The Bay of Bengal interface shows why upstream river dynamics do not stop at an inland barrage or national border. Dry-season freshwater inflows help push back coastal salinity, while sediment supply sustains deltaic land against subsidence and sea-level pressures. Although Nepal contributes only one part of the combined Ganges–Brahmaputra–Meghna flow, upstream storage and sediment trapping sit within that broader coastal balance.
 
 ## Caveat
 
-The polygon is low-to-medium confidence context. It is not a salinity-front model, sediment budget, storm-surge model, or tidal channel map.
+Describing the coastal-delta interface gives broad strategic context for downstream basin linkages. It is not a salinity-front model, sediment budget, storm-surge simulation, or detailed tidal channel map.
 
 ## Common Misunderstandings
 
-- **The layer is not a coastal hazard model.** It does not predict salinity, storm surge, or channel migration.
-- **It is not Nepal-specific control geography.** It is downstream dependency context for a route-to-ocean map.
-- **It is not a precise delta boundary.** It marks strategic context, not detailed geomorphology.
+- **It is not a coastal hazard model.** It frames systemic downstream linkages rather than predicting salinity intrusion, storm surge, or channel migration.
+- **It is not a Nepal-specific control zone.** Multiple tributaries, Indian diversions, and the Brahmaputra–Meghna systems shape coastal outcomes alongside Nepal-origin flows.
+- **It is not a precise geomorphological boundary.** The interface represents a broad coastal transition rather than a surveyed delta line.
 
 ## Related
 

@@ -2,7 +2,7 @@
 title: Electricity Regulatory Commission (ERC)
 type: entity
 created: 2026-11-24
-updated: 2026-11-24
+updated: 2026-12-08
 sources: [nepal-energy-institution-websites-2026, erc-reservoir-ppa-directive-2082, erc-eca-storage-ppa-discussion-paper-2025, erc-open-access-directive-2082, nea-annual-report-fy2025-26]
 tags: [institution, regulator, erc, tariff, ppa]
 generator: manual
@@ -38,11 +38,11 @@ On the purchase side, ERC issued the [[erc-reservoir-ppa-directive-2082|reservoi
 - Application-status lists for PPA consent, IPO and rights-share pre-approval, and share-structure changes
 - Commission meeting decisions and hearing orders
 
-The retail tariff values held in this wiki ([[data-erc-retail-tariffs]]) are transcribed from NEA's annual report, not from an ERC order.
+The retail tariff values on [[data-erc-retail-tariffs]] ([[data-erc-retail-tariffs]]) are transcribed from NEA's annual report, not from an ERC order.
 
 ## Limitations & Controversies
 
-The website does not state the Commission's composition or its budget. This page does not assess the Commission's independence in practice or how consistently its decisions are enforced.
+The website does not state the Commission's composition or its budget. The cited sources do not assess the Commission's independence in practice or how consistently its decisions are enforced.
 
 ## Sources
 

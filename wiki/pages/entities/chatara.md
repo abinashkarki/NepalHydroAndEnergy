@@ -114,7 +114,7 @@ Other plants owned by this company:
 
 ## Significance
 
-FY 2082/83 generation was about 1.9 GWh, well below design, and the plant has a low plant factor in every year of the repo's generation series. It has no record in the DoED operating-plant registry snapshot, so it does not appear as a map point.
+FY 2082/83 generation was about 1.9 GWh, well below design, and the plant has a low plant factor in every year of NEA's reported generation series ([[data-plant-annual-generation]]). It has no record in the DoED operating-plant registry snapshot, so it does not appear as a map point.
 
 ## Related
 

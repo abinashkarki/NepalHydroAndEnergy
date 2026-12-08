@@ -2,7 +2,7 @@
 title: Hydroelectricity Investment and Development Company Limited (HIDCL)
 type: entity
 created: 2026-11-24
-updated: 2026-11-24
+updated: 2026-12-08
 sources: [nepal-energy-institution-websites-2026, nea-annual-report-fy2025-26]
 tags: [institution, finance, hidcl, state-owned-company, hydropower]
 generator: manual
@@ -43,7 +43,7 @@ HIDCL is also listed as a promoter shareholder of Vidhyut Utpadan Company Limite
 
 ## Limitations & Controversies
 
-The website does not publish loan or equity amounts by project on its homepage. This page does not assess portfolio performance.
+The website does not publish loan or equity amounts by project on its homepage. The cited sources do not assess portfolio performance.
 
 ## Sources
 

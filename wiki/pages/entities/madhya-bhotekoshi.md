@@ -24,7 +24,7 @@ Madhya Bhotekoshi is part of the **Chilime Hydropower Company Limited (CHCL) exp
 
 ### Cost and financing
 
-NEA's FY 2024/25 report gives the project cost as NPR 15.03 billion excluding interest during construction, which is about NPR 147 million per MW (our arithmetic on 102 MW). The report states that the entire long-term debt was arranged from the Employees Provident Fund ([[nea-annual-report-fy2024-25]], [[nea-annual-report-fy2025-26]]). The wiki has no debt size, interest rate or cost-with-IDC figure, and no PPA tariff: the PPA is dated 2068-07-28 BS (about November 2011), which pre-dates the posted-rate schedule, and the rate is not in the sources on disk.
+NEA's FY 2024/25 report gives the project cost as NPR 15.03 billion excluding interest during construction, which is about NPR 147 million per MW (derived from NEA's reported cost and 102 MW). The report states that the entire long-term debt was arranged from the Employees Provident Fund ([[nea-annual-report-fy2024-25]], [[nea-annual-report-fy2025-26]]). NEA's reports give no debt size, interest rate or cost-with-IDC figure, and no PPA tariff is published: the PPA is dated 2068-07-28 BS (about November 2011), which pre-dates the posted-rate schedule, and the rate is not in the cited sources.
 
 <!-- generated:specs:start -->
 
@@ -93,13 +93,13 @@ _Events last verified 2026-11-25._
 
 ### Reading the first year
 
-**Output.** NEA says the plant delivered "over 413.75 GWh" between commercial operation on 6 October 2025 and the end of Ashad 2083 (mid-July 2026), about 283 days, and that this surpassed the initial deemed-energy generation target by 3.24%. That implies a deemed target of about 401 GWh for the period (our arithmetic; NEA does not print the target). The performance table divides the same 413.75 GWh by the 542.2 GWh annual design energy and shows 76.3%. That ratio is not comparable: it divides about nine months of output by a full year's design energy. Scaling by days gives about 534 GWh a year, or 98% of design, but that is crude because river flow is uneven; the period leaves out the high-flow weeks from mid-July to early October, so a full year is likely to run higher. The honest reading is that the plant is on or slightly above its deemed target and that the first full fiscal year will be the first real test against design.
+**Output.** NEA says the plant delivered "over 413.75 GWh" between commercial operation on 6 October 2025 and the end of Ashad 2083 (mid-July 2026), about 283 days, and that this surpassed the initial deemed-energy generation target by 3.24%. That implies a deemed target of about 401 GWh for the period (derived from NEA's reported figures; NEA does not print the target). The performance table divides the same 413.75 GWh by the 542.2 GWh annual design energy and shows 76.3%. That ratio is not comparable: it divides about nine months of output by a full year's design energy. Scaling by days gives about 534 GWh a year, or 98% of design, but that is crude because river flow is uneven; the period leaves out the high-flow weeks from mid-July to early October, so a full year is likely to run higher. The honest reading is that the plant is on or slightly above its deemed target and that the first full fiscal year will be the first real test against design.
 
 **Schedule.** The plant's required commercial operation date in NEA's FY 2019/20 listing was 2076-12-28 BS (about April 2020); actual operation began 2082-06-20 BS. The slip is 5.5 years ([[nea-annual-report-fy2025-26]] annex, derived in the COD history). NEA's FY 2025/26 profile says "underground water seepage and grid interconnection bottlenecks" were overcome before commissioning. It gives no dates or cost effects for either problem.
 
 **What the prospectuses promised.** The 2018 placement prospectus (NPR 1,440 million, SEBON record 31 October 2018) projected earnings per share of NPR 0.17, 14.09, 17.57 and 21.42 for FY 2075/76 to 2078/79 on a total project cost of NPR 16,404.3 million including interest during construction. The revised 2021 prospectuses projected EPS of 5.00, 15.07 and 21.36 for FY 2077/78 to 2079/80 on the same cost. All of those years ended before the plant first operated on 6 October 2025, so the projections cannot be tested against reported earnings. The NPR 15.03 billion cost excluding IDC in NEA's report is not comparable with the prospectus figure, which includes IDC. See [[listed-hydropower-promised-vs-delivered]], which sets the 5.5-year slip against NEA's required date beside the other listed companies.
 
-**Evacuation.** The plant connects at 220 kV through the Barhabise-New Khimti corridor. Delays at the Barhabise 400/220 kV substation forced contingency evacuation through New Khimti; NEA retained one transformer bank for a temporary 220 kV bypass, and Barhabise saw only partial 400 kV charging in July 2026 ([[nea-annual-report-fy2025-26]], Transmission Directorate). Barhabise is part of the Khimti-Barhabise-Lapsiphedi 400 kV project, which NEA describes as intended to evacuate Upper Tamakoshi, Madhya Bhotekoshi, Chaku Khola and the Balefi corridor projects; one construction package could not be charged until the Lapsiphedi substation was finished. New Khimti also takes [[upper-tamakoshi]]'s output, so the bypass shares a bottleneck with the largest plant in the country. No curtailment data for Madhya Bhotekoshi exists in the wiki.
+**Evacuation.** The plant connects at 220 kV through the Barhabise-New Khimti corridor. Delays at the Barhabise 400/220 kV substation forced contingency evacuation through New Khimti; NEA retained one transformer bank for a temporary 220 kV bypass, and Barhabise saw only partial 400 kV charging in July 2026 ([[nea-annual-report-fy2025-26]], Transmission Directorate). Barhabise is part of the Khimti-Barhabise-Lapsiphedi 400 kV project, which NEA describes as intended to evacuate Upper Tamakoshi, Madhya Bhotekoshi, Chaku Khola and the Balefi corridor projects; one construction package could not be charged until the Lapsiphedi substation was finished. New Khimti also takes [[upper-tamakoshi]]'s output, so the bypass shares a bottleneck with the largest plant in the country. No curtailment data for Madhya Bhotekoshi is in the cited sources.
 
 
 <!-- generated:blockers:start -->
@@ -112,15 +112,28 @@ _Events last verified 2026-11-25._
 
 <!-- generated:blockers:end -->
 
+<!-- generated:hazards:start -->
+
+### Hazard exposure
+
+| Date | Hazard | Impact | Confidence | Source |
+|---|---|---|---|---|
+| 2016-07-05 (BS 2073-03-21) | Flood | Named with the 45 MW Bhotekosi plant as damaged by the 5-6 July 2016 flash flood; a police statement cited by the press says the project's tunnel was damaged. | low | [Nepali Times, 'The Brief: Bhotekoshi flood' (7 Jul 2016, from Nagarik)](https://nepalitimes.com/the-brief-bhotekosi-flood) |
+| 2014-08-02 (BS 2071-04-17) | Landslide | Transmission towers damaged by landslides along the Araniko Highway in August 2014; repair of seven towers was stalled by party demands for share allocation, per Kathmandu Post of 14 Jun 2015. | low | [Kathmandu Post, '7 Sindhupalchok projects cease power generation' (14 Jun 2015)](https://kathmandupost.com/money/2015/06/14/7-sindhupalchok-projects-cease-power-generation) |
+
+_Sources: the 2026 flood impact register and the infrastructure hazard register._
+
+<!-- generated:hazards:end -->
+
 ## Significance
 
 At 102 MW the plant is the generating addition NEA highlights for FY 2025/26 ([[nea-annual-report-fy2025-26]]). It uses a 235 m gross head and 50.8 m3/s design discharge to give 542.2 GWh a year, with a plant load factor of 60.7% in the specifications, typical of Nepali [[run-of-river-hydropower]]. As a run-of-river plant it produces mostly in the wet season and falls with river flow in the dry months ([[seasonal-mismatch]]).
 
-Its wider interest is as a worked example of the Chilime group model: promoter equity from one profitable listed company, public equity at listing, and 100% long-term debt from a single state pension fund (EPF). That structure concentrates credit risk on EPF, which is also named among the lenders exposed to Upper Tamakoshi's default (see [[nea-triple-authority]]). The wiki has no EPF exposure figure for this plant.
+Its wider interest is as a worked example of the Chilime group model: promoter equity from one profitable listed company, public equity at listing, and 100% long-term debt from a single state pension fund (EPF). That structure concentrates credit risk on EPF, which is also named among the lenders exposed to Upper Tamakoshi's default (see [[nea-triple-authority]]). No EPF exposure figure for this plant is in the cited sources.
 
 ### Corridor risk
 
-Two different rivers in Nepal are called Bhote Koshi. This plant is on the Sindhupalchok river in the Koshi system, together with Upper Bhotekoshi (45 MW) and other projects in the valley. The river that flooded in July 2025 and August 2026, with Rasuwagadhi destroyed, is the Rasuwa river in the Gandaki system, about 60 km to the west; the flood register excludes Sindhupalchok plants ([[bhotekoshi-trishuli-flood-2026]], [[rasuwagadhi]]). No source in the wiki records flood damage at Madhya Bhotekoshi. The valley is still a steep, landslide-prone corridor and new plants carry that exposure, but it has not been quantified for this site.
+Two different rivers in Nepal are called Bhote Koshi. This plant is on the Sindhupalchok river in the Koshi system, together with Upper Bhotekoshi (45 MW) and other projects in the valley. The river that flooded in July 2025 and August 2026, with Rasuwagadhi destroyed, is the Rasuwa river in the Gandaki system, about 65 km to the north-west (straight-line distance derived from DoED registry coordinates, [[data-river-geography-facts]]); the flood register excludes Sindhupalchok plants ([[bhotekoshi-trishuli-flood-2026]], [[rasuwagadhi]]). No cited source records flood damage at Madhya Bhotekoshi. The valley is still a steep, landslide-prone corridor and new plants carry that exposure, but it has not been quantified for this site.
 
 ## Limitations & Controversies
 
@@ -128,7 +141,6 @@ Two different rivers in Nepal are called Bhote Koshi. This plant is on the Sindh
 - **Misleading ratio.** The generated 76.3% of design compares a partial period with an annual figure; do not read it as under-performance.
 - **No tariff, debt or cost-with-IDC figures.** The PPA rate and EPF loan terms are not in the sources, so the plant's financial risk cannot be assessed.
 - **Evacuation status is unclear after July 2026.** The permanent 400 kV connection was only partly charged; whether the 220 kV bypass is still in use is not stated.
-- **Earlier text on this page described the project as under construction.** That predates commissioning and has been replaced.
 
 ## Related
 

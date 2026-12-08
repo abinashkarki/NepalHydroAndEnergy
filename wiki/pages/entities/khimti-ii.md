@@ -16,7 +16,7 @@ page_quality: brief
 
 ## Summary
 
-**Khimti II is a 48.8 MW under-construction run-of-river project on the Khimti Khola in Dolakha.** The page distinguishes it from Khimti-I, documents its PEL/RM Group ownership, and tracks its construction, PPA, financing, credit, and corridor-dependency risks.
+**Khimti II is a 48.8 MW under-construction run-of-river project on the Khimti Khola in Dolakha.** It is a separate project from Khimti-I, owned by PEL/RM Group, and carries construction, PPA, financing, credit, and corridor-dependency risks.
 
 <!-- generated:specs:start -->
 

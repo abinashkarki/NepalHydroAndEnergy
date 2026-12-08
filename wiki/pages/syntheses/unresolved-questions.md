@@ -2,7 +2,7 @@
 title: Unresolved Questions
 type: synthesis
 created: 2026-04-14
-updated: 2026-11-04
+updated: 2026-12-08
 reviewed: 2026-11-04
 review_due: 2027-02-04
 as_of: 2026-07-19
@@ -17,7 +17,7 @@ evidence_register: true
 
 # Unresolved Questions
 
-Areas where public evidence remains thin, source definitions conflict, or more granular data would materially improve the hub. Project-specific active blockers are now also maintained in [the monitoring registry](../../data/project_blockers.csv).
+Areas where public evidence remains thin, source definitions conflict, or more granular data would materially improve the hub. Project-specific active blockers are listed on each project page under Blockers & Risks.
 
 ## Research Gaps
 

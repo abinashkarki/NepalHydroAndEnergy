@@ -111,7 +111,7 @@ _Events last verified 2026-11-25._
 > where public sources are strong enough; the specification table is
 > maintained from the registry.
 
-**Commercial operation date.** Two dates are on record for the 23.5 MW plant. The DoED operating-plants register (record 117) prints 2076-12-10 BS and ICRA Nepal records business operation from 23 March 2020, which agree. NEA's FY 2025/26 operating-IPP annex prints 2078.11.08 BS (20 February 2022) in its commercial-operation column ([[nea-annual-report-fy2025-26]]). The wiki uses the DoED/ICRA date in the timeline above and the NEA date in `data/plant_cod_history.csv`; it cannot say which is right or whether the NEA date marks a later event such as full-capacity operation.
+**Commercial operation date.** Two dates are on record for the 23.5 MW plant. The DoED operating-plants register (record 117) prints 2076-12-10 BS and ICRA Nepal records business operation from 23 March 2020, which agree. NEA's FY 2025/26 operating-IPP annex prints 2078.11.08 BS (20 February 2022) in its commercial-operation column ([[nea-annual-report-fy2025-26]]). The timeline above uses the DoED/ICRA date, and NEA's date is recorded separately as the annex value ([[data-plant-annual-generation]]); the sources do not show which is right or whether the NEA date marks a later event such as full-capacity operation.
 
 <!-- generated:sources:start -->
 

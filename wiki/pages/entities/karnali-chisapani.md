@@ -32,7 +32,7 @@ The site is on the Karnali immediately upstream of the Karnali bridge, where Sud
 | 2025-12-16 | The energy minister says consultant selection "has moved forward"; no award named | [[laganinews-ghising-karnali-chisapani-2025]] |
 | FY 2025/26 | NEA's Project Development Department "has initiated the process" for DED and tender documents; no contract award is reported | [[nea-annual-report-fy2025-26]] (PDF p.82) |
 
-Three NEA annual reports describe the same stage: procurement of design consultants, not design. There is no survey or generation licence in the DoED registry for this site. The registry shows only four cancelled private survey applications for 10,800 MW, filed between December 2007 and October 2008 (Mukti Shree, Gilt Hydro Nepal, Jindal Steel & Power and Athena Infraprojects; `data/project_milestones.csv`). MoEWRI's 2025 priority list does not name the project ([[moewri-ipsdp-exec-summary-2025]]).
+Three NEA annual reports describe the same stage: procurement of design consultants, not design. There is no survey or generation licence in the DoED registry for this site. The registry shows only four cancelled private survey applications for 10,800 MW, filed between December 2007 and October 2008 (Mukti Shree, Gilt Hydro Nepal, Jindal Steel & Power and Athena Infraprojects; [[data-open-data-catalog]]). MoEWRI's 2025 priority list does not name the project ([[moewri-ipsdp-exec-summary-2025]]).
 
 ## Specifications
 
@@ -51,7 +51,7 @@ The scheme has one site and several incompatible designs. Each row below carries
 | Annual energy, HPC design | 20,842 GWh; peaking plant at about 20% load factor for firm energy and 25% for average energy; 22% computed from these two figures | 1989 | HPC | SAARC review slides 20, 22 |
 | Annual energy, WECS 2019 | 7,704.8 GWh at 6,397 MW (13.7% load factor, computed) | 2019 | WECS | [[wecs-hydropower-potential-2019]] Table 10-5 |
 | Annual energy, WECS 2024 | 18,480 GWh at 4,024 MW (52% load factor, computed) | 2024 | WECS | [[wecs-river-basin-plan-2024]] Table 3-1 |
-| Dry-season energy | Not stated by any source | n/a | n/a | Gap logged in `data/electricity_system_data_gaps.csv` |
+| Dry-season energy | Not stated by any source | n/a | n/a | Gap logged in [[data-electricity-system-evidence-gaps]] |
 
 ### Dam, reservoir and hydrology
 
@@ -69,7 +69,7 @@ The scheme has one site and several incompatible designs. Each row below carries
 | Re-regulating dam | 24 m high, about 8 km downstream, 100 million m3 live storage, 84 MW plant | 1989 | HPC | SAARC review slides 20, 23 |
 | River flow at the site | Long-term mean 1,389 m3/s from 1962-86 gauge data, ranging from 309 m3/s (February) to 4,359 m3/s (August) in monthly means; about 44 billion m3 a year | 1989; 2014 | HPC; World Bank | SAARC review slide 38; [[wb-ganges-strategic-basin-assessment]] PDF p.74 |
 | Sediment load | 260 million tonnes a year estimated from 1987 sampling; the review says land use has changed since | 1989 | HPC | SAARC review slide 39 |
-| Schedule, HPC plan | Pre-construction 1990-94, main works from January 1995, first two units November 2003, all 18 units November 2007 | 1989 | HPC | SAARC review slide 25; `data/project_milestones.csv` |
+| Schedule, HPC plan | Pre-construction 1990-94, main works from January 1995, first two units November 2003, all 18 units November 2007 | 1989 | HPC | SAARC review slide 25; [[data-open-data-catalog]] |
 
 ### Cost, people and benefits
 
@@ -127,7 +127,7 @@ NEA's FY 2025/26 snapshot gives installed generation of 4,120.252 MW, a system p
 
 ### Dry-season role
 
-NEA says the project is expected to enhance "dry-season energy availability" ([[nea-annual-report-fy2025-26]], PDF p.82), and the 1989 design's live storage would raise the Karnali's dry-season flow almost four-fold (SAARC review slide 21). That is a statement about water, not about energy delivered to Nepal. The 1989 plant was operated for the Indian peak, with firm energy at about 20% load factor and no stated winter share for Nepal. The World Bank's basin model found that the 3,500 MW Kosi High Dam could produce more power than a Chisapani dam of more than 10,000 MW ([[wb-ganges-strategic-basin-assessment]], PDF p.94). Nepal's [[seasonal-mismatch]] is a gap of about 1,155 to 1,171 GWh of imports in FY 2025/26, concentrated in Poush to Chaitra ([[state-of-the-system]]). A single plant of this size could in principle close it, but without a sourced dry-season energy figure the wiki cannot say how much of the 20,842 GWh would arrive in those months or who would own it. The design question is the same one raised for [[storage-deficit]] in general: storage that is dispatched for export peaks does not fix a domestic winter deficit unless its operating rules say so.
+NEA says the project is expected to enhance "dry-season energy availability" ([[nea-annual-report-fy2025-26]], PDF p.82), and the 1989 design's live storage would raise the Karnali's dry-season flow almost four-fold (SAARC review slide 21). That is a statement about water, not about energy delivered to Nepal. The 1989 plant was operated for the Indian peak, with firm energy at about 20% load factor and no stated winter share for Nepal. The World Bank's basin model found that the 3,500 MW Kosi High Dam could produce more power than a Chisapani dam of more than 10,000 MW ([[wb-ganges-strategic-basin-assessment]], PDF p.94). Nepal's [[seasonal-mismatch]] is a gap of about 1,155 to 1,171 GWh of imports in FY 2025/26, concentrated in Poush to Chaitra ([[state-of-the-system]]). A single plant of this size could in principle close it, but without a sourced dry-season energy figure it is not possible to say how much of the 20,842 GWh would arrive in those months or who would own it. The design question is the same one raised for [[storage-deficit]] in general: storage that is dispatched for export peaks does not fix a domestic winter deficit unless its operating rules say so.
 
 ### Position in the shortlist
 
@@ -141,7 +141,7 @@ NEA's own position is that the market is regional ([[kathmandupost-karnali-chisa
 
 ### What would change the decision
 
-1. **The DED outputs.** A design with a fixed capacity, dam height and annual and dry-season energy would show whether the project is a 4,024 MW baseload-leaning plant, a 10,800 MW peaking plant or something between. Until then the wiki cannot compare it on cost per dry GWh, or say whether 6,397 MW or 10,800 MW is the right scale.
+1. **The DED outputs.** A design with a fixed capacity, dam height and annual and dry-season energy would show whether the project is a 4,024 MW baseload-leaning plant, a 10,800 MW peaking plant or something between. Until then it cannot be compared on cost per dry GWh, or say whether 6,397 MW or 10,800 MW is the right scale.
 2. **A costed design at current prices.** The only engineering cost is 37 years old. A current estimate with a stated price year, interest during construction and resettlement scope would replace both the 1989 and the press figures.
 3. **A buyer and a framework.** HPC asked for treaty discussions in 1989. No treaty, joint entity or power purchase framework exists, and the sources held record no India-Nepal government commitment to this project. [[pancheshwar]], with a draft final DPR since 2016 and no agreed final, shows how long this step takes. A signed offtake with a stated winter delivery obligation would change the dry-season case most.
 4. **The protected-area and resettlement findings.** Three sources flag a protected-area conflict, though only HPC names the Bardiya reserve. A new environmental and social assessment that either narrows or confirms this, and that replaces the 1989 count of about 60,000 people with current households, would change both feasibility and cost.
@@ -154,7 +154,7 @@ NEA's own position is that the market is regional ([[kathmandupost-karnali-chisa
 - **Capacity is contested.** 10,800 MW is the 1989 peaking design. WECS reached 6,397 MW in 2019 (a 186.5 m dam on a site 1.5 km upstream) and 4,024 MW in 2024. WECS 2019 uses a screening method (NPR 10 per kWh, 10% discount rate) that is not the HPC method, so the figures are not directly comparable.
 - **Dam height conflicts.** 270 m (HPC and NEA's reported current study), 240 m (World Bank 2014), 186.5 m (WECS 2019). The 270 m in the 2023 press report may simply carry forward the 1989 number.
 - **Resettlement figures conflict.** About 60,000 people to be resettled, 38,000 in the flooded area and 54,600 affected, all from the 1989 study as reported in different places and with no stated difference in definition. None is a household count and all pre-date three decades of change that the SAARC review says make them outdated.
-- **Cost is not available in comparable form.** USD 4,890 million at 1988 prices, a press-reported Rs 1.147 trillion with no estimator or year, and a Rs 500 billion figure attributed to the 1989 study that does not match the dollar figure. An earlier version of this page carried a USD 10 to 15 billion range with no source; it was removed.
+- **Cost is not available in comparable form.** USD 4,890 million at 1988 prices, a press-reported Rs 1.147 trillion with no estimator or year, and a Rs 500 billion figure attributed to the 1989 study that does not match the dollar figure.
 - **Irrigation in India is unreconciled.** HPC's figure as printed (3.2 million ha) and WECS's (about 2 million ha) differ by about 60%, and neither is an Indian government estimate.
 - **Conflict between sources on progress.** The IPSDP says "no progress"; NEA's reports describe active DED procurement from January 2024. They refer to different dates and purposes: the IPSDP is a planning table dated December 2024 and lists no technical data.
 - **Procurement allegations.** In October 2024 unnamed sources alleged that the shortlisted firms were linked to other NEA shortlists and that qualification thresholds were low relative to a 10,800 MW, 270 m project; NEA rejected the claims. These are allegations, not findings ([[ratopati-karnali-chisapani-ded-shortlist-2024]]).

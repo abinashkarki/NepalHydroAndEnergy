@@ -2,7 +2,7 @@
 title: Solar–Hydro Complementarity
 type: concept
 created: 2026-04-23
-updated: 2026-05-12
+updated: 2026-12-08
 sources: [nea-annual-report-fy2024-25, wecs-river-basin-plan-2024, wecs-energy-synopsis-2024]
 tags: [solar, hydro, seasonality, diurnal, complementarity, firm-power, dispatch]
 page_quality: flagship
@@ -14,7 +14,7 @@ page_quality: flagship
 
 Nepal's structural problem is **timing** ([[claim-timing-not-volume]]). The single most under-used lever for fixing timing is the one physical resource whose generation profile is a near-mirror of Nepal's RoR hydrograph: **utility-scale solar PV**.
 
-This page makes the complementarity argument in two dimensions — **seasonal** and **diurnal** — and then draws the honest consequences for fleet design.
+The complementarity holds in two dimensions — **seasonal** and **diurnal** — and has honest consequences for fleet design.
 
 ## Simple Explanation
 

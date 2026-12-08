@@ -2,7 +2,7 @@
 title: Bihar Ganges Trunk Zone
 type: concept
 created: 2026-04-30
-updated: 2026-05-12
+updated: 2026-12-08
 sources: [data-layer-downstream-dependency-zones, downstream-river-geopolitics]
 tags: [geopolitics, downstream, bihar, ganges]
 page_quality: brief
@@ -12,29 +12,25 @@ page_quality: brief
 
 ## Summary
 
-This dependency zone marks the shared Ganges corridor where separate Nepal-linked routes become one downstream political geography.
+The Bihar Ganges trunk is the shared downstream corridor across Bihar where Nepal's major Himalayan tributaries — the Koshi, Gandaki, and Karnali/Ghaghara systems — have joined the main Ganges stem, merging separate upstream basin stories into a single lower-basin geography.
 
 ## Simple Explanation
 
-Several Nepal-origin river routes start as separate Himalayan basin stories. By the Bihar Ganges trunk, they have entered a shared lower-basin corridor, so the map shifts from individual tributaries to a common downstream zone.
+In Nepal and across the border into northern India, each major river basin has its own hydrology, topography, and project pipeline. Once those rivers reach the Ganges mainstem across Bihar, their flows combine in one shared trunk corridor that carries Himalayan water east toward West Bengal and Bangladesh.
 
 ## Why It Matters
 
-The map needs this zone because users can otherwise over-focus on individual tributaries. By the Bihar Ganges trunk, Koshi, Gandaki, Karnali/Ghaghara, and Mahakali/Sharda routes are part of a broader lower-basin story.
-
-## How To Read The Zone
-
-Use it as the bridge between the upstream route merges and the [[ganges-padma-transition]]. It is where individual Nepal-linked routes become a shared downstream trunk.
+Evaluating upstream hydropower and storage purely tributary by tributary misses how those systems interact once they meet the Ganges mainstem. Along the Bihar trunk, seasonal flows from the Koshi, Gandaki, Karnali (Ghaghara), and Mahakali (Sharda) converge in a densely populated corridor where dry-season water availability, monsoon flood peaks, and sediment transport all overlap.
 
 ## Caveat
 
-The polygon is a broad context zone. It is not a model of flow shares, river operations, or local water allocation.
+Grouping the Bihar Ganges corridor as a shared downstream zone provides strategic context for basin-level hydrology and geopolitics. It is not a hydrological allocation model, a flow-share calculation, or a legal or administrative boundary.
 
 ## Common Misunderstandings
 
-- **The zone is not a hydrological allocation model.** It does not estimate how much water comes from each Nepal-linked basin.
-- **It is not a legal or administrative boundary.** It is a strategic map layer for reading downstream dependency.
-- **It does not collapse all tributaries into one story upstream.** The merge matters downstream; basin-specific constraints still matter in Nepal.
+- **It is not a hydrological allocation model.** The corridor framing does not estimate what share of Ganges water originates in each Nepal-linked basin.
+- **It is not a legal or administrative boundary.** It describes shared downstream river geography rather than a formal jurisdiction.
+- **It does not replace upstream basin analysis.** Downstream convergence in Bihar does not erase tributary-specific constraints inside Nepal.
 
 ## Related
 
@@ -43,3 +39,4 @@ The polygon is a broad context zone. It is not a model of flow shares, river ope
 - [[ghaghara-ganges-merge]]
 - [[ganges-padma-transition]]
 - [[ganges-contribution]]
+- [[downstream-river-geopolitics]]

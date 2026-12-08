@@ -23,7 +23,7 @@ Devighat is a 15 MW NEA-owned run-of-river plant on the Trishuli in Nuwakot, com
 | Parameter | Value |
 |-----------|-------|
 | Capacity | 15 MW |
-| Legacy map capacity | 14.1 MW (Naxa registry snapshot, retained on the map; superseded here by the curated project-specs value) |
+| Legacy map capacity | 14.1 MW (Naxa registry snapshot, retained on the map; superseded by the curated capacity above) |
 | Status | Operating |
 | River | Trishuli ([[gandaki-basin]]) |
 | District | Nuwakot |
@@ -121,6 +121,7 @@ Other plants owned by this company:
 | Date | Hazard | Impact | Confidence | Source |
 |---|---|---|---|---|
 | 2026-08-30 (BS 2083-05-14) | Flood (Aug 2026 register) | **damaged** — Named among affected operational projects in NEA-IPPAN damage reporting. | confirmed_media | [[kathmandupost-bhotekoshi-flood-hydropower-damage-2026]] |
+| 2015-04-25 (BS 2072-01-12) | Earthquake | PDNA lists Devighat among affected operating plants; damage to the waterway of the cascade was reported, and the plant was reported still in operation. | high | [Government of Nepal / National Planning Commission, Nepal Earthquake 2015 Post Disaster Needs Assessment, Vol. B Sector Reports, Energy chapter, Table 3 'List of Affected Hydropower Plants in Operation' (printed p. 219)](https://documents1.worldbank.org/curated/en/546211467998818313/pdf/97501-WP-PUBLIC-Box391481B-nepal-post-disaster-needs-assessment-report-PUBLIC.pdf) |
 
 _Sources: the 2026 flood impact register and the infrastructure hazard register._
 

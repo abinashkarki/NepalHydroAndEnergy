@@ -35,7 +35,7 @@ Tamakoshi V is a downstream cascade project of Upper Tamakoshi, developed as an 
 | Parameter | Value |
 |-----------|-------|
 | Capacity | 99.8 MW |
-| Legacy map capacity | 87 MW (Naxa registry snapshot, retained on the map; superseded here by the curated project-specs value; current DoED record 99.8 MW) |
+| Legacy map capacity | 87 MW (Naxa registry snapshot, retained on the map; superseded by the curated capacity above; current DoED record 99.8 MW) |
 | Status | Under construction |
 | Status basis | NEA FY 2025/26 Annual Report, pp. 101-102 |
 | Registry licence | Generation |
@@ -224,7 +224,7 @@ _Events last verified 2026-11-25._
 
 ## Limitations & Controversies
 
-The page reconciles multiple public capacity figures but still depends on source snapshots for progress, RCOD, corridor loading, and cascade-operation risk; it does not replace updated project-company disclosures, lender reporting, or dispatch data.
+Multiple public capacity figures are reconciled here, but progress, RCOD, corridor loading, and cascade-operation risk still rest on source snapshots rather than updated project-company disclosures, lender reporting, or dispatch data.
 
 ## Related
 

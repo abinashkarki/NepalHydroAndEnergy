@@ -2,8 +2,8 @@
 title: PRoR Is Not Seasonal Storage
 type: claim
 created: 2026-04-14
-updated: 2026-11-04
-reviewed: 2026-11-04
+updated: 2026-12-08
+reviewed: 2026-12-08
 review_due: 2027-02-04
 as_of: 2026-07-19
 claim_id: C-009

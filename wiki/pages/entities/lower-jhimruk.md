@@ -89,7 +89,7 @@ These are the JICA/NEA 2014 salient features (Table 10.2.1.1-3): dam height 167 
 
 ### Cost estimates
 
-One estimate exists: **USD 520.9 million** at 2014 prices for 142.5 MW (about USD 3.66 million per MW), with a unit generation cost of 11.5 US cents per kWh (second highest after Kokhajor-1), an EIRR of 10.9% and an FIRR of 11.5%, the lowest EIRR and FIRR of the sites after Kokhajor-1 (whose FIRR is not given) ([[jica-storage-master-plan-vol2]]; `data/project_cost_revisions.csv`). No later estimate exists.
+One estimate exists: **USD 520.9 million** at 2014 prices for 142.5 MW (about USD 3.66 million per MW), with a unit generation cost of 11.5 US cents per kWh (second highest after Kokhajor-1), an EIRR of 10.9% and an FIRR of 11.5%, the lowest EIRR and FIRR of the sites after Kokhajor-1 (whose FIRR is not given) ([[jica-storage-master-plan-vol2]]). No later estimate exists.
 
 ## Blockers & Risks
 
@@ -126,7 +126,7 @@ It holds a lot of water for its size, but its 194.6 m gross head and a small dry
 - **Old design basis.** The 2014 figures rest on a 2002 desk study.
 - **Overlap not quantified.** The sources say the site is in the Naumure reservoir area; none gives the overlap in area or head.
 - **Standalone and combined figures.** The shortlist counts Lower Jhimruk's 142.5 MW and Naumure's 245 MW separately, but they should not be added together.
-- **Map marker.** The marker uses an operating-project registry point near a mapped river reach as a reference; it is a planning-layer marker, not a site boundary.
+- **Map location.** The mapped point uses an operating-project registry point near a mapped river reach as a reference; it is a planning-layer point, not a site boundary.
 
 ## Related
 

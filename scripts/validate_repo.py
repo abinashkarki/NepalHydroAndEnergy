@@ -836,7 +836,7 @@ GENERATED_BLOCK_ANY_RE = re.compile(
     re.DOTALL,
 )
 FOURTH_WALL_LEAD_RE = re.compile(
-    r"\b(this page|the page|the wiki|this wiki|this marker|pinned in the|priority[- ]watchlist|watchlist role)\b",
+    r"\b(this page|the page|the wiki|this wiki|this marker|this dependency zone|this slug is retained|pinned in the|priority[- ]watchlist|watchlist role)\b",
     re.IGNORECASE,
 )
 INTERNAL_LEAK_RE = re.compile(
@@ -885,9 +885,13 @@ def _prose_paragraphs(body: str, *, lead_only: bool = True) -> list[str]:
 
 VOICE_RULES = ("duplicate-lead", "fourth-wall-lead", "fourth-wall-body", "internal-leak", "legacy-meta-heading")
 FOURTH_WALL_BODY_RE = re.compile(
-    r"\b(?:(?:the|this) wiki|(?:this|the) page)\s+(?:currently\s+|still\s+)?"
-    r"(?:holds?|has|have|records?|treats?|uses?|tracks?|lists?|keeps?|includes?|does not|doesn't|"
-    r"ranks?|argues?|lays out|confirms?|provides?|shows?|carries|contains?)\b",
+    r"\b(?:this|the) (?:page|wiki|marker)(?:'s)?\b",
+    re.IGNORECASE,
+)
+FOURTH_WALL_BODY_EXTRA_RE = re.compile(
+    r"\b(?:(?:in|on|from|across) (?:the|this) wiki|the wiki's|wiki's (?:view|earlier|existing)|"
+    r"(?:the|this) repo(?:'s|sitory)?\b(?! pattern)|on this page|this dependency zone|this slug is retained|"
+    r"earlier (?:text|note|version|wording) (?:on|of|in|that)|(?:profiled|tracked|covered) (?:in|on) the wiki)",
     re.IGNORECASE,
 )
 VOICE_FOURTH_WALL_CATEGORIES = ("entities", "concepts", "syntheses", "claims", "interventions")
@@ -955,7 +959,15 @@ def voice_hygiene_issues(path: Path | str, text: str, category: str) -> list[tup
                 pos = masked.find(para)
                 line = f"L{_line_of(masked, pos)}: " if pos != -1 else ""
                 issues.append(("fourth-wall-lead", f"{line}opening paragraphs contain '{m.group(0)}'"))
-        for m in FOURTH_WALL_BODY_RE.finditer(masked):
+        body_hits = sorted(
+            [*FOURTH_WALL_BODY_RE.finditer(masked), *FOURTH_WALL_BODY_EXTRA_RE.finditer(masked)],
+            key=lambda m: m.start(),
+        )
+        last_end = -1
+        for m in body_hits:
+            if m.start() < last_end:
+                continue
+            last_end = m.end()
             if _paragraph_at(masked, m.start()) in lead_two:
                 continue
             issues.append(("fourth-wall-body", f"L{_line_of(masked, m.start())}: body prose contains '{m.group(0)}'"))
@@ -976,7 +988,11 @@ def voice_hygiene_issues(path: Path | str, text: str, category: str) -> list[tup
 
 
 def validate_voice_hygiene() -> dict[tuple[str, str], int]:
-    """Warning-mode check for fourth-wall prose, duplicate leads, and internal leaks."""
+    """Fail on fourth-wall prose, duplicate leads, internal leaks and legacy map headings.
+
+    Enforced since the two-plane voice pass (Dec 2026). Suppress a rule on one
+    page with frontmatter ``voice_lint_skip: [rule]`` and justify it in review.
+    """
     counts: dict[tuple[str, str], int] = {}
     findings: list[str] = []
     for category in PAGE_CATEGORIES:
@@ -990,11 +1006,8 @@ def validate_voice_hygiene() -> dict[tuple[str, str], int]:
                 findings.append(f"{category}/{page.name}: [{rule}] {detail}")
     if findings:
         summary = ", ".join(f"{cat}:{rule}={cnt}" for (cat, rule), cnt in sorted(counts.items()))
-        verbose = os.environ.get("WIKI_VERBOSE") == "1"
-        if verbose:
-            warn(f"voice hygiene ({len(findings)} warnings: {summary}):\n  " + "\n  ".join(findings[:120]))
-        else:
-            warn(f"voice hygiene ({len(findings)} warnings — {summary}; set WIKI_VERBOSE=1 for pages)")
+        fail(f"voice hygiene ({len(findings)} findings: {summary}; see docs/plant-page-writing-guide.md "
+             "Subject-First rule):\n  " + "\n  ".join(findings))
     return counts
 
 

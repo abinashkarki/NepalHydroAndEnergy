@@ -2,7 +2,7 @@
 title: Mustang / Trans-Himalayan High-Altitude Solar Zone
 type: entity
 created: 2026-04-23
-updated: 2026-05-13
+updated: 2026-12-08
 sources: [wb-esmap-solar-resource-assessment, global-solar-atlas-nepal, aepc-renewable-framework]
 tags: [solar, mustang, dolpa, trans-himalayan, high-altitude, DNI, rain-shadow, off-grid, resource-zone]
 generator: manual
@@ -17,7 +17,7 @@ This zone has **world-class GHI and DNI** (5.8–6.5 kWh/m²/day, 6.0–6.8 kWh/
 
 ## Summary
 
-**Mustang / Trans-Himalayan High-Altitude Solar Zone is a geographic entity classification** covering the trans-Himalayan rain-shadow valleys of Mustang, Dolpa, upper Manang, upper Humla, and Mugu — Nepal's best solar resource zone by GHI and DNI. The page tracks it as a resource-zone archetype using the WB ESMAP, Global Solar Atlas, and AEPC source set.
+**Mustang / Trans-Himalayan High-Altitude Solar Zone is a geographic entity classification** covering the trans-Himalayan rain-shadow valleys of Mustang, Dolpa, upper Manang, upper Humla, and Mugu — Nepal's best solar resource zone by GHI and DNI. It is treated as a resource-zone archetype, drawing on WB ESMAP, Global Solar Atlas and AEPC sources.
 
 ## Resource characteristics
 
@@ -58,7 +58,7 @@ Incumbent energy source is mostly: (a) no electricity at all, (b) diesel generat
 
 ### 3. It is the long-dated solar export corridor.
 
-The [[ratmate-rasuwagadhi-kerung-400kv]] line, if completed, opens a trans-Himalayan interconnection to Tibet. Zone A solar, transmitted northward, becomes relevant to China's western-grid imports. This is a 15–20 year story, not a near-term strategy; the page treats **long-dated Zone A solar optionality** as conditional on conservation-compatible land zoning.
+The [[ratmate-rasuwagadhi-kerung-400kv]] line, if completed, opens a trans-Himalayan interconnection to Tibet. Zone A solar, transmitted northward, becomes relevant to China's western-grid imports. This is a 15–20 year story, not a near-term strategy; **long-dated Zone A solar optionality** is conditional on conservation-compatible land zoning.
 
 ## Near-term constraints
 

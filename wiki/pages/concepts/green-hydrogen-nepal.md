@@ -2,7 +2,7 @@
 title: Green Hydrogen Nepal
 type: concept
 created: 2026-04-14
-updated: 2026-05-12
+updated: 2026-12-08
 sources: [green-hydrogen-roadmap-nepal, wecs-energy-synopsis-2024, wb-country-economic-memo-2025]
 tags: [hydrogen, electrolysis, ammonia, fertilizer, industry, nepal]
 page_quality: brief
@@ -37,5 +37,5 @@ If new RoR continues to outpace demand and storage, [[stranded-generation]] risk
 ## Common Misunderstandings
 
 - **Green hydrogen is not a substitute for basic grid planning.** It can absorb surplus only if transmission, industrial siting, and offtake are designed together.
-- **Export hydrogen is not the core Nepal use case in this wiki.** Domestic fertilizer, cement, and industrial substitution are the stronger near-term frames.
+- **Export hydrogen is not the core Nepal use case.** Domestic fertilizer, cement, and industrial substitution are the stronger near-term frames.
 - **Roadmap-scale numbers are planning magnitudes.** They should not be read as financed projects, signed PPAs, or committed industrial plants.

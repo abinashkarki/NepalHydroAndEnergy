@@ -13,8 +13,8 @@
     "system-timeseries": "System indicators & time series"
   },
   "counts": {
-    "datasets": 63,
-    "csv": 48,
+    "datasets": 65,
+    "csv": 50,
     "geojson": 15
   },
   "datasets": [
@@ -575,7 +575,7 @@
       ],
       "schema_path": "wiki/substation-specs-schema.json",
       "companion_page_slug": "data-substation-inventory",
-      "last_verified": "2026-11-25",
+      "last_verified": "2026-12-08",
       "last_verified_basis": "row verification dates",
       "license": "MIT (repository compilation); upstream public-source terms apply",
       "summary": "66–400 kV substations with voltage ratios, installed and pipeline MVA, status and precision-tagged coordinates."
@@ -1060,7 +1060,7 @@
       "domain": "hazards-climate",
       "path": "data/infrastructure_hazard_events.csv",
       "format": "csv",
-      "rows": 13,
+      "rows": 52,
       "columns": 19,
       "column_names": [
         "event_id",
@@ -1085,7 +1085,7 @@
       ],
       "schema_path": "",
       "companion_page_slug": "data-infrastructure-hazard-register",
-      "last_verified": "2026-11-25",
+      "last_verified": "2026-12-08",
       "last_verified_basis": "row verification dates",
       "license": "MIT (repository compilation); upstream public-source terms apply",
       "summary": "Dated flood, GLOF, landslide and earthquake events affecting energy assets."
@@ -1116,7 +1116,7 @@
       ],
       "schema_path": "",
       "companion_page_slug": "bhotekoshi-trishuli-flood-2026",
-      "last_verified": "2026-08-30",
+      "last_verified": "2026-12-08",
       "last_verified_basis": "companion page review date",
       "license": "MIT (repository compilation); upstream public-source terms apply",
       "summary": "Asset-level impacts of the August 2026 Bhotekoshi–Trishuli flood."
@@ -2007,7 +2007,7 @@
       ],
       "schema_path": "",
       "companion_page_slug": "bhotekoshi-trishuli-flood-2026",
-      "last_verified": "2026-08-30",
+      "last_verified": "2026-12-08",
       "last_verified_basis": "companion page review date",
       "license": "MIT (repository compilation); upstream public-source terms apply",
       "summary": "Confirmed asset impacts from the August 2026 flood."
@@ -2074,7 +2074,7 @@
       ],
       "schema_path": "",
       "companion_page_slug": "data-clean-industry-and-compute-siting",
-      "last_verified": "2026-11-25",
+      "last_verified": "2026-12-08",
       "last_verified_basis": "row verification dates",
       "license": "MIT (repository compilation); upstream public-source terms apply",
       "summary": "Grid hubs and industrial sites joined to verified substation, tariff and climate-belt facts; no scores."
@@ -2160,6 +2160,64 @@
       "last_verified_basis": "companion page review date",
       "license": "MIT (repository compilation); upstream public-source terms apply",
       "summary": "Map points for the siting-readiness hubs."
+    },
+    {
+      "id": "river-geography-facts",
+      "title": "Downstream river geography facts",
+      "domain": "hazards-climate",
+      "path": "data/river_geography_facts.csv",
+      "format": "csv",
+      "rows": 104,
+      "columns": 13,
+      "column_names": [
+        "fact_id",
+        "feature_slug",
+        "metric",
+        "value",
+        "unit",
+        "qualifier",
+        "source_slug",
+        "source_url",
+        "source_title",
+        "locator",
+        "verified_on",
+        "confidence",
+        "note"
+      ],
+      "schema_path": "",
+      "companion_page_slug": "data-river-geography-facts",
+      "last_verified": "2026-12-08",
+      "last_verified_basis": "row verification dates",
+      "license": "MIT (repository compilation); upstream public-source terms apply",
+      "summary": "Sourced lengths, catchment areas, flows, barrages and treaties for Nepal-linked rivers from the Himalaya to the Bay of Bengal."
+    },
+    {
+      "id": "grid-route-confidence",
+      "title": "Grid route confidence",
+      "domain": "grid-substations",
+      "path": "data/grid_route_confidence.csv",
+      "format": "csv",
+      "rows": 26,
+      "columns": 11,
+      "column_names": [
+        "asset_slug",
+        "asset_type",
+        "route_confidence",
+        "route_basis",
+        "geometry_source",
+        "source_slug",
+        "source_url",
+        "source_title",
+        "locator",
+        "verified_on",
+        "notes"
+      ],
+      "schema_path": "",
+      "companion_page_slug": "data-grid-route-confidence",
+      "last_verified": "2026-12-08",
+      "last_verified_basis": "row verification dates",
+      "license": "MIT (repository compilation); upstream public-source terms apply",
+      "summary": "How well each mapped transmission line or substation location is established by public sources, with the basis for each."
     }
   ]
 }

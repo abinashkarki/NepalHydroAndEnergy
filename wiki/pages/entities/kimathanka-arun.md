@@ -20,7 +20,7 @@ It is a later-horizon project: the IPSDP places it in the 2036-2040 window, behi
 
 ## Status & Provenance
 
-DoED lists a generation-licence application (record 8701, 454 MW, applied 6 Asar 2079 BS, 20 June 2022) as the only active Kimathanka Arun record; it is not yet a licence. The wiki keeps the legacy 450 MW figure because the difference from 454 MW is below the materiality threshold in `data/capacity_authority_decisions.csv` ([[doed-hydropower-registry]]).
+DoED lists a generation-licence application (record 8701, 454 MW, applied 6 Asar 2079 BS, 20 June 2022) as the only active Kimathanka Arun record; it is not yet a licence. The legacy 450 MW figure is retained because the difference from 454 MW is below the capacity-materiality threshold ([[doed-hydropower-registry]]; [[data-open-data-catalog]]).
 
 <!-- generated:specs:start -->
 
@@ -53,7 +53,7 @@ Other plants owned by this company:
 
 ## Performance / Timeline
 
-`data/project_milestones.csv`, `data/project_cost_revisions.csv` and `data/project_events.csv` hold no rows for this project, so there is no original-versus-current COD or cost to report. The dated facts available are: the generation application on 20 June 2022; completion of a feasibility and engineering study by NEA Engineering Company Ltd.; and NEA's FY 2025/26 statement that the Kimathanka Arun (454 MW) environmental impact assessment is at an advanced stage of approval, alongside Phukot Karnali ([[nea-annual-report-fy2025-26]]). The IPSDP ladder gives a planning window of 2036-2040, not a developer COD ([[moewri-ipsdp-exec-summary-2025]]).
+The milestone, cost-revision and event datasets ([[data-open-data-catalog]]) hold no rows for this project, so there is no original-versus-current COD or cost to report. The dated facts available are: the generation application on 20 June 2022; completion of a feasibility and engineering study by NEA Engineering Company Ltd.; and NEA's FY 2025/26 statement that the Kimathanka Arun (454 MW) environmental impact assessment is at an advanced stage of approval, alongside Phukot Karnali ([[nea-annual-report-fy2025-26]]). The IPSDP ladder gives a planning window of 2036-2040, not a developer COD ([[moewri-ipsdp-exec-summary-2025]]).
 
 ## Blockers & Risks
 
