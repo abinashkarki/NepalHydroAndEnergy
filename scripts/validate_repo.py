@@ -836,7 +836,7 @@ GENERATED_BLOCK_ANY_RE = re.compile(
     re.DOTALL,
 )
 FOURTH_WALL_LEAD_RE = re.compile(
-    r"\b(this page|the page|the wiki|this wiki|this marker|pinned in the|priority[- ]watchlist|watchlist role)\b",
+    r"\b(this page|the page|the wiki|this wiki|this marker|this dependency zone|this slug is retained|pinned in the|priority[- ]watchlist|watchlist role)\b",
     re.IGNORECASE,
 )
 INTERNAL_LEAK_RE = re.compile(
@@ -890,8 +890,8 @@ FOURTH_WALL_BODY_RE = re.compile(
 )
 FOURTH_WALL_BODY_EXTRA_RE = re.compile(
     r"\b(?:(?:in|on|from|across) (?:the|this) wiki|the wiki's|wiki's (?:view|earlier|existing)|"
-    r"(?:the|this) repo(?:'s|sitory)?\b(?! pattern)|on this page|earlier (?:text|note|version|wording) (?:on|of|in|that)|"
-    r"(?:profiled|tracked|covered) (?:in|on) the wiki)",
+    r"(?:the|this) repo(?:'s|sitory)?\b(?! pattern)|on this page|this dependency zone|this slug is retained|"
+    r"earlier (?:text|note|version|wording) (?:on|of|in|that)|(?:profiled|tracked|covered) (?:in|on) the wiki)",
     re.IGNORECASE,
 )
 VOICE_FOURTH_WALL_CATEGORIES = ("entities", "concepts", "syntheses", "claims", "interventions")

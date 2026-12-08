@@ -2,7 +2,8 @@
 title: Solar's Durable Political Coalition Is Rural and Distributed, Not Just Utility-Scale
 type: claim
 created: 2026-04-24
-updated: 2026-05-13
+updated: 2026-12-08
+reviewed: 2026-12-08
 claim_id: C-016
 confidence: medium
 status: stable

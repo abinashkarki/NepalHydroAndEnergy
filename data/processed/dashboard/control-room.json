@@ -6903,11 +6903,11 @@
   "inputs": [
     {
       "path": "wiki/explorer/shared/wiki-page-meta.json",
-      "sha256": "4098e25fe5045bd16ad3b6f154b777ce418265b0a596055eb0c1de7cdcc39425"
+      "sha256": "836ccb54d48533e74fdc646e63b8018adab34a30912df78430903dbb4fc41d06"
     },
     {
       "path": "wiki/explorer/shared/wiki-backlinks.json",
-      "sha256": "8c6ef4be0785bef4620640a56f174064b215a152cb0d1e7ff9a60564f18b77e4"
+      "sha256": "40ab1e134e977bb9ad46456e9fc6cedc3f57e8dd39a7623236fac36463d0699d"
     },
     {
       "path": "wiki/explorer/shared/wiki-fact-index.json",

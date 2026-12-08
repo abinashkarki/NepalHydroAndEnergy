@@ -185,6 +185,12 @@ Extracted to data/processed/tables/doed_hydropower_registry.csv.
         self.assertEqual(validate_repo.voice_hygiene_issues("doed-hydropower-registry.md", text, "sources"), [])
 
 
+    def test_flags_dependency_zone_and_retained_slug_leads(self):
+        dep = "---\ntitle: X\ntype: concept\n---\n\n# X\n\n## Summary\n\nThis dependency zone marks the plain.\n"
+        self.assertEqual([r for r, _ in validate_repo.voice_hygiene_issues("x.md", dep, "concepts")], ["fourth-wall-lead"])
+        ret = "---\ntitle: Y\ntype: entity\n---\n\n# Y\n\n## Summary\n\nThis slug is retained for legacy reasons.\n"
+        self.assertEqual([r for r, _ in validate_repo.voice_hygiene_issues("y.md", ret, "entities")], ["fourth-wall-lead"])
+
     def test_validate_voice_hygiene_fails_on_findings(self):
         import tempfile, io, contextlib
         with tempfile.TemporaryDirectory() as tmp:

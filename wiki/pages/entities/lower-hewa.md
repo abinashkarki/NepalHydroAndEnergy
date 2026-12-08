@@ -21,7 +21,7 @@ page_quality: record
 | Parameter | Value |
 |-----------|-------|
 | Capacity | 22.1 MW |
-| Legacy map capacity | 21.6 MW (Naxa registry snapshot, retained on the map; superseded here by the curated project-specs value) |
+| Legacy map capacity | 21.6 MW (Naxa registry snapshot, retained on the map; superseded by the curated capacity above) |
 | Status | Operating |
 | DoED register | Operating record no. 99; commercial operation 2076-04-21 BS (about AD 2019) |
 | Registry licence | Generation |

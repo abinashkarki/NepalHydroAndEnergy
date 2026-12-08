@@ -484,7 +484,7 @@ def capacity_rows(props: dict, csv_row: dict[str, str]) -> list[tuple[str, str]]
     if not curated or not legacy or curated == legacy:
         cap = curated or legacy
         return [("Capacity", cap)] if cap else []
-    note = f"{legacy} (Naxa registry snapshot, retained on the map; superseded here by the curated project-specs value"
+    note = f"{legacy} (Naxa registry snapshot, retained on the map; superseded by the curated capacity above"
     official = fmt_capacity(props.get("current_official_capacity_mw"))
     if official:
         note += f"; current DoED record {official}"

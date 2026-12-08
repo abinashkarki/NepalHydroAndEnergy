@@ -1,7 +1,7 @@
 {
   "generated": "auto",
   "total_targets": 464,
-  "total_refs": 4218,
+  "total_refs": 4220,
   "backlinks": {
     "buildability": [
       {
@@ -8693,7 +8693,7 @@
         "slug": "north-bihar-kosi-gandak-floodplain",
         "title": "North Bihar Kosi-Gandak Floodplain",
         "category": "concepts",
-        "context": "koshi-basin",
+        "context": "North Bihar sits directly downstream of Nepal's koshi-basin and gandaki-basin, linking upstream dam, storage, and s…",
         "target_exists": true
       },
       {
@@ -11994,6 +11994,13 @@
         "target_exists": true
       },
       {
+        "slug": "eastern-up-ghaghara-gandak-belt",
+        "title": "Eastern UP Ghaghara-Gandak Belt",
+        "category": "concepts",
+        "context": "…flow-regulation decisions in Nepal's karnali-basin and gandaki-basin connect directly to downstream water sensitivity in eastern…",
+        "target_exists": true
+      },
+      {
         "slug": "gandak-ganges-merge",
         "title": "Gandak-Ganges Merge",
         "category": "concepts",
@@ -12011,7 +12018,7 @@
         "slug": "north-bihar-kosi-gandak-floodplain",
         "title": "North Bihar Kosi-Gandak Floodplain",
         "category": "concepts",
-        "context": "gandaki-basin",
+        "context": "…har sits directly downstream of Nepal's koshi-basin and gandaki-basin, linking upstream dam, storage, and sediment-management cho…",
         "target_exists": true
       },
       {
@@ -14176,6 +14183,13 @@
         "target_exists": true
       },
       {
+        "slug": "eastern-up-ghaghara-gandak-belt",
+        "title": "Eastern UP Ghaghara-Gandak Belt",
+        "category": "concepts",
+        "context": "Storage and flow-regulation decisions in Nepal's karnali-basin and gandaki-basin connect directly to downstream water…",
+        "target_exists": true
+      },
+      {
         "slug": "ghaghara-ganges-merge",
         "title": "Ghaghara-Ganges Merge",
         "category": "concepts",
@@ -16182,7 +16196,7 @@
         "slug": "barahi-hydropower",
         "title": "Barahi Hydropower",
         "category": "entities",
-        "context": "Barahi cannot be cited as an audited demonstration of the nea-triple-authority conflict.",
+        "context": "…, Barahi cannot be cited as an audited demonstration of the nea-triple-authority conflict.",
         "target_exists": true
       },
       {
@@ -24983,7 +24997,7 @@
         "slug": "eastern-up-ghaghara-gandak-belt",
         "title": "Eastern UP Ghaghara-Gandak Belt",
         "category": "concepts",
-        "context": "Read it with ghaghara-ganges-merge, gandak-ganges-merge, and [[data-layer-future-regulatio…",
+        "context": "ghaghara-ganges-merge",
         "target_exists": true
       },
       {
@@ -25042,6 +25056,13 @@
         "title": "Bay Of Bengal Terminal",
         "category": "concepts",
         "context": "…pal-India agreements on the Koshi, Gandak and Mahakali (see downstream-river-geopolitics).",
+        "target_exists": true
+      },
+      {
+        "slug": "bihar-ganges-trunk-zone",
+        "title": "Bihar Ganges Trunk Zone",
+        "category": "concepts",
+        "context": "downstream-river-geopolitics",
         "target_exists": true
       },
       {
@@ -27511,7 +27532,7 @@
         "slug": "padma-meghna-delta-dependency",
         "title": "Padma-Meghna Delta Dependency",
         "category": "concepts",
-        "context": "Read it with ganges-padma-transition and padma-meghna-delta. The transition marker explains route naming and border geo…",
+        "context": "…ream water security interests (ganges-padma-transition, padma-meghna-delta).",
         "target_exists": true
       },
       {
@@ -27731,57 +27752,6 @@
         "target_exists": true
       }
     ],
-    "ganges-padma-transition": [
-      {
-        "slug": "bihar-ganges-trunk-zone",
-        "title": "Bihar Ganges Trunk Zone",
-        "category": "concepts",
-        "context": "…it as the bridge between the upstream route merges and the ganges-padma-transition. It is where individual Nepal-linked routes become a shared…",
-        "target_exists": true
-      },
-      {
-        "slug": "how-to-read-geopolitics-map",
-        "title": "How To Read The Geopolitics Map",
-        "category": "concepts",
-        "context": "5. ganges-padma-transition",
-        "target_exists": true
-      },
-      {
-        "slug": "padma-meghna-delta",
-        "title": "Padma-Meghna Delta",
-        "category": "concepts",
-        "context": "…at Farakka is governed by ganges-water-treaty-1996 (see ganges-padma-transition).",
-        "target_exists": true
-      },
-      {
-        "slug": "padma-meghna-delta-dependency",
-        "title": "Padma-Meghna Delta Dependency",
-        "category": "concepts",
-        "context": "Read it with ganges-padma-transition and padma-meghna-delta. The transition marker explains…",
-        "target_exists": true
-      },
-      {
-        "slug": "downstream-river-geopolitics",
-        "title": "Downstream River Geopolitics",
-        "category": "syntheses",
-        "context": "| ganges-padma-transition | The route shifts from India Ganges framing into Banglades…",
-        "target_exists": true
-      },
-      {
-        "slug": "data-river-geography-facts",
-        "title": "Downstream River Geography Facts (Nepal to the Bay of Bengal)",
-        "category": "data",
-        "context": "…]], ghaghara-ganges-merge, mahakali-sharda-handoff, ganges-padma-transition, padma-meghna-delta and bay-of-bengal-terminal.",
-        "target_exists": true
-      },
-      {
-        "slug": "data-layer-nepal-origin-route-callouts",
-        "title": "Layer: Nepal-Origin Route Callouts",
-        "category": "data",
-        "context": "ganges-padma-transition",
-        "target_exists": true
-      }
-    ],
     "kosi-ganges-merge": [
       {
         "slug": "bihar-ganges-trunk-zone",
@@ -27801,7 +27771,7 @@
         "slug": "north-bihar-kosi-gandak-floodplain",
         "title": "North Bihar Kosi-Gandak Floodplain",
         "category": "concepts",
-        "context": "Read it with kosi-ganges-merge and gandak-ganges-merge. The zone explains exposure; th…",
+        "context": "**Upstream confluences still differ.** The kosi-ganges-merge and gandak-ganges-merge corridors carry distinct sedime…",
         "target_exists": true
       },
       {
@@ -27838,7 +27808,7 @@
         "slug": "eastern-up-ghaghara-gandak-belt",
         "title": "Eastern UP Ghaghara-Gandak Belt",
         "category": "concepts",
-        "context": "Read it with ghaghara-ganges-merge, gandak-ganges-merge, and data-layer-future-regulation-scenario. The questio…",
+        "context": "gandak-ganges-merge",
         "target_exists": true
       },
       {
@@ -27852,7 +27822,7 @@
         "slug": "north-bihar-kosi-gandak-floodplain",
         "title": "North Bihar Kosi-Gandak Floodplain",
         "category": "concepts",
-        "context": "Read it with kosi-ganges-merge and gandak-ganges-merge. The zone explains exposure; the merge markers explain rout…",
+        "context": "…m confluences still differ.** The kosi-ganges-merge and gandak-ganges-merge corridors carry distinct sediment loads and treaty framewor…",
         "target_exists": true
       },
       {
@@ -27874,6 +27844,57 @@
         "title": "Layer: Nepal-Origin Route Callouts",
         "category": "data",
         "context": "gandak-ganges-merge",
+        "target_exists": true
+      }
+    ],
+    "ganges-padma-transition": [
+      {
+        "slug": "bihar-ganges-trunk-zone",
+        "title": "Bihar Ganges Trunk Zone",
+        "category": "concepts",
+        "context": "ganges-padma-transition",
+        "target_exists": true
+      },
+      {
+        "slug": "how-to-read-geopolitics-map",
+        "title": "How To Read The Geopolitics Map",
+        "category": "concepts",
+        "context": "5. ganges-padma-transition",
+        "target_exists": true
+      },
+      {
+        "slug": "padma-meghna-delta",
+        "title": "Padma-Meghna Delta",
+        "category": "concepts",
+        "context": "…at Farakka is governed by ganges-water-treaty-1996 (see ganges-padma-transition).",
+        "target_exists": true
+      },
+      {
+        "slug": "padma-meghna-delta-dependency",
+        "title": "Padma-Meghna Delta Dependency",
+        "category": "concepts",
+        "context": "…sect with Bangladesh's downstream water security interests (ganges-padma-transition, padma-meghna-delta).",
+        "target_exists": true
+      },
+      {
+        "slug": "downstream-river-geopolitics",
+        "title": "Downstream River Geopolitics",
+        "category": "syntheses",
+        "context": "| ganges-padma-transition | The route shifts from India Ganges framing into Banglades…",
+        "target_exists": true
+      },
+      {
+        "slug": "data-river-geography-facts",
+        "title": "Downstream River Geography Facts (Nepal to the Bay of Bengal)",
+        "category": "data",
+        "context": "…]], ghaghara-ganges-merge, mahakali-sharda-handoff, ganges-padma-transition, padma-meghna-delta and bay-of-bengal-terminal.",
+        "target_exists": true
+      },
+      {
+        "slug": "data-layer-nepal-origin-route-callouts",
+        "title": "Layer: Nepal-Origin Route Callouts",
+        "category": "data",
+        "context": "ganges-padma-transition",
         "target_exists": true
       }
     ],
@@ -28278,57 +28299,6 @@
         "target_exists": true
       }
     ],
-    "data-layer-future-regulation-scenario": [
-      {
-        "slug": "eastern-up-ghaghara-gandak-belt",
-        "title": "Eastern UP Ghaghara-Gandak Belt",
-        "category": "concepts",
-        "context": "…ith ghaghara-ganges-merge, gandak-ganges-merge, and data-layer-future-regulation-scenario. The question is how future upstream storage and river timi…",
-        "target_exists": true
-      },
-      {
-        "slug": "ghaghara-ganges-merge",
-        "title": "Ghaghara-Ganges Merge",
-        "category": "concepts",
-        "context": "…specific storage impact is a matter for scenario analysis (data-layer-future-regulation-scenario).",
-        "target_exists": true
-      },
-      {
-        "slug": "how-to-read-geopolitics-map",
-        "title": "How To Read The Geopolitics Map",
-        "category": "concepts",
-        "context": "That is why the map keeps data-layer-future-regulation-scenario visible with the downstream layers. The political value of…",
-        "target_exists": true
-      },
-      {
-        "slug": "north-bihar-kosi-gandak-floodplain",
-        "title": "North Bihar Kosi-Gandak Floodplain",
-        "category": "concepts",
-        "context": "data-layer-future-regulation-scenario",
-        "target_exists": true
-      },
-      {
-        "slug": "downstream-river-geopolitics",
-        "title": "Downstream River Geopolitics",
-        "category": "syntheses",
-        "context": "…eam-population-anchors]] places city and delta context; and data-layer-future-regulation-scenario asks which storage projects could alter timing.",
-        "target_exists": true
-      },
-      {
-        "slug": "data-map-inventory",
-        "title": "Map Inventory",
-        "category": "data",
-        "context": "**Future regulation scenario** is now exposed as data-layer-future-regulation-scenario, using mapped storage candidates as a strategic timing laye…",
-        "target_exists": true
-      },
-      {
-        "slug": "data-map-layer-labels",
-        "title": "Map Layer Labels",
-        "category": "data",
-        "context": "…ter timing, downstream sensitivity, and cooperation risk. | data-layer-future-regulation-scenario |",
-        "target_exists": true
-      }
-    ],
     "claim-domestic-led-strategy": [
       {
         "slug": "energy-substitution-pathway",
@@ -28472,7 +28442,7 @@
         "slug": "lower-delta-bay-interface",
         "title": "Lower Delta And Bay Interface",
         "category": "concepts",
-        "context": "Read it after padma-meghna-delta-dependency and before bay-of-bengal-terminal. The route reaches th…",
+        "context": "padma-meghna-delta-dependency",
         "target_exists": true
       },
       {
@@ -28531,6 +28501,50 @@
         "title": "Layer: Nepal-Origin Route Callouts",
         "category": "data",
         "context": "mahakali-sharda-handoff",
+        "target_exists": true
+      }
+    ],
+    "data-layer-future-regulation-scenario": [
+      {
+        "slug": "ghaghara-ganges-merge",
+        "title": "Ghaghara-Ganges Merge",
+        "category": "concepts",
+        "context": "…specific storage impact is a matter for scenario analysis (data-layer-future-regulation-scenario).",
+        "target_exists": true
+      },
+      {
+        "slug": "how-to-read-geopolitics-map",
+        "title": "How To Read The Geopolitics Map",
+        "category": "concepts",
+        "context": "That is why the map keeps data-layer-future-regulation-scenario visible with the downstream layers. The political value of…",
+        "target_exists": true
+      },
+      {
+        "slug": "north-bihar-kosi-gandak-floodplain",
+        "title": "North Bihar Kosi-Gandak Floodplain",
+        "category": "concepts",
+        "context": "data-layer-future-regulation-scenario",
+        "target_exists": true
+      },
+      {
+        "slug": "downstream-river-geopolitics",
+        "title": "Downstream River Geopolitics",
+        "category": "syntheses",
+        "context": "…eam-population-anchors]] places city and delta context; and data-layer-future-regulation-scenario asks which storage projects could alter timing.",
+        "target_exists": true
+      },
+      {
+        "slug": "data-map-inventory",
+        "title": "Map Inventory",
+        "category": "data",
+        "context": "**Future regulation scenario** is now exposed as data-layer-future-regulation-scenario, using mapped storage candidates as a strategic timing laye…",
+        "target_exists": true
+      },
+      {
+        "slug": "data-map-layer-labels",
+        "title": "Map Layer Labels",
+        "category": "data",
+        "context": "…ter timing, downstream sensitivity, and cooperation risk. | data-layer-future-regulation-scenario |",
         "target_exists": true
       }
     ],
@@ -28665,7 +28679,7 @@
         "slug": "lower-delta-bay-interface",
         "title": "Lower Delta And Bay Interface",
         "category": "concepts",
-        "context": "Read it after padma-meghna-delta-dependency and before bay-of-bengal-terminal. The route reaches the ocean; the dependency zone explains…",
+        "context": "bay-of-bengal-terminal",
         "target_exists": true
       },
       {

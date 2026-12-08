@@ -27,7 +27,7 @@ The DoED registry snapshot of 2 July 2026 carries record 8997, a generation-lice
 | Parameter | Value |
 |-----------|-------|
 | Capacity | 270 MW |
-| Legacy map capacity | 440 MW (Naxa registry snapshot, retained on the map; superseded here by the curated project-specs value; current DoED record 270 MW) |
+| Legacy map capacity | 440 MW (Naxa registry snapshot, retained on the map; superseded by the curated capacity above; current DoED record 270 MW) |
 | Status | Survey / study |
 | Registry licence | Survey |
 | River | Bheri ([[karnali-basin]]) |

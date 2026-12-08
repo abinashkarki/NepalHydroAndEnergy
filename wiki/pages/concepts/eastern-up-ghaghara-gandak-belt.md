@@ -2,7 +2,7 @@
 title: Eastern UP Ghaghara-Gandak Belt
 type: concept
 created: 2026-04-30
-updated: 2026-05-12
+updated: 2026-12-08
 sources: [data-layer-downstream-dependency-zones, downstream-river-geopolitics]
 tags: [geopolitics, downstream, agriculture, floodplain, india]
 page_quality: brief
@@ -12,29 +12,25 @@ page_quality: brief
 
 ## Summary
 
-This dependency zone gives context for the western and central Nepal-linked routes entering the agricultural plains of eastern Uttar Pradesh.
+The Eastern Uttar Pradesh Ghaghara–Gandak belt is the densely farmed alluvial plain between Nepal's western and central border rivers and the Ganges mainstem, where river flows from the Karnali (Ghaghara) and Gandaki systems pass through intensive irrigation and flood-prone settlements.
 
 ## Simple Explanation
 
-It is a downstream context area on the map. The point is not that Nepal manages this region, but that river timing from Nepal-linked basins eventually passes into a densely used agricultural plain where floods, dry-season water, and settlement exposure matter.
+Nepal's western and central rivers do not flow straight into an empty channel; after crossing the southern border, the Karnali (known downstream as the Ghaghara) and the Gandak traverse eastern Uttar Pradesh's agricultural plains. In this belt, dry-season water availability and monsoon flood timing directly affect millions of farmers and floodplain settlements before the water reaches Bihar and the Ganges trunk.
 
 ## Why It Matters
 
-The zone is included because the Ghaghara and Gandak routes connect Nepal-linked basin timing to dense agricultural and settlement geography. It is a downstream exposure area, not a water-control area.
-
-## How To Read The Zone
-
-Read it with [[ghaghara-ganges-merge]], [[gandak-ganges-merge]], and [[data-layer-future-regulation-scenario]]. The question is how future upstream storage and river timing could matter in a region already sensitive to floods and seasonal water availability.
+Storage and flow-regulation decisions in Nepal's [[karnali-basin]] and [[gandaki-basin]] connect directly to downstream water sensitivity in eastern Uttar Pradesh. While Nepal does not manage downstream irrigation or flood works in India, any large upstream reservoir or peaking operation alters dry-season baseflows and peak timing entering a region already exposed to seasonal floods and high agricultural water demand.
 
 ## Caveat
 
-The polygon is broad and strategic. It is not an irrigation command boundary, crop raster, or flood-inundation model.
+This corridor framing highlights broad downstream exposure and seasonal river dependency. It is not an irrigation command boundary, crop water-demand ledger, or flood-inundation model.
 
 ## Common Misunderstandings
 
-- **This is not an irrigation map.** It does not show canal command areas or crop water demand.
-- **It is not a flood forecast.** It only marks a downstream exposure belt relevant to Nepal-linked river routes.
-- **It should not be read as control.** The layer shows dependency geography, not upstream authority.
+- **It is not an irrigation command map.** It identifies a downstream agricultural plain rather than specific canal command areas or crop water demand.
+- **It is not a flood forecast.** It highlights broad downstream floodplain exposure rather than modeled water levels or return periods.
+- **Dependency does not mean control.** Downstream sensitivity to upstream river timing does not imply upstream authority over Indian water management.
 
 ## Related
 

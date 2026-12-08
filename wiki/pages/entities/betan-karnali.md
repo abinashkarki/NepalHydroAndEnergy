@@ -25,7 +25,7 @@ Public reporting in July 2025 said Nepal's energy ministry granted a generation 
 | Parameter | Value |
 |-----------|-------|
 | Capacity | 439 MW |
-| Legacy map capacity | 688 MW (Naxa registry snapshot, retained on the map; superseded here by the curated project-specs value; current DoED record 439 MW) |
+| Legacy map capacity | 688 MW (Naxa registry snapshot, retained on the map; superseded by the curated capacity above; current DoED record 439 MW) |
 | Status | Pre-construction |
 | Registry licence | Survey (legacy map snapshot) |
 | River | Karnali ([[karnali-basin]]) |
