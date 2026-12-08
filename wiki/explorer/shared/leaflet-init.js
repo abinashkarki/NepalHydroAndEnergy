@@ -264,6 +264,15 @@ function hydropowerStatusDisplay(props) {
 function resolveDerivedField(props, field) {
   if (field === "hydropower_status_class") return hydropowerStatusClass(props);
   if (field === "hydropower_status_display") return hydropowerStatusDisplay(props);
+  if (field === "capacity_public_label" && props) {
+    const {capacity_mw, legacy_capacity_mw, current_official_capacity_mw} = props;
+    if (props.capacity_reconciliation === "dual_value_material_conflict" &&
+        Number.isFinite(current_official_capacity_mw) && Number.isFinite(legacy_capacity_mw)) {
+      return `${current_official_capacity_mw} MW (current DoED); ${legacy_capacity_mw} MW (legacy Naxa)`;
+    }
+    return (capacity_mw === undefined || capacity_mw === null || capacity_mw === "")
+      ? undefined : `${capacity_mw} MW`;
+  }
   return props ? props[field] : undefined;
 }
 

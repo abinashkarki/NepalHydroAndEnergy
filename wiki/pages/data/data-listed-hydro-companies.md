@@ -2,7 +2,7 @@
 title: Listed Hydropower Companies, Offering Promises and Credit Ratings
 type: data
 created: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-09
 reviewed: 2026-12-01
 review_due: 2027-03-01
 sources: [chilime-disclosures, nepse-q4-fy2082-83-filing-mirrors, nepse-listed-hydropower-discovery-2026, sebon-hydropower-offering-records, icra-nepal-hydropower-ratings-2026, api-power-disclosures, butwal-power-disclosures, sanima-mai-disclosures, sahas-urja-disclosures]
@@ -50,10 +50,10 @@ The comparison of these offering projections with the later COD, cost, EPS, deli
 ## Not Yet Covered
 
 - NEPSE primary records (symbol, listing date, promoter share); the exchange site is script-rendered.
-- Projected annual energy (GWh) in every prospectus: the `projected_annual_energy_gwh` column is blank because the energy section was not extracted from the Devanagari text.
+- Projected annual energy for the remaining 22 of 29 offering records is unverified. Blank fields are missing evidence, not zero projected generation.
 - Offering rows for Butwal Power; audited financials for nine pilot companies (mirrored unaudited rows only, see [[data-nepse-hydro-performance]]); ratings for nine (searches of ICRA Nepal and CARE Ratings Nepal found no current issuer or loan rating for Chilime, Butwal Power, Sanjen, Rasuwagadhi, Middle Bhotekoshi, Sanima Mai, Ridi or Barun; Himalayan Power Partner has only a 2020 CARE rating reported by press, not retrieved from CARE).
 - Listing dates are still empty; websites are filled for ten pilot companies (secondary tier).
-- Projected annual energy is now filled for Upper Tamakoshi (2,281 GWh), Rasuwagadhi (613.87 GWh), Middle Bhotekoshi (542 GWh), Arun Valley's Likhu Khola (173.80 GWh) and Ridi's Lower Balephi (105.306 GWh), from SEBON prospectuses; ICRA's grading reports state plant factors but not GWh.
+- Seven SEBON prospectus rows cover five issuers: Upper Tamakoshi (2,281 GWh), Rasuwagadhi (613.87 GWh), Middle Bhotekoshi (542 GWh), Arun Valley’s Likhu Khola (173.80 GWh) and Ridi’s Lower Balephi (105.306 GWh). The Middle Bhotekoshi figure recurs in three offerings. The Arun Valley and Ridi rows are project-level, not company-wide forecasts. The offering records give PDF locators.
 - Governance flags (qualified audit opinions, delayed AGMs) and dated market capitalisation.
 
 ## Limitations

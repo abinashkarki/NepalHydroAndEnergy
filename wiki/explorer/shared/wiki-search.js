@@ -10,6 +10,8 @@ const WIKI_QUERY_ALIASES = new Map([
   ["electricity bill rate", "data-erc-retail-tariffs"],
   ["bijuliko bill dar", "data-erc-retail-tariffs"],
   ["बिजुलीको बिल दर", "data-erc-retail-tariffs"],
+  ["bijuli bill mahasul", "data-erc-retail-tariffs"],
+  ["बिजुली बिल दर", "data-erc-retail-tariffs"],
 ]);
 const SOURCE_INTENT_TERMS = new Set(["annual", "data", "feasibility", "fy", "guideline", "guidelines", "proposal", "record", "report", "source", "status", "study", "summary", "table"]);
 const SOURCE_SEEK_TERMS = new Set(["citation", "citations", "document", "documents", "evidence", "reference", "references", "report", "reports", "source", "sources"]);

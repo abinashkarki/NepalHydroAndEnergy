@@ -1,5 +1,7 @@
 import json
 import re
+import shutil
+import subprocess
 import unittest
 from pathlib import Path
 
@@ -26,6 +28,31 @@ class ExplorerPerformanceGuardrails(unittest.TestCase):
         leaflet = LEAFLET_INIT.read_text(encoding="utf-8")
         self.assertIn('meta name="np-build"', html)
         self.assertNotIn("return String(Date.now())", leaflet)
+
+    @unittest.skipUnless(shutil.which("node"), "Node.js missing")
+    def test_hydropower_map_labels_separate_current_and_legacy_capacity(self) -> None:
+        script = """
+const fs=require('fs'), vm=require('vm'), assert=require('assert');
+const context={window:{}};
+vm.runInNewContext(fs.readFileSync('wiki/explorer/shared/leaflet-init.js','utf8'),context);
+const map=JSON.parse(fs.readFileSync('data/processed/maps/hydropower_project_display_points.geojson'));
+const jagdulla=map.features.find(f=>f.properties.project==='Jagdulla HEP').properties;
+const manifest=JSON.parse(fs.readFileSync('wiki/explorer/shared/layer-manifest.json'));
+const api=context.window.NepalExplorer;
+for(const [key,def] of Object.entries(manifest.layers)) {
+  if(!def.path.includes('hydropower_project_display_points')) continue;
+  assert.strictEqual(def.style.radius_field,'capacity_mw',key);
+  for(const html of [api.tooltipHTML(jagdulla,def.tooltip_fields),api.popupHTML(jagdulla,def.popup_fields)]) {
+    assert(html.includes('106 MW (current DoED)'),key);
+    assert(html.includes('307 MW (legacy Naxa)'),key);
+  }
+  const normal=api.tooltipHTML({project:'Test',capacity_mw:42},def.tooltip_fields);
+  assert(normal.includes('42 MW'),key);
+  assert(!normal.includes('legacy'),key);
+}
+"""
+        result=subprocess.run(["node","-e",script],cwd=ROOT,capture_output=True,text=True)
+        self.assertEqual(result.returncode,0,result.stderr)
 
     def test_shared_geojson_sources_are_cached_by_path(self) -> None:
         leaflet = LEAFLET_INIT.read_text(encoding="utf-8")

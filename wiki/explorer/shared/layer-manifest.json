@@ -496,7 +496,7 @@
         {"field": "doed_status_display", "label": "Official DoED status"},
         {"field": "doed_source_updated_on", "label": "DoED register updated"},
         {"field": "license_type", "label": "Registry licence"},
-        {"field": "capacity_mw", "label": "Capacity", "suffix": " MW"},
+        {"field": "capacity_public_label", "label": "Capacity"},
         {"field": "project_type", "label": "Type"},
         {"field": "annual_design_energy_gwh", "label": "Design energy", "suffix": " GWh"},
         {"field": "turbine_type", "label": "Turbine"},
@@ -506,12 +506,12 @@
       ],
       "tooltip_fields": [
         "project",
-        "capacity_mw"
+        {"field": "capacity_public_label", "label": "Capacity"}
       ],
       "name_field": "project",
       "card_fields": {
         "title": "project",
-        "lead_template": "${capacity_mw} MW · ${hydropower_status_display} · ${river}",
+        "lead_template": "${capacity_public_label} · ${hydropower_status_display} · ${river}",
         "body": [
           {
             "label": "Status",
@@ -638,7 +638,7 @@
         {"field": "doed_status_display", "label": "Official DoED status"},
         {"field": "doed_source_updated_on", "label": "DoED register updated"},
         {"field": "license_type", "label": "Registry licence"},
-        {"field": "capacity_mw", "label": "Capacity", "suffix": " MW"},
+        {"field": "capacity_public_label", "label": "Capacity"},
         {"field": "project_type", "label": "Type"},
         {"field": "annual_design_energy_gwh", "label": "Design energy", "suffix": " GWh"},
         {"field": "turbine_type", "label": "Turbine"},
@@ -648,12 +648,12 @@
       ],
       "tooltip_fields": [
         "project",
-        "capacity_mw"
+        {"field": "capacity_public_label", "label": "Capacity"}
       ],
       "name_field": "project",
       "card_fields": {
         "title": "project",
-        "lead_template": "${capacity_mw} MW · ${hydropower_status_display} · ${river}",
+        "lead_template": "${capacity_public_label} · ${hydropower_status_display} · ${river}",
         "body": [
           {
             "label": "Status",
@@ -734,11 +734,12 @@
         {"field": "hydropower_status_display", "label": "Delivery status"},
         {"field": "doed_status_display", "label": "Official DoED status"},
         {"field": "license_type", "label": "Legacy registry licence"},
-        {"field": "capacity_mw", "label": "Capacity", "suffix": " MW"},
+        {"field": "capacity_public_label", "label": "Capacity"},
         "river", "district", "province"
       ],
-      "tooltip_fields": ["project", "capacity_mw"],
+      "tooltip_fields": ["project", {"field": "capacity_public_label", "label": "Capacity"}],
       "name_field": "project",
+      "card_fields": {"title": "project", "lead_template": "${capacity_public_label} · ${hydropower_status_display}"},
       "roleByPreset": {
         "overview": "secondary",
         "tributaries": "muted",
@@ -777,7 +778,7 @@
         {"field": "doed_status_display", "label": "Official DoED status"},
         {"field": "doed_source_updated_on", "label": "DoED register updated"},
         {"field": "license_type", "label": "Registry licence"},
-        {"field": "capacity_mw", "label": "Capacity", "suffix": " MW"},
+        {"field": "capacity_public_label", "label": "Capacity"},
         {"field": "project_type", "label": "Type"},
         {"field": "annual_design_energy_gwh", "label": "Design energy", "suffix": " GWh"},
         {"field": "turbine_type", "label": "Turbine"},
@@ -787,12 +788,12 @@
       ],
       "tooltip_fields": [
         "project",
-        "capacity_mw"
+        {"field": "capacity_public_label", "label": "Capacity"}
       ],
       "name_field": "project",
       "card_fields": {
         "title": "project",
-        "lead_template": "${capacity_mw} MW · ${hydropower_status_display} · ${river}",
+        "lead_template": "${capacity_public_label} · ${hydropower_status_display} · ${river}",
         "body": [
           {
             "label": "Status",
@@ -872,11 +873,12 @@
         {"field": "hydropower_status_display", "label": "Status"},
         {"field": "doed_status_display", "label": "Official DoED status"},
         {"field": "doed_source_updated_on", "label": "DoED register updated"},
-        {"field": "capacity_mw", "label": "Capacity", "suffix": " MW"},
+        {"field": "capacity_public_label", "label": "Capacity"},
         "river", "district", "province"
       ],
-      "tooltip_fields": ["project", "capacity_mw"],
+      "tooltip_fields": ["project", {"field": "capacity_public_label", "label": "Capacity"}],
       "name_field": "project",
+      "card_fields": {"title": "project", "lead_template": "${capacity_public_label} · ${hydropower_status_display}"},
       "roleByPreset": {
         "overview": "off",
         "tributaries": "off",

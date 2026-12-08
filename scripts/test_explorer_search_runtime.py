@@ -102,6 +102,7 @@ NODE_PROBE = textwrap.dedent(
       householdTariffs: [
         "electricity bill rate", "bijuliko bill dar", "बिजुलीको बिल दर",
         "  Electricity  Bill Rate? ", "बिजुलीको बिल दर।",
+        "bijuli bill mahasul", "बिजुली बिल दर",
       ].map((query) => search.seek(query).map(({ slug, reason }) => ({ slug, reason }))),
       tariffControls: ["hydro PPA tariff", "retail electricity tariff", "electricity bill rate PPA"]
         .map((query) => search.seek(query).map(({ slug, reason }) => ({ slug, reason }))),

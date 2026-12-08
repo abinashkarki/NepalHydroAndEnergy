@@ -2614,3 +2614,11 @@ OK: 378 wiki pages, caches valid, map manifest valid, tracked hygiene clean
 - **Session type:** bounded evidence correction; concept `q-design-discharge`.
 - **Change:** Corrected flow-exceedance ordering and removed the false annual capacity-factor ceiling, with USACE hydropower design guidance. The Nepal licensing claims were not reverified or changed.
 - **Validation:** Rebuilt lexical metadata and static reader; `make wiki-site validate test` passed (323 Python tests and five Node suites); `git diff --check` passed. Combined optional vector rebuild not part of this gate.
+
+## 2026-12-09 — Overnight audit: listed hydro disclosure coverage
+
+- **Session type:** bounded evidence reconciliation.
+- **Pages touched:** Listed Hydropower Promised vs Delivered and Listed Hydro Companies data.
+- **Changes:** Reconciled both pages to the curated offering sample: 7 of 29 offering records across five issuers have a projected-energy field. Distinguished issuer forecasts from project baselines without expanding the matched comparison cohort.
+- **Validation:** Full release check passed, including 324 Python tests, five Node suites and 52 generated-asset ownership checks.
+- **Flags raised:** No new flags; longitudinal matching and generation-data gaps remain.

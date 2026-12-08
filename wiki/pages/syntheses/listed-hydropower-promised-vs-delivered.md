@@ -2,7 +2,7 @@
 title: "Promised vs. Delivered: Nepal's Listed Hydropower"
 type: synthesis
 created: 2026-12-02
-updated: 2026-12-08
+updated: 2026-12-09
 reviewed: 2026-12-02
 review_due: 2027-03-02
 as_of: 2026-12-01
@@ -22,7 +22,7 @@ page_quality: analysis
 
 The FY 2082/83 filings add what late and costly construction looks like on a balance sheet. Rasuwagadhi, 111 MW, reported revenue of NPR 1,266.67 m and a net loss of NPR 1,445.89 m, against debt of NPR 17,820.07 m (`secondary`, an unaudited NEPSE mirror). Upper Tamakoshi lost NPR 4,108.66 m in FY 2079/80 and NPR 2,523.32 m in FY 2080/81 (audited statements), with debt of NPR 72,396.81 m at the end of the second year. The Chilime group shows a mechanism: Chilime's FY 2081/82 group profit of NPR 358.30 m was about half its standalone NPR 676.52 m (audited) because it carries a share of the losses of Sanjen, Rasuwagadhi and Middle Bhotekoshi. Sanjen reported its first profit, NPR 81.98 m, in FY 2082/83, after a loss of NPR 278.94 m (`secondary`).
 
-The second finding is about the evidence itself. Of 14 companies with an offering record, only three have both a promised and an actual COD, one has a promised and a completed cost, and four have a projected and a reported EPS (seven fiscal-year pairs). Reported financials now exist for all 14, but 18 of the 33 company-years in the performance file are `secondary` mirrors of NEPSE Q4 filings rather than audited reports. No offering row in the dataset carries projected energy. The accountability trail exists on paper but cannot yet be audited at sector scale, and the weakest evidence sits behind several of the largest losses reported here.
+The second finding is about the evidence itself. Of 14 companies with an offering record, only three have both a promised and an actual COD, one has a promised and a completed cost, and four have a projected and a reported EPS (seven fiscal-year pairs). Reported financials now exist for all 14, but 18 of the 33 company-years in the performance file are `secondary` mirrors of NEPSE Q4 filings rather than audited reports. Seven of 29 offering records, covering five issuers, include a prospectus energy projection. These are not seven independent plant forecasts and do not establish seven matched delivery comparisons. The accountability trail exists on paper but cannot yet be audited at sector scale, and the weakest evidence sits behind several of the largest losses reported here.
 
 This is an accountability record, not investment guidance. It makes no valuation, price or buy/sell judgement and records no share prices.
 
@@ -143,7 +143,7 @@ The data supports describing these mechanisms, not ranking them. None of the pro
 - **Fourteen companies, not the sector.** NEPSE lists 112 Hydro Power companies; this pilot covers 14 with an offering record, chosen in pilot order and not sampled ([[data-listed-hydro-companies]]). Nothing here estimates a sector-wide rate of slippage or overrun.
 - **Mixed confidence.** The weakest-tier column shows that most rows rest on ICRA or CARE rating documents, and a rating agency's "expected COD" is its own assessment of a company's schedule, not necessarily a number the company promised. Several offering rows are unaudited or secondary, and so are most of the new financial rows: 18 of 33 company-years in [[data-nepse-hydro-performance]] are NEPSE Q4 filing mirrors, including every Rasuwagadhi, Sanjen, Barun, Ridi, Arun Valley, National Hydro and Khanikhola row cited above. Pre-2018 offerings and Rasuwagadhi's 2019 IPO are not in the SEBON archive.
 - **Secondary census.** Company names, tickers and plant mapping come from an aggregator because NEPSE's own list could not be fetched ([[nepse-listed-hydropower-discovery-2026]]).
-- **No projected energy.** The `projected_annual_energy_gwh` column is blank for every offering because prospectus energy sections were not extracted from legacy-encoded Devanagari. Delivered energy is compared only with contract or design energy where a filing states it, which is possible for three companies.
+- **Limited projected-energy coverage.** Seven offering rows across five issuers carry prospectus energy figures; repeated Middle Bhotekoshi offerings cite the same project figure. Some projections cover a project financed by a rights issue, not the issuer’s whole fleet. Delivered energy is compared only with contract or design energy where a filing states it, which is possible for three companies. This is not a like-for-like test of every offering projection.
 - **Few paired comparisons.** One cost pair, four companies with EPS pairs (seven pairs) and three COD pairs exist. A blank cell is a gap in the dataset, not evidence of on-time or on-budget delivery.
 - **Computed values.** COD slips use a mid-month convention for promised dates and a BS to AD conversion, so they are approximate to about 0.1 year. NEA's required COD can be amended; the earliest listed version is used.
 - **Accumulated losses cover only the pilot.** Latest-year accumulated deficits are on record for Upper Tamakoshi (NPR 11,760 m, secondary), Rasuwagadhi (NPR 2,257.06 m), Sanjen (NPR 592.81 m), Madhya Bhotekoshi (NPR 225.26 m), Khanikhola (NPR 122.44 m) and National Hydro (NPR 111.89 m), six of the 13 companies with a figure (Sahas Urja has none). That is a count within a pilot, not a share of the 112 listed companies.
