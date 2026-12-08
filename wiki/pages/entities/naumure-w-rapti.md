@@ -2,7 +2,7 @@
 title: Naumure (W. Rapti)
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 generator: specs-refresh
 page_quality: analysis
 sources: [jica-ipsdp-main-report-vol2, moewri-ipsdp-exec-summary-2025, jica-storage-master-plan-vol2, doed-hydropower-registry]
@@ -19,18 +19,6 @@ images:
 ## Summary
 
 **Naumure is the best-value storage site on the JICA shortlist after Nalsyau Gad on cost per dry-season GWh, and the one with the most water per MW, but it is also an irrigation project and no one currently holds a licence for it.** The JICA/NEA 2014 design (245 MW on the West Rapti) holds 580 MCM of effective storage, 2.37 MCM per MW, the highest of the nine sites. It returns 309.9 GWh in the dry season (26.8% of annual energy) at about USD 3.1 million per dry GWh. Its fate depends on whether the design is a power scheme or an irrigation scheme with power attached, and on its heavy land take.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Survey / study · **Plant class:** Storage · candidate
-
-**Provenance**
-
-- Project specs: JICA Storage Master Plan Vol 2, Salient Features (W-25, p.10-125); as of 2026-11-24
-
-<!-- generated:status:end -->
 
 ### Where the project stands
 
@@ -170,3 +158,14 @@ Naumure is also a water project. The irrigation master plan (IMP2019) pairs a Na
 - [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Survey / study · Storage · candidate</summary>
+
+- **Project record:** JICA Storage Master Plan Vol 2, Salient Features (W-25, p.10-125); as of 2026-11-24
+
+</details>
+
+<!-- generated:status:end -->

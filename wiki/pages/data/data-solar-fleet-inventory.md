@@ -28,8 +28,6 @@ The utility-scale solar analogue of [[data-fleet-composition]]. The full "what i
 - **Rooftop estimate is weak:** Built from NEA net-metering approvals (~30 MWp), AEPC institutional deployments, and private installer aggregates — not a verified census.
 - **Pipeline conversion rates:** The ~1,400–2,700 MWp non-firm pipeline assumes 50–70% conversion on a 10-year horizon; this is a planning assumption, not a forecast.
 
-The utility-scale solar analogue of [[data-fleet-composition]]. The full "what is on the ground, what has PPA, what is being built, what is tendered" picture for Nepal solar — the frame for every capacity-planning argument in the wiki.
-
 ## Headline numbers (FY 2024/25)
 
 | Status | Capacity (MWp) | Count | Share of current generation |

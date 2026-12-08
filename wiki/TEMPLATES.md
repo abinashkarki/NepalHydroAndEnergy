@@ -2,6 +2,8 @@
 
 Derived from exemplars. Use these as the canonical section structure for each category. Contributors should copy the shape of the exemplar page linked in each section.
 
+**Subject-First Rule (all categories):** Write about Nepal's energy system, projects, rivers, and evidence — not about "this page", "the wiki", map layers, or internal CSV/script pipelines. State public-data gaps in terms of what official filings or studies publish, not what "the wiki holds". Never include inline edit changelogs ("earlier text has been removed") in article prose. (On `data/` pages, keep technical file/pipeline references in a `## Linked Data` or footer note.)
+
 ## Source Pages (`sources/`)
 
 **Exemplar:** `wiki/pages/sources/wb-country-economic-memo-2025.md`
@@ -29,44 +31,35 @@ List of pages that reference this source.
 
 ## Entity Pages (`entities/`)
 
-**Exemplar:** `wiki/pages/entities/arun-3.md` or `wiki/pages/entities/chilime.md`
+**Exemplar:** `wiki/pages/entities/upper-bhotekoshi.md` or `wiki/pages/entities/upper-tamakoshi.md`
 
 ```markdown
 ## Summary
-Bold 1-sentence opener + 1-2 paragraphs of context.
+Bold 1-sentence opener + 1-2 paragraphs of real-world context.
 
 ## Specifications
 Registry-backed spec table (auto-generated for stubs).
 
-### Engineering
-Key technical parameters.
+## Performance / Timeline
+Generation vs. design, or schedule/cost history.
 
-### Output
-Design energy, PLF, seasonal profile.
+## Blockers & Risks
+Active blockers, flood/GLOF hazards, grid evacuation constraints.
 
-### Financial
-Cost, PPA rates, financing structure.
-
-### Governance
-Developer, concession, lead financier.
-
-### Schedule
-Construction status, COD target, completion %.
-
-## Significance / Why It Matters
+## Significance
 What this project/actor means for the Nepal electricity system.
 
 ## Limitations & Controversies
-Known risks, delays, disputes, or caveats.
+Known risks, delays, disputes, or public-data gaps.
 
-## See also / Related
+## Related
 Wikilinks to related pages.
 
 ## Sources
-Links to source pages.
+Links to source pages. (A collapsible Verification & Registry Record is appended automatically.)
 ```
 
-**Rule:** One page = one project or actor. No policy prescriptions. Auto-stubs keep it lighter.
+**Rule:** One page = one project or actor. No policy prescriptions. Auto-stubs keep it lighter. No `## Map Interpretation`, `## Registry note`, or `## Status And Timing` sections.
 
 ---
 

@@ -2,7 +2,7 @@
 title: Likhu -2
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [likhu-cascade-research-compilation, doed-hydropower-registry, nea-annual-report-fy2025-26, nea-annual-report-fy2024-25]
 tags: [project, operating, private-ipp, ramechhap, okhaldhunga, koshi]
 images: []
@@ -15,19 +15,6 @@ page_quality: analysis
 ## Summary
 
 **Likhu-2 is a 55 MW run-of-river plant on the Likhu Khola (52.465 MW in NEA's register) that began commercial operation on 31 July 2023 and delivered about 60% of its 242.37 GWh contracted energy in FY 2023/24 and about 91% in FY 2024/25.** CARE Ratings Nepal attributes the weak first year to stabilisation after start-up and to transformer problems at NEA's New Khimti substation, without saying how much each cost. The wiki's earlier statement that the plant "wasted 40%" of its energy to a grid bottleneck goes further than that source does. The plant is highly leveraged (NPR 8,534 million of debt, gearing 3.60 times, interest coverage 1.66 times at the end of FY 2024/25) and carries an issuer rating of CARE-NP BBB- (Is) from March 2026. It is part of the 213 MW Likhu cascade.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Hydro · operating
-
-**Provenance**
-
-- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 146, COD 2080-04-15 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 180; type, PPA tariff and lead bank from Likhu cascade research compilation (entity page); NEA appendix lists 52.465 MW; Sprint 2 (2026-11-25): gross head, discharge, 6.57 km HRT, surface powerhouse, Francis per Mogha Energy 'Likhu 2 Hydroelectric Project' page (via Likhu cascade research compilation); contracted energy 242.36 MU, a 50.30% PLF on 55 MW (on the 52.465 MW in the NEA appendix the same energy is 52.7%) from CARE Ratings Nepal, Global Hydropower Associate Ltd bank-facility rating revised (Mar 2025); ~78:22 D/E per CARE Nepal GHAL rating reaffirmed (Apr 2024); num_units=2 (1 x 44 MW + 1 x 11 MW vertical Francis, so unit_capacity_mw left blank): ANDRITZ Hydro (equipment supplier) Hydronews no. 37 (2023) https://www.andritz.com/hydro-en/hydronews/hn37/likhu-nepal; rated net head 229.53 m there, not stored (gross head already from the Mogha Energy figure); as of 2026-12-02
-- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -228,3 +215,15 @@ It matters for the system because it shares one evacuation node with the 456 MW 
 - [[nea-annual-report-fy2024-25|NEA Annual Report FY 2024/25]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Hydro · operating</summary>
+
+- **Project record:** DoED operating-plants register (record 146, COD 2080-04-15 BS); NEA Annual Report FY 2025/26, p. 180; Mogha Energy project page; CARE Ratings Nepal (Apr 2024, Mar 2025); ANDRITZ Hydronews no. 37; as of 2026-12-02
+- **DoED registry:** Operating record; table updated 2026-07-02; exact name match (high confidence)
+
+</details>
+
+<!-- generated:status:end -->

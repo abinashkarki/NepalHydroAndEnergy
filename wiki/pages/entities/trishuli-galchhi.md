@@ -2,7 +2,7 @@
 title: Trishuli Galchhi
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [nea-annual-report-fy2024-25, doed-licensing-directive-2075]
 tags: [project, under-construction, private-ipp, gandaki, nuwakot]
 images: []
@@ -17,18 +17,6 @@ page_quality: brief
 Trishuli Galchhi is a 75 MW under-construction low-head run-of-river project on the Trishuli River in Nuwakot, developed by Siddhakali Power within Api Power's portfolio.
 
 75 MW · generation licence recorded · on the Trishuli River · in Nuwakot district. Construction status is tracked separately from the regulatory licence. Nepal's densest river corridor, less than two hours from Kathmandu.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Under construction · **Plant class:** Hydro · pipeline
-
-**Provenance**
-
-- Project specs: Page text (Developer / regulatory data table; sources nea-annual-report-fy2024-25, doed-licensing-directive-2075): developer, PPA signed 2016-06-02, rates NPR 4.80 wet / 8.40 dry, contract energy ~430 GWh/yr, RCOD May 2020, debt:equity ~70:30; not matched to a DoED registry row so licence expiry blank; as of 2026-12-01
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -224,3 +212,14 @@ The page draws together developer, rating, PPA, and registry context, but public
 - [[doed-licensing-directive-2075]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Under construction · Hydro · pipeline</summary>
+
+- **Project record:** NEA Annual Report FY 2024/25; DoED Licensing Directive 2075; as of 2026-12-01
+
+</details>
+
+<!-- generated:status:end -->

@@ -2,7 +2,7 @@
 title: Khimti -I
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [jica-ipsdp-main-report-vol2, doed-hydropower-registry, nea-annual-report-fy2025-26, nea-annual-report-fy2024-25, khimti-i-project-research]
 tags: [project, operating, private-ipp, dolakha, ramechhap, first-ipp, koshi]
 images:
@@ -20,19 +20,6 @@ page_quality: analysis
 ## Summary
 
 **Khimti-I is Nepal's first large private hydropower plant (60 MW, Himal Power Limited), in service since 11 July 2000 under a 20-year build-own-operate-transfer PPA dated 15 January 1996, and its owners report about 9,000 GWh generated over 25 years, an average near 360 GWh a year or about 103% of its 350 GWh contract energy.** It is the only plant in the wiki whose tariff was set in US dollars with US inflation indexing and no seasonal split. The PPA's 20-year term ended on 11 July 2020, and in September 2025 Butwal Power Company bought out the Norwegian shareholders. The generation evidence comes from the company and a Statkraft press release, not from annual figures, and the plant's commercial terms after 2020 are not stated in any source in the wiki.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Hydro · operating
-
-**Provenance**
-
-- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 1, COD 2057-03-27 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 178; BOOT PPA structure per Khimti-I research note (entity page); Butwal Power Company reported as 100% owner after Sept 2025; Sprint 2 (2026-11-25): gross head 684 m, 7,885 m HRT, 1,000 m inclined penstock, 1,433 m tailrace, underground powerhouse, 5 x 12.5 MW Pelton, catchment 358 km2 from Himal Power Ltd 'Khimti Power Plant' technical specification page; ~USD 142 M cost, 75% loan / 25% equity from HPL 'Project Generation and Cost' page (hpl.com.np); cost per MW derived; as of 2026-11-25
-- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -236,3 +223,15 @@ The post-Khimti standard PPA removed USD denomination and the flat demand charge
 - [[khimti-i-project-research|Khimti-I Project Research — PPA, Generation, Finance, Ownership]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Hydro · operating</summary>
+
+- **Project record:** DoED operating-plants register (record 1, COD 2057-03-27 BS); NEA Annual Report FY 2025/26, p. 178; Himal Power Ltd technical specifications; as of 2026-11-25
+- **DoED registry:** Operating record; table updated 2026-07-02; exact name match (high confidence)
+
+</details>
+
+<!-- generated:status:end -->

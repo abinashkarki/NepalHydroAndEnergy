@@ -14,9 +14,7 @@ page_quality: record
 
 ## Summary
 
-The Solu Corridor Tingla-Mirchaiya 132 kV line is an operational 132 kV evacuation route whose public map geometry is reconstructed from NEA narrative and anchor points.
-
-The Solu Corridor Tingla-Mirchaiya 132 kV line evacuates generation from the Solu/Okhaldhunga area south toward Mirchaiya. It is operational, but the public route geometry is still lower-confidence than the main 220 kV and 400 kV corridors because the current trace is reconstructed from NEA narrative and anchor points rather than an alignment atlas.
+**The Solu Corridor Tingla–Mirchaiya 132 kV line is an operational evacuation route carrying generation from the Solu and Okhaldhunga area south toward Mirchaiya.** Public route alignments are reconstructed from NEA narrative descriptions and terminal anchor points rather than a published engineering alignment atlas.
 
 ## Key Facts
 

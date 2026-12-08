@@ -2,7 +2,7 @@
 title: Seti (Pokhara)
 type: entity
 created: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [nea-annual-report-fy2025-26, doed-hydropower-registry]
 tags: [project, operating, gandaki, kaski, ror, nea-owned]
 images: []
@@ -15,19 +15,6 @@ page_quality: brief
 ## Summary
 
 Seti (Pokhara) is a 1.5 MW NEA-owned run-of-river plant on the Seti Khola in Kaski, commissioned in 1985 with three 500 kW Francis units and a 9.8 GWh annual design generation (nea-annual-report-fy2025-26 PDF p.33).
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Hydro · operating
-
-**Provenance**
-
-- Project specs: NEA-owned Seti (Pokhara) plant in Kaski; distinct from seti-khola-kaski (private) and Upper Seti/Tanahu. num_units=3, unit_capacity_mw=0.5 (500 kW), turbine_type=Francis, annual_design_energy_gwh=9.8, commissioned 1985 AD: nea-annual-report-fy2025-26 PDF p.33 (p.187 table also prints 9.8 GWh); gross_head_m and design_discharge_m3s left blank: only a net head (22.5 m) and a 1.61 m3/s figure are printed on p.187 and the discharge does not reconcile with 1.5 MW; licence validity and COD 2042-07-16 BS: doed-hydropower-registry (snapshot 2026-07-02); as of 2026-12-02
-- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -143,3 +130,15 @@ FY 2082/83 generation was 11.96 GWh, 122 percent of the stated design figure, wh
 - [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Hydro · operating</summary>
+
+- **Project record:** NEA Annual Report FY 2025/26, pp. 33 & 187; DoED operating-plants register (snapshot 2026-07-02); as of 2026-12-02
+- **DoED registry:** Operating record; table updated 2026-07-02; exact name match (high confidence)
+
+</details>
+
+<!-- generated:status:end -->

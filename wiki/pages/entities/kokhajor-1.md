@@ -2,7 +2,7 @@
 title: Kokhajor-1
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 generator: specs-refresh
 page_quality: analysis
 sources: [jica-ipsdp-main-report-vol2, jica-storage-master-plan-vol2, doed-hydropower-registry]
@@ -15,18 +15,6 @@ images: []
 ## Summary
 
 **Kokhajor-1 has the second-highest dry share (33.7%) and the lowest resettlement (92 households) of the JICA sites, yet the IPSDP records it as abandoned for low economics.** The 2014 design (111.5 MW on the Kokhajor Khola) has the highest unit generation cost of the ten (17.1 US cents per kWh) and the lowest economic return (EIRR 7.6%), which puts it ninth of nine on dry-season energy and eighth on cost per dry GWh. The decision turns entirely on whether the economics can be changed, since its social and storage metrics are the best on the list.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Survey / study · **Plant class:** Storage · candidate
-
-**Provenance**
-
-- Project specs: JICA Storage Master Plan Vol 2, Salient Features (E-06, p.10-101); river system: Kokhajor Khola, a Bagmati tributary (IPSDP vol2 Table 6.4-1 No.5, river name Bagmati), not the Koshi system; as of 2026-12-02
-
-<!-- generated:status:end -->
 
 ### Where the project stands
 
@@ -158,3 +146,14 @@ The page's earlier framing was that small storage sites can carry strong seasona
 - [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Survey / study · Storage · candidate</summary>
+
+- **Project record:** JICA Storage Master Plan Vol. 2 (E-06, p. 10-101); JICA IPSDP Vol. 2 Table 6.4-1; as of 2026-12-02
+
+</details>
+
+<!-- generated:status:end -->

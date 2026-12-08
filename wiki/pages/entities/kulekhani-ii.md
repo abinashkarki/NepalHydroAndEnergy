@@ -2,7 +2,7 @@
 title: Kulekhani II
 type: entity
 created: 2026-05-04
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [nea-annual-report-fy2024-25]
 tags: [project, operating, cascade, makawanpur]
 images:
@@ -30,19 +30,6 @@ page_quality: brief
 ## Summary
 
 **Kulekhani II is the 32 MW middle plant in Nepal's only operating reservoir-fed hydropower cascade.** The page tracks its dependence on Kulekhani I releases, supplementary inflows, FY 2081/82 performance, and aging-infrastructure role.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Hydro · operating
-
-**Provenance**
-
-- Project specs: NEA Annual Report FY 2024/25 (Generation Directorate station summary table and station narratives pp. 13-14); NEA Annual Report FY 2025/26 Generation O&M section; cascade plant commissioned 1986 using Kulekhani I tailrace plus Mandu and Rapti inflows; 104.6 GWh annual generation; gross head 310 m (NEA station table). Discharge not entered (NEA table value 8.325 m3/s may be per unit).; design_discharge_m3s, unit_capacity_mw, turbine_type=nea-annual-report-fy2025-26 PDF p.187 (NEA power-station salient table): 8.325 m3/s per unit x 2 units, 32 MW / 2 units, vertical Francis; as of 2026-12-01
-- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -235,3 +222,15 @@ Kulekhani II's performance cannot be evaluated independently of Kulekhani I rese
 - [[nea-annual-report-fy2024-25|NEA Annual Report FY 2024/25]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Hydro · operating</summary>
+
+- **Project record:** NEA Annual Report FY 2024/25, pp. 13–14; NEA Annual Report FY 2025/26, p. 187; as of 2026-12-01
+- **DoED registry:** Operating record; table updated 2026-07-02; exact name match (high confidence)
+
+</details>
+
+<!-- generated:status:end -->

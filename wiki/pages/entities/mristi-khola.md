@@ -2,7 +2,7 @@
 title: Mristi Khola
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, operating, myagdi]
 images: []
@@ -13,19 +13,6 @@ page_quality: record
 # Mristi Khola
 
 42 MW · operating (DoED operating record) · on the Mristi · in Myagdi district.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Hydro · operating
-
-**Provenance**
-
-- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 53, COD 2078-03-03 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 179; Sprint 2 (2026-11-25): RoR and uniform (wet = dry) base PPA tariff NPR 5.40/kWh with 3% escalation for 10 years from CARE Ratings Nepal, Mountain Energy Nepal Ltd bank-facility ratings reaffirmed (Feb 2026); gross head, 17.01 m3/s, 2.27 km HRT, 1,655 m penstock, 3 Pelton units, surface powerhouse, concrete gravity diversion dam, 232 GWh from NWR Map (nwrmap.info, Policy Entrepreneurs Inc.) project page salient features, accessed 2026-11-25 (secondary compilation, no agency attribution) (that page's 2016 COD conflicts with DoED/NEA 2021 and is not used); 3 x 14 MW per Global Energy Monitor wiki; PLF derived; as of 2026-11-25
-- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -122,3 +109,15 @@ page_quality: record
 - [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Hydro · operating</summary>
+
+- **Project record:** DoED operating-plants register (record 53, COD 2078-03-03 BS); NEA Annual Report FY 2025/26, p. 179; CARE Ratings Nepal (Feb 2026); NWR Map salient features; Global Energy Monitor; as of 2026-11-25
+- **DoED registry:** Operating record; table updated 2026-07-02; exact name match (high confidence)
+
+</details>
+
+<!-- generated:status:end -->

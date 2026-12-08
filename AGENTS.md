@@ -4,7 +4,7 @@ Project overview for AI agents and contributors working in this repository.
 
 ## What this repo is
 
-The Nepal Energy Wiki — the first content vertical of [TransparentGov](https://transparentgov.ai/), a citizen-led civic knowledge platform. This repo is a public wiki and interactive map explorer covering Nepal's electricity system: hydropower projects, transmission corridors, storage, solar complementarity, seasonal mismatch, electricity trade, and system-level energy analysis. It includes a structured project technical-specifications database (137 projects, 49 fields) that feeds both the wiki and map from a single CSV. The live site is at [transparentgov.ai/wiki/explorer](https://transparentgov.ai/wiki/explorer/).
+The Nepal Energy Wiki — the first content vertical of [TransparentGov](https://transparentgov.ai/), a citizen-led civic knowledge platform. This repo is a public wiki and interactive map explorer covering Nepal's electricity system: hydropower projects, transmission corridors, storage, solar complementarity, seasonal mismatch, electricity trade, and system-level energy analysis. It includes a structured project technical-specifications database (137 projects, 50 fields) that feeds both the wiki and map from a single CSV. The live site is at [transparentgov.ai/wiki/explorer](https://transparentgov.ai/wiki/explorer/).
 
 ## Architecture
 
@@ -31,7 +31,7 @@ data/project_specs.csv
        └─→ report_spec_completeness.py → data-quality dashboard (per plant_class too)
 ```
 
-**Plant data blocks.** `scripts/render_plant_blocks.py` (`make plant-blocks`, `WRITE=1 SCOPE=all` to write) renders generated sections into every plant page, each inside `<!-- generated:NAME:start/end -->` markers: `status`, `owner`, `grid`, `performance`, `timeline`, `blockers`, `hazards`, and solar `specs`. Never hand-edit inside markers; fix the CSV instead. A block is skipped where a hand-written section already covers the topic with a table, or when listed in frontmatter `plant_blocks_skip: [...]`. Run it before `make wiki-index`; `make plant-blocks-check` is part of `release-check`.
+**Plant data blocks.** `scripts/render_plant_blocks.py` (`make plant-blocks`, `WRITE=1 SCOPE=all` to write) renders generated sections into every plant page, each inside `<!-- generated:NAME:start/end -->` markers: `owner`, `grid`, `performance`, `timeline`, `blockers`, `hazards`, solar `specs`, and a collapsible `status` (`Verification & Registry Record`) disclosure at EOF after `Sources`. Never hand-edit inside markers; fix the CSV instead. A block is skipped where a hand-written section already covers the topic with a table, or when listed in frontmatter `plant_blocks_skip: [...]`. Run it before `make wiki-index`; `make plant-blocks-check` is part of `release-check`.
 
 **Per-plant datasets feeding the blocks** (all carry source slug + locator + verified_on):
 
@@ -55,10 +55,11 @@ data/project_specs.csv
 | `plant_class` | Derived for every row: `hydro-operating`, `hydro-pipeline` (anything not yet operating), `storage-candidate` (storage or pumped-storage not yet operating), `storage-operating`, `umbrella` (page grouping several plants, e.g. `kulekhani-cascade`). Derived from `status` + `project_type` + page tags; `validate_repo.py` fails on a blank or invalid value. |
 | `owner_company_slug` | Slugified `developer` name (blank where `developer` names several parties). Reconciled to listed-company slugs in Phase 3. |
 | `nepse_ticker`, `grid_substation_slug`, `ppa_date`, `ppa_contract_energy_gwh`, `licence_expiry_bs`, `original_cod_year` | Empty unless sourced data exists in the repo; never guess. |
+| `curation_note` | Internal sprint, derivation, and audit notes (kept out of reader-facing wiki prose; public citations go in `source_note`). |
 
 `project_type` is a controlled enum (see schema): `RoR`, `PROR` (NEA "Peaking ROR" is normalised to this), `RoR With Pondage`, `Semi-reservoir`, `Storage`, `Storage-fed cascade`, `Pumped-storage`, `Storage / Pumped-storage`, `Storage / Multipurpose`. Leave it blank when the repo has no evidence; do not guess.
 
-**Canonical plant-page section order:** Summary → Status & Provenance → Specifications → Performance / Timeline → Blockers & Risks → Significance → Limitations & Controversies → Related → Sources. Use "Related" (not "See also"), "Significance" (not "Why It Matters") and "Blockers & Risks" (not "Active Blockers"). `validate_repo.py` fails on non-canonical or out-of-order headings on plant pages. Writing rules for plant pages: `docs/plant-page-writing-guide.md`.
+**Canonical plant-page section order:** Summary → Specifications → Performance / Timeline → Blockers & Risks → Significance → Limitations & Controversies → Related → Sources (followed by the generated `Verification & Registry Record` disclosure). Use "Related" (not "See also"), "Significance" (not "Why It Matters") and "Blockers & Risks" (not "Active Blockers"). `validate_repo.py` fails on non-canonical or out-of-order headings on plant pages. Follow the Subject-First rule in `docs/plant-page-writing-guide.md` (no fourth-wall/map-layer narration or inline changelogs).
 
 **Retired slugs:** when two pages are merged, delete the duplicate page and add `"old-slug": "canonical-slug"` to `wiki/explorer/shared/hydropower-slug-aliases.json` (for example `sanima-mai` → `mai`).
 
@@ -112,7 +113,7 @@ make serve     # or: ./wiki/explorer/serve.sh 8765
 | `scripts/build_tributary_maps.py` | Main geo-data builder (annotations, corridors, scenario layers, specs merge) |
 | `scripts/gen_wiki_stubs.py` | Wiki stub generator — reads CSV, generates sectioned spec tables |
 | `scripts/report_spec_completeness.py` | Per-project and per-field data-quality scoring |
-| `data/project_specs.csv` | Master structured specs — 137 projects, 49 columns |
+| `data/project_specs.csv` | Master structured specs — 137 projects, 50 columns |
 | `wiki/specs-schema.json` | JSON Schema with controlled enums |
 | `data/processed/maps/` | Built GeoJSON outputs |
 | `data/processed/tables/` | Derived CSVs including spec_completeness_report |

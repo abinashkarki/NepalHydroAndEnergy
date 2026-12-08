@@ -2,7 +2,7 @@
 title: Sanjen Khola
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [nea-annual-report-fy2024-25, doed-hydropower-registry, nea-annual-report-fy2025-26, kathmandupost-bhotekoshi-flood-hydropower-damage-2026]
 tags: [project, operating, rasuwa]
 images: []
@@ -15,19 +15,6 @@ page_quality: brief
 ## Summary
 
 **Sanjen Khola is a 78 MW run-of-river plant on the Sanjen river in Rasuwa that began commercial operation on 2081-10-29 BS (about 11 February 2025) and is owned by Salasungi Power Limited, a different company from the Chilime-group Sanjen Jalavidhyut.** It is the largest of three plants on the Sanjen river and has been operating for less than two years. NEA's annexes give its PPA date (2072-12-02 BS, about March 2016) and commercial operation date, but the wiki holds no generation, cost, tariff or financing figure for it, and no source states how it evacuates power. The 2026 flood register lists it as "exposed, no damage statement" as of 30 August 2026. The page is improved but not rated analysis: there is no performance or schedule-slip evidence to analyse.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Hydro · operating
-
-**Provenance**
-
-- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 160, COD 2081-10-29 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 180; project_type: wiki page text; num_units=3, unit_capacity_mw=26, turbine_type=Pelton: ANDRITZ Hydro (equipment supplier) Hydronews local-news listing for Sanjen Khola (Jan 2021, 3 x 26 MW, 952 m head not stored because gross/net is unlabelled), https://www.andritz.com/hydro-en/about-andritz-hydro/locations/kathmandu-nepal/local-news-nepal; as of 2026-12-02
-- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
 
 ### Three plants on one river
 
@@ -114,3 +101,15 @@ At 78 MW, Sanjen Khola is nearly twice the size of the Chilime-group Sanjen plan
 - [[nea-annual-report-fy2024-25]]
 - [[doed-hydropower-registry]]
 - [[kathmandupost-bhotekoshi-flood-hydropower-damage-2026]]
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Hydro · operating</summary>
+
+- **Project record:** DoED operating-plants register (record 160, COD 2081-10-29 BS); NEA Annual Report FY 2025/26, p. 180; ANDRITZ Hydronews (Jan 2021); as of 2026-12-02
+- **DoED registry:** Operating record; table updated 2026-07-02; exact name match (high confidence)
+
+</details>
+
+<!-- generated:status:end -->

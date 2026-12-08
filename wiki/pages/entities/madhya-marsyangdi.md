@@ -2,7 +2,7 @@
 title: Madhya Marsyangdi
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [nea-annual-report-fy2024-25, doed-hydropower-registry, nea-annual-report-fy2025-26, nea-annual-report-fy2019-20, nea-annual-report-fy2020-21, nea-annual-report-fy2023-24]
 tags: [project, operating, gandaki]
 images:
@@ -25,19 +25,6 @@ page_quality: analysis
 ## Summary
 
 **Madhya Marsyangdi (Middle Marsyangdi) is a 70 MW peaking run-of-river plant on the Marsyangdi river in Lamjung, owned by NEA, that has delivered more than its 398 GWh design energy in every one of the nine fiscal years on record, from 100.2% to 118.4%, and reached 451.58 GWh (113.5%) in FY 2025/26.** That record is the strongest in the wiki's fleet table and suggests the design figure is conservative for a glacier-fed river. NEA's own generation targets are higher than design (about 441-443 GWh), and the plant met 97% of target in FY 2024/25 and 101.9% in FY 2025/26. Its risks are the ordinary ones of an 18-year-old plant: overhauls, desander and spillway repairs, and a single-circuit 132 kV evacuation line.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Hydro · operating
-
-**Provenance**
-
-- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 8, COD 2065-07-16 BS; NEA FY 2025/26 Annual Report, Generation Directorate "Summary of NEA Owned Power Plants" appendix p. 178 (type, gross head, design generation, runner, year); Sprint 2 (2026-11-25): 2 x 35 MW Francis per NEA Annual Report FY 2025/26 Generation Directorate 'Middle Marsyangdi Hydropower Station - General Information' p. 14; design_discharge_m3s=nea-annual-report-fy2025-26 PDF p.187 (NEA power-station salient table): 42.4 m3/s per unit x 2 units; as of 2026-12-01
-- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
 
 ### Marsyangdi valley context
 
@@ -198,3 +185,15 @@ Its surplus does not remove the seasonal problem. The plant still produces less 
 - [[nea-annual-report-fy2020-21]]
 - [[nea-annual-report-fy2023-24]]
 - [[doed-hydropower-registry]]
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Hydro · operating</summary>
+
+- **Project record:** DoED operating-plants register (record 8, COD 2065-07-16 BS); NEA Annual Report FY 2025/26, pp. 14, 178 & 187; as of 2026-12-01
+- **DoED registry:** Operating record; table updated 2026-07-02; exact name match (high confidence)
+
+</details>
+
+<!-- generated:status:end -->

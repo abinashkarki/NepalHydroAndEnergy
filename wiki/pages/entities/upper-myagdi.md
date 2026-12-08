@@ -2,7 +2,7 @@
 title: Upper Myagdi
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [jica-ipsdp-main-report-vol2]
 tags: [project, licensed, myagdi]
 images: []
@@ -23,19 +23,6 @@ page_quality: record
 </figure>
 
 20 MW · generation licence recorded; delivery status unverified · on the Myagdi Khola · in Myagdi district.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Pre-construction · **Plant class:** Hydro · pipeline
-
-**Provenance**
-
-- Project specs: DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), generation licence rec 119 (37 MW, issued 2070-12-06 BS); legacy map/page capacity 20 MW retained, official value differs; construction not evidenced; as of 2026-12-01
-- DoED registry overlay: Generation licence; DoED table updated 2026-07-02; exact name match (high confidence). The two sources differ on status; the curated project-specs value is shown above
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -76,3 +63,15 @@ page_quality: record
 - [[jica-ipsdp-main-report-vol2|JICA IPSDP Final Report Annexes (Vol. 2)]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Pre-construction · Hydro · pipeline</summary>
+
+- **Project record:** DoED generation-licence register (snapshot 2026-07-02, record 119); as of 2026-12-01
+- **DoED registry:** Generation licence; table updated 2026-07-02; exact name match (high confidence). Curated project specs and DoED registry differ on status; curated value is shown
+
+</details>
+
+<!-- generated:status:end -->

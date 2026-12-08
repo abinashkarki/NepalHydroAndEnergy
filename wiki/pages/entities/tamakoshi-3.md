@@ -2,7 +2,7 @@
 title: Tamakoshi 3
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [moewri-ipsdp-exec-summary-2025, doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, top-capacity, survey, koshi, dolakha]
 images: []
@@ -23,18 +23,6 @@ The DoED registry lists the developer as T. Three Hydro Company Private Limited,
 The DoED registry snapshot of 2 July 2026 lists a survey licence issued on 18 Jestha 2081 BS (31 May 2024) for "Tamakoshi 3 PRoR", with a listed validity date of 17 Jestha 2083 BS (31 May 2026), which falls before the snapshot date. Whether the licence was renewed, extended or left to lapse is not shown, so the current legal status is unconfirmed ([[doed-hydropower-registry]]).
 
 The IPSDP milestone ladder groups Tamakoshi 3 in the 2036-2040 window ([[moewri-ipsdp-exec-summary-2025]]). No construction start is confirmed in the wiki evidence set.
-
-<!-- generated:status:start -->
-
-### Data (generated)
-
-**Status:** Survey / study · **Plant class:** Hydro · pipeline
-
-**Provenance**
-
-- Project specs: DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), survey licence rec 1271 (Tamakoshi 3 PRoR, 650 MW, issued 2081-02-18 BS); PROR from the registry project name; developer name follows the DoED registry (T. Three Hydro Company Private Limited); the older map snapshot and earlier wiki pages named TBI Holding Co. Ltd., and no source documents the link between the two; as of 2026-12-02
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -98,3 +86,14 @@ It also bears on basin concentration. Dolakha and the Tama Koshi corridor alread
 - [[moewri-ipsdp-exec-summary-2025]]
 - [[doed-hydropower-registry]]
 - [[nea-annual-report-fy2025-26]]
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Survey / study · Hydro · pipeline</summary>
+
+- **Project record:** DoED survey-licence register (snapshot 2026-07-02, record 1271); as of 2026-12-02
+
+</details>
+
+<!-- generated:status:end -->

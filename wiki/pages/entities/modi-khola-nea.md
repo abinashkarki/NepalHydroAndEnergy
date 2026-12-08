@@ -2,7 +2,7 @@
 title: Modi Khola (NEA)
 type: entity
 created: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [nea-annual-report-fy2025-26, doed-hydropower-registry]
 tags: [project, operating, gandaki, parbat, ror, nea-owned]
 images: []
@@ -15,19 +15,6 @@ page_quality: brief
 ## Summary
 
 Modi Khola is a 14.8 MW NEA-owned run-of-river plant on the Modi Khola in the Parbat/Kaski area, commissioned in 2000 with two 7.4 MW Francis units and a 91 GWh annual design generation (nea-annual-report-fy2025-26 PDF p.30).
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Hydro · operating
-
-**Provenance**
-
-- Project specs: NEA-owned Modi Khola plant at Parbat/Kaski; distinct from the private Lower Modi Khola (lower-modi-khola) and Upper Modi A projects. num_units=2, unit_capacity_mw=7.4, turbine_type=Francis, annual_design_energy_gwh=91, commissioned 2000 AD: nea-annual-report-fy2025-26 PDF p.30 (p.187 table also prints 91.0 GWh); design_discharge_m3s=12.5 m3/s per unit x 2 units = 25: nea-annual-report-fy2025-26 PDF p.187 (Summary of NEA Owned Power Plants); gross_head_m left blank: only a net head (66.96 m) is printed; licence validity and COD 2057-08-16 BS: doed-hydropower-registry (snapshot 2026-07-02); as of 2026-12-02
-- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -144,3 +131,15 @@ FY 2082/83 generation was 75.41 GWh, 82.9 percent of design. Not to be confused 
 - [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Hydro · operating</summary>
+
+- **Project record:** NEA Annual Report FY 2025/26, pp. 30 & 187; DoED operating-plants register (snapshot 2026-07-02); as of 2026-12-02
+- **DoED registry:** Operating record; table updated 2026-07-02; exact name match (high confidence)
+
+</details>
+
+<!-- generated:status:end -->

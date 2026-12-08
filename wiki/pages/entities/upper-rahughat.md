@@ -2,7 +2,7 @@
 title: Upper Rahughat
 type: entity
 created: 2026-11-24
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, operating, gandaki, myagdi]
 images: []
@@ -13,18 +13,6 @@ page_quality: record
 # Upper Rahughat
 
 48.5 MW · operating (DoED operating record) · on the Rahughat · in Myagdi district.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Hydro · operating
-
-**Provenance**
-
-- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 253, COD 2082-07-07 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 181; project_type=RoR per GEM wiki Upper_Rahughat_hydroelectric_plant (run-of-river); Republica "Upper Rahughat construction reaches final stage" (checked 2026-12-01); as of 2026-12-01
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -82,3 +70,14 @@ page_quality: record
 - [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Hydro · operating</summary>
+
+- **Project record:** DoED operating-plants register (record 253, COD 2082-07-07 BS); NEA Annual Report FY 2025/26, p. 181; Global Energy Monitor; MyRepublica; as of 2026-12-01
+
+</details>
+
+<!-- generated:status:end -->

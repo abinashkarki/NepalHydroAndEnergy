@@ -28,8 +28,6 @@ Agricultural energy use in Nepal — small in total volume, but strategically ce
 - **Diesel displacement calculation is stylized:** Assumes full electrification of all diesel pumps; actual electrification is constrained by grid extension, capital cost, and reliability.
 - **Single-year snapshot:** FY 2079/80 data; agricultural energy mix may shift as electrification and mechanization advance.
 
-Agricultural energy use in Nepal — small in total volume, but strategically central to food security, diesel displacement, and rural electrification outcomes. Agriculture employs ~60% of the workforce but accounts for only 0.95% of final energy — because most farm work is manual and most farm energy is human and animal labour, not fuel.
-
 ## Headline Numbers (FY 2079/80, WECS)
 
 | Metric | Value |

@@ -710,14 +710,6 @@ def render_stub(slug: str, entry: dict, specs_lookup: dict[str, dict[str, str]] 
         "",
     ]
 
-    if entry["source_notes"]:
-        notes = sorted({str(n).strip() for n in entry["source_notes"] if n})
-        if notes:
-            fm_lines += ["## Registry note", ""]
-            for n in notes:
-                fm_lines.append(f"- {n}")
-            fm_lines.append("")
-
     if sa_ordered:
         fm_lines += ["## Related", ""]
         for s in sa_ordered:

@@ -2,7 +2,7 @@
 title: Ankhu Khola
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [sector-financial-analysis-triple-authority-2026]
 tags: [project, under-construction, rights-issue, bailout-pattern]
 images: []
@@ -17,19 +17,6 @@ Ankhu Khola Jalvidhyut Company Limited (AKJCL) is a 42.9 MW run-of-river hydropo
 ## Summary
 
 **Ankhu Khola is a 42.9 MW under-construction run-of-river hydropower project used here as a capital-market case study.** The page focuses on the project's rights-share issuance and debt-repayment pattern alongside its registry specifications.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Under construction · **Plant class:** Hydro · pipeline
-
-**Provenance**
-
-- Project specs: DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), generation licence rec 184 (holder listed as Ankhu Hydropower Pvt. Ltd; 42.9 MW); company name, construction status and rights-issue history from page sector-financial-analysis-triple-authority-2026; as of 2026-12-01
-- DoED registry overlay: Generation licence; DoED table updated 2026-07-02; exact name match (high confidence). The two sources differ on status; the curated project-specs value is shown above
-
-<!-- generated:status:end -->
 
 ## The Bailout Pattern
 
@@ -97,3 +84,15 @@ The page is strongest on the rights-share and debt-repayment pattern documented 
 ## Sources
 
 - [[sector-financial-analysis-triple-authority-2026]]
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Under construction · Hydro · pipeline</summary>
+
+- **Project record:** DoED generation-licence register (snapshot 2026-07-02, record 184); corporate and rights-issue filings; as of 2026-12-01
+- **DoED registry:** Generation licence; table updated 2026-07-02; exact name match (high confidence). Curated project specs and DoED registry differ on status; curated value is shown
+
+</details>
+
+<!-- generated:status:end -->

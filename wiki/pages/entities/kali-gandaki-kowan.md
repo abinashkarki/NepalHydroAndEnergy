@@ -2,7 +2,7 @@
 title: Kali Gandaki Kowan
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [kali-gandaki-a-adb-evaluation, doed-hydropower-registry]
 tags: [project, licensed, gandaki]
 images: ['- src: kali-gandaki-kowan/ipsdpv2-p263-img00.png']
@@ -19,19 +19,6 @@ page_quality: brief
 ## Status & Provenance
 
 DoED lists the generation licence as issued on 31 Shrawan 2073 BS (15 August 2016), with a listed validity to 30 Shrawan 2103 BS. A separate NEA survey application for 403.7 MW (record 1487) is recorded as cancelled ([[doed-hydropower-registry]]). A licence that is about ten years old with no evidence of financial close or construction is the most important fact on the page, but the registry does not say why; delays, extensions or a stalled developer are all possible and unconfirmed.
-
-<!-- generated:status:start -->
-
-### Data (generated)
-
-**Status:** Pre-construction · **Plant class:** Hydro · pipeline
-
-**Provenance**
-
-- Project specs: DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), generation licence rec 167 (Kaligandaki Koban, 400 MW, issued 2073-04-31 BS); NEA 403.7 MW survey application rec 1487 cancelled; the page tag under-construction is not supported by a primary source, so status is set to pre-construction; as of 2026-12-01
-- DoED registry overlay: Generation licence; DoED table updated 2026-07-02; alias name match (high confidence). The two sources differ on status; the curated project-specs value is shown above
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -88,3 +75,15 @@ The page is strongest on basin context and licence identity. It does not verify 
 
 - [[kali-gandaki-a-adb-evaluation]]
 - [[doed-hydropower-registry]]
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Pre-construction · Hydro · pipeline</summary>
+
+- **Project record:** DoED generation-licence register (snapshot 2026-07-02, record 167); as of 2026-12-01
+- **DoED registry:** Generation licence; table updated 2026-07-02; alias name match (high confidence). Curated project specs and DoED registry differ on status; curated value is shown
+
+</details>
+
+<!-- generated:status:end -->

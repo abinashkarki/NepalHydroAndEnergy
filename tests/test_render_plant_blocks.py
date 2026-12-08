@@ -191,7 +191,7 @@ class BlockGoldenTests(unittest.TestCase):
         d.hazard_events["other"] = [{"event_id": "h2", "event_date": "2026-08-26",
                                      "affected_asset_name": "Corridor (see data/flood_2026_08_impact_register.csv)"}]
         out = rpb.render_status(ctx_for(d, status="out-of-service"))
-        self.assertIn("**Status:** Out of service", out)
+        self.assertIn("Verification &amp; Registry Record — Out of service", out)
         self.assertIn("Out of service since 2026-08-26", out)
         self.assertIn("Headworks buried.", out)
         self.assertIn("Latest source dated 2026-08-30", out)
@@ -200,7 +200,7 @@ class BlockGoldenTests(unittest.TestCase):
         d = self.data
         d.flood = {}
         out = rpb.render_status(ctx_for(d, status="out-of-service"))
-        self.assertIn("**Status:** Out of service", out)
+        self.assertIn("Verification &amp; Registry Record — Out of service", out)
         self.assertIn("reason and date not recorded", out)
 
     def test_out_of_service_classification(self) -> None:
@@ -370,16 +370,18 @@ class PageSurgeryTests(unittest.TestCase):
     def test_canonical_placement(self) -> None:
         new, _ = rpb.process_page(PAGE, SLUG, self.data)
         order = [m.group(1) for m in rpb.MARKER_ANY_RE.finditer(new)]
-        self.assertEqual(order, ["status", "specs", "owner", "performance", "timeline", "blockers", "hazards", "sources"])
+        self.assertEqual(order, ["specs", "owner", "performance", "timeline", "blockers", "hazards", "sources", "status"])
         heads = re.findall(r"^## (.+)$", new, re.MULTILINE)
-        self.assertEqual(heads, ["Summary", "Status & Provenance", "Specifications", "Performance / Timeline",
+        self.assertEqual(heads, ["Summary", "Specifications", "Performance / Timeline",
                                  "Blockers & Risks", "Significance", "Related", "Sources"])
 
     def test_sources_block_moves_to_end(self) -> None:
         moved = PAGE.replace("## Related\n\n- [[other-plant]]\n\n", "") + "\n## Related\n\n- [[other-plant]]\n"
         new, actions = rpb.process_page(moved, SLUG, self.data)
         self.assertEqual(actions.get("sources"), "moved")
-        self.assertTrue(new.rstrip().endswith(rpb.marker_end("sources")))
+        self.assertTrue(new.rstrip().endswith(rpb.marker_end("status")))
+        self.assertLess(new.index(rpb.marker_end("sources")), new.index(rpb.marker_start("status")))
+        self.assertGreater(new.index(rpb.marker_start("sources")), new.index("## Related"))
 
     def test_block_with_no_data_is_not_inserted_and_stale_block_removed(self) -> None:
         new, _ = rpb.process_page(PAGE, SLUG, self.data)
@@ -396,7 +398,7 @@ class PageSurgeryTests(unittest.TestCase):
         new, _ = rpb.process_page(page, SLUG, self.data)
         self.assertEqual(len(re.findall(r"^## Blockers & Risks$", new, re.MULTILINE)), 1)
         # No table in the hand section: the generated block nests inside it as an H3.
-        self.assertIn("### Data (generated)", new)
+        self.assertIn("### Tracked Blockers", new)
         self.assertLess(new.index("Hand blockers."), new.index(rpb.marker_start("blockers")))
         self.assertLess(new.index(rpb.marker_start("hazards")), new.index("## Significance"))
         self.assertGreater(new.index(rpb.marker_start("hazards")), new.index(rpb.marker_end("blockers")))
@@ -433,8 +435,8 @@ class PageSurgeryTests(unittest.TestCase):
         page = PAGE.replace("## Significance", "## Performance / Timeline\n\nHand prose only.\n\n## Significance")
         new, _ = rpb.process_page(page, SLUG, self.data)
         self.assertEqual(len(re.findall(r"^## Performance / Timeline$", new, re.MULTILINE)), 1)
-        self.assertIn("### Performance data (generated)", new)
-        self.assertIn("### Timeline data (generated)", new)
+        self.assertIn("### Generation Record", new)
+        self.assertIn("### Key Dates", new)
         self.assertLess(new.index(rpb.marker_start("performance")), new.index(rpb.marker_start("timeline")))
         self.assertGreater(new.index(rpb.marker_start("performance")), new.index("Hand prose only."))
         again, _ = rpb.process_page(new, SLUG, self.data)
@@ -468,7 +470,8 @@ Registry-backed project.
         self.assertIn(rpb.marker_start("specs"), new)
         self.assertNotIn("| **Capacity** |", new)
         self.assertIn("- [[nea-solar]]", new)
-        self.assertTrue(new.rstrip().endswith(rpb.marker_end("sources")))
+        self.assertTrue(new.rstrip().endswith(rpb.marker_end("status")))
+        self.assertLess(new.index(rpb.marker_end("sources")), new.index(rpb.marker_start("status")))
         again, _ = rpb.process_page(new, "demo-solar", self.data)
         self.assertEqual(new, again)
 
@@ -492,7 +495,7 @@ generator: manual
 """
         new, _ = rpb.process_page(manual, "demo-solar", self.data)
         self.assertIn("| **Inverters** | String inverters |", new)
-        self.assertIn("### Registry specifications (generated)", new)
+        self.assertIn("### Registry Specifications", new)
         self.assertLess(new.index("Inverters"), new.index(rpb.marker_start("specs")))
 
     def test_updated_stamp_only_with_change(self) -> None:

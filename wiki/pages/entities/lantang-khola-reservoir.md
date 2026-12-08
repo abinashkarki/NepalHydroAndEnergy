@@ -2,7 +2,7 @@
 title: Lantang Khola Reservoir Hydropower Project
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: []
 tags: [project, survey, rasuwa]
 images: []
@@ -13,18 +13,6 @@ page_quality: record
 # Lantang Khola Reservoir Hydropower Project
 
 310 MW · survey / study · on the Langtang · in Rasuwa district.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Cancelled · **Plant class:** Storage · candidate
-
-**Provenance**
-
-- Project specs: DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), Lantang Khola Reservior generation application 310 MW listed as cancelled (GoN reserved); reservoir type from the project name only; as of 2026-12-01
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -60,3 +48,14 @@ page_quality: record
 _No primary sources have been linked yet._
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Cancelled · Storage · candidate</summary>
+
+- **Project record:** DoED hydropower registry (snapshot 2026-07-02); as of 2026-12-01
+
+</details>
+
+<!-- generated:status:end -->

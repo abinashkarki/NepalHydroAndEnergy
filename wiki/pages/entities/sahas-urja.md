@@ -2,7 +2,7 @@
 title: Sahas Urja — Solu Khola (Dudh Koshi) Hydroelectric Project
 type: entity
 created: 2026-05-02
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [listed-hydropower-promised-vs-delivered, icra-nepal-surveillance-a996-b119, sahas-urja-progress-report-w010, clickmandu-financial-reporting, himalayan-capital-analysis, sahas-urja-benchmark-icra-2026, sahas-urja-disclosures, icra-nepal-hydropower-ratings-2026, sebon-hydropower-offering-records, nea-annual-report-fy2025-26]
 tags: [project, operating, private-IPP, solukhumbu, koshi]
 generator: manual
@@ -14,19 +14,6 @@ page_quality: analysis
 ## Summary
 
 **Sahas Urja is an 86 MW run-of-river plant on the Solu Khola in Solukhumbu that generated about 89% of its contracted 520.2 GWh in FY 2081/82 (2024/25), up from about 87% the year before, and was upgraded by ICRA Nepal to issuer rating BBB in April 2026.** It is the wiki's main example of a private plant on the standard NPR 4.80/8.40 per kWh tariff that is financially sound, with net profit of NPR 1.36 billion in FY 2082/83 (unaudited). The evidence also shows two limits to the "success story": the plant cost roughly NPR 172-175 million per MW against NPR 137.9 million per MW in its prospectus, and it has delivered below its contracted energy in both years for which a figure exists. Its profit growth in the latest year came from lower finance costs and a modest revenue rise, not from higher output.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Hydro · operating
-
-**Provenance**
-
-- Project specs: Sahas Urja progress reports; gross_head_m, num_units, turbine_type=power-technology.com Solu Khola profile (613 m gross head; 3 Voith Pelton units); headrace_tunnel_km=Nepal press (4,679 m tunnel, nepalnews/Himalayan Times); unit capacity not entered because sources disagree (30.32 MW x 3 vs 86 MW plant); as of 2026-12-01
-- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
 
 ### Promoters and institutional connections
 
@@ -214,3 +201,15 @@ See [[ppa-pricing]] for the full rate comparison table and [[nea-triple-authorit
 - [[himalayan-capital-analysis|"Himalayan Capital — Sahas Urja Analysis"]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Hydro · operating</summary>
+
+- **Project record:** Sahas Urja progress reports; Power Technology Solu Khola profile; Nepalnews / The Himalayan Times; as of 2026-12-01
+- **DoED registry:** Operating record; table updated 2026-07-02; exact name match (high confidence)
+
+</details>
+
+<!-- generated:status:end -->

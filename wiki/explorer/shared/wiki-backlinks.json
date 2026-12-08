@@ -1,7 +1,7 @@
 {
   "generated": "auto",
   "total_targets": 432,
-  "total_refs": 3983,
+  "total_refs": 3989,
   "backlinks": {
     "buildability": [
       {
@@ -1769,7 +1769,7 @@
         "slug": "data-nepal-peak-load-curve-fy2024-25",
         "title": "Nepal Peak Load Curve FY 2024/25",
         "category": "data",
-        "context": "underlying PDF is the nea-annual-report-fy2024-25 source page.",
+        "context": "…report is included inline below. The underlying PDF is the nea-annual-report-fy2024-25 source page.",
         "target_exists": true
       },
       {
@@ -4257,6 +4257,13 @@
         "title": "Upper Balephi A",
         "category": "entities",
         "context": "NEA Annual Report FY 2025/26",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-bhotekoshi",
+        "title": "Upper Bhotekoshi",
+        "category": "entities",
+        "context": "…s operating-IPP table lists it directly after khimti-i (nea-annual-report-fy2025-26, doed-hydropower-registry).",
         "target_exists": true
       },
       {
@@ -8083,7 +8090,7 @@
         "slug": "betan-karnali",
         "title": "Betan Karnali HP",
         "category": "entities",
-        "context": "…alue, institutional Nepali financing, and dependency on how upper-karnali is finally resolved upstream.",
+        "context": "…rta Hydropower Company Ltd., sitting directly downstream of upper-karnali.",
         "target_exists": true
       },
       {
@@ -10802,6 +10809,13 @@
         "target_exists": true
       },
       {
+        "slug": "upper-bhotekoshi",
+        "title": "Upper Bhotekoshi",
+        "category": "entities",
+        "context": "…nct from the Rasuwa Bhote Koshi (Trishuli tributary) in the gandaki-basin to the west, which suffered severe flood damage in July 202…",
+        "target_exists": true
+      },
+      {
         "slug": "upper-budhigandaki",
         "title": "Upper Budhigandaki HEP",
         "category": "entities",
@@ -11199,7 +11213,7 @@
         "slug": "upper-bhotekoshi",
         "title": "Upper Bhotekoshi",
         "category": "entities",
-        "context": "run-of-river-hydropower",
+        "context": "…s seasonal river flows rather than stored reservoir volume (run-of-river-hydropower).",
         "target_exists": true
       },
       {
@@ -11650,6 +11664,13 @@
         "target_exists": true
       },
       {
+        "slug": "upper-bhotekoshi",
+        "title": "Upper Bhotekoshi",
+        "category": "entities",
+        "context": "…26; the Sindhupalchok river was not part of the 2026 flood (bhotekoshi-trishuli-flood-2026).",
+        "target_exists": true
+      },
+      {
         "slug": "upper-trishuli-3a",
         "title": "Upper Trishuli 3A",
         "category": "entities",
@@ -11820,7 +11841,7 @@
         "slug": "chilime",
         "title": "Chilime",
         "category": "entities",
-        "context": "…14); no restoration reported in the sources cited. Sources: kathmandupost-bhotekoshi-flood-hydropower-damage-2026, kathmandupost-bhotekoshi-flood-tunnel-rescues-2026",
+        "context": "…hilime shares fell 10.12 percent on NEPSE on 26 August. See kathmandupost-bhotekoshi-flood-hydropower-damage-2026, kathmandupost-bhotekoshi-flood-tunnel-rescues-2026 and…",
         "target_exists": true
       },
       {
@@ -11848,7 +11869,7 @@
         "slug": "rasuwagadhi",
         "title": "Rasuwagadhi",
         "category": "entities",
-        "context": "…14); no restoration reported in the sources cited. Sources: kathmandupost-bhotekoshi-flood-hydropower-damage-2026, kathmandupost-bhotekoshi-flood-tunnel-rescues-2026",
+        "context": "…aid the plant was completely washed away on 26 August 2026 (kathmandupost-bhotekoshi-flood-hydropower-damage-2026). The NEA FY 2025/26 annual report, published on 18 August…",
         "target_exists": true
       },
       {
@@ -17494,6 +17515,13 @@
         "target_exists": true
       },
       {
+        "slug": "upper-bhotekoshi",
+        "title": "Upper Bhotekoshi",
+        "category": "entities",
+        "context": "…rectly after khimti-i (nea-annual-report-fy2025-26, doed-hydropower-registry).",
+        "target_exists": true
+      },
+      {
         "slug": "upper-chaku-a",
         "title": "Upper Chaku A",
         "category": "entities",
@@ -18132,7 +18160,7 @@
         "slug": "betan-karnali",
         "title": "Betan Karnali HP",
         "category": "entities",
-        "context": "…licence / investment-approval project. It is pinned in the data-layer-priority-watchlist and data-layer-top-10-capacity-projects because it sits…",
+        "context": "data-layer-priority-watchlist",
         "target_exists": true
       },
       {
@@ -18146,21 +18174,14 @@
         "slug": "phukot-karnali",
         "title": "Phukot Karnali",
         "category": "entities",
-        "context": "…y Vidhyut Utpadan Company Limited. It is pinned in both the data-layer-priority-watchlist and data-layer-top-10-capacity-projects because it is o…",
-        "target_exists": true
-      },
-      {
-        "slug": "upper-bhotekoshi",
-        "title": "Upper Bhotekoshi",
-        "category": "entities",
-        "context": "…ct on the Bhote Koshi in Sindhupalchok. It is pinned in the data-layer-priority-watchlist not because it is large, but because it is a useful reality…",
+        "context": "data-layer-priority-watchlist",
         "target_exists": true
       },
       {
         "slug": "upper-trishuli-1",
         "title": "Upper Trishuli-1",
         "category": "entities",
-        "context": "…tage project on the Trishuli in Rasuwa. It is pinned in the data-layer-priority-watchlist because it sits in the central-north Trishuli corridor, whe…",
+        "context": "data-layer-priority-watchlist",
         "target_exists": true
       },
       {
@@ -18380,35 +18401,35 @@
         "slug": "bel-chautara-solar",
         "title": "Bel Chautara Solar Farm Project",
         "category": "entities",
-        "context": "…oED Power Plants :: Solar table, updated Jan 9 2026; source doed-solar-power-plants-table; as of 2026-01-09; confidence high",
+        "context": "| Source | doed-solar-power-plants-table |",
         "target_exists": true
       },
       {
         "slug": "bishnu-priya-nawalparasi",
         "title": "Bishnu Priya Solar Farm (Surya Power, ~1 MWp)",
         "category": "entities",
-        "context": "…oED Power Plants :: Solar table, updated Jan 9 2026; source doed-solar-power-plants-table; as of 2026-01-09; confidence high",
+        "context": "| Source | doed-solar-power-plants-table |",
         "target_exists": true
       },
       {
         "slug": "butwal-solar-ridi-8-5mwp",
         "title": "Butwal Solar (Ridi Hydropower Development, 8.5 MWp)",
         "category": "entities",
-        "context": "…oED Power Plants :: Solar table, updated Jan 9 2026; source doed-solar-power-plants-table; as of 2026-01-09; confidence high",
+        "context": "| Source | doed-solar-power-plants-table |",
         "target_exists": true
       },
       {
         "slug": "chandranigahpur-solar",
         "title": "Chandranigahpur Solar Project",
         "category": "entities",
-        "context": "…oED Power Plants :: Solar table, updated Jan 9 2026; source doed-solar-power-plants-table; as of 2026-01-09; confidence high",
+        "context": "| Source | doed-solar-power-plants-table |",
         "target_exists": true
       },
       {
         "slug": "ddb-saurya",
         "title": "DDB Saurya Vidyut Aayojana",
         "category": "entities",
-        "context": "…oED Power Plants :: Solar table, updated Jan 9 2026; source doed-solar-power-plants-table; as of 2026-01-09; confidence high",
+        "context": "| Source | doed-solar-power-plants-table |",
         "target_exists": true
       },
       {
@@ -18422,105 +18443,105 @@
         "slug": "dharamnagar-solar",
         "title": "Dharamnagar Solar Farm Project",
         "category": "entities",
-        "context": "…oED Power Plants :: Solar table, updated Jan 9 2026; source doed-solar-power-plants-table; as of 2026-01-09; confidence high",
+        "context": "| Source | doed-solar-power-plants-table |",
         "target_exists": true
       },
       {
         "slug": "dharamnagar-solar-ii",
         "title": "Dharamnagar Solar Farm Project - II Kapilbastu",
         "category": "entities",
-        "context": "…oED Power Plants :: Solar table, updated Jan 9 2026; source doed-solar-power-plants-table; as of 2026-01-09; confidence high",
+        "context": "| Source | doed-solar-power-plants-table |",
         "target_exists": true
       },
       {
         "slug": "shivasatakshi-jhapa",
         "title": "Grid Connected Solar Project, Shivasatakshi Jhapa",
         "category": "entities",
-        "context": "…oED Power Plants :: Solar table, updated Jan 9 2026; source doed-solar-power-plants-table; as of 2026-01-09; confidence high",
+        "context": "| Source | doed-solar-power-plants-table |",
         "target_exists": true
       },
       {
         "slug": "ramgram-solar",
         "title": "Grid Connected Solar PV Project, Ramgram",
         "category": "entities",
-        "context": "…oED Power Plants :: Solar table, updated Jan 9 2026; source doed-solar-power-plants-table; as of 2026-01-09; confidence high",
+        "context": "| Source | doed-solar-power-plants-table |",
         "target_exists": true
       },
       {
         "slug": "dhalkebar-solar-3mw",
         "title": "Grid-Connected Solar Power Project, Dhalkebar 33 kV S/S",
         "category": "entities",
-        "context": "…oED Power Plants :: Solar table, updated Jan 9 2026; source doed-solar-power-plants-table; as of 2026-01-09; confidence high",
+        "context": "| Source | doed-solar-power-plants-table |",
         "target_exists": true
       },
       {
         "slug": "jira-bhawani-sedawa",
         "title": "Jira Bhawani Sedawa PV Project",
         "category": "entities",
-        "context": "…oED Power Plants :: Solar table, updated Jan 9 2026; source doed-solar-power-plants-table; as of 2026-01-09; confidence high",
+        "context": "| Source | doed-solar-power-plants-table |",
         "target_exists": true
       },
       {
         "slug": "mithila-solar-dhanusha-10mwp",
         "title": "Mithila Solar PV Electric Project (Eco Power, 10 MWp)",
         "category": "entities",
-        "context": "…oED Power Plants :: Solar table, updated Jan 9 2026; source doed-solar-power-plants-table; as of 2026-01-09; confidence high",
+        "context": "| Source | doed-solar-power-plants-table |",
         "target_exists": true
       },
       {
         "slug": "solar-energy-lalitpur",
         "title": "Solar Energy",
         "category": "entities",
-        "context": "…oED Power Plants :: Solar table, updated Jan 9 2026; source doed-solar-power-plants-table; as of 2026-01-09; confidence low",
+        "context": "| Source | doed-solar-power-plants-table |",
         "target_exists": true
       },
       {
         "slug": "dhalkebar-solar-1mw",
         "title": "Solar Power Project, Dhalkebar 11 kV S/S",
         "category": "entities",
-        "context": "…oED Power Plants :: Solar table, updated Jan 9 2026; source doed-solar-power-plants-table; as of 2026-01-09; confidence high",
+        "context": "| Source | doed-solar-power-plants-table |",
         "target_exists": true
       },
       {
         "slug": "simara-solar",
         "title": "Solar Power Project, Simara 11 kV S/S",
         "category": "entities",
-        "context": "…oED Power Plants :: Solar table, updated Jan 9 2026; source doed-solar-power-plants-table; as of 2026-01-09; confidence high",
+        "context": "| Source | doed-solar-power-plants-table |",
         "target_exists": true
       },
       {
         "slug": "pratappur-solar",
         "title": "Solar PV Pratappur",
         "category": "entities",
-        "context": "…oED Power Plants :: Solar table, updated Jan 9 2026; source doed-solar-power-plants-table; as of 2026-01-09; confidence high",
+        "context": "| Source | doed-solar-power-plants-table |",
         "target_exists": true
       },
       {
         "slug": "banke-block-2",
         "title": "Solar PV Project Banke, block-2",
         "category": "entities",
-        "context": "…oED Power Plants :: Solar table, updated Jan 9 2026; source doed-solar-power-plants-table; as of 2026-01-09; confidence high",
+        "context": "| Source | doed-solar-power-plants-table |",
         "target_exists": true
       },
       {
         "slug": "raniyapur-block-1",
         "title": "Solar PV Project, Raniyapur, Block 1",
         "category": "entities",
-        "context": "…oED Power Plants :: Solar table, updated Jan 9 2026; source doed-solar-power-plants-table; as of 2026-01-09; confidence high",
+        "context": "| Source | doed-solar-power-plants-table |",
         "target_exists": true
       },
       {
         "slug": "som-radha-krishna",
         "title": "Som Radha Krishna Solar Farm Project",
         "category": "entities",
-        "context": "…oED Power Plants :: Solar table, updated Jan 9 2026; source doed-solar-power-plants-table; as of 2026-01-09; confidence high",
+        "context": "| Source | doed-solar-power-plants-table |",
         "target_exists": true
       },
       {
         "slug": "morang-utility-solar",
         "title": "Utility Scale Solar PV, Grid Connected Solar Project, Morang",
         "category": "entities",
-        "context": "…oED Power Plants :: Solar table, updated Jan 9 2026; source doed-solar-power-plants-table; as of 2026-01-09; confidence high",
+        "context": "| Source | doed-solar-power-plants-table |",
         "target_exists": true
       }
     ],
@@ -18538,7 +18559,7 @@
         "slug": "betan-karnali",
         "title": "Betan Karnali HP",
         "category": "entities",
-        "context": "…. It is pinned in the data-layer-priority-watchlist and data-layer-top-10-capacity-projects because it sits directly in the Karnali buildout story: lar…",
+        "context": "data-layer-top-10-capacity-projects",
         "target_exists": true
       },
       {
@@ -18559,7 +18580,7 @@
         "slug": "phukot-karnali",
         "title": "Phukot Karnali",
         "category": "entities",
-        "context": "…is pinned in both the data-layer-priority-watchlist and data-layer-top-10-capacity-projects because it is one of the few large Karnali projects with a…",
+        "context": "data-layer-top-10-capacity-projects",
         "target_exists": true
       },
       {
@@ -18573,7 +18594,7 @@
         "slug": "uttarganga-storage",
         "title": "Uttarganga Storage Hydropower Project",
         "category": "entities",
-        "context": "…wer project in Baglung promoted by NEA. It is pinned in the data-layer-top-10-capacity-projects layer because it is the fourth-largest capacity marker in t…",
+        "context": "data-layer-top-10-capacity-projects",
         "target_exists": true
       },
       {
@@ -19272,7 +19293,7 @@
         "slug": "khungri-solar-hybrid-50mw",
         "title": "Khungri Solar Award (50 MW, Rolpa)",
         "category": "entities",
-        "context": "…d Solar Projects, Nov 11 2024 corrected Nov 12 2024; source nea-solar-loi-2024; as of 2024-11-12; confidence low-medium",
+        "context": "| Source | nea-solar-loi-2024 |",
         "target_exists": true
       },
       {
@@ -20178,6 +20199,13 @@
         "title": "Trishuli Galchhi",
         "category": "entities",
         "context": "projects — including upper-trishuli-3a (60 MW), upper-trishuli-3b (37 MW),",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-trishuli-3b",
+        "title": "Upper Trishuli 3B",
+        "category": "entities",
+        "context": "…i Jal Vidyut Company Limited.** Unlike the wholly NEA-owned upper-trishuli-3a (60 MW) upstream, it uses a subsidiary corporate model with…",
         "target_exists": true
       },
       {
@@ -22428,19 +22456,28 @@
         "target_exists": true
       }
     ],
+    "budhi-gandaki-prok-khola": [
+      {
+        "slug": "chilime",
+        "title": "Chilime",
+        "category": "entities",
+        "context": "budhi-gandaki-prok-khola — 420 MW, pre-construction",
+        "target_exists": true
+      }
+    ],
     "kathmandupost-bhotekoshi-flood-tunnel-rescues-2026": [
       {
         "slug": "chilime",
         "title": "Chilime",
         "category": "entities",
-        "context": "…kathmandupost-bhotekoshi-flood-hydropower-damage-2026, kathmandupost-bhotekoshi-flood-tunnel-rescues-2026",
+        "context": "…kathmandupost-bhotekoshi-flood-hydropower-damage-2026, kathmandupost-bhotekoshi-flood-tunnel-rescues-2026 and bhotekoshi-trishuli-flood-2026.",
         "target_exists": true
       },
       {
         "slug": "rasuwagadhi",
         "title": "Rasuwagadhi",
         "category": "entities",
-        "context": "…kathmandupost-bhotekoshi-flood-hydropower-damage-2026, kathmandupost-bhotekoshi-flood-tunnel-rescues-2026",
+        "context": "…kathmandupost-bhotekoshi-flood-hydropower-damage-2026, kathmandupost-bhotekoshi-flood-tunnel-rescues-2026 and the event page bhotekoshi-trishuli-flood-2026.",
         "target_exists": true
       },
       {
@@ -22469,15 +22506,6 @@
         "title": "Bhotekoshi–Trishuli Flood 2026",
         "category": "syntheses",
         "context": "kathmandupost-bhotekoshi-flood-tunnel-rescues-2026",
-        "target_exists": true
-      }
-    ],
-    "budhi-gandaki-prok-khola": [
-      {
-        "slug": "chilime",
-        "title": "Chilime",
-        "category": "entities",
-        "context": "budhi-gandaki-prok-khola — 420 MW, pre-construction",
         "target_exists": true
       }
     ],
@@ -23839,6 +23867,13 @@
         "title": "Khimti–Dhalkebar 220 kV Hydropower Corridor",
         "category": "entities",
         "context": "…e original \"IPP-to-grid\" line in Nepal. Built to evacuate **khimti-i** —",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-bhotekoshi",
+        "title": "Upper Bhotekoshi",
+        "category": "entities",
+        "context": "…0-11 BS). NEA's operating-IPP table lists it directly after khimti-i (nea-annual-report-fy2025-26, [[doed-hydropower-registr…",
         "target_exists": true
       },
       {
@@ -25437,7 +25472,7 @@
         "slug": "super-madi",
         "title": "Super Madi",
         "category": "entities",
-        "context": "…E registry — distinct from \"Upper\". On the same Madi Khola, upper-madi (25 MW) is an upstream operating plant, while Super Madi (4…",
+        "context": "…aski district, Gandaki Province, distinct from the upstream upper-madi plant.** While earlier descriptions treated it as under con…",
         "target_exists": true
       }
     ],
@@ -25618,6 +25653,13 @@
         "title": "Trishuli Cascade",
         "category": "entities",
         "context": "…sin]]). The adjacent Bhote Koshi corridor (rasuwagadhi, madhya-bhotekoshi, upper-bhotekoshi) shares transmission infrastructure a…",
+        "target_exists": true
+      },
+      {
+        "slug": "upper-bhotekoshi",
+        "title": "Upper Bhotekoshi",
+        "category": "entities",
+        "context": "…[koshi-basin]], it shares the valley with the larger 102 MW madhya-bhotekoshi project and illustrates steep Himalayan run-of-river hydrol…",
         "target_exists": true
       },
       {
@@ -27077,7 +27119,7 @@
         "slug": "data-open-data-catalog",
         "title": "Open Data Catalog",
         "category": "data",
-        "context": "…ydropower project technical specs | 137 | 49 | 2026-12-02 | hydropower-system | schema | [project_spec…",
+        "context": "…ydropower project technical specs | 137 | 50 | 2026-12-02 | hydropower-system | schema | [project_spec…",
         "target_exists": true
       }
     ],

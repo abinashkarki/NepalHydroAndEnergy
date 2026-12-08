@@ -2,7 +2,7 @@
 title: Lower Badigad
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 generator: specs-refresh
 page_quality: analysis
 sources: [jica-ipsdp-main-report-vol2, moewri-ipsdp-exec-summary-2025, jica-storage-master-plan-vol2, doed-hydropower-registry, nea-annual-report-fy2023-24, nea-annual-report-fy2025-26]
@@ -19,18 +19,6 @@ images:
 ## Summary
 
 **Lower Badigad has the second-largest dry-season energy (354.7 GWh) of the nine JICA sites other than Dudh Koshi, and NEA ranked it first in its own storage screening, but it has the highest resettlement count of the ten sites and no developer, licence or cost update.** The JICA/NEA 2014 design (380.3 MW, 505.5 MCM effective storage on the Badigad, a Kali Gandaki tributary) returns 26.0% of its energy in the dry season at about USD 3.4 million per dry GWh, with about 1,606 households displaced. NEA's own 2023/24 re-screening found a smaller 284 MW scheme. The decision turns on resettlement and on what the smaller design costs.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Survey / study · **Plant class:** Storage · candidate
-
-**Provenance**
-
-- Project specs: JICA Storage Master Plan Vol 2, Salient Features (C-02, p.10-107); as of 2026-11-24
-
-<!-- generated:status:end -->
 
 ### Where the project stands
 
@@ -173,3 +161,14 @@ NEA's 2023/24 ranking is a useful second opinion: working from 15 storage candid
 - [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Survey / study · Storage · candidate</summary>
+
+- **Project record:** JICA Storage Master Plan Vol 2, Salient Features (C-02, p.10-107); as of 2026-11-24
+
+</details>
+
+<!-- generated:status:end -->

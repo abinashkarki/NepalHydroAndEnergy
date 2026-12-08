@@ -32,15 +32,7 @@ The NEA annual report for FY 2024/25 publishes the integrated Nepal power system
   <figcaption>Annual System Peak Load Curve</figcaption>
 </figure>
 
-The NEA annual report for FY 2024/25 publishes the integrated Nepal power system's
-annual system peak-load curve and a representative daily load curve for the FY's peak
-day (27 Jestha 2082 / 10 June 2025). Together they are the canonical reference
-shape for Nepal's seasonal and intraday demand profile for the year, used elsewhere
-in this wiki to reason about stranded generation, seasonal arbitrage, and the
-evening-peak import dependence.
-
-The chart image extracted from the annual report is included inline below. The
-underlying PDF is the [[nea-annual-report-fy2024-25]] source page.
+The chart image extracted from the annual report is included inline below. The underlying PDF is the [[nea-annual-report-fy2024-25]] source page.
 
 ## Why it matters
 

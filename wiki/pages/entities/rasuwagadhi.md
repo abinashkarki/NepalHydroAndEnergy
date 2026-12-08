@@ -2,7 +2,7 @@
 title: Rasuwagadhi
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [listed-hydropower-promised-vs-delivered, nea-engineering-annual-report-2081-82, ndrrma-rasuwa-glacial-flood-sitrep-2025, ppa-data-retrieval-icra-care-2026, sector-financial-analysis-triple-authority-2026, kathmandupost-bhotekoshi-flood-hydropower-damage-2026, kathmandupost-bhotekoshi-flood-tunnel-rescues-2026, doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, operating, hazards, koshi, rasuwa, nea-subsidiary, chilime-group]
 images: []
@@ -15,20 +15,6 @@ page_quality: analysis
 ## Summary
 
 **Rasuwagadhi is a 111 MW run-of-river plant on the Rasuwa Bhote Koshi that never completed a full year of normal operation: it entered commercial operation on 31 December 2024 (NEA's annex; NEA Engineering says January 2025), was shut for about 151 days by the 8 July 2025 glacial-lake flood, and was reported destroyed by the 26 August 2026 avalanche flood.** It is a subsidiary of the Chilime group, sits in the NEA-linked state umbrella, and started about five years later than the targets set at its IPO grading and in NEA's project list ([[listed-hydropower-promised-vs-delivered]]). No generation figures for the plant exist in the wiki, so its record is a timeline of interruptions, not a delivery-versus-design comparison. The August 2026 destruction wiped out a recovery that NEA had only just reported as complete at unit level.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Out of service · **Plant class:** Hydro · operating
-
-**Provenance**
-
-- Out of service since 2026-08-26 (BS 2083-05-10) (destroyed, confirmed_official): NEA spokesperson: project completely washed away. KOEN (Korea South-East Power) reported 90% of its facilities destroyed; NEA preliminary loss estimate runs to hundreds of billions of rupees for the sector. Latest source dated 2026-08-30 (BS 2083-05-14); no restoration reported in the sources cited. Sources: [[kathmandupost-bhotekoshi-flood-hydropower-damage-2026]], [[kathmandupost-bhotekoshi-flood-tunnel-rescues-2026]]
-- Project specs: NEA Annual Report FY 2025/26 (Rasuwagadhi section, PDF p.130); DoED register (flood-damaged Aug 2026); project_type: NEA Annual Report FY 2025/26 p.119 key features: "Project Type: Run-of-River (ROR)"; design_discharge_m3s=80 (design flow Q40): nea-annual-report-fy2025-26 PDF p.130 key features; status out-of-service: reported completely washed away by the 26 Aug 2026 Bhote Koshi flood (NEA spokesperson, Kathmandu Post 2026-08-30; data/flood_2026_08_impact_register.csv); no rebuild decision recorded; as of 2026-12-02
-- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence). The two sources differ on status; the curated project-specs value is shown above
-
-<!-- generated:status:end -->
 
 > [!warning] **Status rests on press statements.** The status above reads "Out of service" because NEA's spokesperson said the plant was completely washed away on 26 August 2026 ([[kathmandupost-bhotekoshi-flood-hydropower-damage-2026]]). The NEA FY 2025/26 annual report, published on 18 August 2026, still describes all three units as running; both are correct for their dates. No post-flood engineering assessment is in the wiki.
 
@@ -185,3 +171,16 @@ It also sits in the corridor leading to the Kerung border crossing between Nepal
 - [[kathmandupost-bhotekoshi-flood-tunnel-rescues-2026]]
 - [[ppa-data-retrieval-icra-care-2026]]
 - [[sector-financial-analysis-triple-authority-2026]]
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Out of service · Hydro · operating</summary>
+
+- Out of service since 2026-08-26 (BS 2083-05-10) (destroyed, confirmed_official): NEA spokesperson: project completely washed away. KOEN (Korea South-East Power) reported 90% of its facilities destroyed; NEA preliminary loss estimate runs to hundreds of billions of rupees for the sector. Latest source dated 2026-08-30 (BS 2083-05-14); no restoration reported in the sources cited. Sources: [[kathmandupost-bhotekoshi-flood-hydropower-damage-2026]], [[kathmandupost-bhotekoshi-flood-tunnel-rescues-2026]]
+- **Project record:** NEA Annual Report FY 2025/26, pp. 119 & 130; DoED register; Kathmandu Post (2026-08-30 flood damage report); as of 2026-12-02
+- **DoED registry:** Operating record; table updated 2026-07-02; exact name match (high confidence). Curated project specs and DoED registry differ on status; curated value is shown
+
+</details>
+
+<!-- generated:status:end -->

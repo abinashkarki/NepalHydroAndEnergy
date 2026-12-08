@@ -1,8 +1,7 @@
-## Status & Provenance
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Hydro · operating</summary>
 
-**Status:** Operating · **Plant class:** Hydro · operating
+- **Project record:** NEA annual report (fixture); as of 2026-11-01
+- **DoED registry:** Generation licence; table updated 2026-07-02; exact name match (high confidence). Curated project specs and DoED registry differ on status; curated value is shown
 
-**Provenance**
-
-- Project specs: NEA annual report (fixture); as of 2026-11-01
-- DoED registry overlay: Generation licence; DoED table updated 2026-07-02; exact name match (high confidence). The two sources differ on status; the curated project-specs value is shown above
+</details>

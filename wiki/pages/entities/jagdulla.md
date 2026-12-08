@@ -2,7 +2,7 @@
 title: Jagdulla HEP
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, under-construction, karnali, jajarkot]
 images: []
@@ -13,19 +13,6 @@ page_quality: record
 # Jagdulla HEP
 
 106 MW · under construction (NEA FY 2025/26 under-construction appendix) · on the Bheri system · in Dolpa and Jajarkot districts.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Under construction · **Plant class:** Hydro · pipeline
-
-**Provenance**
-
-- Project specs: DoED generation-licence table (snapshot 2026-07-02, 106 MW); NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Under Construction) as of FY 2082/83 (Financial Closure concluded projects)" p. 183 (Jagadulla, Dolpa, NEA subsidiary group); legacy local registry carried a 307 MW survey record; Sprint 2 (2026-11-25): PROR (6 h dry-season peaking), 69:31 D/E, 633.83 km2 catchment, contracted 623.47 MU at ~67% PLF, PPA 4.80 wet / 8.40 dry non-peak (8.50-10.55 peak) NPR/kWh, ~31% dry mix, RCOD 10 Jun 2029 from CARE Ratings Nepal, Jagdulla Hydropower Company Ltd long-term bank facilities rating reaffirmed (Jul 2026); as of 2026-11-25
-- DoED registry overlay: Generation licence; DoED table updated 2026-07-02; exact name match (high confidence). The two sources differ on status; the curated project-specs value is shown above
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -103,3 +90,15 @@ _Events last verified 2026-11-25._
 - [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Under construction · Hydro · pipeline</summary>
+
+- **Project record:** DoED generation-licence table (snapshot 2026-07-02); NEA Annual Report FY 2025/26, p. 183; CARE Ratings Nepal (Jul 2026); as of 2026-11-25
+- **DoED registry:** Generation licence; table updated 2026-07-02; exact name match (high confidence). Curated project specs and DoED registry differ on status; curated value is shown
+
+</details>
+
+<!-- generated:status:end -->

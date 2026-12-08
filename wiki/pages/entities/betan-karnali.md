@@ -12,11 +12,9 @@ page_quality: analysis
 
 # Betan Karnali HP
 
-Betan Karnali is a large semi-reservoir hydropower project on the Karnali, historically carried in the registry as a 688 MW survey-stage project and more recently advanced in public reporting as a 439 MW generation-licence / investment-approval project. It is pinned in the [[data-layer-priority-watchlist]] and [[data-layer-top-10-capacity-projects]] because it sits directly in the Karnali buildout story: large western capacity, storage-like peaking value, institutional Nepali financing, and dependency on how [[upper-karnali]] is finally resolved upstream.
-
 ## Summary
 
-**Betan Karnali is a large Karnali-basin semi-reservoir hydropower project with competing 688 MW registry and 439 MW current-development references.** The page preserves the registry basis used by map layers while documenting the more recent public reporting around generation licensing and investment approval.
+**Betan Karnali is a large Karnali-basin semi-reservoir hydropower project with competing 688 MW registry and 439 MW current-development references.** Historically carried in the DoED survey registry as a 688 MW project, it has advanced in recent public reporting and NEA records as a 439 MW semi-reservoir project promoted by Betan Karnali Sanchayakarta Hydropower Company Ltd., sitting directly downstream of [[upper-karnali]].
 
 <!-- generated:specs:start -->
 

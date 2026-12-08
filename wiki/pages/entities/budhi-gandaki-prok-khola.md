@@ -2,7 +2,7 @@
 title: Budhi Gandaki Prok Khola HEP
 type: entity
 created: 2026-05-04
-updated: 2026-12-02
+updated: 2026-12-08
 sources: []
 tags: [project, survey, gandaki, gorkha]
 images: []
@@ -13,19 +13,6 @@ page_quality: record
 # Budhi Gandaki Prok Khola HEP
 
 420 MW · survey / study · on the Budhi Gandaki · in Gorkha district.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Pre-construction · **Plant class:** Hydro · pipeline
-
-**Provenance**
-
-- Project specs: DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), generation licence rec 465 (81 MW, Chilime Hydropower, issued 2081-09-02 BS); legacy map/page capacity 420 MW retained, official value differs (see capacity authority decisions); as of 2026-12-01
-- DoED registry overlay: Generation licence; DoED table updated 2026-07-02; exact name match (high confidence). The two sources differ on status; the curated project-specs value is shown above
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -82,3 +69,15 @@ Other plants owned by this company:
 _No primary sources have been linked yet._
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Pre-construction · Hydro · pipeline</summary>
+
+- **Project record:** DoED generation-licence register (snapshot 2026-07-02, record 465); as of 2026-12-01
+- **DoED registry:** Generation licence; table updated 2026-07-02; exact name match (high confidence). Curated project specs and DoED registry differ on status; curated value is shown
+
+</details>
+
+<!-- generated:status:end -->

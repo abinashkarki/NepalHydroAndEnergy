@@ -2,7 +2,7 @@
 title: Kabeli B - 1
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, operating, taplejung]
 images: []
@@ -13,19 +13,6 @@ page_quality: record
 # Kabeli B - 1
 
 25 MW · operating (DoED operating record) · on the Kabeli Khola · in Taplejung district.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Hydro · operating
-
-**Provenance**
-
-- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 98, COD 2076-07-23 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 179; Sprint 2 (2026-11-25): RoR, 710 km2 catchment, contracted 141.74 MU (22.89 dry / 118.86 wet) at 64.72% PLF, PPA 4.80/8.40 NPR/kWh, COD 9 Nov 2019 from CARE Ratings Nepal, Arun Kabeli Power Ltd issuer/bank-facility rating reaffirmed (Oct 2026); dry share derived; gross_head_m=93.7, num_units=2, unit_capacity_mw=12.5, turbine_type=horizontal Francis: ANDRITZ Hydro (equipment supplier) Hydronews no. 29, https://www.andritz.com/hydro-en/hydronews/hydro-news-29/hy-news-hn29-31-nepal-kabeli-b1-hydro (pre-commissioning supply description); as of 2026-12-02
-- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -135,3 +122,15 @@ _Events last verified 2026-11-25._
 - [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Hydro · operating</summary>
+
+- **Project record:** DoED operating-plants register (record 98, COD 2076-07-23 BS); NEA Annual Report FY 2025/26, p. 179; CARE Ratings Nepal (Oct 2026); ANDRITZ Hydronews no. 29; as of 2026-12-02
+- **DoED registry:** Operating record; table updated 2026-07-02; exact name match (high confidence)
+
+</details>
+
+<!-- generated:status:end -->

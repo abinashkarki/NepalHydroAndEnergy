@@ -25,7 +25,7 @@
       "path": "data/project_specs.csv",
       "format": "csv",
       "rows": 137,
-      "columns": 49,
+      "columns": 50,
       "column_names": [
         "slug",
         "capacity_mw",
@@ -75,7 +75,8 @@
         "ppa_date",
         "ppa_contract_energy_gwh",
         "licence_expiry_bs",
-        "original_cod_year"
+        "original_cod_year",
+        "curation_note"
       ],
       "schema_path": "wiki/specs-schema.json",
       "companion_page_slug": "hydropower-system",

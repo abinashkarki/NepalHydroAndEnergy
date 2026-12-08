@@ -2,7 +2,7 @@
 title: Lower Jhimruk
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 generator: specs-refresh
 page_quality: analysis
 sources: [jica-ipsdp-main-report-vol2, jica-storage-master-plan-vol2, doed-hydropower-registry]
@@ -15,18 +15,6 @@ images: []
 ## Summary
 
 **Lower Jhimruk is a 142.5 MW JICA storage candidate that the IPSDP treats as superseded, because its site lies inside the reservoir area of Naumure, and on its own numbers it has the worst cost per dry-season GWh of the nine sites.** The 2014 design returns 94.4 GWh in the dry season (20.8% of annual energy) at about USD 5.5 million per dry GWh, with 229 households displaced. It has no licence, no registry record and no milestone date. Its fate is tied to [[naumure-w-rapti]].
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Survey / study · **Plant class:** Storage · candidate
-
-**Provenance**
-
-- Project specs: JICA Storage Master Plan Vol 2, Salient Features (W-05, p.10-116); as of 2026-11-24
-
-<!-- generated:status:end -->
 
 ### Where the project stands
 
@@ -159,3 +147,14 @@ It holds a lot of water for its size, but its 194.6 m gross head and a small dry
 - [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Survey / study · Storage · candidate</summary>
+
+- **Project record:** JICA Storage Master Plan Vol 2, Salient Features (W-05, p.10-116); as of 2026-11-24
+
+</details>
+
+<!-- generated:status:end -->

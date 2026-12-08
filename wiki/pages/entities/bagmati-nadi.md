@@ -2,7 +2,7 @@
 title: Bagmati Nadi
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [jica-ipsdp-main-report-vol2, doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, operating, lalitpur]
 images: []
@@ -18,19 +18,6 @@ page_quality: record
 </figure>
 
 22 MW · operating (DoED operating record) · on the Bagmati · in Lalitpur district.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Hydro · operating
-
-**Provenance**
-
-- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 125, COD 2075-12-19 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 179; NEA appendix names it Bagmati Khola Small (Makawanpur/Lalitpur); legacy local record carried 22 MW generation licence; project_type=RoR per Wikipedia Bagmati Nadi Hydropower Station and Kathmandu Post 2019-02-18 (run-of-river, Mandu Hydropower) (checked 2026-12-01); as of 2026-12-01
-- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -96,3 +83,15 @@ page_quality: record
 - [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Hydro · operating</summary>
+
+- **Project record:** DoED operating-plants register (record 125, COD 2075-12-19 BS); NEA Annual Report FY 2025/26, p. 179; Kathmandu Post (2019-02-18); as of 2026-12-01
+- **DoED registry:** Operating record; table updated 2026-07-02; exact name match (high confidence)
+
+</details>
+
+<!-- generated:status:end -->

@@ -3,7 +3,7 @@ title: Upper Arun Hydroelectric Project
 type: entity
 category: hydropower-project
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [nea-transmission-annual-book-2077, nea-annual-report-fy2024-25, uahel-upper-arun-project, doed-hydropower-registry, nea-annual-report-fy2025-26, jica-ipsdp-main-report-vol2, moewri-ipsdp-exec-summary-2025]
 tags: [pre-construction, hydropower, arun, storage-study, upper-arun]
 images:
@@ -53,18 +53,6 @@ The target schedule has already moved. The IPSDP once carried Upper Arun as a 33
 > UAHEL lists Upper Arun as 1,063.36 MW including a 2.36 MW eco-flow plant,
 > with average annual energy of 4,518 GWh excluding eco-flow generation and
 > year-round minimum peaking of 697 MW for six hours daily at Q95 inflow.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Pre-construction · **Plant class:** Hydro · pipeline
-
-**Provenance**
-
-- Project specs: NEA Annual Report FY 2025/26 (Upper Arun section, PDF pp.131-134); annual_design_energy_gwh=4855 per NEA FY2025/26 salient features (dry 1307 + wet 3548; excludes 18 GWh), replacing 4518 (UAHEL figure, kept as a noted alternative); lead_financier per NEA FY2025/26 PDF pp.131-134: funding reaffirmed from domestic resources after earlier preparation under a World Bank-led framework; as of 2026-12-02
-
-<!-- generated:status:end -->
 
 ## Specifications
 
@@ -155,3 +143,14 @@ Upper Arun is the largest peaking project in the pipeline and the clearest test 
 - [[doed-hydropower-registry]]
 - [[jica-ipsdp-main-report-vol2]]
 - [[moewri-ipsdp-exec-summary-2025]]
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Pre-construction · Hydro · pipeline</summary>
+
+- **Project record:** NEA Annual Report FY 2025/26 (Upper Arun section, pp. 131–134); as of 2026-12-02
+
+</details>
+
+<!-- generated:status:end -->

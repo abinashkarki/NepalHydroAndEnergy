@@ -25,7 +25,7 @@
     },
     "source_note": {
       "type": "string",
-      "description": "Provenance note for the spec data (e.g. 'UKHLL annual report FY 2024/25')."
+      "description": "Concise public source citation(s) rendered in reader-facing verification records (e.g. 'DoED operating-plants register (record 5); NEA Annual Report FY 2025/26, p. 178')."
     },
     "last_updated": {
       "type": "string",
@@ -106,6 +106,7 @@
     "ppa_contract_energy_gwh": {"type": "number", "description": "PPA contract energy in GWh/yr, only where sourced."},
     "licence_expiry_bs": {"type": "string", "description": "Generation-licence expiry date in BS (YYYY-MM-DD), only where sourced."},
     "original_cod_year": {"type": "integer", "description": "Originally planned or licensed commercial operation year (AD), for comparison with cod_year. Only where sourced."},
+    "curation_note": {"type": "string", "description": "Internal curation, sprint, derivation, and audit notes for this row (not rendered in reader-facing wiki prose)."},
 
     "page_quality": {
       "type": "string",

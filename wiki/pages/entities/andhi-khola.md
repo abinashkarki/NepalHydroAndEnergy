@@ -2,7 +2,7 @@
 title: Andhi Khola
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 generator: manual
 page_quality: analysis
 sources: [jica-ipsdp-main-report-vol2, wb-ganges-strategic-basin-assessment, jica-storage-master-plan-vol2, doed-hydropower-registry, moewri-ipsdp-exec-summary-2025, nea-annual-report-fy2022-23, nea-annual-report-fy2024-25, nea-transmission-annual-book-2077]
@@ -31,19 +31,6 @@ This page tracks the **180 MW Andhi Khola storage candidate** from the JICA/MP20
 ## Summary
 
 **Andhi Khola is the only JICA storage site, besides Nalsyau Gad and Dudhkoshi, with a completed feasibility study and an NEA sponsor, but its application for a generation licence has been pending since July 2020 and its dry share (21.1%) is among the weakest.** The 180 MW design returns 137.1 GWh in the dry season at about USD 4.9 million per dry GWh, with about 542 households displaced. NEA's own planning list still carries it at 180 MW, and the MoEWRI priority list puts its COD at 2038, eight years after the 2029/30 date in the 2014 master plan.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Survey / study · **Plant class:** Storage · candidate
-
-**Provenance**
-
-- Project specs: JICA Storage Master Plan Vol 2, Salient Features (C-08, p.10-110); as of 2026-11-24
-- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence). The two sources differ on status; the curated project-specs value is shown above
-
-<!-- generated:status:end -->
 
 ### Where the project stands
 
@@ -150,3 +137,15 @@ It ranks in the lower middle on every energy measure. Its position comes from re
 - [[nea-transmission-annual-book-2077|NEA Transmission Annual Book 2077]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Survey / study · Storage · candidate</summary>
+
+- **Project record:** JICA Storage Master Plan Vol 2, Salient Features (C-08, p.10-110); as of 2026-11-24
+- **DoED registry:** Operating record; table updated 2026-07-02; exact name match (high confidence). Curated project specs and DoED registry differ on status; curated value is shown
+
+</details>
+
+<!-- generated:status:end -->

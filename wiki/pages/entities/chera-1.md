@@ -2,7 +2,7 @@
 title: Chera-1
 type: entity
 created: 2026-05-06
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [jica-ipsdp-main-report-vol2, moewri-ipsdp-exec-summary-2025, jica-storage-master-plan-vol2, doed-hydropower-registry]
 tags: [project, storage, karnali]
 images: []
@@ -15,18 +15,6 @@ page_quality: analysis
 ## Summary
 
 **Chera-1 is a 149 MW JICA storage candidate in the Jajarkot area that the IPSDP has moved to its cancelled list, with the weakest storage per MW of the nine sites and the densest resettlement.** The 2014 design returns 120.6 GWh in the dry season (21.4% of annual energy) at about USD 4.8 million per dry GWh and displaces 566 households from a 4.0 km2 reservoir. JICA's 2018 survey said it should be reconsidered because of another downstream project; the IPSDP has not revived it, and it is not on the MoEWRI milestone ladder.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Survey / study · **Plant class:** Storage · candidate
-
-**Provenance**
-
-- Project specs: JICA Storage Master Plan Vol 2, Salient Features (W-02, p.10-113); river system: Chera Khola, Jajarkot, Karnali-Bheri system (DoED Chera 1 Storage HPP record; IPSDP vol2 Annex 6 Bheri 4 remark), downstream system Ghaghara, not Rapti; as of 2026-12-02
-
-<!-- generated:status:end -->
 
 ### Where the project stands
 
@@ -126,3 +114,14 @@ It is a small plant on every measure and holds the least water per MW after Nals
 - [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Survey / study · Storage · candidate</summary>
+
+- **Project record:** JICA Storage Master Plan Vol. 2 (W-02, p. 10-113); DoED registry; JICA IPSDP Vol. 2 Annex 6; as of 2026-12-02
+
+</details>
+
+<!-- generated:status:end -->

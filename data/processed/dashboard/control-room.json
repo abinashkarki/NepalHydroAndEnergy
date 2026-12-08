@@ -6899,23 +6899,23 @@
       }
     ]
   },
-  "data_as_of": "2026-12-02",
+  "data_as_of": "2026-12-08",
   "inputs": [
     {
       "path": "wiki/explorer/shared/wiki-page-meta.json",
-      "sha256": "f099f9b2ec42eb585111e08008d19ea2915361d45ec5410e38853a0a6ab23e0f"
+      "sha256": "8fea7f300c3e3bfdbf92e4d0a1c85dc6b20b95744c445a48122fa3cece07e3ae"
     },
     {
       "path": "wiki/explorer/shared/wiki-backlinks.json",
-      "sha256": "9c14ec1c12ec10932ee9a4d5b3f40cfb30ea0cc1a87dae0edafd4fccd1df00dc"
+      "sha256": "5949773474f32f2fd998d2edea57e70cf5c62a4b862e34bab8bcd74066b2c4d9"
     },
     {
       "path": "wiki/explorer/shared/wiki-fact-index.json",
-      "sha256": "d5dcf1f4084d7ccf009d6631f85c06e5eb65c66b0674951f8a7bc53f930a612f"
+      "sha256": "5627ab7badd3d4a97a48ee45079f5eae8456c07ff36ab2b34658cbc56bab1198"
     },
     {
       "path": "data/project_specs.csv",
-      "sha256": "056eff5c576315dc25fa59498c8706ce29b497500b942feac03b361732d8e81d"
+      "sha256": "018c8d9a0e5cdcb286eb01b5d1aad94a8acf63a01163b9b623899c7861c68236"
     },
     {
       "path": "data/project_events.csv",
@@ -15163,7 +15163,7 @@
         "source_url": "https://doed.gov.np/pages/powerplantsmorethan1",
         "title": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
         "updated": "2026-11-24",
-        "used_by_count": 76,
+        "used_by_count": 77,
         "wiki_url": "/wiki/explorer/?page=doed-hydropower-registry"
       },
       {
@@ -15905,7 +15905,7 @@
         "source_url": "https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf",
         "title": "NEA Annual Report FY 2025/26",
         "updated": "2026-11-04",
-        "used_by_count": 135,
+        "used_by_count": 136,
         "wiki_url": "/wiki/explorer/?page=nea-annual-report-fy2025-26"
       },
       {

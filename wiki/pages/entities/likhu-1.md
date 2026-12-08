@@ -2,7 +2,7 @@
 title: Likhu -1
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [likhu-cascade-research-compilation, doed-hydropower-registry, nea-annual-report-fy2025-26, nea-annual-report-fy2024-25]
 tags: [project, operating, private-ipp, ramechhap, solukhumbu, okhaldhunga, koshi]
 images: []
@@ -15,19 +15,6 @@ page_quality: analysis
 ## Summary
 
 **Likhu-1 is the largest plant in the Likhu cascade (77 MW, Pan Himalaya Energy Ltd) and began commercial operation on 1 April 2024, about nine years after its PPA; in its first 109 operating days it ran at a plant load factor of 35.68%, and in the first half of FY 2024/25 it delivered about 91% of contracted energy.** The cost was reported at NPR 15,604 million (about NPR 203 million per MW) on 80:20 debt to equity, and CARE Ratings Nepal upgraded its bank facilities from BB to BB+ in March 2025. Its output depends on the New Khimti substation and the Khimti-Dhalkebar 220 kV line, which the four Likhu plants share with each other and with Upper Tamakoshi. All performance figures come from CARE rating releases as compiled in one research document, so none is audited and no full-year figure exists yet.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Hydro · operating
-
-**Provenance**
-
-- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 145, COD 2080-12-19 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 180; type, discharge, headrace and turbine from Likhu cascade research compilation (entity page); Sprint 2 (2026-11-25): CORRECTION 2026-11-25: discharge 26.4 m3/s, 6.57 km HRT and Francis previously here belong to Likhu-2 (Mogha Energy Likhu 2 page) and were moved; contracted energy 355.52 MU at 52.71% PLF and PPA 4.80/8.40 NPR/kWh from CARE Ratings Nepal, Pan Himalaya Energy Ltd bank-facility rating revised (Mar 2025); 80:20 D/E and Nabil-led consortium per CARE Nepal PHEL rating reaffirmed (Mar 2024) via Likhu cascade research compilation; gross_head_m, num_units, unit_capacity_mw, turbine_type, annual_design_energy_gwh=power-technology.com Likhu 1 profile (534.25 m gross head; 3 Andritz Pelton units of 25.67 MW; 363.11 GWh/yr); Andritz Hydro News Likhu Nepal confirms Andritz supply; as of 2026-12-01
-- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -216,3 +203,15 @@ The cascade also adds a hydrological coupling that no PPA prices. Tailwater from
 - [[nea-annual-report-fy2024-25|NEA Annual Report FY 2024/25]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Hydro · operating</summary>
+
+- **Project record:** DoED operating-plants register (record 145, COD 2080-12-19 BS); NEA Annual Report FY 2025/26, p. 180; CARE Ratings Nepal (Mar 2024, Mar 2025); Power Technology; ANDRITZ Hydronews; as of 2026-12-01
+- **DoED registry:** Operating record; table updated 2026-07-02; exact name match (high confidence)
+
+</details>
+
+<!-- generated:status:end -->

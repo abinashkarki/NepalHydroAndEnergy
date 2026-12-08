@@ -2,7 +2,7 @@
 title: Karnali Chisapani Project
 type: entity
 created: 2026-04-14
-updated: 2026-12-02
+updated: 2026-12-08
 generator: specs-refresh
 page_quality: analysis
 sources: [saarc-energy-centre-karnali-chisapani-review-2018, wecs-river-basin-plan-2024, wecs-hydropower-potential-2019, wb-ganges-strategic-basin-assessment, jica-ipsdp-main-report-vol2, moewri-ipsdp-exec-summary-2025, doed-hydropower-registry, nea-annual-report-fy2023-24, nea-annual-report-fy2024-25, nea-annual-report-fy2025-26, rss-karnali-chisapani-cost-estimate-2023, kathmandupost-karnali-chisapani-2023, annapurna-express-karnali-chisapani-2023, ratopati-karnali-chisapani-ded-shortlist-2024, laganinews-ghising-karnali-chisapani-2025]
@@ -14,18 +14,6 @@ tags: [project, storage, conceptual, karnali, mega-project, bilateral]
 ## Summary
 
 **Karnali Chisapani is the largest storage scheme ever designed for Nepal, but its only complete design is the 1989 feasibility study, a 10,800 MW peaking plant sized for the north Indian market, and nothing since has replaced it.** That design called for a 270 m dam, 16.2 billion m3 of live storage, 20,842 GWh a year, USD 4,890 million at 1988 prices and about 60,000 people to be resettled ([[saarc-energy-centre-karnali-chisapani-review-2018]]). Later studies disagree with it: WECS gives 6,397 MW in 2019 and 4,024 MW in 2024, and the World Bank gives a 240 m dam. NEA began procuring a design update in January 2024 and, by its FY 2025/26 report, had not reported an award. No source states dry-season energy, so the project cannot yet be placed on the cost-per-dry-GWh scale used for the other storage candidates. Whether it is built depends on India as buyer and co-investor, on the protected-area and resettlement findings of a new assessment, and on a financing route that NEA says it cannot supply alone.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Conceptual · **Plant class:** Storage · candidate
-
-**Provenance**
-
-- Project specs: 1989 Himalayan Power Consultants feasibility design (10,800 MW as 18 x 600 MW, 270 m dam, 20,842 GWh a year, 16.2 BCM live storage) as summarised by the SAARC Energy Centre 2018 review; 28.2 BCM gross storage from World Bank Ganges SBA 2014; World Bank 2014 gives a 240 m height and WECS 2019 a 6,397 MW / 186.5 m variant; NEA procuring a design update (FY 2025/26); no current design, cost or dry-season energy; as of 2026-12-02
-
-<!-- generated:status:end -->
 
 ### Where the project stands
 
@@ -212,3 +200,14 @@ NEA's own position is that the market is regional ([[kathmandupost-karnali-chisa
 - [[laganinews-ghising-karnali-chisapani-2025|Lagani News — Minister Ghising on the 10,800 MW Karnali Chisapani project (2025)]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Conceptual · Storage · candidate</summary>
+
+- **Project record:** Himalayan Power Consultants 1989 feasibility design (via SAARC Energy Centre 2018); World Bank Ganges SBA 2014; WECS 2019; NEA Annual Report FY 2025/26; as of 2026-12-02
+
+</details>
+
+<!-- generated:status:end -->

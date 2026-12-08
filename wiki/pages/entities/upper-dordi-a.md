@@ -2,7 +2,7 @@
 title: Upper Dordi A HEP
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, operating, lamjung]
 images: []
@@ -13,19 +13,6 @@ page_quality: record
 # Upper Dordi A HEP
 
 25 MW · operating (DoED operating record) · on the Dordi · in Lamjung district.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Hydro · operating
-
-**Provenance**
-
-- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 121, COD 2079-08-17 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 180; Sprint 2 (2026-11-25): RoR, ~192 km2 catchment, 9.30 m3/s at Q40, ~325 m gross head, PPA 4.80/8.40 NPR/kWh, contract PLF ~62% / ~137 GWh (approximate values as stated) from ICRA Nepal, Liberty Energy Company Ltd IPO grading rationale (Mar 2019); num_units=2, unit_capacity_mw=12.5: ANDRITZ Hydro (equipment supplier) Hydronews local-news listing for Upper Dordi A (May 2023, 2 x 12.5 MW), https://www.andritz.com/hydro-en/about-andritz-hydro/locations/kathmandu-nepal/local-news-nepal; as of 2026-12-02
-- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -109,3 +96,15 @@ page_quality: record
 - [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Hydro · operating</summary>
+
+- **Project record:** DoED operating-plants register (record 121, COD 2079-08-17 BS); NEA Annual Report FY 2025/26, p. 180; ICRA Nepal rationale (Mar 2019); ANDRITZ Hydronews (May 2023); as of 2026-12-02
+- **DoED registry:** Operating record; table updated 2026-07-02; exact name match (high confidence)
+
+</details>
+
+<!-- generated:status:end -->

@@ -2,7 +2,7 @@
 title: Kulekhani III
 type: entity
 created: 2026-05-05
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [nea-annual-report-fy2024-25]
 tags: [project, operating, storage, cascade, makawanpur]
 images: []
@@ -24,18 +24,6 @@ page_quality: brief
 ## Summary
 
 **Kulekhani III is the 14 MW tail-end plant in Nepal's only operating reservoir-fed cascade.** The page tracks its role as the downstream efficiency link that depends on Kulekhani I and II dispatch as well as Khani Khola natural flow.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Hydro · operating
-
-**Provenance**
-
-- Project specs: NEA Annual Report FY 2024/25 (Generation Directorate station summary table and station narratives pp. 13-14); NEA Annual Report FY 2025/26 Generation O&M section; cascade of KL-I and KL-II plus Khani Khola flow; 40.85 GWh annual generation (narrative; the station table prints 43.3, unresolved); gross head 103.70 m; commissioned 2019. Discharge not entered (table value 16 m3/s may be per unit).; gross_head_m corrected from 103.7 to 109.8 (net 103.17 m): nea-annual-report-fy2025-26 PDF p.187; unit_capacity_mw=7 (2 units), turbine_type=Francis: nea-annual-report-fy2025-26 PDF p.30; design_discharge_m3s left blank: p.187 prints 16 m3/s under a 'per unit' column header but 16 m3/s total is the physically consistent reading for 14 MW at about 103 m, so it is not stored; as of 2026-12-02
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -216,3 +204,14 @@ Kulekhani III's output is second-order dependent on upstream reservoir and casca
 
 - [[nea-annual-report-fy2024-25]]
 - [[sangroula-ntnu-kulekhani-bathymetry]]
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Hydro · operating</summary>
+
+- **Project record:** NEA Annual Report FY 2024/25, pp. 13–14; NEA Annual Report FY 2025/26, pp. 30 & 187; as of 2026-12-02
+
+</details>
+
+<!-- generated:status:end -->

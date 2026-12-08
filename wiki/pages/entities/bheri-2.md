@@ -2,7 +2,7 @@
 title: Bheri-2 HEP
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: []
 tags: [project, survey, karnali, jajarkot]
 images: []
@@ -13,19 +13,6 @@ page_quality: record
 # Bheri-2 HEP
 
 256 MW · survey / study · on the Bheri · in Jajarkot district.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Survey / study · **Plant class:** Hydro · pipeline
-
-**Provenance**
-
-- Project specs: DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), listed as GoN-reserved project under study (256 MW); no promoter or licence recorded; as of 2026-12-01
-- DoED registry overlay: Government project under study; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -62,3 +49,15 @@ page_quality: record
 _No primary sources have been linked yet._
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Survey / study · Hydro · pipeline</summary>
+
+- **Project record:** DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), listed as GoN-reserved project under study (256 MW); no promoter or licence recorded; as of 2026-12-01
+- **DoED registry:** Government project under study; table updated 2026-07-02; exact name match (high confidence)
+
+</details>
+
+<!-- generated:status:end -->

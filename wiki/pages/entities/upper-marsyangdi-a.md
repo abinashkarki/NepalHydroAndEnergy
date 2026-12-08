@@ -2,7 +2,7 @@
 title: Upper Marsyangdi A
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [nea-annual-report-fy2024-25, doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, operating, gandaki]
 images: []
@@ -20,19 +20,6 @@ Marsyangdi River in Lamjung District — the **upstream anchor** of the
 (a Sino-Nepali joint venture), the plant signed its PPA in 2010 and
 commissioned around 2016–2017, making it one of the earlier private IPP
 projects on the Marsyangdi system.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Hydro · operating
-
-**Provenance**
-
-- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 60, COD 2073-07-30 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 178; NEA appendix COD 2073.09.17 BS differs from DoED 2073-07-30 BS; Sprint 2 (2026-11-25): total cost USD 165.9 M at 70:30 D/E with USD 116.13 M China Eximbank loan (sole lender) from AidData Chinese Development Finance dataset, project 71753 (china.aiddata.org/projects/71753); 2 x 25 MW Francis and ~317 GWh design generation from NWR Map (nwrmap.info, Policy Entrepreneurs Inc.) project page salient features, accessed 2026-11-25 (secondary compilation, no agency attribution); PLF and cost per MW derived; as of 2026-11-25
-- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -175,3 +162,15 @@ _Sources: the 2026 flood impact register and the infrastructure hazard register.
 ## Sources
 
 - [[nea-annual-report-fy2024-25]]
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Hydro · operating</summary>
+
+- **Project record:** DoED operating-plants register (record 60, COD 2073-07-30 BS); NEA Annual Report FY 2025/26, p. 178; AidData Chinese Development Finance (project 71753); NWR Map salient features; as of 2026-11-25
+- **DoED registry:** Operating record; table updated 2026-07-02; exact name match (high confidence)
+
+</details>
+
+<!-- generated:status:end -->

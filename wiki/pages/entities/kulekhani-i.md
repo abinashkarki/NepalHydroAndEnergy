@@ -2,7 +2,7 @@
 title: Kulekhani I
 type: entity
 created: 2026-05-04
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [nea-annual-report-fy2024-25, nea-annual-report-fy2025-26, nea-annual-report-fy2023-24, nea-annual-report-fy2022-23, nea-annual-report-fy2020-21, nea-annual-report-fy2019-20, kathmandupost-kulekhani-reservoir-fails-to-fill-2025, kathmandupost-kulekhani-automation-2025, kathmandupost-bhotekoshi-floods-kulekhani-continuous-2026, sangroula-ntnu-kulekhani-bathymetry, jica-ipsdp-main-report-vol2]
 tags: [project, operating, storage, reservoir, makawanpur]
 images: []
@@ -20,19 +20,6 @@ page_quality: analysis
 ## Summary
 
 **Kulekhani I is Nepal's only operating seasonal-storage plant, and in nine years of NEA records it has never delivered its 211 GWh design energy.** Its 60 MW and 73.3 MCM of live storage (1.22 MCM per MW, in [[storage-shortlist-compared]]) hold monsoon water for the dry season and for evening peaks, and its releases feed [[kulekhani-ii]] and [[kulekhani-iii]]. Annual output has ranged from 53 GWh (FY 2025/26) to 195 GWh (FY 2020/21) with the same machines, because the reservoir fills only if the monsoon fills it. The plant shows both what storage is worth and how little of it Nepal has.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Storage · operating
-
-**Provenance**
-
-- Project specs: NEA Annual Report FY 2024/25 (Generation Directorate station summary table and station narratives pp. 13-14); NEA Annual Report FY 2025/26 Generation O&M section; 2 x 30 MW; design energy 165 GWh primary + 46 GWh secondary = 211 GWh; 114 m rockfill dam, 85.3 MCM gross and 73.3 MCM live storage (see kulekhani-cascade row sources); COD 1982.; design_discharge_m3s, turbine_type=nea-annual-report-fy2025-26 PDF p.187 (NEA power-station salient table): 6.05 m3/s per unit x 2 units, vertical Pelton, rated head 550 m; turbine_type Pelton kept after check: NEA FY 2025/26 salient table (PDF p.187) prints vertical Pelton at 550 m rated head, while the generation fact sheet (PDF p.27) prints "Type of Runner: Francis" for Kulekhani I; the fact sheet is the outlier, since a Francis runner at 550 m rated head is not credible and the same sheet prints Francis for Kulekhani II (310 m gross head); as of 2026-12-02
-- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -300,3 +287,15 @@ Following the flood damage, Japan-supported disaster prevention projects added a
 - [[jica-ipsdp-main-report-vol2|JICA IPSDP Final Report Annexes (Vol. 2)]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Storage · operating</summary>
+
+- **Project record:** NEA Annual Report FY 2024/25, pp. 13–14; NEA Annual Report FY 2025/26, p. 187; as of 2026-12-02
+- **DoED registry:** Operating record; table updated 2026-07-02; exact name match (high confidence)
+
+</details>
+
+<!-- generated:status:end -->

@@ -831,6 +831,131 @@ def is_plant_page(slug: str, text: str, spec_slugs: set[str], solar_slugs: set[s
     return slug in spec_slugs or slug in solar_slugs or "project" in tags or "solar" in tags
 
 
+GENERATED_BLOCK_ANY_RE = re.compile(
+    r"<!-- generated:([a-z0-9_-]+):start -->.*?<!-- generated:\1:end -->",
+    re.DOTALL,
+)
+FOURTH_WALL_LEAD_RE = re.compile(
+    r"\b(this page|the page|the wiki|this wiki|this marker|pinned in the|priority[- ]watchlist|watchlist role)\b",
+    re.IGNORECASE,
+)
+INTERNAL_LEAK_RE = re.compile(
+    r"\b(Sprint\s*\d|sources on disk|our arithmetic|earlier text that|wording on this page)\b",
+    re.IGNORECASE,
+)
+GENERATED_HEADING_RE = re.compile(r"^#{1,6}\s+.*\(generated\)", re.IGNORECASE | re.MULTILINE)
+RAW_CSV_PATH_RE = re.compile(r"\bdata/[a-zA-Z0-9_/-]+\.csv\b", re.IGNORECASE)
+LEGACY_META_H2_RE = re.compile(r"^##\s+(Map Interpretation|Status And Timing|Registry note)\s*$", re.IGNORECASE | re.MULTILINE)
+
+
+def _strip_frontmatter_and_generated(text: str) -> tuple[str, str]:
+    fm = read_frontmatter_text(text)
+    body = text[4 + len(fm):] if fm else text
+    if body.startswith("\n---"):
+        body = body.split("\n---", 1)[-1]
+    body_no_gen = GENERATED_BLOCK_ANY_RE.sub("## __generated__\n", body)
+    return fm, body_no_gen
+
+
+def _prose_paragraphs(body: str, *, lead_only: bool = True) -> list[str]:
+    if lead_only:
+        # Take everything from after H1 up to the first H2 that is NOT ## Summary.
+        no_h1 = re.sub(r"^#\s+[^\n]*\n*", "", body, count=1)
+        lines: list[str] = []
+        for line in no_h1.splitlines():
+            m_h2 = re.match(r"^##\s+(.+?)\s*$", line)
+            if m_h2:
+                if m_h2.group(1).strip().lower() == "summary":
+                    continue
+                break
+            lines.append(line)
+        chunk = "\n".join(lines)
+    else:
+        chunk = re.sub(r"^#\s+[^\n]*\n*", "", body, count=1)
+    paras: list[str] = []
+    for block in re.split(r"\n\s*\n", chunk):
+        s = block.strip()
+        if not s:
+            continue
+        if s.startswith(("#", "|", "- ", "* ", "<!--", "<figure", "<details", ">")):
+            continue
+        paras.append(s)
+    return paras
+
+
+def voice_hygiene_issues(path: Path | str, text: str, category: str) -> list[tuple[str, str]]:
+    """Return warning-mode voice/hygiene findings as (rule, message) tuples."""
+    issues: list[tuple[str, str]] = []
+    fm, body = _strip_frontmatter_and_generated(text)
+    role_match = re.search(r"^page_role:\s*(\S+)", fm, re.MULTILINE)
+    page_role = role_match.group(1).strip() if role_match else ""
+
+    lead_paras = _prose_paragraphs(body, lead_only=True)
+    if category in ("entities", "data"):
+        dup_found = False
+        if len(lead_paras) >= 2:
+            w1 = re.findall(r"\w+", lead_paras[0].lower())
+            w2 = re.findall(r"\w+", lead_paras[1].lower())
+            if len(w1) >= 5 and w1[:5] == w2[:5]:
+                dup_found = True
+        if not dup_found and lead_paras:
+            all_paras = _prose_paragraphs(body, lead_only=False)
+            w_lead = re.findall(r"\w+", lead_paras[0].lower())
+            if len(w_lead) >= 8:
+                for p in all_paras[1:]:
+                    if re.findall(r"\w+", p.lower())[:8] == w_lead[:8]:
+                        dup_found = True
+                        break
+        if dup_found:
+            issues.append(("duplicate-lead", "opening summary paragraph is duplicated"))
+
+    if category in ("entities", "concepts", "syntheses", "claims", "interventions") and page_role != "meta":
+        lead = "\n\n".join(lead_paras[:2])
+        m = FOURTH_WALL_LEAD_RE.search(lead)
+        if m:
+            issues.append(("fourth-wall-lead", f"opening paragraphs contain '{m.group(0)}'"))
+
+    m_leak = INTERNAL_LEAK_RE.search(body)
+    if m_leak:
+        issues.append(("internal-leak", f"prose contains internal phrase '{m_leak.group(0)}'"))
+    m_gen_h = GENERATED_HEADING_RE.search(body)
+    if m_gen_h:
+        issues.append(("internal-leak", f"heading contains '(generated)': {m_gen_h.group(0).strip()}"))
+    if category != "data":
+        m_csv = RAW_CSV_PATH_RE.search(body)
+        if m_csv:
+            issues.append(("internal-leak", f"prose cites repo CSV path '{m_csv.group(0)}'"))
+
+    if category == "entities":
+        for m_h in LEGACY_META_H2_RE.finditer(body):
+            issues.append(("legacy-meta-heading", f"legacy meta heading '## {m_h.group(1)}'"))
+
+    return issues
+
+
+def validate_voice_hygiene() -> dict[tuple[str, str], int]:
+    """Warning-mode check for fourth-wall prose, duplicate leads, and internal leaks."""
+    counts: dict[tuple[str, str], int] = {}
+    findings: list[str] = []
+    for category in PAGE_CATEGORIES:
+        cat_dir = WIKI_PAGES / category
+        if not cat_dir.is_dir():
+            continue
+        for page in sorted(cat_dir.glob("*.md")):
+            text = page.read_text(encoding="utf-8")
+            for rule, detail in voice_hygiene_issues(page, text, category):
+                counts[(category, rule)] = counts.get((category, rule), 0) + 1
+                findings.append(f"{category}/{page.name}: [{rule}] {detail}")
+    if findings:
+        summary = ", ".join(f"{cat}:{rule}={cnt}" for (cat, rule), cnt in sorted(counts.items()))
+        verbose = os.environ.get("WIKI_VERBOSE") == "1"
+        if verbose:
+            warn(f"voice hygiene ({len(findings)} warnings: {summary}):\n  " + "\n  ".join(findings[:120]))
+        else:
+            warn(f"voice hygiene ({len(findings)} warnings — {summary}; set WIKI_VERBOSE=1 for pages)")
+    return counts
+
+
 def validate_plant_page_headings() -> None:
     """Plant pages must use canonical H2 headings in canonical order (enforced since v1.4)."""
     spec_slugs = {(r.get("slug") or "").strip() for r in (read_specs_csv() or [])}
@@ -1526,6 +1651,7 @@ def main() -> None:
     validate_status_consistency()
     validate_specs_block_purity()
     validate_plant_page_headings()
+    validate_voice_hygiene()
     validate_claim_integrity(slugs)
     print(f"OK: {len(slugs)} wiki pages, caches valid, map manifest valid, tracked hygiene clean")
 

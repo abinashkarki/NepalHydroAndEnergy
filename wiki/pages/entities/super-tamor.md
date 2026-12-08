@@ -2,7 +2,7 @@
 title: Super Tamor
 type: entity
 created: 2026-05-04
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, under-construction, koshi, taplejung]
 images: []
@@ -16,19 +16,6 @@ page_quality: record
 
 > [!note] **Disambiguation**
 > "Super" is the official Nepal DoED/MoE registry tier — distinct from "Upper". On the same Tamor River, [[upper-tamor]] (285 MW) and Super Tamor (166 MW) appear in NEA's FY 2025/26 under-construction appendix, while [[middle-tamor]] (73 MW) is in the DoED operating register. [[tamor-storage]] (200 MW) is a separate storage proposal. See also the broader [[koshi-basin]] development context.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Under construction · **Plant class:** Hydro · pipeline
-
-**Provenance**
-
-- Project specs: DoED generation-licence table (snapshot 2026-07-02); NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Under Construction) as of FY 2082/83 (Financial Closure concluded projects)" p. 189; project_type=RoR per power-technology.com Super Tamor profile and GEM wiki Super_Tamor_hydroelectric_plant (run-of-river) (checked 2026-12-01); as of 2026-12-01
-- DoED registry overlay: Generation licence; DoED table updated 2026-07-02; exact name match (high confidence). The two sources differ on status; the curated project-specs value is shown above
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -93,3 +80,15 @@ At 166 MW, Super Tamor is one of the larger eastern Nepal projects in the curren
 - [[upper-tamor]] — the dominant project on the same river (285 MW, under construction)
 - [[middle-tamor]] — mid-sized project on the same river (54 MW)
 - [[tamor-storage]] — storage proposal on the Tamor
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Under construction · Hydro · pipeline</summary>
+
+- **Project record:** DoED generation-licence table (snapshot 2026-07-02); NEA Annual Report FY 2025/26, p. 189; Power Technology; Global Energy Monitor; as of 2026-12-01
+- **DoED registry:** Generation licence; table updated 2026-07-02; exact name match (high confidence). Curated project specs and DoED registry differ on status; curated value is shown
+
+</details>
+
+<!-- generated:status:end -->

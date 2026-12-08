@@ -12,11 +12,9 @@ page_quality: record
 
 # Marsyangdi Corridor Manang-Khudi-Udipur 220 kV
 
-The Marsyangdi upper 220 kV corridor is the upstream evacuation path from the Manang/upper Marsyangdi area south through Khudi and Besishahar toward Udipur. It matters because western and central hydropower build-out depends on moving generation out of the Marsyangdi basin without overloading older lower-voltage paths.
-
 ## Summary
 
-**The Marsyangdi upper 220 kV corridor is the upstream evacuation path from the Manang/upper Marsyangdi area south through Khudi and Besishahar toward Udipur.** It is a western and central hydropower build-out enabler, designed to move generation out of the Marsyangdi basin without overloading older lower-voltage paths. The page tracks it as a traced transmission corridor using the upper Marsyangdi RAP and NEA source set.
+**The Marsyangdi upper 220 kV corridor is the upstream evacuation path from the Manang/upper Marsyangdi area south through Khudi and Besishahar toward Udipur.** It enables western and central hydropower build-out by moving generation out of the Marsyangdi basin without overloading older lower-voltage paths.
 
 ## Key Facts
 

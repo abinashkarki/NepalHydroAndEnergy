@@ -2,7 +2,7 @@
 title: Panauti
 type: entity
 created: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [nea-annual-report-fy2025-26, doed-hydropower-registry]
 tags: [project, operating, koshi, kavrepalanchok, ror, nea-owned]
 images: []
@@ -15,19 +15,6 @@ page_quality: brief
 ## Summary
 
 Panauti is a 2.4 MW NEA-owned run-of-river plant on the Roshi Khola in Kavrepalanchok, commissioned in 1965 with three 800 kW horizontal Francis units working a 66 m gross head (nea-annual-report-fy2025-26 PDF pp.32, 187).
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Hydro · operating
-
-**Provenance**
-
-- Project specs: NEA-owned Panauti plant at Kavrepalanchok; it was out of service in FY 2082/83 (0 GWh, nea-annual-report-fy2025-26 PDF p.32). num_units=3, unit_capacity_mw=0.8 (800 kW), annual_design_energy_gwh=6.97, commissioned 1965 AD: nea-annual-report-fy2025-26 PDF p.32; gross_head_m=66 (net 60), design_discharge_m3s=1.61 m3/s per unit x 3 units = 4.83, turbine_type=Francis (horizontal): nea-annual-report-fy2025-26 PDF p.187 (Summary of NEA Owned Power Plants); licence validity 2101-11-30 BS: doed-hydropower-registry (snapshot 2026-07-02); as of 2026-12-02
-- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -144,3 +131,15 @@ NEA reports 0 GWh generation in FY 2082/83 (marked with an asterisk), so no gene
 - [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Hydro · operating</summary>
+
+- **Project record:** NEA Annual Report FY 2025/26, pp. 32 & 187; DoED operating-plants register (snapshot 2026-07-02); as of 2026-12-02
+- **DoED registry:** Operating record; table updated 2026-07-02; exact name match (high confidence)
+
+</details>
+
+<!-- generated:status:end -->

@@ -2,7 +2,7 @@
 title: Pancheshwar Multipurpose Project
 type: entity
 created: 2026-04-14
-updated: 2026-12-02
+updated: 2026-12-08
 generator: specs-refresh
 page_quality: flagship
 sources: [pancheshwar-official-project-record, national-water-plan-nepal, wb-ganges-strategic-basin-assessment]
@@ -127,7 +127,7 @@ establishes final DPR approval or construction commencement.
 
 <!-- generated:timeline:start -->
 
-### Data (generated)
+### Key Dates
 
 | Date | Event | Status after | Source | Confidence |
 |---|---|---|---|---|

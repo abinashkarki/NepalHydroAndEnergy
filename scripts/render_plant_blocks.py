@@ -61,7 +61,7 @@ ROOT = Path(__file__).resolve().parent.parent
 ENTITIES = ROOT / "wiki" / "pages" / "entities"
 DATA = ROOT / "data"
 
-BLOCK_ORDER = ["status", "owner", "grid", "performance", "timeline", "blockers", "hazards"]
+BLOCK_ORDER = ["owner", "grid", "performance", "timeline", "blockers", "hazards", "status"]
 SOLAR_SPECS = "specs"
 ALL_BLOCK_NAMES = BLOCK_ORDER + [SOLAR_SPECS]
 
@@ -416,13 +416,22 @@ def parse_skip(raw: str) -> set[str]:
     return {t for t in parse_tags(raw) if t in BLOCK_ORDER}
 
 
+TOPIC_H3_LABELS = {
+    "owner": "Ownership",
+    "grid": "Grid Connection",
+    "performance": "Generation Record",
+    "timeline": "Key Dates",
+    "blockers": "Tracked Blockers",
+    "hazards": "Hazard Exposure",
+}
+
+
 def data_h3(ctx: "Context", topic: str) -> str | None:
     """H3 for a block that lands inside a hand-written section (None when there is none)."""
     sec = ctx.hand_topics.get(topic)
     if not sec:
         return None
-    shared = any(o != topic and ctx.hand_topics.get(o) and ctx.hand_topics[o].h2 == sec.h2 for o in ("performance", "timeline"))
-    return f"### {topic.capitalize()} data (generated)" if shared else "### Data (generated)"
+    return f"### {TOPIC_H3_LABELS.get(topic, 'Recorded Data')}"
 
 
 def make_context(slug: str, text: str, data: PlantData) -> Context:
@@ -506,11 +515,11 @@ def render_status(ctx: Context) -> str | None:
     if not ctx.status and not ctx.plant_class:
         return None
     d = ctx.data
-    parts = []
+    summary_bits = []
     if ctx.status:
-        parts.append(f"**Status:** {pc.status_label(ctx.status)}")
+        summary_bits.append(pc.status_label(ctx.status))
     if ctx.plant_class:
-        parts.append(f"**Plant class:** {pc.PLANT_CLASS_LABEL[ctx.plant_class]}")
+        summary_bits.append(pc.PLANT_CLASS_LABEL[ctx.plant_class])
     prov: list[str] = []
     row = ctx.specs
     if row.get("status") or row.get("source_note"):
@@ -519,7 +528,7 @@ def render_status(ctx: Context) -> str | None:
             bits.append(row["source_note"])
         if row.get("last_updated"):
             bits.append(f"as of {row['last_updated']}")
-        prov.append("- Project specs: " + "; ".join(bits) if bits else "- Project specs")
+        prov.append("- **Project record:** " + "; ".join(bits) if bits else "- **Project record:** Structured specifications")
     s = ctx.solar
     if s:
         bits = []
@@ -532,30 +541,36 @@ def render_status(ctx: Context) -> str | None:
             bits.append(f"as of {asof}")
         if s.get("confidence"):
             bits.append(f"confidence {s['confidence']}")
-        prov.append("- Solar record: " + "; ".join(bits))
+        prov.append("- **Solar record:** " + "; ".join(bits))
         if s.get("delivery_verification_note"):
-            prov.append(f"- Delivery check: {s['delivery_verification_note']}")
+            prov.append(f"- **Delivery check:** {s['delivery_verification_note']}")
     ov = d.overlay_by_slug.get(ctx.slug)
     if ov:
         bits = [ov.get("doed_status_display") or "no DoED status"]
         if ov.get("doed_source_updated_on"):
-            bits.append(f"DoED table updated {ov['doed_source_updated_on']}")
+            bits.append(f"table updated {ov['doed_source_updated_on']}")
         bits.append(f"{ov.get('match_status', '')} name match ({ov.get('match_confidence', '')} confidence)")
-        line = "- DoED registry overlay: " + "; ".join(b for b in bits if b.strip(" ()"))
+        line = "- **DoED registry:** " + "; ".join(b for b in bits if b.strip(" ()"))
         mapped = DOED_TO_STATUS.get(ov.get("doed_status_display", ""))
         if mapped and ctx.status and mapped != ctx.status:
-            line += ". The two sources differ on status; the curated project-specs value is shown above"
+            line += ". Curated project specs and DoED registry differ on status; curated value is shown"
         prov.append(line)
     if ctx.status == "out-of-service":
         prov.insert(0, out_of_service_line(ctx))
     if not prov and ctx.status:
         prov.append("- Classified from the page's own description; no structured project record or registry match yet.")
-    head = data_h3(ctx, "status") or heading(ctx, "Status & Provenance", "Status and provenance", group={"status provenance", "current status"})
-    lines = [head, ""]
-    lines.append(" · ".join(parts) if parts else "")
-    if prov:
-        lines += ["", "**Provenance**", ""] + prov
-    return "\n".join(l for l in lines).rstrip()
+    summary_label = "Verification &amp; Registry Record"
+    if summary_bits:
+        summary_label += " — " + " · ".join(summary_bits)
+    lines = [
+        '<details class="wiki-provenance">',
+        f"<summary>{summary_label}</summary>",
+        "",
+        *prov,
+        "",
+        "</details>",
+    ]
+    return "\n".join(lines)
 
 
 def render_timeline(ctx: Context) -> str | None:
@@ -1023,7 +1038,7 @@ def render_solar_specs(ctx: Context, *, h2: bool = True) -> str | None:
             sections.append(f"### {sname}\n\n| Parameter | Value |\n|-----------|-------|\n" + "\n".join(rows))
     if not sections:
         return None
-    head = "## Specifications" if h2 else "### Registry specifications (generated)"
+    head = "## Specifications" if h2 else "### Registry Specifications"
     body = "\n\n".join(s if h2 else s.replace("### ", "#### ", 1) for s in sections)
     return head + "\n\n" + body
 
@@ -1101,6 +1116,8 @@ def hand_section_index(text: str, name: str) -> int | None:
     Blocks of the same section keep canonical order: the index hops over any
     earlier block that already sits at the end of the section.
     """
+    if name == "status":
+        return None
     topic = "blockers" if name == "hazards" else name
     sec = hand_sections(text).get(topic)
     if not sec:
@@ -1115,6 +1132,8 @@ def hand_section_index(text: str, name: str) -> int | None:
 
 
 def insertion_index(text: str, name: str) -> int:
+    if name == "status":
+        return len(text)
     in_section = hand_section_index(text, name)
     if in_section is not None:
         return in_section
@@ -1125,27 +1144,13 @@ def insertion_index(text: str, name: str) -> int:
             present_before.append(sp[1])
     floor_blocks = max(present_before) if present_before else None
     specs_end = anchor_end_of_specs(text)
-    if name == "status":
-        m = find_h2(text, "summary")
-        if m:
-            return section_end(text, m.end())
-        m2 = find_h2(text, "specifications?")
-        sp = block_span(text, "specs")
-        cands = [x for x in (m2.start() if m2 else None, sp[0] if sp else None) if x is not None]
-        return min(cands) if cands else first_content_anchor(text)
     if name in ("owner", "grid"):
         cands = [x for x in (floor_blocks, specs_end) if x is not None]
         if cands:
             return max(cands)
-        st = block_span(text, "status")
-        if st:
-            return st[1]
         m = find_h2(text, "summary")
         return section_end(text, m.end()) if m else first_content_anchor(text)
     floor_cands = [x for x in (floor_blocks, specs_end) if x is not None]
-    st = block_span(text, "status")
-    if st:
-        floor_cands.append(st[1])
     floor = max(floor_cands) if floor_cands else 0
     if floor == 0:
         m = find_h2(text, "summary")
@@ -1224,8 +1229,19 @@ def ensure_sources_block(text: str) -> str:
 
 
 def move_sources_to_end(text: str) -> str:
-    """Generated Sources block goes last (canonical order). Hand prose keeps its order."""
+    """Generated Sources block goes last among content sections (before trailing generated:status)."""
     sp = block_span(text, "sources")
+    if not sp:
+        return text
+    rest = text[sp[1]:]
+    if not block_re("status").sub("", rest).strip():
+        return text
+    return text[: sp[0]].rstrip("\n") + "\n\n" + rest.strip("\n") + "\n\n" + text[sp[0]: sp[1]] + "\n"
+
+
+def move_status_to_end(text: str) -> str:
+    """Generated verification block goes very last (after Sources)."""
+    sp = block_span(text, "status")
     if not sp:
         return text
     rest = text[sp[1]:]
@@ -1267,6 +1283,12 @@ def process_page(text: str, slug: str, data: PlantData, *, blocks: set[str] | No
         if moved != new:
             actions["sources"] = "moved"
             new = moved
+    if block_span(new, "status"):
+        moved_status = move_status_to_end(new)
+        if moved_status != new:
+            if actions.get("status") == "unchanged":
+                actions["status"] = "moved"
+            new = moved_status
     return new, actions
 
 

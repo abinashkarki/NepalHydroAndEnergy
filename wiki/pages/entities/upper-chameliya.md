@@ -2,7 +2,7 @@
 title: Upper Chameliya
 type: entity
 created: 2026-11-24
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, operating, mahakali, darchula]
 images: []
@@ -13,19 +13,6 @@ page_quality: record
 # Upper Chameliya
 
 40 MW · operating (DoED operating record) · on the Chameliya Khola · in Darchula district.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Hydro · operating
-
-**Provenance**
-
-- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 273, COD 2080-04-28 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 180; project_type=RoR per GEM wiki Upper_Chameliya_hydroelectric_plant (run-of-river, 3 x 14 MW) (checked 2026-12-01); gross_head_m=215 (net 204.61 m), design_discharge_m3s=22.79 (40% exceedance), turbine_type=vertical Francis: Api Power Company project page https://apipower.com.np/projects/detail/3 (checked 2026-12-02); num_units left blank: the same page lists two units in the turbine spec but three 14 MW units in the narrative (the GEM wiki also says 3 x 14 MW); the page describes the 5 km headrace as a pipe, so headrace_tunnel_km is not set; re-checked 2026-12-02: the Api page (titled Mathilo Chameliya Hydroelectric Project, 40 MW) still lists "Number: Two (2)" with rated output 40 MW in the turbine specification and "three units of 14000 kW Francis turbines" in the description; unresolved, num_units stays blank; as of 2026-12-02
-- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -115,3 +102,15 @@ page_quality: record
 - [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Hydro · operating</summary>
+
+- **Project record:** DoED operating-plants register (record 273, COD 2080-04-28 BS); NEA Annual Report FY 2025/26, p. 180; Api Power Company project page; Global Energy Monitor; as of 2026-12-02
+- **DoED registry:** Operating record; table updated 2026-07-02; exact name match (high confidence)
+
+</details>
+
+<!-- generated:status:end -->

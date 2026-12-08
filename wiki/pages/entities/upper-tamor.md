@@ -2,7 +2,7 @@
 title: Upper Tamor
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [moewri-ipsdp-exec-summary-2025, doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, under-construction, koshi, top-capacity]
 images: []
@@ -14,22 +14,7 @@ page_quality: brief
 
 ## Summary
 
-Upper Tamor is a 285 MW under-construction Tamor River hydropower project in eastern Nepal and one of the larger private/IPP projects in the current pipeline.
-
-Upper Tamor is a 285 MW hydropower project under construction on the Tamor River in eastern Nepal — one of the largest private/IPP projects in the under-construction pipeline.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Under construction · **Plant class:** Hydro · pipeline
-
-**Provenance**
-
-- Project specs: DoED generation-licence table (snapshot 2026-07-02, 285 MW); NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Under Construction) as of FY 2082/83 (Financial Closure concluded projects)" p. 188 (Upper Tamor, 255.281 MW PPA capacity, Tamor Sanima Energy); Sprint 2 (2026-11-25): PROR (up to 6 h peaking), 68.64 m3/s at Q45, 464 m gross head, ~9 km headrace (TBM), contract energy 1,480 GWh at ~66% PLF for ~255 MW PPA capacity, ~30% dry energy mix, PPA 4.80 wet / 8.40 dry non-peak (10.55 peak) NPR/kWh, NPR 51,105 Mn cost at ~59:41 D/E from ICRA Nepal, Tamor Energy Pvt. Ltd. BLR surveillance (Sep 2026; fresh BLR Jul 2025); financial progress ~24% (mid-Jul 2026) not entered as completion_pct; as of 2026-11-25
-- DoED registry overlay: Generation licence; DoED table updated 2026-07-02; exact name match (high confidence). The two sources differ on status; the curated project-specs value is shown above
-
-<!-- generated:status:end -->
+**Upper Tamor is a 285 MW hydropower project under construction on the Tamor River in eastern Nepal, making it one of the largest private/IPP projects in the current development pipeline.**
 
 ## Tamor Basin Significance
 
@@ -118,3 +103,15 @@ The page frames Upper Tamor's scale, basin position, and financing challenge, bu
 ## Sources
 
 - [[moewri-ipsdp-exec-summary-2025]]
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Under construction · Hydro · pipeline</summary>
+
+- **Project record:** DoED generation-licence table (snapshot 2026-07-02); NEA Annual Report FY 2025/26, p. 188; ICRA Nepal BLR surveillance (Jul 2025, Sep 2026); as of 2026-11-25
+- **DoED registry:** Generation licence; table updated 2026-07-02; exact name match (high confidence). Curated project specs and DoED registry differ on status; curated value is shown
+
+</details>
+
+<!-- generated:status:end -->

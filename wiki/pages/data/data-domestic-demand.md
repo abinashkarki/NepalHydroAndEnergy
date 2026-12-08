@@ -39,8 +39,6 @@ Nepal sells roughly 11,000 GWh of electricity per year. Over 90% of customers ar
 - **"Others" category is heterogeneous:** Agricultural, street lighting, temporary, and water supply are combined; agriculture-only slice is estimated at 200–350 GWh.
 - **Per-capita figures are approximate:** Based on national population estimates, not metered consumer counts.
 
-Where Nepal's electricity actually goes — by sector, by consumer category, and how fast it's growing. Central evidence for [[domestic-led-hydro-strategy]] and the [[seasonal-arbitrage-trap]] value-capture argument.
-
 ## Sectoral Demand Split — FY 2024/25 (NEA)
 
 Total electricity sales: **11,288 GWh** (including internal consumption). Total consumers: **5,707,528**. Source: NEA Annual Report FY 2024/25, Distribution & Consumer Services Directorate.

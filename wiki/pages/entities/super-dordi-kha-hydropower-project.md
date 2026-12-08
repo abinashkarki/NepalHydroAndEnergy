@@ -2,7 +2,7 @@
 title: Super Dordi Kha Hydropower Project
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [doed-hydropower-registry, nea-annual-report-fy2025-26, urja-khabar-generation-audit]
 tags: [project, operating, lamjung]
 images: []
@@ -18,19 +18,6 @@ page_quality: record
 
 > [!note] **Disambiguation**
 > "Super" is the official Nepal DoED/MoE registry tier — distinct from "Upper". On the same Dordi river, [[upper-dordi-a]] (25 MW) and [[dordi-khola]] (27 MW) are separate projects. Super Dordi Kha (54 MW in both NEA's annex and the DoED operating register; 49.6 MW in the older Naxa map snapshot) is the largest plant on the Dordi. These are distinct assets with different promoters and PPAs.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Hydro · operating
-
-**Provenance**
-
-- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 115, COD 2080-02-08 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 180; Sprint 2 (2026-11-25): RoR, catchment 142.45 km2, PPA 4.80/8.40 NPR/kWh, BOOT model and COD 22 May 2023 from CARE Ratings Nepal, Peoples Hydropower Company Ltd issuer/bank-facility ratings reaffirmed (Dec 2025); gross head, 9.9 m3/s (Q40, Dordi 9.30 + Purmu 0.60), 18.5 m concrete gravity weir, 4.7 km HRT, 1,048 m penstock, 2 Pelton units, 328.47 GWh, construction start 2016 from NWR Map (nwrmap.info, Policy Entrepreneurs Inc.) project page salient features, accessed 2026-11-25 (secondary compilation, no agency attribution); PLF derived; as of 2026-11-25
-- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -136,3 +123,15 @@ It is the largest of three plants on the Dordi, which together put about 106 MW 
 - [[doed-hydropower-registry]]
 - [[nea-annual-report-fy2025-26]]
 - [[urja-khabar-generation-audit]]
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Hydro · operating</summary>
+
+- **Project record:** DoED operating-plants register (record 115, COD 2080-02-08 BS); NEA Annual Report FY 2025/26, p. 180; CARE Ratings Nepal (Dec 2025); NWR Map salient features; as of 2026-11-25
+- **DoED registry:** Operating record; table updated 2026-07-02; exact name match (high confidence)
+
+</details>
+
+<!-- generated:status:end -->

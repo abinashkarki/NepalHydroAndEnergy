@@ -2,7 +2,7 @@
 title: Bheri 4
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: []
 tags: [project, survey, karnali, jajarkot]
 images: []
@@ -13,19 +13,6 @@ page_quality: record
 # Bheri 4
 
 300 MW · survey / study · on the Bheri · in Jajarkot district.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Cancelled · **Plant class:** Hydro · pipeline
-
-**Provenance**
-
-- Project specs: DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), survey licence (SLC) 300 MW listed as cancelled; earlier 668 MW survey application rec 504 (Moserbaer Hydroelectric Power) also cancelled; as of 2026-12-01
-- DoED registry overlay: Survey licence cancelled; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -62,3 +49,15 @@ page_quality: record
 _No primary sources have been linked yet._
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Cancelled · Hydro · pipeline</summary>
+
+- **Project record:** DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), survey licence (SLC) 300 MW listed as cancelled; earlier 668 MW survey application rec 504 (Moserbaer Hydroelectric Power) also cancelled; as of 2026-12-01
+- **DoED registry:** Survey licence cancelled; table updated 2026-07-02; exact name match (high confidence)
+
+</details>
+
+<!-- generated:status:end -->

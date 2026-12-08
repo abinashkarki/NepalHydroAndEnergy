@@ -2,7 +2,7 @@
 title: Kulekhani Cascade
 type: entity
 created: 2026-04-14
-updated: 2026-12-02
+updated: 2026-12-08
 generator: specs-refresh
 page_quality: brief
 sources: [nea-annual-report-fy2024-25, tanahu-progress-2026]
@@ -55,18 +55,6 @@ images:
 ## Summary
 
 Nepal's **only operating reservoir hydropower system**. A cascade of three plants on the Kulekhani River, approximately 50 km south of Kathmandu in Makwanpur district. Built with World Bank support in the 1970s–1980s, it remains — 40+ years later — the single operational counterexample to Nepal's otherwise entirely run-of-river fleet.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Umbrella / cascade
-
-**Provenance**
-
-- Project specs: NEA annual report FY 2024/25; Sprint 2 (2026-11-25): 6 units = 2 (KL-I 60 MW) + 2 (KL-II 32 MW) + 2 (KL-III 14 MW) per NEA Annual Report FY 2025/26 Generation Directorate station tables pp. 16-19; Indra Sarobar rock-fill dam 114 m, 85.30 MCM gross storage from Dhap Dam project (dhapdam.gov.np) 'Dam Salient Features' table; 73.3 MCM live storage per World Bank blog 'How World Bank support for a dam kept the lights on in Nepal' (~73 MCM) and Wikipedia Kulekhani Reservoir; COD = KL-I 1982 (first stage); as of 2026-11-25
-
-<!-- generated:status:end -->
 
 ## Specifications
 
@@ -215,3 +203,14 @@ Kulekhani is also evidence that storage can operate in Nepal. A 40-year operatin
 - [[nea-annual-report-fy2024-25|NEA Annual Report FY 2024/25]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Umbrella / cascade</summary>
+
+- **Project record:** NEA Annual Reports FY 2024/25 & FY 2025/26, pp. 16–19; Dhap Dam salient features; World Bank; as of 2026-11-25
+
+</details>
+
+<!-- generated:status:end -->

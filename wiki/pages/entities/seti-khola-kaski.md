@@ -2,7 +2,7 @@
 title: "Seti Khola HPP (Kaski, 25 MW)"
 type: entity
 created: 2026-11-24
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, operating, gandaki, kaski]
 images: []
@@ -13,18 +13,6 @@ page_quality: record
 # Seti Khola HPP (Kaski, 25 MW)
 
 25 MW · operating (DoED operating record) · on the Seti Khola · in Kaski district.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Hydro · operating
-
-**Provenance**
-
-- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 304, COD 2081-07-27 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 180; NEA appendix names it Seti Nadi (Kaski), developer Vision Lumbini Ltd.; project_type=RoR per GEM wiki Seti_Khola_hydroelectric_plant (run-of-river, 2 x 12.5 MW) (checked 2026-12-01); as of 2026-12-01
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -83,3 +71,14 @@ page_quality: record
 - [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Hydro · operating</summary>
+
+- **Project record:** DoED operating-plants register (record 304, COD 2081-07-27 BS); NEA Annual Report FY 2025/26, p. 180; Global Energy Monitor; as of 2026-12-01
+
+</details>
+
+<!-- generated:status:end -->

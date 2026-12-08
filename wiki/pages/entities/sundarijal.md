@@ -2,7 +2,7 @@
 title: Sundarijal
 type: entity
 created: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [nea-annual-report-fy2025-26]
 tags: [project, operating, bagmati, kathmandu, ror, nea-owned]
 images: []
@@ -15,18 +15,6 @@ page_quality: brief
 ## Summary
 
 Sundarijal is a 0.97 MW NEA-owned plant at Sundarijal, Kathmandu, commissioned in 1934 with two 485 kW Pelton units working about 216 m net head (nea-annual-report-fy2025-26 PDF pp.34, 187). It is among the oldest operating plants in Nepal.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Hydro · operating
-
-**Provenance**
-
-- Project specs: NEA-owned Sundarijal plant, Kathmandu valley (1934); no DoED operating record found in the 2026-07-02 registry snapshot. Capacity 970 kW, num_units=2, unit_capacity_mw=0.485, turbine_type=Pelton, commissioned 1934 AD: nea-annual-report-fy2025-26 PDF p.34 (earlier NEA reports, e.g. nea-annual-report-fy2019-20, list 0.64 MW); annual_design_energy_gwh left blank: p.34 prints 7.18 GWh, the p.187 table prints 7.1 GWh and earlier reports 4.77 GWh; gross_head_m and design_discharge_m3s left blank: only a net head (216 m) and an ambiguous 0.76 m3/s are printed on p.187; as of 2026-12-02
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -137,3 +125,14 @@ FY 2082/83 generation was 6.41 GWh, 89 percent of the 7.18 GWh figure printed on
 - [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Hydro · operating</summary>
+
+- **Project record:** NEA Annual Report FY 2025/26, pp. 34 & 187; NEA Annual Report FY 2019/20; as of 2026-12-02
+
+</details>
+
+<!-- generated:status:end -->
