@@ -2,7 +2,7 @@
 title: Kaligandaki Upper
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: []
 tags: [project, licensed, gandaki, myagdi]
 images: []
@@ -13,18 +13,6 @@ page_quality: record
 # Kaligandaki Upper
 
 65 MW · generation licence recorded; delivery status unverified · on the Kali Gandaki · in Myagdi district.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Survey / study · **Plant class:** Hydro · pipeline
-
-**Provenance**
-
-- Project specs: DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), survey licence rec 1541 (65 MW, issued 2083-01-24 BS); earlier generation licence (GLC) for 65 MW listed as cancelled; as of 2026-12-01
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -61,3 +49,14 @@ page_quality: record
 ## Related
 
 - [[gandaki-basin]]
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Survey / study · Hydro · pipeline</summary>
+
+- **Project record:** DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), survey licence rec 1541 (65 MW, issued 2083-01-24 BS); earlier generation licence (GLC) for 65 MW listed as cancelled; as of 2026-12-01
+
+</details>
+
+<!-- generated:status:end -->

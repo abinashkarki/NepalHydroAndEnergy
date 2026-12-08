@@ -2,7 +2,7 @@
 title: Bishnu Priya Solar Farm (Surya Power, ~1 MWp)
 type: entity
 created: 2026-04-23
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [nea-annual-report-fy2024-25, nea-annual-report-fy2025-26, doed-solar-power-plants-table]
 tags: [solar, bishnu-priya, surya-power, nawalparasi, lumbini, ipp, phase-i, operating]
 generator: manual
@@ -17,26 +17,13 @@ Small demonstration-scale IPP solar plant developed by **Surya Power Company Pvt
 
 **Bishnu Priya is a roughly 1 MWp operating IPP solar plant in Nawalparasi.** The page tracks it as an early Phase I proof-of-concept for Nepal's grid-tied commercial IPP solar programme.
 
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Solar
-
-**Provenance**
-
-- Solar record: DoED Power Plants :: Solar table, updated Jan 9 2026; source [[doed-solar-power-plants-table]]; as of 2026-01-09; confidence high
-- Delivery check: Listed as operating in the DoED source snapshot; no plant-output series is included.
-
-<!-- generated:status:end -->
-
 ## Specifications
 
 The table below is generated from `data/solar_project_specs.csv`.
 
 <!-- generated:specs:start -->
 
-### Registry specifications (generated)
+### Registry Specifications
 
 #### Capacity & output
 
@@ -131,3 +118,15 @@ The page is strongest on programme-timeline context and NEA inventory presence. 
 - [[nea-annual-report-fy2024-25]]
 - [[nea-annual-report-fy2025-26]]
 - [[doed-solar-power-plants-table]]
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Solar</summary>
+
+- **Solar record:** DoED Power Plants :: Solar table, updated Jan 9 2026; source [[doed-solar-power-plants-table]]; as of 2026-01-09; confidence high
+- **Delivery check:** Listed as operating in the DoED source snapshot; no plant-output series is included.
+
+</details>
+
+<!-- generated:status:end -->

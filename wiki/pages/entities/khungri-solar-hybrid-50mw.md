@@ -2,7 +2,7 @@
 title: Khungri Solar Award (50 MW, Rolpa)
 type: entity
 created: 2026-04-23
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [nea-solar-loi-2024]
 tags: [solar, khungri, rolpa, lumbini, tender, loi, ipp, substation, planned]
 generator: manual
@@ -11,24 +11,9 @@ page_quality: record
 
 # Khungri Solar Award (50 MW, Rolpa)
 
-Khungri is a **50 MW LoI-awarded solar project in Rolpa district**, selected in NEA's 960 MW national solar procurement round. The corrected NEA LoI identifies **Rapti Urja Pvt. Ltd.** as the bidder, **Khungri** as the substation / grid-node anchor, and **NPR 5.21/kWh** as the awarded tariff.
-
 ## Summary
 
-**Khungri is a 50 MW LoI-awarded IPP solar project anchored to the Khungri grid node in Rolpa.** The page treats it as a planned tender award from NEA's 960 MW solar procurement round, not as an operating or confirmed hybrid project.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Planned · **Plant class:** Solar
-
-**Provenance**
-
-- Solar record: NEA Notice of Intent to Award Solar Projects, Nov 11 2024 corrected Nov 12 2024; source [[nea-solar-loi-2024]]; as of 2024-11-12; confidence low-medium
-- Delivery check: NEA LoI establishes an award only; PPA, financing, construction and operation are not established.
-
-<!-- generated:status:end -->
+**Khungri is a 50 MW LoI-awarded solar project anchored to the Khungri grid node in Rolpa district**, selected in NEA's 960 MW national solar procurement round. The corrected NEA LoI identifies **Rapti Urja Pvt. Ltd.** as the bidder, **Khungri** as the substation / grid-node anchor, and **NPR 5.21/kWh** as the awarded tariff.
 
 ## Specifications
 
@@ -36,7 +21,7 @@ The table below is generated from `data/solar_project_specs.csv`; it carries eve
 
 <!-- generated:specs:start -->
 
-### Registry specifications (generated)
+### Registry Specifications
 
 #### Capacity & output
 
@@ -137,3 +122,15 @@ If Khungri delivers successfully, it will show that the 960 MW tender can conver
 ## Sources
 
 - [[nea-solar-loi-2024]]
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Planned · Solar</summary>
+
+- **Solar record:** NEA Notice of Intent to Award Solar Projects, Nov 11 2024 corrected Nov 12 2024; source [[nea-solar-loi-2024]]; as of 2024-11-12; confidence low-medium
+- **Delivery check:** NEA LoI establishes an award only; PPA, financing, construction and operation are not established.
+
+</details>
+
+<!-- generated:status:end -->

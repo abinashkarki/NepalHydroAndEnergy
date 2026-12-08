@@ -2,7 +2,7 @@
 title: Marsyangdi
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [nea-transmission-annual-book-2077, nea-annual-report-fy2024-25, jica-ipsdp-main-report-vol2, doed-hydropower-registry, nea-annual-report-fy2025-26, nea-annual-report-fy2019-20, nea-annual-report-fy2020-21, nea-annual-report-fy2023-24]
 tags: [project, operating, gandaki, gorkha]
 images:
@@ -60,19 +60,6 @@ page_quality: analysis
 ## Summary
 
 **Marsyangdi is NEA's 69 MW peaking run-of-river plant on the Marsyangdi river, in service since 1989, and it has delivered between 86.3% and 102.7% of its 462.5 GWh design energy in nine fiscal years, reaching 466.86 GWh (100.9%) in FY 2025/26.** Only one year, FY 2020/21 at 86.3%, was far below design, and that year was also the weakest for Middle Marsyangdi and Kali Gandaki A. It is the oldest of NEA's four daily-peaking plants and shows that an old plant can still meet its design energy. Its main risk is age: NEA lists it among plants with frequent tripping from obsolete relay logic and manual gate control, and its maintenance now includes sediment clearing and spillway-gate lining.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Hydro · operating
-
-**Provenance**
-
-- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 1_gtd, COD 2046-07-20 BS; NEA FY 2025/26 Annual Report, Generation Directorate "Summary of NEA Owned Power Plants" appendix p. 178 (type, design generation, runner, year); 3 units per entity page; design_discharge_m3s=nea-annual-report-fy2025-26 PDF p.187 (NEA power-station salient table): 30.5 m3/s per unit x 3 units; net head 90.5 m only, gross head not stated; as of 2026-12-01
-- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -279,3 +266,15 @@ It also illustrates the seasonal limit: even a plant delivering its design energ
 - [[nea-annual-report-fy2023-24|NEA Annual Report FY 2023/24]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Hydro · operating</summary>
+
+- **Project record:** DoED operating-plants register (record 1_gtd, COD 2046-07-20 BS); NEA Annual Report FY 2025/26, pp. 178 & 187; as of 2026-12-01
+- **DoED registry:** Operating record; table updated 2026-07-02; exact name match (high confidence)
+
+</details>
+
+<!-- generated:status:end -->

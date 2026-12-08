@@ -2,7 +2,7 @@
 title: Chainpur Seti
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [nea-transmission-annual-book-2077, doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, pre-construction, karnali, bajhang]
 images:
@@ -28,19 +28,6 @@ page_quality: record
 </figure>
 
 210 MW · pre-construction (NEA FY 2025/26 project report) · on the Seti Khola · in Bajhang district.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Pre-construction · **Plant class:** Hydro · pipeline
-
-**Provenance**
-
-- Project specs: NEA Annual Report FY 2025/26 (Chainpur Seti section, PDF p.122); DoED register; Sprint 2 (2026-11-25): indicative term sheet with HIDCL (lead bank) and Sanima Bank (co-lead) for a commercial-lender consortium from NEA Annual Report FY 2025/26, Business Development Directorate Chainpur Seti section p. 113; as of 2026-11-25
-- DoED registry overlay: Generation licence; DoED table updated 2026-07-02; exact name match (high confidence). The two sources differ on status; the curated project-specs value is shown above
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -131,3 +118,15 @@ _Events last verified 2026-11-25._
 - [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Pre-construction · Hydro · pipeline</summary>
+
+- **Project record:** NEA Annual Report FY 2025/26, pp. 113 & 122; DoED register; as of 2026-11-25
+- **DoED registry:** Generation licence; table updated 2026-07-02; exact name match (high confidence). Curated project specs and DoED registry differ on status; curated value is shown
+
+</details>
+
+<!-- generated:status:end -->

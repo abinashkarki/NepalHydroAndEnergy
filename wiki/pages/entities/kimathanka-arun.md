@@ -2,7 +2,7 @@
 title: Kimathanka Arun HEP
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [moewri-ipsdp-exec-summary-2025, doed-hydropower-registry, nea-annual-report-fy2025-26, nepal-energy-institution-websites-2026]
 tags: [project, top-capacity, survey, koshi, sankhuwasabha]
 images: []
@@ -21,19 +21,6 @@ It is a later-horizon project: the IPSDP places it in the 2036-2040 window, behi
 ## Status & Provenance
 
 DoED lists a generation-licence application (record 8701, 454 MW, applied 6 Asar 2079 BS, 20 June 2022) as the only active Kimathanka Arun record; it is not yet a licence. The wiki keeps the legacy 450 MW figure because the difference from 454 MW is below the materiality threshold in `data/capacity_authority_decisions.csv` ([[doed-hydropower-registry]]).
-
-<!-- generated:status:start -->
-
-### Data (generated)
-
-**Status:** Survey / study · **Plant class:** Hydro · pipeline
-
-**Provenance**
-
-- Project specs: DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), generation application rec 8701 (454 MW, applied 2079-03-06 BS); legacy map/page capacity 450 MW retained; as of 2026-12-01
-- DoED registry overlay: Generation-licence application; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -102,3 +89,15 @@ Kimathanka Arun extends the Arun corridor story upstream. [[arun-3]] is the near
 - [[doed-hydropower-registry]]
 - [[nea-annual-report-fy2025-26]]
 - [[nepal-energy-institution-websites-2026]]
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Survey / study · Hydro · pipeline</summary>
+
+- **Project record:** DoED generation-licence application register (snapshot 2026-07-02, record 8701); as of 2026-12-01
+- **DoED registry:** Generation-licence application; table updated 2026-07-02; exact name match (high confidence)
+
+</details>
+
+<!-- generated:status:end -->

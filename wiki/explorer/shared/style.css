@@ -519,6 +519,25 @@ code, pre, .mono { font-family: var(--mono); }
 .markdown .wiki-toc .toc-h3 { padding-left: 13px; color: var(--ink-soft); }
 .markdown .wiki-section-heading { scroll-margin-top: 18px; }
 
+.markdown .wiki-provenance {
+  margin: 24px 0 8px;
+  padding: 10px 14px;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  background: var(--surface-2, rgba(0, 0, 0, 0.02));
+  font-family: var(--sans);
+  font-size: 12.5px;
+  color: var(--ink-soft);
+}
+.markdown .wiki-provenance > summary {
+  cursor: pointer;
+  font-weight: 650;
+  color: var(--ink-2);
+}
+.markdown .wiki-provenance[open] > summary { margin-bottom: 8px; }
+.markdown .wiki-provenance ul { margin: 0; padding-left: 18px; }
+.markdown .wiki-provenance li { margin: 3px 0; line-height: 1.5; }
+
 @media (max-width: 600px) {
   .provenance-grid,
   .claim-status-grid { grid-template-columns: 1fr; }

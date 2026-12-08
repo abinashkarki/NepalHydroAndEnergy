@@ -2,7 +2,7 @@
 title: Lower Modi Khola
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, operating, gandaki, parbat]
 images: []
@@ -13,19 +13,6 @@ page_quality: record
 # Lower Modi Khola
 
 20 MW · operating (DoED operating record) · on the Modi Khola · in Parbat district.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Hydro · operating
-
-**Provenance**
-
-- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 38, COD 2078-06-14 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 179; project_type=RoR per Kathmandu Post 2016-04-15 "Lower Modi likely to come online in Oct" (run-of-river type project, Parbat) (checked 2026-12-01); as of 2026-12-01
-- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -93,3 +80,15 @@ page_quality: record
 - [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Hydro · operating</summary>
+
+- **Project record:** DoED operating-plants register (record 38, COD 2078-06-14 BS); NEA Annual Report FY 2025/26, p. 179; Kathmandu Post (2016-04-15); as of 2026-12-01
+- **DoED registry:** Operating record; table updated 2026-07-02; exact name match (high confidence)
+
+</details>
+
+<!-- generated:status:end -->

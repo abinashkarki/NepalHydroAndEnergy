@@ -2,7 +2,7 @@
 title: Tamakoshi V
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [nea-annual-report-fy2024-25, jica-ipsdp-main-report-vol2, doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, under-construction, nea-subsidiary, koshi, dolakha, cascade]
 images:
@@ -27,19 +27,6 @@ page_quality: brief
 Tamakoshi V is a downstream cascade project of Upper Tamakoshi, developed as an under-construction NEA-linked asset with revised capacity figures across registry and NEA/JICA sources.
 
 99.8 MW · under construction · on the Tama Koshi · in Dolakha district. A **cascade project of [[upper-tamakoshi|Upper Tamakoshi]]** (456 MW), designed to operate in tandem with Nepal's largest power plant.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Under construction · **Plant class:** Hydro · pipeline
-
-**Provenance**
-
-- Project specs: NEA Annual Report FY 2025/26 (Tamakoshi V section, PDF pp.112-113); as of 2026-11-24
-- DoED registry overlay: Generation licence; DoED table updated 2026-07-02; exact name match (high confidence). The two sources differ on status; the curated project-specs value is shown above
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -260,3 +247,15 @@ The page reconciles multiple public capacity figures but still depends on source
 - [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Under construction · Hydro · pipeline</summary>
+
+- **Project record:** NEA Annual Report FY 2025/26 (Tamakoshi V section, PDF pp.112-113); as of 2026-11-24
+- **DoED registry:** Generation licence; table updated 2026-07-02; exact name match (high confidence). Curated project specs and DoED registry differ on status; curated value is shown
+
+</details>
+
+<!-- generated:status:end -->

@@ -2,7 +2,7 @@
 title: Upper Trishuli 3A
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [nea-transmission-annual-book-2077, nea-annual-report-fy2020-21, nea-annual-report-fy2023-24, nea-annual-report-fy2024-25, kathmandupost-bhotekoshi-flood-tunnel-rescues-2026, doed-hydropower-registry, nea-annual-report-fy2025-26, kathmandupost-bhotekoshi-flood-hydropower-damage-2026]
 tags: [project, operating, gandaki, rasuwa, nuwakot]
 images:
@@ -30,19 +30,6 @@ page_quality: analysis
   <img src="../assets/images/upper-trishuli-3a/nea2425-p023-img01.png" alt="Lifting of upper bracket during overhauling">
   <figcaption>Lifting of upper bracket during overhauling</figcaption>
 </figure>
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Hydro · operating
-
-**Provenance**
-
-- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 43, COD 2076-05-13 BS; NEA FY 2025/26 Annual Report, Generation Directorate "Summary of NEA Owned Power Plants" appendix p. 178 (type, gross head, design generation, runner, year); 2 x 30 MW units per entity page; affected by the 26 Aug 2026 Bhotekoshi flood (Kathmandu Post, 30 Aug 2026), post-flood output not verified; design_discharge_m3s=nea-annual-report-fy2025-26 PDF p.187 (NEA power-station salient table): 25.5 m3/s per unit x 2 units; as of 2026-12-01
-- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -285,3 +272,15 @@ It also anchors the Trishuli corridor's flood problem. An underground powerhouse
 - [[kathmandupost-bhotekoshi-flood-hydropower-damage-2026|Kathmandu Post — Flood damage to Nepal's hydropower sector could run into billions (2026)]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Hydro · operating</summary>
+
+- **Project record:** DoED operating-plants register (record 43, COD 2076-05-13 BS); NEA Annual Report FY 2025/26, pp. 178 & 187; Kathmandu Post (2026-08-30); as of 2026-12-01
+- **DoED registry:** Operating record; table updated 2026-07-02; exact name match (high confidence)
+
+</details>
+
+<!-- generated:status:end -->

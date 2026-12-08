@@ -2,7 +2,7 @@
 title: Chatara
 type: entity
 created: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [nea-annual-report-fy2025-26]
 tags: [project, operating, koshi, sunsari, canal-drop, nea-owned]
 images: []
@@ -15,18 +15,6 @@ page_quality: brief
 ## Summary
 
 Chatara is a 3.2 MW NEA-owned canal-drop plant at Chatara, Sunsari, commissioned in 1996 with two 1.6 MW Kaplan bevel-gear bulb units and a 6 GWh annual design generation (nea-annual-report-fy2025-26 PDF p.32). It evacuates at 33 kV to Dharan.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Hydro · operating
-
-**Provenance**
-
-- Project specs: NEA-owned canal-drop plant at Chatara, Sunsari; no DoED operating record found in the 2026-07-02 registry snapshot. num_units=2, unit_capacity_mw=1.6, annual_design_energy_gwh=6, commissioned 1996 AD, Kaplan bevel-gear bulb turbine: nea-annual-report-fy2025-26 PDF p.32 (p.187 table also prints 6.0 GWh); design_discharge_m3s=33.63 m3/s per unit x 2 units = 67.26: nea-annual-report-fy2025-26 PDF p.187 (Summary of NEA Owned Power Plants); gross_head_m left blank: a 5.38 m head is printed without a gross/net label; as of 2026-12-02
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -141,3 +129,14 @@ FY 2082/83 generation was about 1.9 GWh, well below design, and the plant has a 
 - [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Hydro · operating</summary>
+
+- **Project record:** NEA Annual Report FY 2025/26, pp. 32 & 187; as of 2026-12-02
+
+</details>
+
+<!-- generated:status:end -->

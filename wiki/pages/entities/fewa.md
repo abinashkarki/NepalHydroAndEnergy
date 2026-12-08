@@ -2,7 +2,7 @@
 title: Fewa
 type: entity
 created: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [nea-annual-report-fy2025-26, doed-hydropower-registry]
 tags: [project, operating, gandaki, kaski, canal-drop, nea-owned]
 images: []
@@ -15,19 +15,6 @@ page_quality: brief
 ## Summary
 
 Fewa (DoED: Phewa) is a 1 MW NEA-owned canal-drop plant below Phewa Lake in Pokhara, commissioned in 1969 with four 250 kW Francis units and a 6.5 GWh annual design generation (nea-annual-report-fy2025-26 PDF p.33).
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Hydro · operating
-
-**Provenance**
-
-- Project specs: NEA-owned canal-drop plant below Phewa Lake, Kaski (DoED name: Phewa, operating_lt_1mw). num_units=4, unit_capacity_mw=0.25 (250 kW), turbine_type=Francis, annual_design_energy_gwh=6.5, commissioned 1969 AD: nea-annual-report-fy2025-26 PDF p.33 (p.187 table also prints 6.5 GWh); gross_head_m and design_discharge_m3s left blank: only a net head (74.68 m) is printed and the discharge is shown as '-'; licence validity 2101-11-30 BS: doed-hydropower-registry (snapshot 2026-07-02); as of 2026-12-02
-- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -142,3 +129,15 @@ FY 2082/83 generation was 1.34 GWh, 20.6 percent of design. The plant is 57 year
 - [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Hydro · operating</summary>
+
+- **Project record:** NEA Annual Report FY 2025/26, pp. 33 & 187; DoED operating-plants register (snapshot 2026-07-02); as of 2026-12-02
+- **DoED registry:** Operating record; table updated 2026-07-02; exact name match (high confidence)
+
+</details>
+
+<!-- generated:status:end -->

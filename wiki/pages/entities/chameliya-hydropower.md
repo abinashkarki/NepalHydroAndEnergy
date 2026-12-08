@@ -2,7 +2,7 @@
 title: Chameliya Hydropower
 type: entity
 created: 2026-05-02
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [nea-generation-directorate-2081, kathmandu-post-chameliya, myrepublica-pac-chameliya]
 tags: [project, operating, NEA-owned, PROR, darchula, sudurpaschim, case-study]
 generator: manual
@@ -14,19 +14,6 @@ page_quality: brief
 ## Summary
 
 30 MW Peaking Run-of-River (PROR) project on the Chameliya River, Darchula District, Sudurpashchim Province. Directly owned and operated by the Nepal Electricity Authority — not an independent corporate entity. This page exists as the wiki's primary case study in state capital inefficiency and the structural asymmetry between NEA's internal cost accounting for its own assets versus the rigid PPA caps it imposes on private developers.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Hydro · operating
-
-**Provenance**
-
-- Project specs: NEA Generation Directorate report; num_units=2, unit_capacity_mw=15, turbine_type=Francis: nea-annual-report-fy2025-26 PDF p.28; gross head 103.70 m (net 94 m) confirmed by nea-annual-report-fy2025-26 PDF p.187; design_discharge_m3s kept at 36 from the earlier NEA generation report: p.187 prints 17.5 m3/s per unit x 2 = 35, an unresolved 1 m3/s difference; as of 2026-12-02
-- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
 
 ## Specifications
 
@@ -210,3 +197,15 @@ Earlier research cycles carried an erroneous PPA rate of NPR 8.85/kWh (wet) and 
 - [[myrepublica-pac-chameliya|"My Republica — PAC Chameliya Investigation"]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Hydro · operating</summary>
+
+- **Project record:** NEA Annual Report FY 2025/26, pp. 28 & 187; NEA Generation Directorate report; as of 2026-12-02
+- **DoED registry:** Operating record; table updated 2026-07-02; exact name match (high confidence)
+
+</details>
+
+<!-- generated:status:end -->

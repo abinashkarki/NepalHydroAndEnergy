@@ -2,7 +2,7 @@
 title: Tamor Storage
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [moewri-ipsdp-exec-summary-2025, jica-ipsdp-main-report-vol2, doed-hydropower-registry]
 tags: [project, survey, koshi, storage]
 images: []
@@ -15,19 +15,6 @@ page_quality: brief
 ## Summary
 
 **Tamor Storage is an NEA storage candidate on the Tamor River whose only licence expired in July 2017, whose capacity is recorded as 200 MW in the registry and 762 MW in JICA's 2018 survey, and for which the repo holds no energy, cost or resettlement figure.** The MoEWRI milestone ladder places it in the 2026-2030 window; nothing in the sources held shows the survey licence was renewed or a feasibility study completed since. It cannot be ranked against the other storage candidates, so the page records the evidence and the open questions.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Survey / study · **Plant class:** Storage · candidate
-
-**Provenance**
-
-- Project specs: DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), survey licence rec 666 (200 MW, NEA, 2070-04-16 to 2074-04-15 BS, expired); storage type from project name and page source moewri-ipsdp-exec-summary-2025; capacity_mw stays at the DoED record and IPSDP vol2 Annex 6 Table 6.4-1 No.10 (200 MW, 259 m3/s, 110 m dam, 130.3 MCM effective); alternatives, not adopted: 762 MW in JICA 2018 (IPSDP vol2 Tables 4.1-3 and 4.1-4 row 12, remark "Survey license is to be resubmitted because of the Project upgrading"), 765 MW in IPSDP Table 4.2-2 zoning, 732 MW for the "Tamor 3 HPP" reservoir in the Tamor Morang diversion entry (IPSDP IMP-8), and 380 MW for MP2014 Tamor (Terahathum) E-14; the DoED survey licence 666 expired 2074-04-15 BS (2017-07-30) and the registry still lists it as active; the 732 MW Tamor 3 scheme may be a different scheme; as of 2026-12-02
-- DoED registry overlay: Survey licence; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
 
 ### Where the project stands
 
@@ -145,3 +132,15 @@ Other plants owned by this company:
 - [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Survey / study · Storage · candidate</summary>
+
+- **Project record:** DoED survey-licence register (snapshot 2026-07-02, record 666); MoEWRI IPSDP Executive Summary (2025) & Vol. 2 Table 6.4-1; as of 2026-12-02
+- **DoED registry:** Survey licence; table updated 2026-07-02; exact name match (high confidence)
+
+</details>
+
+<!-- generated:status:end -->

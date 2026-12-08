@@ -15,6 +15,7 @@ const {
   frontmatterScalar,
   frontmatterList,
   publicMaturity,
+  readerCategoryLabel,
   renderPageStatus,
   renderPlantChips,
   renderSourceProvenance,
@@ -103,3 +104,5 @@ assert.match(chips, /plant-status-operating/);
 assert.equal(renderPlantChips(null), "");
 assert.equal(renderPlantChips({ plant_class: "bogus<script>", plant_status: "" }), "");
 assert.match(renderPageStatus("page_quality: record", { plant_class: "solar", plant_status: "planned" }).line, /Planned/);
+assert.equal(readerCategoryLabel("concepts", "page_role: meta"), "About & Methodology");
+assert.equal(readerCategoryLabel("concepts", "tags: [hydrology]"), "Explainer");

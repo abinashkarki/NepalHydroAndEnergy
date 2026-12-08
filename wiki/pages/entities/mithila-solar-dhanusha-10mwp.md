@@ -2,7 +2,7 @@
 title: Mithila Solar PV Electric Project (Eco Power, 10 MWp)
 type: entity
 created: 2026-04-23
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [nea-annual-report-fy2024-25, nea-annual-report-fy2025-26, doed-solar-power-plants-table]
 tags: [solar, mithila, eco-power, dhanusha, madhesh, ipp, phase-i, operating]
 generator: manual
@@ -15,26 +15,13 @@ page_quality: analysis
 
 **Mithila Solar is a 10 MW operating IPP solar plant in Dhanusha district, Madhesh Province, developed by Eco Power Development Company, and it is the largest of Nepal's first-generation IPP solar plants.** NEA's FY 2025/26 list gives a PPA date of 31 December 2018 and commercial operation on 6 March 2021, about 26 months later. It is about 8% of the 129.94 MW of IPP solar in that list. There is no generation record for it in the repo, so its delivery against its planning estimate cannot be tested.
 
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Solar
-
-**Provenance**
-
-- Solar record: DoED Power Plants :: Solar table, updated Jan 9 2026; source [[doed-solar-power-plants-table]]; as of 2026-01-09; confidence high
-- Delivery check: Listed as operating in the DoED source snapshot; no plant-output series is included.
-
-<!-- generated:status:end -->
-
 ## Specifications
 
 The table below is generated from `data/solar_project_specs.csv`.
 
 <!-- generated:specs:start -->
 
-### Registry specifications (generated)
+### Registry Specifications
 
 #### Capacity & output
 
@@ -148,3 +135,15 @@ Mithila Solar is the pattern match for dozens of 960 MW tender awards in Dhanush
 - [[nea-annual-report-fy2024-25]]
 - [[nea-annual-report-fy2025-26]]
 - [[doed-solar-power-plants-table]]
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Solar</summary>
+
+- **Solar record:** DoED Power Plants :: Solar table, updated Jan 9 2026; source [[doed-solar-power-plants-table]]; as of 2026-01-09; confidence high
+- **Delivery check:** Listed as operating in the DoED source snapshot; no plant-output series is included.
+
+</details>
+
+<!-- generated:status:end -->

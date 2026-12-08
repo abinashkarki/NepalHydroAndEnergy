@@ -2,7 +2,7 @@
 title: Kabeli-3 Cascade
 type: entity
 created: 2026-11-24
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, operating, koshi, taplejung]
 images: []
@@ -13,19 +13,6 @@ page_quality: record
 # Kabeli-3 Cascade
 
 21.93 MW · operating (DoED operating record) · on the Kabeli Khola · in Taplejung district.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Hydro · operating
-
-**Provenance**
-
-- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 350, COD 2082-05-08 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 181; project_type=RoR per Kabeli-3 project brief, Investment Summit Nepal (issuu.com/investmentsummitnepal/docs/kabeli_-3_hydropower_project): run of river (checked 2026-12-01); as of 2026-12-01
-- DoED registry overlay: Operating record; DoED table updated 2026-07-02; alias name match (high confidence)
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -91,3 +78,15 @@ page_quality: record
 - [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Hydro · operating</summary>
+
+- **Project record:** DoED operating-plants register (record 350, COD 2082-05-08 BS); NEA Annual Report FY 2025/26, p. 181; Investment Summit Nepal project brief; as of 2026-12-01
+- **DoED registry:** Operating record; table updated 2026-07-02; alias name match (high confidence)
+
+</details>
+
+<!-- generated:status:end -->

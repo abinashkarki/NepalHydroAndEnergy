@@ -2,7 +2,7 @@
 title: Upper Trishuli 3B
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [ppa-data-retrieval-icra-care-2026, doed-hydropower-registry, nea-annual-report-fy2025-26, kathmandupost-bhotekoshi-flood-hydropower-damage-2026]
 tags: [project, under-construction, gandaki, rasuwa, trishuli-cascade]
 images: []
@@ -14,22 +14,7 @@ page_quality: brief
 
 ## Summary
 
-Upper Trishuli 3B is a 37 MW under-construction Trishuli cascade project developed through a subsidiary company and distinct from NEA-owned Upper Trishuli 3A.
-
-Upper Trishuli 3B is a 37 MW run-of-river hydropower project in the Trishuli cascade, developed under Trishuli Jal Vidyut Company Limited — a subsidiary corporate model distinct from the NEA's directly-owned Trishuli assets.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Under construction · **Plant class:** Hydro · pipeline
-
-**Provenance**
-
-- Project specs: NEA FY 2025/26 Annual Report pp. 113-114 (90 m max gross head, 3,883 m HRT, 2 x 19.3 MW vertical Francis, surface powerhouse, 175.95 m penstock, 115.06 m tailrace, 292.58 GWh, 70.22% physical progress at end FY 2082/83, first unit targeted by end FY 2083/84); named among under-construction projects affected by the 26 Aug 2026 Bhotekoshi flood (Kathmandu Post, 30 Aug 2026); Sprint 2 (2026-11-25): 51 m3/s design discharge at Q70 (entered as enum bucket Q65+), ~90% contract PLF, ~46% dry energy mix (6/6 month modality), PPA 4.80/8.40 NPR/kWh, ~70:30 D/E on revised NPR 11,466 Mn cost from ICRA Nepal, Trishuli Jal Vidhyut Company Ltd BLR surveillance (Jul 2026); as of 2026-11-25
-- DoED registry overlay: Generation licence; DoED table updated 2026-07-02; exact name match (high confidence). The two sources differ on status; the curated project-specs value is shown above
-
-<!-- generated:status:end -->
+**Upper Trishuli 3B is a 37 MW under-construction run-of-river hydropower project in the Trishuli cascade, developed by Trishuli Jal Vidyut Company Limited.** Unlike the wholly NEA-owned [[upper-trishuli-3a]] (60 MW) upstream, it uses a subsidiary corporate model with a commercial power purchase agreement.
 
 ## Distinction from Trishuli 3A
 
@@ -135,3 +120,15 @@ The page resolves the 3A/3B distinction and PPA context, but does not verify the
 ## Sources
 
 - [[ppa-data-retrieval-icra-care-2026]]
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Under construction · Hydro · pipeline</summary>
+
+- **Project record:** NEA Annual Report FY 2025/26, pp. 113–114; ICRA Nepal BLR surveillance (Jul 2026); Kathmandu Post (2026-08-30); as of 2026-11-25
+- **DoED registry:** Generation licence; table updated 2026-07-02; exact name match (high confidence). Curated project specs and DoED registry differ on status; curated value is shown
+
+</details>
+
+<!-- generated:status:end -->

@@ -2,7 +2,7 @@
 title: Lower Hewa
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, operating, panchthar]
 images: []
@@ -13,19 +13,6 @@ page_quality: record
 # Lower Hewa
 
 21.6 MW · operating (DoED operating record) · on the Hewa Khola · in Panchthar district.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Hydro · operating
-
-**Provenance**
-
-- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 99, COD 2076-04-21 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 179; NEA appendix names it Tallo Hewa Khola; project_type=RoR per nwrmap.info/hydropower/lower-hewa (22.1 MW run-of-river, Panchthar) (checked 2026-12-01); as of 2026-12-01
-- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -90,3 +77,15 @@ page_quality: record
 - [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Hydro · operating</summary>
+
+- **Project record:** DoED operating-plants register (record 99, COD 2076-04-21 BS); NEA Annual Report FY 2025/26, p. 179; NWR Map; as of 2026-12-01
+- **DoED registry:** Operating record; table updated 2026-07-02; exact name match (high confidence)
+
+</details>
+
+<!-- generated:status:end -->

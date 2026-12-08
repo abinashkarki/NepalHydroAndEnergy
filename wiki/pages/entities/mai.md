@@ -2,7 +2,7 @@
 title: Mai
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, operating, ilam]
 images: []
@@ -13,19 +13,6 @@ page_quality: record
 # Mai
 
 22 MW · operating · on the Mai Khola · in Ilam district.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Hydro · operating
-
-**Provenance**
-
-- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 37, COD 2071-10-14 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 178; project_type: care-ratings-sanima-mai source page ("22 MW RoR IPP"); as of 2026-11-24
-- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -107,3 +94,15 @@ _Connection points last checked 2026-12-02. Only connections stated in a cited s
 - [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Hydro · operating</summary>
+
+- **Project record:** DoED operating-plants register (record 37, COD 2071-10-14 BS); NEA Annual Report FY 2025/26, p. 178; CARE Ratings Nepal; as of 2026-11-24
+- **DoED registry:** Operating record; table updated 2026-07-02; exact name match (high confidence)
+
+</details>
+
+<!-- generated:status:end -->

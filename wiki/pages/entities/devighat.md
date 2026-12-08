@@ -2,7 +2,7 @@
 title: Devighat
 type: entity
 created: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [nea-annual-report-fy2025-26, nea-annual-report-fy2019-20, doed-hydropower-registry]
 tags: [project, operating, trishuli, nuwakot, ror, nea-owned]
 images: []
@@ -15,19 +15,6 @@ page_quality: brief
 ## Summary
 
 Devighat is a 15 MW NEA-owned run-of-river plant on the Trishuli in Nuwakot, commissioned in 1984 as a cascade development of [[trishuli]] (nea-annual-report-fy2019-20 PDF p.33). It evacuates at 66 kV to Trishuli and Chapali.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Hydro · operating
-
-**Provenance**
-
-- Project specs: NEA-owned cascade plant below Trishuli. Capacity 15 MW as upgraded (nea-annual-report-fy2025-26 PDF p.29; DoED operating record 1_gtd and the map show 14.1 MW, the pre-upgrade rating); gross_head_m=40.5 (net 39), design_discharge_m3s=15.1 m3/s per unit x 3 units = 45.3, turbine_type=Francis: nea-annual-report-fy2025-26 PDF p.187 (Summary of NEA Owned Power Plants); num_units=3, unit_capacity_mw=5, COD 1984: nea-annual-report-fy2025-26 PDF p.29; annual_design_energy_gwh left blank: p.29 fact sheet prints 114 GWh but the p.187 summary table prints 113.0 GWh; licence validity 2101-11-30 BS and COD 2041-08-16 BS: doed-hydropower-registry (snapshot 2026-07-02); as of 2026-12-02
-- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -159,3 +146,15 @@ Devighat is one of NEA's oldest cascade plants and shows how small, aging NEA as
 - [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Hydro · operating</summary>
+
+- **Project record:** NEA Annual Report FY 2025/26, pp. 29 & 187; DoED operating-plants register (snapshot 2026-07-02, record 1_gtd); as of 2026-12-02
+- **DoED registry:** Operating record; table updated 2026-07-02; exact name match (high confidence)
+
+</details>
+
+<!-- generated:status:end -->

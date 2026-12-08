@@ -2,7 +2,7 @@
 title: Lower Solu Hydropower Project
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [sahas-urja-benchmark-icra-2026, doed-hydropower-registry, nea-annual-report-fy2025-26, nea-annual-report-fy2019-20, nepse-listed-hydropower-discovery-2026]
 tags: [project, operating, koshi, solukhumbu]
 images: []
@@ -15,19 +15,6 @@ page_quality: brief
 ## Summary
 
 **Lower Solu is an 82 MW run-of-river plant on the Solu Khola in Solukhumbu that began commercial operation on 2082-04-24 BS (about 9 August 2025), roughly 5.7 years after NEA's required commercial operation date of December 2019.** It is the second large plant on the same river after [[sahas-urja]] (86 MW, 2023) and is owned by Solu Hydropower Limited (NEPSE: SOHL), formerly Essel-Clean Solu Hydropower. The wiki holds no generation, cost, tariff or financing figure for the plant, so its page records the schedule slip and the corridor context but cannot yet say whether it matches the capital efficiency of its neighbour. Earlier text that treated it as under construction has been removed.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Hydro · operating
-
-**Provenance**
-
-- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 118, COD 2082-04-24 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 181; project_type: wiki page text; num_units, unit_capacity_mw, turbine_type=Kantipur 2025-07-26 "output of Lower Solu connected to national transmission system" (two 41 MW Pelton turbines); head and discharge not entered because profiles conflict; as of 2026-12-01
-- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
 
 ### Solu corridor context
 
@@ -104,3 +91,15 @@ The company's NEPSE paid-up capital is NPR 10.0 billion as of 1 December 2026 (s
 - [[nea-annual-report-fy2019-20]]
 - [[doed-hydropower-registry]]
 - [[nepse-listed-hydropower-discovery-2026]]
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Hydro · operating</summary>
+
+- **Project record:** DoED operating-plants register (record 118, COD 2082-04-24 BS); NEA Annual Report FY 2025/26, p. 181; Kantipur (2025-07-26); as of 2026-12-01
+- **DoED registry:** Operating record; table updated 2026-07-02; exact name match (high confidence)
+
+</details>
+
+<!-- generated:status:end -->

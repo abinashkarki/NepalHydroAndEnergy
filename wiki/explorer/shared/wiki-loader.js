@@ -467,6 +467,11 @@ const READER_CATEGORY_LABEL = {
   sources: "Source",
 };
 
+function readerCategoryLabel(category, frontmatter) {
+  if (frontmatterScalar(frontmatter, "page_role") === "meta") return "About & Methodology";
+  return READER_CATEGORY_LABEL[category] || category;
+}
+
 function rewriteWikilinks(html, slugIndex, spatialSlugs, onClickAttr = "openWikiPage") {
   return html.replace(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g, (_, target, label) => {
     const slug = target.trim();
@@ -524,7 +529,7 @@ async function renderPage(slug, opts = {}) {
   }
 
   const pageStatus = renderPageStatus(frontmatter, opts.plant);
-  const categoryLabel = READER_CATEGORY_LABEL[category] || category;
+  const categoryLabel = readerCategoryLabel(category, frontmatter);
   const catWithFreshness = `<div class="wiki-page-identity">${escapeHtml(categoryLabel)}</div>${pageStatus.line}`;
   // Stash images on the page element via a data attribute so the lightbox
   // handler can read them without a global.
@@ -547,6 +552,6 @@ async function renderPage(slug, opts = {}) {
 }
 
 window.NepalExplorer = window.NepalExplorer || {};
-Object.assign(window.NepalExplorer, { buildPageIndex, fetchPageMarkdown, renderPage, splitFrontmatter, rewriteWikilinks, renderCallouts, parseImagesFromFrontmatter, frontmatterScalar, frontmatterList, publicMaturity, renderPageStatus, renderPlantChips, renderSourceProvenance, renderClaimGovernance, decorateHeadingsAndBuildToc, loadBacklinks, loadClaimGovernance, wikiPageHref, wikiPageLinkAttrs });
+Object.assign(window.NepalExplorer, { buildPageIndex, fetchPageMarkdown, renderPage, splitFrontmatter, rewriteWikilinks, renderCallouts, parseImagesFromFrontmatter, frontmatterScalar, frontmatterList, publicMaturity, readerCategoryLabel, renderPageStatus, renderPlantChips, renderSourceProvenance, renderClaimGovernance, decorateHeadingsAndBuildToc, loadBacklinks, loadClaimGovernance, wikiPageHref, wikiPageLinkAttrs });
 window.NepalExplorer._wikiLoaderLoaded = true;
 })();

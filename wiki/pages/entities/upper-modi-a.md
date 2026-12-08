@@ -2,7 +2,7 @@
 title: Upper Modi A
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: []
 tags: [project, licensed, gandaki, kaski]
 images: []
@@ -13,19 +13,6 @@ page_quality: record
 # Upper Modi A
 
 42 MW · generation licence recorded; delivery status unverified · on the Modi Khola · in Kaski district.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Pre-construction · **Plant class:** Hydro · pipeline
-
-**Provenance**
-
-- Project specs: DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), generation licence rec 135 (42 MW, issued 2072-03-04 BS); construction not evidenced; as of 2026-12-01
-- DoED registry overlay: Generation licence; DoED table updated 2026-07-02; exact name match (high confidence). The two sources differ on status; the curated project-specs value is shown above
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -95,3 +82,15 @@ _Events last verified 2026-11-25._
 _No primary sources have been linked yet._
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Pre-construction · Hydro · pipeline</summary>
+
+- **Project record:** DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), generation licence rec 135 (42 MW, issued 2072-03-04 BS); construction not evidenced; as of 2026-12-01
+- **DoED registry:** Generation licence; table updated 2026-07-02; exact name match (high confidence). Curated project specs and DoED registry differ on status; curated value is shown
+
+</details>
+
+<!-- generated:status:end -->

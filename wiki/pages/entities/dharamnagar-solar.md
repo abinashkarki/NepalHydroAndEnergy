@@ -2,7 +2,7 @@
 title: "Dharamnagar Solar Farm Project"
 type: entity
 created: 2026-05-07
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [doed-solar-power-plants-table, nea-annual-report-fy2025-26]
 tags: [solar, operating, grid-tied, kapilbastu]
 generator: specs-refresh
@@ -14,19 +14,6 @@ page_quality: brief
 ## Summary
 
 **Dharamnagar Solar Farm is a 10 MW operating IPP solar plant in Kapilvastu, Lumbini, owned by Pashupati Renewables, which entered commercial operation on 17 April 2025, about 17 months after its PPA.** The same company runs the 15 MW [[dharamnagar-solar-ii]] in the same district; together the two are 25 MW, about 19% of the 129.94 MW of IPP solar in NEA's FY 2025/26 list. The repo has no generation record for either plant.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Solar
-
-**Provenance**
-
-- Solar record: DoED Power Plants :: Solar table, updated Jan 9 2026; source [[doed-solar-power-plants-table]]; as of 2026-01-09; confidence high
-- Delivery check: Listed as operating in the DoED source snapshot; no plant-output series is included.
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -124,3 +111,15 @@ Kapilvastu is the district with the most awarded capacity in the 960 MW tender (
 - [[doed-solar-power-plants-table|DoED Power Plants: Solar Table]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Solar</summary>
+
+- **Solar record:** DoED Power Plants :: Solar table, updated Jan 9 2026; source [[doed-solar-power-plants-table]]; as of 2026-01-09; confidence high
+- **Delivery check:** Listed as operating in the DoED source snapshot; no plant-output series is included.
+
+</details>
+
+<!-- generated:status:end -->

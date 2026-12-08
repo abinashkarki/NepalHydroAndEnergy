@@ -2,7 +2,7 @@
 title: Madi
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 generator: specs-refresh
 page_quality: analysis
 sources: [jica-ipsdp-main-report-vol2, moewri-ipsdp-exec-summary-2025, jica-storage-master-plan-vol2, doed-hydropower-registry]
@@ -15,18 +15,6 @@ images: []
 ## Summary
 
 **Madi is a mid-sized storage site whose 2014 design (199.8 MW) has been replaced by a smaller 156 MW scheme with a 2028 COD target, but the site holds only a new survey application and has no costed design.** The 2014 JICA/NEA numbers give 170.7 GWh of dry-season energy (27.5% of annual output, third best share of nine) at about USD 3.7 million per dry GWh. The current plan changes the capacity, the storage volume and the sponsor, and none of those changes has a published cost or energy figure.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Survey / study · **Plant class:** Storage · candidate
-
-**Provenance**
-
-- Project specs: JICA Storage Master Plan Vol 2, Salient Features (W-06, p.10-119); total_cost_usd_m=jica-ipsdp-main-report-vol2 Annex 4 Table 4.1-1 (MP2014 project cost, 637.3 MUSD); design basis: this row is the JICA/NEA 2014 master-plan design (199.8 MW, 235.1 MCM effective storage, USD 637.3 M at 2014 prices). The current design is 156 MW with 323 MCM effective storage (IPSDP vol2 Annex 6 Table 6.4-1 No.4, SL-064, licence no. 1084: 156 MW, 90 m3/s design discharge, full supply level 970 m, 323 MCM effective storage; DoED survey application 8070, 156 MW) and has no published cost or energy figure, so none is recorded here; as of 2026-12-02
-
-<!-- generated:status:end -->
 
 ### Where the project stands
 
@@ -160,3 +148,14 @@ Madi sits in the middle on volume and near the top on dry share. A 280.8 m gross
 - [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Survey / study · Storage · candidate</summary>
+
+- **Project record:** JICA Storage Master Plan Vol. 2 (W-06, p. 10-119) & Annex 4 Table 4.1-1; as of 2026-12-02
+
+</details>
+
+<!-- generated:status:end -->

@@ -2,7 +2,7 @@
 title: Kali Gandaki A
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 generator: specs-refresh
 page_quality: analysis
 sources: [kali-gandaki-a-adb-evaluation, nea-annual-report-fy2024-25, nea-annual-report-fy2025-26, nea-transmission-annual-book-2077]
@@ -40,19 +40,6 @@ images:
 ## Summary
 
 **Kali Gandaki A is a 144 MW peaking run-of-river plant at Mirmi that has delivered at least 97% of its design energy in every fiscal year from FY 2017/18 to FY 2025/26 and exceeded it in six of the nine, reaching 870.02 GWh in FY 2025/26.** Owned and operated by [[nea]] since 2002 and financed by ADB and JBIC, it is the oldest large plant on the grid and, with Marsyangdi and Middle Marsyangdi, one of the three NEA plants that run as daily peakers. The ADB's ~592 GWh average (a 2012 figure for the plant's early years) is not a current shortfall: NEA's own generation tables show roughly 100% of design. Its current risk is ageing equipment, not water: NEA reports frequent tripping at the plant and has contracted replacement of all three generators' stator bars.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Hydro · operating
-
-**Provenance**
-
-- Project specs: ADB evaluation documents; design_discharge_m3s=nea-annual-report-fy2025-26 PDF p.187 (NEA power-station salient table): 47 m3/s per unit x 3 units; annual_design_energy_gwh=842 from nea-annual-report-fy2025-26 PDF p.25 (plant fact sheet prints 842 GWh; PDF p.187 salient table prints 842.6 GWh); the earlier 860 GWh figure is not stated in the ADB 2012 evaluation text and was replaced with NEA value; as of 2026-12-02
-- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
 
 ## Specifications
 
@@ -214,3 +201,15 @@ The plant is a daily peaker, not a storage plant. Its pondage covers about six h
 - [[nea-transmission-annual-book-2077|NEA Transmission Annual Book 2077]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Hydro · operating</summary>
+
+- **Project record:** NEA Annual Report FY 2025/26, pp. 25 & 187; ADB evaluation documents; as of 2026-12-02
+- **DoED registry:** Operating record; table updated 2026-07-02; exact name match (high confidence)
+
+</details>
+
+<!-- generated:status:end -->

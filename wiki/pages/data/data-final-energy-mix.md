@@ -28,8 +28,6 @@ The full fuel × sector matrix of Nepal's final energy consumption, straight fro
 - **Classification boundary:** Agro-processing (sugar mills, tea dryers, food processing) is classified under "Industrial" in WECS, not "Agriculture." Total farm-sector energy is understated if agro-processing is excluded.
 - **Historical comparisons are approximate:** Earlier WECS reports used slightly different boundaries and survey years; the trajectory table should be read as indicative, not precisely comparable.
 
-The full fuel × sector matrix of Nepal's final energy consumption, straight from the WECS Energy Sector Synopsis 2024 (FY 2079/80). This is the page that answers "how much of Nepal's total energy is actually hydro?" with a number other than the one everyone quotes. It is the denominator for every serious claim in [[master-thesis]] and [[domestic-led-hydro-strategy]].
-
 ## Headline numbers (FY 2079/80 / ~2022–23)
 
 | Metric | Value |

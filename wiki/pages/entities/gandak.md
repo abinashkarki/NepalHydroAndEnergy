@@ -2,7 +2,7 @@
 title: Gandak
 type: entity
 created: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [nea-annual-report-fy2025-26, nea-annual-report-fy2019-20, doed-hydropower-registry]
 tags: [project, operating, gandaki, nawalparasi, canal-drop, nea-owned]
 images: []
@@ -15,19 +15,6 @@ page_quality: brief
 ## Summary
 
 Gandak is a 15 MW NEA-owned canal-drop plant at Surajpura, Nawalparasi, built in the late 1970s with Indian assistance on the Gandak Main Western Canal, about 18 km below the Bhainsalotan barrage (nea-annual-report-fy2019-20 PDF p.33). It has three 5 MW Kaplan bulb units.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Hydro · operating
-
-**Provenance**
-
-- Project specs: NEA-owned canal-drop plant on the Gandak Main Western Canal (irrigation-regulated from the Indian barrage at Bhainsalotan; nea-annual-report-fy2019-20 PDF p.33). gross_head_m=7.59 (net 6.09), design_discharge_m3s=103.84 m3/s per unit x 3 units = 311.52, turbine_type=Kaplan: nea-annual-report-fy2025-26 PDF p.187 (Summary of NEA Owned Power Plants); num_units=3, unit_capacity_mw=5, commissioned 1981 AD: nea-annual-report-fy2025-26 PDF p.29 (the p.187 table and nea-annual-report-fy2019-20 p.33 give build year 1979, handed to NEA 31 Aug 1981; DoED COD 2035-12-19 BS = 1979); annual_design_energy_gwh left blank: p.29 fact sheet prints 106.38 GWh but the p.187 summary table prints 71.0 GWh; as of 2026-12-02
-- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -143,3 +130,15 @@ Output depends on irrigation releases that Bihar's water resources department re
 - [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Hydro · operating</summary>
+
+- **Project record:** NEA Annual Report FY 2025/26, pp. 29 & 187; NEA Annual Report FY 2019/20, p. 33; DoED operating-plants register; as of 2026-12-02
+- **DoED registry:** Operating record; table updated 2026-07-02; exact name match (high confidence)
+
+</details>
+
+<!-- generated:status:end -->

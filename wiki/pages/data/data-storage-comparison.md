@@ -35,8 +35,6 @@ Nepal's water storage infrastructure compared to regional and global peers. This
 - **Off-river potential is theoretical:** The ~2,800 sites / 50 TWh figure is a GIS screening result, not a bankable project pipeline. Site-specific feasibility studies would reduce the realizable fraction.
 - **Regional comparisons are illustrative:** Per-capita storage varies by geography, climate, and measurement methodology; direct Nepal-vs-Norway comparison is valid for scale but not for policy prescription.
 
-Nepal's water storage infrastructure compared to regional and global peers. This is the single most dramatic infrastructure gap in the entire analysis.
-
 ## Per-Capita Dam Storage
 
 | Country | Per-Capita Storage (m³/person) | Notes | Source |

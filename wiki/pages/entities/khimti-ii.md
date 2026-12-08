@@ -2,7 +2,7 @@
 title: Khimti II
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [nea-annual-report-fy2024-25, icra-nepal-surveillance-a996-b119, doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, under-construction, private-ipp, dolakha, koshi]
 images: []
@@ -17,19 +17,6 @@ page_quality: brief
 ## Summary
 
 **Khimti II is a 48.8 MW under-construction run-of-river project on the Khimti Khola in Dolakha.** The page distinguishes it from Khimti-I, documents its PEL/RM Group ownership, and tracks its construction, PPA, financing, credit, and corridor-dependency risks.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Under construction · **Plant class:** Hydro · pipeline
-
-**Provenance**
-
-- Project specs: NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Under Construction) as of FY 2082/83 (Financial Closure concluded projects)" p. 185 (Khimti-2, 48.8 MW); engineering, tariff and financing fields from ICRA Nepal surveillance and NEA FY 2024/25 via entity page; DoED generation-licence table (snapshot 2026-07-02); as of 2026-11-24
-- DoED registry overlay: Generation licence; DoED table updated 2026-07-02; exact name match (high confidence). The two sources differ on status; the curated project-specs value is shown above
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -237,3 +224,15 @@ Several fields depend on rating reports and source snapshots rather than post-CO
 - [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Under construction · Hydro · pipeline</summary>
+
+- **Project record:** NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Under Construction) as of FY 2082/83 (Financial Closure concluded projects)" p. 185 (Khimti-2, 48.8 MW); engineering, tariff and financing fields from ICRA Nepal surveillance and NEA FY 2024/25 via entity page; DoED generation-licence table (snapshot 2026-07-02); as of 2026-11-24
+- **DoED registry:** Generation licence; table updated 2026-07-02; exact name match (high confidence). Curated project specs and DoED registry differ on status; curated value is shown
+
+</details>
+
+<!-- generated:status:end -->

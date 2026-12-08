@@ -2,7 +2,7 @@
 title: Super Mai-A HPP
 type: entity
 created: 2026-05-04
-updated: 2026-12-02
+updated: 2026-12-08
 sources: []
 tags: [project, operating, ilam]
 images: []
@@ -16,19 +16,6 @@ page_quality: record
 
 > [!note] **Disambiguation**
 > "Super" is the official Nepal DoED/MoE registry tier. On the same Mai Khola in Ilam, [[mai]] (22 MW) is an operating plant, while [[super-mai]] (7.8 MW) and Super Mai-A (9.6 MW) are smaller operating plants. These are separate assets with different promoters and PPAs.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Hydro · operating
-
-**Provenance**
-
-- Project specs: DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), operating record rec 224 (9.6 MW, licence 2074-11-18 BS, COD 2077-02-32 BS = 2020; expiry date as printed in registry); as of 2026-12-01
-- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -66,3 +53,15 @@ page_quality: record
 
 - [[mai]] — the larger operating project on the same river
 - [[super-mai]] — adjacent operating plant on the Mai Khola
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Hydro · operating</summary>
+
+- **Project record:** DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), operating record rec 224 (9.6 MW, licence 2074-11-18 BS, COD 2077-02-32 BS = 2020; expiry date as printed in registry); as of 2026-12-01
+- **DoED registry:** Operating record; table updated 2026-07-02; exact name match (high confidence)
+
+</details>
+
+<!-- generated:status:end -->

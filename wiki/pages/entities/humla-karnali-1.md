@@ -2,7 +2,7 @@
 title: Humla Karnali 1 HPP
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [jica-ipsdp-main-report-vol2]
 tags: [project, survey, karnali, humla]
 images:
@@ -23,19 +23,6 @@ page_quality: record
 # Humla Karnali 1 HPP
 
 235 MW · survey / study · on the Humla Karnali · in Humla district.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Survey / study · **Plant class:** Hydro · pipeline
-
-**Provenance**
-
-- Project specs: DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), generation application rec 6019 (235 MW, applied 2079-12-26 BS); as of 2026-12-01
-- DoED registry overlay: Generation-licence application; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -91,3 +78,15 @@ Other plants owned by this company:
 - [[jica-ipsdp-main-report-vol2|JICA IPSDP Final Report Annexes (Vol. 2)]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Survey / study · Hydro · pipeline</summary>
+
+- **Project record:** DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), generation application rec 6019 (235 MW, applied 2079-12-26 BS); as of 2026-12-01
+- **DoED registry:** Generation-licence application; table updated 2026-07-02; exact name match (high confidence)
+
+</details>
+
+<!-- generated:status:end -->

@@ -2,7 +2,7 @@
 title: Sunkoshi (NEA)
 type: entity
 created: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [nea-annual-report-fy2025-26, doed-hydropower-registry]
 tags: [project, operating, koshi, sindhupalchok, ror, nea-owned]
 images: []
@@ -15,19 +15,6 @@ page_quality: brief
 ## Summary
 
 Sunkoshi is a 10.05 MW NEA-owned run-of-river plant on the Sun Koshi in Sindhupalchok, commissioned in 1972 with three 3.35 MW Francis units (nea-annual-report-fy2025-26 PDF p.31). It is among the oldest operating hydropower plants in Nepal and evacuates at 66 kV to Panchkhal.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Hydro · operating
-
-**Provenance**
-
-- Project specs: NEA-owned Sunkoshi plant at Sindhupalchok (1972); distinct from sun-koshi-no-3 (storage candidate) and the private Sunkoshi Small. num_units=3, unit_capacity_mw=3.35, turbine_type=Francis, commissioned 1972 AD: nea-annual-report-fy2025-26 PDF p.31; design_discharge_m3s=13.3 m3/s per unit x 3 units = 39.9: nea-annual-report-fy2025-26 PDF p.187 (Summary of NEA Owned Power Plants); gross_head_m left blank: only a designed head of 30.5 m is printed; annual_design_energy_gwh left blank: p.31 fact sheet prints 70 GWh but the p.187 summary table prints 62.7 GWh; licence validity and COD 2029-01-01 BS: doed-hydropower-registry (snapshot 2026-07-02); as of 2026-12-02
-- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -142,3 +129,15 @@ FY 2082/83 generation was 64.23 GWh, 91.8 percent of the 70 GWh design figure; t
 - [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Hydro · operating</summary>
+
+- **Project record:** NEA Annual Report FY 2025/26, pp. 31 & 187; DoED operating-plants register (snapshot 2026-07-02); as of 2026-12-02
+- **DoED registry:** Operating record; table updated 2026-07-02; exact name match (high confidence)
+
+</details>
+
+<!-- generated:status:end -->

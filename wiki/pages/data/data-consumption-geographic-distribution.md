@@ -28,8 +28,6 @@ Where Nepal's electricity is consumed — by province, by NEA distribution offic
 - **Loss figures are distribution-level only:** System-wide losses include transmission and technical losses not captured in provincial distribution-office reports.
 - **Single-year snapshot:** FY 2024/25; the Terai-Karnali gradient is structural but year-to-year ratios may shift with grid extension.
 
-Where Nepal's electricity is consumed — by province, by NEA distribution office, showing the stark development gradient from Terai industrial corridors to remote Karnali valleys. Data from the NEA Annual Report FY 2024/25, Distribution and Consumer Services Directorate provincial office reports.
-
 ## Provincial Distribution — FY 2024/25
 
 | Province / Office | Consumers (000s) | Sales (GWh) | Share of National Sales | Revenue (NRs Bill.) | Share of Revenue | Average Revenue/kWh | Avg Sales/Consumer (kWh) | Distribution Loss |

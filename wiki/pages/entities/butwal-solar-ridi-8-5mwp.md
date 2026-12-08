@@ -2,7 +2,7 @@
 title: Butwal Solar (Ridi Hydropower Development, 8.5 MWp)
 type: entity
 created: 2026-04-23
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [nea-annual-report-fy2024-25, nea-annual-report-fy2025-26, doed-solar-power-plants-table]
 tags: [solar, butwal, ridi, rupandehi, ipp, phase-i, operating]
 generator: manual
@@ -15,26 +15,13 @@ page_quality: analysis
 
 **Butwal Solar is an 8.5 MW operating IPP solar plant in Rupandehi, built by Ridi Hydropower Development Co. Ltd. in Nepal's first utility-scale solar IPP cycle; NEA's FY 2025/26 list gives a PPA date of 25 September 2018 and commercial operation on 31 October 2020, about 25 months later.** It is a Terai plant on a 33 kV connection, a pattern the later [[nea-960mw-solar-tender]] repeated at scale. The repo holds no generation series for it, so its output against the planning estimate is untested.
 
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Solar
-
-**Provenance**
-
-- Solar record: DoED Power Plants :: Solar table, updated Jan 9 2026; source [[doed-solar-power-plants-table]]; as of 2026-01-09; confidence high
-- Delivery check: Listed as operating in the DoED source snapshot; no plant-output series is included.
-
-<!-- generated:status:end -->
-
 ## Specifications
 
 The table below is generated from `data/solar_project_specs.csv`.
 
 <!-- generated:specs:start -->
 
-### Registry specifications (generated)
+### Registry Specifications
 
 #### Capacity & output
 
@@ -144,3 +131,15 @@ Butwal Solar is one of three plants from the first IPP round that reached COD (t
 - [[nea-annual-report-fy2024-25]]
 - [[nea-annual-report-fy2025-26]]
 - [[doed-solar-power-plants-table]]
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Solar</summary>
+
+- **Solar record:** DoED Power Plants :: Solar table, updated Jan 9 2026; source [[doed-solar-power-plants-table]]; as of 2026-01-09; confidence high
+- **Delivery check:** Listed as operating in the DoED source snapshot; no plant-output series is included.
+
+</details>
+
+<!-- generated:status:end -->

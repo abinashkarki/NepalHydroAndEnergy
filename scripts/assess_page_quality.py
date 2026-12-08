@@ -38,8 +38,8 @@ RUBRIC: dict[str, dict[str, tuple[list[str], int]]] = {
     "entities": {
         "record": ([], 0),
         "brief": (["sources?|references"], 150),
-        "analysis": (["sources?|references", "status|current status", "significance|context|background|why it matters|history"], 400),
-        "flagship": (["sources?|references", "status|current status", "significance|context|background|why it matters|history", "limitation|controvers|caveat"], 800),
+        "analysis": (["sources?|references", "status|current status|verification &amp; registry record|verification & registry record", "significance|context|background|why it matters|history"], 400),
+        "flagship": (["sources?|references", "status|current status|verification &amp; registry record|verification & registry record", "significance|context|background|why it matters|history", "limitation|controvers|caveat"], 800),
     },
     "concepts": {
         "record": ([], 0),
@@ -96,7 +96,9 @@ def prose_words(body: str) -> int:
 
 
 def headings(body: str) -> list[str]:
-    return [m.group(1).strip().lower() for m in re.finditer(r"^#{2,3}\s+(.+?)\s*$", body, re.M)]
+    h = [m.group(1).strip().lower() for m in re.finditer(r"^#{2,3}\s+(.+?)\s*$", body, re.M)]
+    h.extend(m.group(1).strip().lower() for m in re.finditer(r"<summary>(.*?)</summary>", body, re.I))
+    return h
 
 
 def assess(category: str, body: str) -> tuple[str, dict[str, list[str]]]:

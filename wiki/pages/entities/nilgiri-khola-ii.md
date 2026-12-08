@@ -2,7 +2,7 @@
 title: Nilgiri Khola-II Cascade
 type: entity
 created: 2026-11-24
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [doed-hydropower-registry, nea-annual-report-fy2025-26, nea-annual-report-fy2019-20]
 tags: [project, operating, gandaki, myagdi]
 images: []
@@ -15,18 +15,6 @@ page_quality: record
 ## Summary
 
 **Nilgiri Khola-II (the "Nilgiri Khola-2 Cascade") is a 71 MW high-head run-of-river plant on the Nilgiri river in Myagdi that began commercial operation on 6 April 2024, and ICRA Nepal's August 2025 review says reduced river discharge has weakened its generation.** It is the larger of two plants of Nilgirikhola Hydropower Company: the 38 MW Nilgiri Khola (N1) followed on 5 August 2024. ICRA reports that the high-head N2 plant is the more affected by low flow and that the company is exposed to monthly short-supply penalties. The wiki has no generation figure, tariff text or cost for the plant, so the size of the shortfall is not known; this page records what the single rating source says and what it leaves out.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Hydro · operating
-
-**Provenance**
-
-- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 241, COD 2080-12-24 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 180; Sprint 2 (2026-11-25): gross head 802 m, ~10.53 m3/s at Q40, RoR, PPA 4.80/8.40 NPR/kWh and company-level ~80:20 D/E (N1+N2) from ICRA Nepal, Nilgiri Khola Hydro Power Co. BLR surveillance (Aug 2025); as of 2026-11-25
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -123,3 +111,14 @@ The plant is one of the Gandaki-basin additions of 2024 and, with N1, brings the
 - [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Hydro · operating</summary>
+
+- **Project record:** DoED operating-plants register (record 241, COD 2080-12-24 BS); NEA Annual Report FY 2025/26, p. 180; ICRA Nepal surveillance (Aug 2025); as of 2026-11-25
+
+</details>
+
+<!-- generated:status:end -->

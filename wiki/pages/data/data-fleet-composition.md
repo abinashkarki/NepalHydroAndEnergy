@@ -35,8 +35,6 @@ Nepal's installed hydropower fleet, broken down by technology type. The RoR domi
 - **Generation split is single-year:** FY 2022/23 wet/dry ratio (2.68x) may vary year-to-year with hydrology.
 - **Pipeline vs operating:** The 572-project CSV includes licensed but not-yet-operating projects; do not conflate with installed-capacity accounting.
 
-Nepal's installed hydropower fleet, broken down by technology type. The RoR dominance is the structural cause of [[seasonal-mismatch]] in generation.
-
 ## Fleet by Type
 
 | Type | Share of Installed Capacity | Characteristics | Source |

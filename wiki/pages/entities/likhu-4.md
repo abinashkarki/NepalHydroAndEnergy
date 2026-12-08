@@ -2,7 +2,7 @@
 title: Likhu-4
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [likhu-cascade-research-compilation, jica-ipsdp-main-report-vol2, doed-hydropower-registry, nea-annual-report-fy2025-26, nea-annual-report-fy2024-25]
 tags: [project, operating, private-ipp, ramechhap, koshi]
 images:
@@ -20,19 +20,6 @@ page_quality: brief
 ## Summary
 
 **Likhu-4 is a 52.4 MW run-of-river plant on the Likhu Khola in Ramechhap, owned by the listed Green Ventures Ltd (NEPSE: GVL), that began commercial operation on 7 November 2021, about 1.1 years after NEA's required date of October 2020.** It was first licensed as a 120 MW export plant and cut to 52.4 MW for the domestic grid after a dispute over cross-border wheeling charges. A wall of its desanding basin collapsed in May 2021, shortly before testing. It is the only Likhu plant developed outside the MV Dugar group. The wiki holds no generation figure for it, so this page documents its history, cost and credit position but cannot judge delivery against contract.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Hydro · operating
-
-**Provenance**
-
-- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 59, COD 2078-07-21 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 179; type from Likhu cascade research compilation (entity page); Sprint 2 (2026-11-25): design discharge 26.7 m3/s at 40% exceedance, gross head 221.27 m, catchment 655 km2 from CARE Ratings Nepal, Green Ventures Ltd issuer/bank-facility ratings reaffirmed (Jun 2023); 75:25 D/E per CARE Nepal GVL rationale (Aug 2020) via Likhu cascade research compilation; as of 2026-11-25
-- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -198,3 +185,15 @@ Because it is a listed company with an IPO-era record and a plant that is commis
 - [[nea-annual-report-fy2024-25|NEA Annual Report FY 2024/25]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Hydro · operating</summary>
+
+- **Project record:** DoED operating-plants register (record 59, COD 2078-07-21 BS); NEA Annual Report FY 2025/26, p. 179; CARE Ratings Nepal (Aug 2020, Jun 2023); as of 2026-11-25
+- **DoED registry:** Operating record; table updated 2026-07-02; exact name match (high confidence)
+
+</details>
+
+<!-- generated:status:end -->

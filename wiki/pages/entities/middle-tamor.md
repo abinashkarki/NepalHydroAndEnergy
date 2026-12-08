@@ -2,7 +2,7 @@
 title: Middle Tamor
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [nea-annual-report-fy2024-25, urja-khabar-generation-audit, doed-hydropower-registry, nea-annual-report-fy2025-26, nepse-listed-hydropower-discovery-2026]
 tags: [project, operating, private-ipp, koshi, taplejung]
 images: []
@@ -15,19 +15,6 @@ page_quality: brief
 ## Summary
 
 **Middle Tamor is a 73 MW run-of-river plant on the Tamor river in Taplejung, owned by the listed Sanima Middle Tamor Hydropower Ltd (NEPSE: TAMOR), that began commercial operation on 5 May 2024 under a contingency evacuation plan, about 2.7 years after NEA's required date of September 2021.** Its 220 kV evacuation line was not finished when the plant was: NEA says the first circuit of the Basantapur-Dhungesanghu line was strung by April 2024 and the Dhungesanghu substation was commissioned on 6 July 2025, and CARE Ratings Nepal still flags evacuation risk in March 2026. The wiki holds no generation figure for the plant, so how much energy was lost to the constraint is not known. Earlier text on this page described the plant as under construction and "stranded"; that came from a mid-2020 ministry snapshot and has been corrected.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Hydro · operating
-
-**Provenance**
-
-- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 198, COD 2081-01-23 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 180; Sprint 2 (2026-11-25): engineering, energy, financing from Sanima Middle Tamor Hydropower Ltd 'Construction Completion Report (April 2024)' sec. 1.2-1.4, Tables 1-2 (middletamor.com; semi-surface powerhouse -> partial; concrete gravity weir 10.5 m; actual 76:24 D/E and contracted 429 MU at 67.15% PLF per CARE Ratings Nepal, Sanima Middle Tamor Hydropower issuer/bank-facility ratings revised (Mar 2026)); dry share derived from listed energy and 73 MW; as of 2026-11-25
-- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -207,3 +194,15 @@ It is also a test case for the listed-company layer. TAMOR is a listed company w
 - [[nepse-listed-hydropower-discovery-2026|NEPSE Hydro Power Sector Listing (Discovery Snapshot, 2026-12-01)]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Hydro · operating</summary>
+
+- **Project record:** DoED operating-plants register (record 198, COD 2081-01-23 BS); NEA Annual Report FY 2025/26, p. 180; Sanima Middle Tamor Construction Completion Report (Apr 2024); CARE Ratings Nepal (Mar 2026); as of 2026-11-25
+- **DoED registry:** Operating record; table updated 2026-07-02; exact name match (high confidence)
+
+</details>
+
+<!-- generated:status:end -->

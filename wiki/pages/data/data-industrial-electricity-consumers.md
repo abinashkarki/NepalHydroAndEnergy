@@ -28,8 +28,6 @@ Which industries consume Nepal's electricity — and which ones burn coal and bi
 - **Industrial dues are structural:** NPR 29.42 billion outstanding (~74% of annual industrial revenue) suggests legacy arrears or ongoing payment difficulties that complicate demand-growth assumptions.
 - **Captive diesel displacement is stylized:** Assumes full reliability and grid availability; actual diesel displacement is constrained by outage frequency, grid extension, and industrial tariff structure.
 
-Which industries consume Nepal's electricity — and which ones burn coal and biomass instead. The companion page to [[data-domestic-demand]] and the industrial-demand half of [[energy-substitution-pathway]].
-
 ## Headline Numbers
 
 | Metric | Value | Source |

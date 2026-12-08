@@ -2,7 +2,7 @@
 title: Sanjen
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [sector-financial-analysis-triple-authority-2026, doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, operating, rasuwa, chilime-group]
 images: ['- src: sanjen/nea2077-p181-img01.png']
@@ -16,22 +16,7 @@ page_quality: brief
 
 ## Summary
 
-Sanjen is a 42.5 MW run-of-river plant in Rasuwa, developed within the Chilime subsidiary network, that began commercial operation on 16 December 2024 (2081.09.01 BS) per NEA's FY 2025/26 operating-IPP annex.
-
-Sanjen is a 42.5 MW run-of-river hydropower plant, in commercial operation since 16 December 2024 (2081.09.01 BS), on the Sanjen River in Rasuwa district, promoted as part of the **Chilime Hydropower Company Limited (CHCL) subsidiary network**.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Hydro · operating
-
-**Provenance**
-
-- Project specs: NEA Annual Report FY 2025/26 (Sanjen Jalavidhyut section, PDF pp.118-119); DoED register; Sprint 2 (2026-11-25): EPF as sole debt provider (70:30) per NEA Annual Report FY 2024/25 sec. 7 Sanjen Jalavidhyut Company, p. 87; project_type: wiki page text; as of 2026-11-25
-- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
+**Sanjen is a 42.5 MW operating run-of-river hydropower plant on the Sanjen River in Rasuwa district, developed within the Chilime Hydropower Company Limited (CHCL) subsidiary network.** According to NEA's FY 2025/26 operating-IPP annex and the DoED registry, it entered commercial operation on 16 December 2024 (2081-09-01 BS).
 
 ## Subsidiary Structure
 
@@ -124,3 +109,15 @@ The page describes Sanjen from subsidiary, PPA, and registry context, but does n
 ## Sources
 
 - [[sector-financial-analysis-triple-authority-2026]]
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Hydro · operating</summary>
+
+- **Project record:** NEA Annual Report FY 2024/25, p. 87; NEA Annual Report FY 2025/26, pp. 118–119; DoED register; as of 2026-11-25
+- **DoED registry:** Operating record; table updated 2026-07-02; exact name match (high confidence)
+
+</details>
+
+<!-- generated:status:end -->

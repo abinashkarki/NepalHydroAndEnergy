@@ -2,7 +2,7 @@
 title: "Solar PV Project Banke, block-2"
 type: entity
 created: 2026-05-07
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [doed-solar-power-plants-table]
 tags: [solar, operating, grid-tied, banke]
 generator: auto-stub
@@ -12,19 +12,6 @@ page_quality: record
 # Solar PV Project Banke, block-2
 
 Registry-backed operating solar project from the DoED solar power-plant table.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Solar
-
-**Provenance**
-
-- Solar record: DoED Power Plants :: Solar table, updated Jan 9 2026; source [[doed-solar-power-plants-table]]; as of 2026-01-09; confidence high
-- Delivery check: Listed as operating in the DoED source snapshot; no plant-output series is included.
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -101,3 +88,15 @@ Other plants owned by this company:
 - [[doed-solar-power-plants-table|DoED Power Plants: Solar Table]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Solar</summary>
+
+- **Solar record:** DoED Power Plants :: Solar table, updated Jan 9 2026; source [[doed-solar-power-plants-table]]; as of 2026-01-09; confidence high
+- **Delivery check:** Listed as operating in the DoED source snapshot; no plant-output series is included.
+
+</details>
+
+<!-- generated:status:end -->

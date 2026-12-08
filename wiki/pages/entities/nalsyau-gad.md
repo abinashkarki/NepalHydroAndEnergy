@@ -2,7 +2,7 @@
 title: Nalsyau Gad
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 generator: specs-refresh
 page_quality: analysis
 sources: [jica-ipsdp-main-report-vol2, moewri-ipsdp-exec-summary-2025]
@@ -134,19 +134,6 @@ Near-term milestones that would need to occur:
 - **Financing structure** — whether this follows the NEA/AIIB sovereign model (Dudhkoshi), the VUCL/PPP model (Mugu Karnali), or a new structure
 - **Transmission evacuation** — routing from the upper Karnali catchment into the western hill grid and ultimately to the 400 kV backbone. See [[nepal-transmission-landscape-2025]]
 
-<!-- generated:status:start -->
-
-### Data (generated)
-
-**Status:** Survey / study · **Plant class:** Storage · candidate
-
-**Provenance**
-
-- Project specs: JICA Storage Master Plan Vol 2, Salient Features (W-23, p.10-122); as of 2026-11-24
-- DoED registry overlay: Generation-licence application; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
-
 ## Transmission & Grid Integration
 
 Nalsyau Gad's location in the upper Karnali catchment presents a transmission challenge.
@@ -230,3 +217,15 @@ be treated as a final dam-axis coordinate.
 - [[moewri-ipsdp-exec-summary-2025|MoEWRI IPSDP Executive Summary]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Survey / study · Storage · candidate</summary>
+
+- **Project record:** JICA Storage Master Plan Vol 2, Salient Features (W-23, p.10-122); as of 2026-11-24
+- **DoED registry:** Generation-licence application; table updated 2026-07-02; exact name match (high confidence)
+
+</details>
+
+<!-- generated:status:end -->

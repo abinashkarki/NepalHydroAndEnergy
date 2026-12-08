@@ -2,7 +2,7 @@
 title: Super Madi
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [nea-annual-report-fy2024-25, doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, operating, gandaki, kaski]
 images: []
@@ -16,25 +16,10 @@ page_quality: brief
 
 ## Summary
 
-Super Madi is a 44 MW Madi Khola run-of-river project under construction in Kaski district, separate from the upstream Upper Madi project.
-
-Super Madi is a 44 MW run-of-river hydropower project under construction on the Madi Khola in Kaski district, Gandaki Province.
+**Super Madi is a 44 MW run-of-river hydropower project on the Madi Khola in Kaski district, Gandaki Province, distinct from the upstream [[upper-madi]] plant.** While earlier descriptions treated it as under construction, the DoED operating-plants register lists it as operating since 2079-12-27 BS (10 April 2023).
 
 > [!note] **Disambiguation**
 > "Super" is the official tier designation in the Nepal DoED/MoE registry — distinct from "Upper". On the same Madi Khola, [[upper-madi]] (25 MW) is an upstream operating plant, while Super Madi (44 MW) is a larger downstream project under construction. These are separate assets with different promoters and PPAs.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Hydro · operating
-
-**Provenance**
-
-- Project specs: DoED operating-plants register (snapshot 2026-07-02), record 192, COD 2079-12-27 BS; NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Operation)" p. 180; Sprint 2 (2026-11-25): RoR at Q40.96, PPA 4.80/8.40 NPR/kWh, COD 10 Apr 2023 from ICRA Nepal, Super Madi Hydropower Ltd issuer/BLR surveillance (Apr 2026); planned 75:25 D/E, ~15.5% dry energy mix of contract energy and ~6 km headrace tunnel (approximate) from ICRA Nepal fresh issuer rating rationale (Nov 2021); as of 2026-11-25
-- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
 
 ## Significance
 
@@ -94,3 +79,15 @@ The page distinguishes the asset and its basin context, but it does not verify c
 ## Sources
 
 - [[nea-annual-report-fy2024-25]]
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Hydro · operating</summary>
+
+- **Project record:** DoED operating-plants register (record 192, COD 2079-12-27 BS); NEA Annual Report FY 2025/26, p. 180; ICRA Nepal rationales (Nov 2021, Apr 2026); as of 2026-11-25
+- **DoED registry:** Operating record; table updated 2026-07-02; exact name match (high confidence)
+
+</details>
+
+<!-- generated:status:end -->

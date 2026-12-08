@@ -320,6 +320,9 @@ function renderArticle({ slug, category, meta, markdown, known, titles, backlink
   const description = cleanDescription(meta.excerpt || meta.body_text || meta.title);
   const canonical = `${config.canonical_base}/${encodeURIComponent(slug)}/`;
   const section = SECTION_BY_CATEGORY.get(category);
+  const sectionLabel = frontmatterScalar(frontmatter, "page_role") === "meta"
+    ? "About & Methodology"
+    : (section ? section.label : category);
   const caveat = frontmatterScalar(frontmatter, "caveat");
   const overdue = isOverdue(frontmatterScalar(frontmatter, "review_due"), today);
   const superseded = body.match(/<!--\s*superseded-by:\s*(\S+)\s*-->/);
@@ -331,7 +334,7 @@ function renderArticle({ slug, category, meta, markdown, known, titles, backlink
     overdue ? `<aside class="callout callout-gap"><div class="callout-label">Review overdue</div><div class="callout-body"><p>This page is past its scheduled evidence review. Figures may have changed since it was last checked.</p></div></aside>` : "",
   ].join("");
   const html = `<main class="page">
-  <nav class="crumbs" aria-label="Breadcrumb"><a href="/wiki/">Wiki</a> › <a href="/wiki/#${category}">${escapeHtml(section ? section.label : category)}</a></nav>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/wiki/">Wiki</a> › <a href="/wiki/#${category}">${escapeHtml(sectionLabel)}</a></nav>
   <article>
     <header class="page-head">
       <h1>${escapeHtml(meta.title)}</h1>

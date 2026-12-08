@@ -2,7 +2,7 @@
 title: Puwa Khola (NEA)
 type: entity
 created: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [nea-annual-report-fy2025-26, doed-hydropower-registry]
 tags: [project, operating, koshi, ilam, ror, nea-owned]
 images: []
@@ -15,19 +15,6 @@ page_quality: brief
 ## Summary
 
 Puwa Khola is a 6.2 MW NEA-owned run-of-river plant in Ilam, commissioned in 1999 with two 3.1 MW Pelton units working a net head of about 304 m, and a 48 GWh annual design generation (nea-annual-report-fy2025-26 PDF pp.31, 187).
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Hydro · operating
-
-**Provenance**
-
-- Project specs: NEA-owned Puwa Khola plant at Ilam; distinct from the private Puwa Khola-1 and Upper Puwa-1 projects. num_units=2, unit_capacity_mw=3.1, turbine_type=Pelton, annual_design_energy_gwh=48, commissioned 1999 AD: nea-annual-report-fy2025-26 PDF p.31; design_discharge_m3s=1.25 m3/s per unit x 2 units = 2.5: nea-annual-report-fy2025-26 PDF p.187 (Summary of NEA Owned Power Plants); gross_head_m left blank: only a net head (304 m) is printed; DoED licence validity 2101-11-30 BS; DoED prints COD 2060-12-22 BS (2004), not used because NEA gives 1999: doed-hydropower-registry (snapshot 2026-07-02); as of 2026-12-02
-- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -143,3 +130,15 @@ FY 2082/83 generation was 37.89 GWh, 78.9 percent of design and up 11 percent on
 - [[doed-hydropower-registry|DoED Hydropower Registry Tables (July 2026 Snapshot)]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Hydro · operating</summary>
+
+- **Project record:** NEA Annual Report FY 2025/26, pp. 31 & 187; DoED operating-plants register (snapshot 2026-07-02); as of 2026-12-02
+- **DoED registry:** Operating record; table updated 2026-07-02; exact name match (high confidence)
+
+</details>
+
+<!-- generated:status:end -->

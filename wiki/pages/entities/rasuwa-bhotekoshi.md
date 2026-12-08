@@ -2,7 +2,7 @@
 title: Rasuwa Bhotekoshi
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, under-construction, koshi, rasuwa]
 images: []
@@ -13,19 +13,6 @@ page_quality: record
 # Rasuwa Bhotekoshi
 
 120 MW · under construction (NEA FY 2025/26 under-construction appendix) · on the Bhote koshi · in Rasuwa district.
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Under construction · **Plant class:** Hydro · pipeline
-
-**Provenance**
-
-- Project specs: DoED generation-licence table (snapshot 2026-07-02); NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Under Construction) as of FY 2082/83 (Financial Closure concluded projects)" p. 186; project_type=RoR per GEM wiki Rasuwa_Bhotekoshi_hydroelectric_plant (run-of-river); TechLekh citing Kathmandu Post (checked 2026-12-01); as of 2026-12-01
-- DoED registry overlay: Generation licence; DoED table updated 2026-07-02; exact name match (high confidence). The two sources differ on status; the curated project-specs value is shown above
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -92,3 +79,15 @@ _Sources: the 2026 flood impact register and the infrastructure hazard register.
 - [[nea-annual-report-fy2025-26|NEA Annual Report FY 2025/26]]
 
 <!-- generated:sources:end -->
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Under construction · Hydro · pipeline</summary>
+
+- **Project record:** DoED generation-licence table (snapshot 2026-07-02); NEA Annual Report FY 2025/26, p. 186; Global Energy Monitor; Kathmandu Post; as of 2026-12-01
+- **DoED registry:** Generation licence; table updated 2026-07-02; exact name match (high confidence). Curated project specs and DoED registry differ on status; curated value is shown
+
+</details>
+
+<!-- generated:status:end -->

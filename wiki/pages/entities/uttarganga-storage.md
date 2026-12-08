@@ -2,7 +2,7 @@
 title: Uttarganga Storage Hydropower Project
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [nea-transmission-annual-book-2077, moewri-ipsdp-exec-summary-2025]
 tags: [project, top-capacity, survey, baglung]
 generator: manual
@@ -13,9 +13,7 @@ page_quality: brief
 
 ## Summary
 
-Uttarganga is an 828 MW survey-stage storage hydropower project in Baglung and one of the largest storage records in the top-capacity layer.
-
-Uttarganga is an 828 MW storage hydropower project in Baglung promoted by NEA. It is pinned in the [[data-layer-top-10-capacity-projects]] layer because it is the fourth-largest capacity marker in the display set and one of the few top-10 records that is explicitly a storage project.
+**Uttarganga is an 828 MW survey-stage storage hydropower project in Baglung district promoted by the Nepal Electricity Authority (NEA), and one of the largest proposed reservoir projects in Nepal.**
 
 <!-- generated:specs:start -->
 
@@ -45,18 +43,6 @@ The current map layer treats Uttarganga as survey / study stage. NEA annual-book
 
 The IPSDP milestone ladder groups **Uttarganga STO** in the **2031-2035** project window. That is the best planning-window anchor currently in the wiki.
 
-<!-- generated:status:start -->
-
-### Data (generated)
-
-**Status:** Survey / study · **Plant class:** Hydro · pipeline
-
-**Provenance**
-
-- DoED registry overlay: Generation-licence application; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
-
 ## Map Interpretation
 
 The marker is a river-aligned project reference derived from the registry point. Use it for strategic comparison, not for final dam-axis or reservoir-boundary analysis.
@@ -84,3 +70,14 @@ The official annual-book record described in [[nea-transmission-annual-book-2077
 
 - [[nea-transmission-annual-book-2077]]
 - [[moewri-ipsdp-exec-summary-2025]]
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Survey / study · Hydro · pipeline</summary>
+
+- **DoED registry:** Generation-licence application; table updated 2026-07-02; exact name match (high confidence)
+
+</details>
+
+<!-- generated:status:end -->

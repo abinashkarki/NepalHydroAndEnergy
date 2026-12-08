@@ -2,7 +2,7 @@
 title: Upper Trishuli-1
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [moewri-ipsdp-exec-summary-2025, doed-hydropower-registry, nea-annual-report-fy2025-26, kathmandupost-bhotekoshi-flood-hydropower-damage-2026]
 tags: [project, watchlist, under-construction, gandaki, rasuwa]
 images: []
@@ -14,9 +14,7 @@ page_quality: brief
 
 ## Summary
 
-Upper Trishuli-1 is a 216 MW under-construction Trishuli River project in Rasuwa, included in the priority-watchlist layer for corridor and grid-buildout relevance.
-
-Upper Trishuli-1 is a 216 MW generation-licence / under-construction-stage project on the Trishuli in Rasuwa. It is pinned in the [[data-layer-priority-watchlist]] because it sits in the central-north Trishuli corridor, where hydropower value depends directly on evacuation capacity into the Kathmandu and wider national grid.
+**Upper Trishuli-1 is a 216 MW under-construction hydropower project on the Trishuli River in Rasuwa district.** Sitting in the central-north Trishuli corridor, its output depends directly on evacuation capacity into Kathmandu and the wider national grid.
 
 <!-- generated:specs:start -->
 
@@ -45,19 +43,6 @@ The project also helps explain why the priority watchlist is not just a biggest-
 The generated spec classifies the project as under construction / generation licence. The IPSDP milestone ladder places Upper Trishuli-1 in the **~2025** project bucket, alongside other near-term projects such as Rasuwagadhi, Sanjen, Upper Trishuli 3B, Madhya Bhotekoshi, and Arun 3.
 
 The practical watch items are physical progress, commissioning schedule, grid-connection readiness, and whether output is constrained by the central transmission network.
-
-<!-- generated:status:start -->
-
-### Data (generated)
-
-**Status:** Under construction · **Plant class:** Hydro · pipeline
-
-**Provenance**
-
-- Project specs: DoED generation-licence table (snapshot 2026-07-02); NEA FY 2025/26 Annual Report, appendix "Status of IPPs and NEA's Subsidiary Companies owned Power Projects (Under Construction) as of FY 2082/83 (Financial Closure concluded projects)" p. 186; named among under-construction projects affected by the 26 Aug 2026 Bhotekoshi flood (Kathmandu Post, 30 Aug 2026); Sprint 2 (2026-11-25): RoR, up to 76 m3/s via 9.7 km low-pressure HRT, 3 x 72 MW, total cost USD 647.4 M (debt USD 453.2 M / equity USD 194.2 M), 35-year BOOT incl. 5-year construction, co-financing with IFC, ADB and other DFIs from AIIB Project Summary Information P000085 (updated 30 Oct 2025); cost per MW and D/E derived; as of 2026-11-25
-- DoED registry overlay: Generation licence; DoED table updated 2026-07-02; exact name match (high confidence). The two sources differ on status; the curated project-specs value is shown above
-
-<!-- generated:status:end -->
 
 <!-- generated:owner:start -->
 
@@ -118,3 +103,15 @@ The page uses registry and IPSDP timing context and does not independently verif
 ## Sources
 
 - [[moewri-ipsdp-exec-summary-2025]]
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Under construction · Hydro · pipeline</summary>
+
+- **Project record:** DoED generation-licence table (snapshot 2026-07-02); NEA Annual Report FY 2025/26, p. 186; AIIB Project Summary P000085 (Oct 2025); Kathmandu Post (2026-08-30); as of 2026-11-25
+- **DoED registry:** Generation licence; table updated 2026-07-02; exact name match (high confidence). Curated project specs and DoED registry differ on status; curated value is shown
+
+</details>
+
+<!-- generated:status:end -->

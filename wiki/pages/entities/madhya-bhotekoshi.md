@@ -2,7 +2,7 @@
 title: Madhya Bhotekoshi
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [listed-hydropower-promised-vs-delivered, sector-financial-analysis-triple-authority-2026, doed-hydropower-registry, nea-annual-report-fy2025-26, nea-annual-report-fy2024-25]
 tags: [project, operating, koshi, sindhupalchok, chilime-group]
 images: ['- src: madhya-bhotekoshi/nea2425-p193-img01.png']
@@ -17,19 +17,6 @@ page_quality: analysis
 **Madhya Bhotekoshi (Middle Bhotekoshi) is a 102 MW run-of-river plant on the Sindhupalchok Bhote Koshi that entered commercial operation on 6 October 2025 (2082-06-20 BS), about 5.5 years after its required date, and delivered 413.75 GWh by mid-July 2026.** NEA reports that figure as 3.24% above the deemed-energy target for that partial period, and the 76.3% "of design" in the performance table below compares nine months of operation with a full-year design figure, so it understates the plant. The plant is promoted by Chilime Hydropower (37%), NEA (10%) and four local companies (4%), with 49% held by the public and all long-term debt from the Employees Provident Fund. Its main open risk is grid evacuation: the permanent 400 kV connection at Barhabise was only partly energised in July 2026, and the plant relies on a temporary 220 kV bypass.
 
 > [!note] **Registry note (24 Nov 2026).** The DoED operating-plants register (snapshot 2 July 2026) lists the plant as operating (record no. 108, commercial operation 2082-06-20 BS). Source: [[doed-hydropower-registry]].
-
-<!-- generated:status:start -->
-
-## Status & Provenance
-
-**Status:** Operating · **Plant class:** Hydro · operating
-
-**Provenance**
-
-- Project specs: NEA Annual Report FY 2025/26 (Middle Bhotekoshi section, PDF p.118); DoED register; Sprint 2 (2026-11-25): salient features (RoR, 50.8 m3/s, 235 m gross head, 3x34 MW, 542.2 GWh; EPF debt) from NEA Annual Report FY 2024/25, Business Development Directorate sec. 6 Middle Bhotekoshi HEP, p. 86; PLF derived; turbine_type=vertical Francis: ANDRITZ Hydro (equipment supplier) Hydronews no. 27, https://www.andritz.com/hydro-en/hydronews/27/hy-news-27-06-midlle-bhotekoshi-hydro; that article prints 3 x 35 MW units while unit_capacity_mw=34 was kept from the NEA report, so the 1 MW difference is unresolved; as of 2026-12-02
-- DoED registry overlay: Operating record; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
 
 ### Ownership and Chilime group strategy
 
@@ -160,3 +147,15 @@ Two different rivers in Nepal are called Bhote Koshi. This plant is on the Sindh
 - [[nea-annual-report-fy2025-26]]
 - [[nea-annual-report-fy2024-25]]
 - [[doed-hydropower-registry]]
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Operating · Hydro · operating</summary>
+
+- **Project record:** NEA Annual Report FY 2024/25, p. 86; NEA Annual Report FY 2025/26, p. 118; DoED register; ANDRITZ Hydronews no. 27; as of 2026-12-02
+- **DoED registry:** Operating record; table updated 2026-07-02; exact name match (high confidence)
+
+</details>
+
+<!-- generated:status:end -->

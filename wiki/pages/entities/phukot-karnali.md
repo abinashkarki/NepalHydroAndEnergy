@@ -28,9 +28,7 @@ images:
 
 ## Summary
 
-Phukot Karnali is a 426-480 MW Karnali basin peaking run-of-river project promoted by VUCL and currently treated in the wiki as a survey-stage, pre-construction project.
-
-Phukot Karnali is a 426-480 MW peaking run-of-river project on the Karnali in Kalikot district, promoted by Vidhyut Utpadan Company Limited. It is pinned in both the [[data-layer-priority-watchlist]] and [[data-layer-top-10-capacity-projects]] because it is one of the few large Karnali projects with a stronger document-backed project-area anchor, a state developer, and a plausible place in Nepal's 2030s buildout sequence.
+**Phukot Karnali is a 426–480 MW peaking run-of-river hydropower project on the Karnali River in Kalikot district, promoted by Vidhyut Utpadan Company Limited (VUCL).** Carrying a 426 MW survey-stage record in the DoED registry and 480 MW (including a 6 MW dam-toe unit) in VUCL disclosures, it is one of the larger state-promoted projects in Nepal's 2030s Karnali buildout pipeline.
 
 <!-- generated:specs:start -->
 

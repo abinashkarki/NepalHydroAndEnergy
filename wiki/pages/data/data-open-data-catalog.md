@@ -31,7 +31,7 @@ The catalog only describes files. It does not add any new figures, and it makes 
 
 | Dataset | Rows | Cols | Last verified | Companion page | Schema | Download |
 |---|---:|---:|---|---|---|---|
-| Hydropower project technical specs | 137 | 49 | 2026-12-02 | [[hydropower-system]] | [schema](../../../wiki/specs-schema.json) | [project_specs.csv](../../../data/project_specs.csv) |
+| Hydropower project technical specs | 137 | 50 | 2026-12-02 | [[hydropower-system]] | [schema](../../../wiki/specs-schema.json) | [project_specs.csv](../../../data/project_specs.csv) |
 | Plant annual generation | 181 | 13 | 2026-12-01 | [[data-plant-annual-generation]] | — | [plant_annual_generation.csv](../../../data/plant_annual_generation.csv) |
 | Plant PPA terms | 47 | 12 | 2026-12-01 | [[data-plant-annual-generation]] | — | [plant_ppa_terms.csv](../../../data/plant_ppa_terms.csv) |
 | Plant COD history | 52 | 10 | 2026-12-01 | [[data-plant-annual-generation]] | — | [plant_cod_history.csv](../../../data/plant_cod_history.csv) |

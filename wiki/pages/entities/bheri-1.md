@@ -2,7 +2,7 @@
 title: Bheri-1 HEP
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [moewri-ipsdp-exec-summary-2025, doed-hydropower-registry]
 tags: [project, top-capacity, survey, karnali, rukum_w]
 images: []
@@ -19,19 +19,6 @@ page_quality: brief
 ## Status & Provenance
 
 The DoED registry snapshot of 2 July 2026 carries record 8997, a generation-licence application for 270 MW by Gezhouba Group Power Investment Nepal. The 440 MW figure is the legacy Naxa map value; the repo's capacity decision keeps both and publishes them as a dual value ([[doed-hydropower-registry]]).
-
-<!-- generated:status:start -->
-
-### Data (generated)
-
-**Status:** Survey / study · **Plant class:** Hydro · pipeline
-
-**Provenance**
-
-- Project specs: DoED hydropower registry snapshot 2026-07-02 (doed-hydropower-registry), generation-licence application rec 8997 (270 MW, Gezhouba Group Power Investment Nepal); capacity_mw follows the DoED record under the capacity-authority convention (data/capacity_authority_decisions.csv, publish_dual_value); the legacy Naxa map value of 440 MW is retained on the map and shown as the legacy map capacity; no source explains the difference; as of 2026-12-02
-- DoED registry overlay: Generation-licence application; DoED table updated 2026-07-02; exact name match (high confidence)
-
-<!-- generated:status:end -->
 
 <!-- generated:specs:start -->
 
@@ -99,3 +86,15 @@ It also tests [[claim-mw-not-equal-value]]. A 440 MW marker can look decisive on
 
 - [[moewri-ipsdp-exec-summary-2025]]
 - [[doed-hydropower-registry]]
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Survey / study · Hydro · pipeline</summary>
+
+- **Project record:** DoED generation-licence application register (snapshot 2026-07-02, record 8997); as of 2026-12-02
+- **DoED registry:** Generation-licence application; table updated 2026-07-02; exact name match (high confidence)
+
+</details>
+
+<!-- generated:status:end -->
