@@ -30,7 +30,7 @@ When a developer proposes a hydro plant, regulators require them to pick a river
 
 ## What Q_x means
 
-In hydrology, **Q_x** denotes the flow rate (m³/s) that is exceeded X% of the time in the historical record. **Q40** is the flow equaled or exceeded 40% of days; **Q65** is exceeded 65% of days. Higher-percentile values (Q65, Q70) represent higher-flow points on the flow-duration curve — and therefore produce larger turbine sizing and higher contracted energy commitments.
+In hydrology, **Q_x** denotes the flow rate (m³/s) that is exceeded X% of the time in the historical record. **Q40** is the flow equaled or exceeded 40% of days; **Q65** is exceeded 65% of days. A flow equaled or exceeded more often is lower: on the same flow-duration curve, Q65 is less than or equal to Q40. At the same head and efficiency, a higher design discharge supports a larger turbine.
 
 ## The DoED licensing rule
 
@@ -46,7 +46,7 @@ The chosen Q_design flows through a deterministic chain:
 
 2. **Contracted energy (GWh/year):** Modeled by routing Q_design through the historical 12-month hydrograph. In months where river flow meets or exceeds Q_design, the plant is assumed to generate at 100% rated capacity. In dry months, output drops proportionally to available flow. The sum of monthly yields minus auxiliary consumption and transmission losses (typically 5–8%) equals the **contracted energy** written into the PPA.
 
-3. **Plant load factor:** Implicit in the PPA is an assumed capacity utilization rate. If Q45 is used and equaled 45% of the time, the maximum expected load factor is approximately 45%. Actual PLF is further reduced by downtime, sediment flushing, and maintenance.
+3. **Plant load factor:** The annual plant load factor is annual generation divided by the energy the plant would generate at rated power for the full year. Q45 means the design flow was equaled or exceeded 45% of the time in the flow record; it does not cap annual plant load factor at 45%. A turbine can generate below rated power when flow is below design discharge but above its minimum operating flow. Estimating annual generation requires summing output over time using available flow, net head, turbine efficiency and outages. See the [US Army Corps of Engineers hydropower design guidance, Chapter 11](https://www.publications.usace.army.mil/Portals/76/Users/182/86/2486/EM_1110-2-1420.pdf#page=130).
 
 In other words: **the PPA promises the river will deliver what the Q-design parameter assumes.** If that assumption is wrong — because the data is old, the model is optimistic, or the climate has changed — the project is structurally incapable of meeting its contracted obligation.
 

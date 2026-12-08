@@ -2608,3 +2608,9 @@ OK: 378 wiki pages, caches valid, map manifest valid, tracked hygiene clean
 - **Changes:** Removed unverified household and compensation totals from the entity and research register. Linked the company’s reservoir surface area to the full-supply-level row of its published Salient Features table. Retained Dudhkoshi’s documented preliminary impacts in the register.
 - **Validation:** Claim diff, static site build and check, repository validation, and 321 Python tests and five Node suites passed. Desktop and mobile Chrome checks covered the static and Explorer readers.
 - **Flags raised:** Primary records for household counts, compensation and resettlement completion, plus reconciliation of separately published storage volumes.
+
+## 2026-12-09 — Overnight audit: Q-design correction combined with the P1 branch
+
+- **Session type:** bounded evidence correction; concept `q-design-discharge`.
+- **Change:** Corrected flow-exceedance ordering and removed the false annual capacity-factor ceiling, with USACE hydropower design guidance. The Nepal licensing claims were not reverified or changed.
+- **Validation:** Rebuilt lexical metadata and static reader; `make wiki-site validate test` passed (323 Python tests and five Node suites); `git diff --check` passed. Combined optional vector rebuild not part of this gate.
