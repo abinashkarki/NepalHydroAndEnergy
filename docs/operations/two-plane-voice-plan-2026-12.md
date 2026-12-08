@@ -1,7 +1,7 @@
 # Plan: Two-Plane Voice Cleanup + Data Intake (Dec 2026)
 
 **Created:** 2026-12-08 · **Supersedes the execution section of:** [`two-plane-voice-handoff-2026-12.md`](two-plane-voice-handoff-2026-12.md) (keep it for diagnosis + the warning appendix)
-**Branch:** `feat/two-plane-voice` (not yet created; the foundation is still uncommitted on `main`)
+**Branch:** `feat/two-plane-voice` (PR A); later phases branch from `main` after PR A merges
 
 > **Any session picking this up:** read §1 (status), §2 (rules), §3 (session protocol), then go to the first phase in §5 whose status is not `done`.
 
@@ -13,9 +13,9 @@ Update this table at the end of every session. Most recent first in the §7 log.
 
 | Phase | What | Status | Owner/session | Exit criterion |
 |---|---|---|---|---|
-| P0 | Branch, fix exemplar, release-check, commit foundation | todo | – | foundation commit on `feat/two-plane-voice`, `release-check` green |
-| P1 | Tooling: linter v2, claim-diff script, tracker, Step 0 calibration | todo | – | tracker CSV generated; claim-diff runs on a sample; tests pass |
-| — | **PR A** (P0+P1) opened and merged | todo | – | merged to `main` |
+| P0 | Branch, fix exemplar, release-check, commit foundation | done | Opus 2026-12-08 | foundation commit on `feat/two-plane-voice`, `release-check` green |
+| P1 | Tooling: linter v2, claim-diff script, tracker, Step 0 calibration | done | Opus + Sonnet 2026-12-08 | tracker CSV generated; claim-diff runs on a sample; tests pass |
+| — | **PR A** (P0+P1) opened and merged | opened, awaiting review | Opus 2026-12-08 | merged to `main` |
 | P2 | Data intake: river facts, plant outage/damage events, NWR Map source, corridor route sources, data-gap register | todo | – | new rows carry source slug + locator + verified_on; validators green |
 | P3 | Pass 1 rewrites (front-door leads, 5 watchlist plants, 7 river explainers) | todo | – | tracker rows `done`, claim-diff clean or every flag resolved |
 | P4 | Pass 2 cleanup (grid pages, leaks, body-level fourth-wall) | todo | – | linter warnings = 0 |
@@ -50,7 +50,7 @@ Update this table at the end of every session. Most recent first in the §7 log.
 |---|---|
 | **Linter v2** (`scripts/validate_repo.py`) | `finditer` (report every match, not the first per rule); separate **body-level** fourth-wall scan (`the wiki holds/has/records/treats…`); frontmatter suppression `voice_lint_skip: [rule, ...]` (same convention as `plant_blocks_skip`); `--voice-report <path>` writes JSON. Step 0: `page_role: meta` on `provider-comparison` + `ipsdp-2025-vs-wiki-claims`; exempt `sources/` from the CSV-path rule. Tests in `tests/test_voice_hygiene.py`. |
 | **Tracker** `docs/operations/voice-pass-tracker.csv` | One row per page × finding, bootstrapped from the JSON report. Columns: `path, category, rule, detail, phase, batch, status (todo/in-progress/done/skip), session, model, claim_diff (clean/flags-resolved), data_rows_added, notes`. Bootstrap script: `scripts/voice_tracker.py --sync` (adds new findings, never overwrites status). |
-| **Claim-diff** `scripts/claim_diff.py` | Compares a page against `git show HEAD:<path>` (or a base ref): lists numbers, dates, percentages and `[[wikilinks]]` that are **new**, plus hedge phrases that were **removed** (`no public`, `not published`, `unverified`, `does not`, `secondary`). Any new number must appear in a CSV/source page or be flagged. Output feeds the `claim_diff` column. Deterministic, so no model tokens are spent on the mechanical check; a model reviews only the flags. |
+| **Claim-diff** `scripts/claim_diff.py` | Compares a page against `git show HEAD:<path>` (or a base ref): lists numbers, dates, percentages and `[[wikilinks]]` that are **new**, plus hedge phrases that were **removed** (`no public`, `not published`, `unverified`, `does not`, `secondary`). Any new number must appear in a CSV/source page or be flagged. Output feeds the `claim_diff` column. Deterministic, so no model tokens are spent on the mechanical check; a model reviews only the flags. **Known weakness:** `found_in_data` is a substring match, so short numbers ("102") almost always match; treat it as a hint and still review every added number by eye. |
 
 ---
 
@@ -69,7 +69,7 @@ Each agent writes rows to the scratchpad in the target CSV schema; Opus merges, 
 
 | Stream | Output | Feeds |
 |---|---|---|
-| **P2a River geography** | New `data/river_geography_facts.csv` (`feature_slug, metric, value, unit, source_slug, locator, verified_on, confidence, note`) for the 7 confluence/delta nodes and their parent rivers: lengths, catchment areas, mean/peak discharge, sediment load, delta area, confluence locations, treaty/barrage facts. Primary/authoritative sources preferred (CWC India, BWDB Bangladesh, peer-reviewed hydrology, FAO AQUASTAT, ICIMOD). New `sources/*.md` pages for each. Register in dataset catalog. | P3 river explainers |
+| **P2a River geography** | Also source the "about 60 km" between the two Bhote Koshi rivers, repeated unsourced in `madhya-bhotekoshi` and `bhotekoshi-trishuli-flood-2026`. New `data/river_geography_facts.csv` (`feature_slug, metric, value, unit, source_slug, locator, verified_on, confidence, note`) for the 7 confluence/delta nodes and their parent rivers: lengths, catchment areas, mean/peak discharge, sediment load, delta area, confluence locations, treaty/barrage facts. Primary/authoritative sources preferred (CWC India, BWDB Bangladesh, peer-reviewed hydrology, FAO AQUASTAT, ICIMOD). New `sources/*.md` pages for each. Register in dataset catalog. | P3 river explainers |
 | **P2b Plant outage & damage history** | Rows in `data/project_events.csv` (`event_type` damage/outage/restart) for the 6 watchlist plants first (Upper Bhotekoshi 2015 earthquake / 2016 flood), then any operating plant whose page asserts or implies uninterrupted operation. | timeline block auto-renders; P3 plant rewrites |
 | **P2c Secondary-source registry** | `sources/nwr-map.md` (secondary compilation, what it covers, caveats); audit `source_note` values in `project_specs.csv` that cite sources with no source page and list them. | citations in P3/P4 |
 | **P2d Grid route sources** | For the ~15 corridor/substation pages: RAP/IEE/ESIA documents, NEA project pages, financier (ADB/WB/MCA) records, with route-confidence level per corridor, into `data/corridor_specs.csv` (extend columns if needed: `route_confidence, route_source_slug, route_locator`). | P4 `## Route Confidence & Limitations` |
@@ -107,4 +107,5 @@ Parallelism: P2 streams run concurrently (independent outputs). P3/P4 batches ru
 
 ## 7. Session log
 
+- **2026-12-08 (Opus, P0+P1):** Foundation committed on `feat/two-plane-voice` with the corrected exemplar. Linter v2: every match with line numbers, new `fourth-wall-body` rule, `voice_lint_skip`, `sources/` exempt from the CSV-path rule, two meta syntheses tagged. Baseline is now **242 findings / 115 pages** (the old 142 was a first-match undercount). Built `scripts/claim_diff.py` (Sonnet) and `scripts/voice_tracker.py`; tracker has P3 = 47 findings / 25 pages, P4 = 195 / 90 (23 grid pages). Next: merge PR A, then P2 research streams.
 - **2026-12-08 (Opus):** Reviewed the foundation and the handoff. Found unsourced claims in the exemplar and the linter's first-match/lead-only undercount. Wrote this plan. Next: P0.

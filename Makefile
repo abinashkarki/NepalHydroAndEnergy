@@ -56,6 +56,7 @@ PY_TESTS := \
 	tests.test_refresh_official_registries \
 	tests.test_validate_plant_headings \
 	tests.test_voice_hygiene \
+	tests.test_claim_diff \
 	tests.test_render_plant_blocks \
 	tests.test_gen_wiki_stubs \
 	tests.test_bs_date \

@@ -883,12 +883,51 @@ def _prose_paragraphs(body: str, *, lead_only: bool = True) -> list[str]:
     return paras
 
 
+VOICE_RULES = ("duplicate-lead", "fourth-wall-lead", "fourth-wall-body", "internal-leak", "legacy-meta-heading")
+FOURTH_WALL_BODY_RE = re.compile(
+    r"\b(?:(?:the|this) wiki|(?:this|the) page)\s+(?:currently\s+|still\s+)?"
+    r"(?:holds?|has|have|records?|treats?|uses?|tracks?|lists?|keeps?|includes?|does not|doesn't|"
+    r"ranks?|argues?|lays out|confirms?|provides?|shows?|carries|contains?)\b",
+    re.IGNORECASE,
+)
+VOICE_FOURTH_WALL_CATEGORIES = ("entities", "concepts", "syntheses", "claims", "interventions")
+VOICE_CSV_EXEMPT_CATEGORIES = ("data", "sources")
+
+
+def _mask_frontmatter_and_generated(text: str) -> str:
+    """Blank out frontmatter and generated blocks, preserving line numbers."""
+    masked = text
+    if masked.startswith("---\n"):
+        close = masked.find("\n---", 4)
+        if close != -1:
+            close_end = masked.find("\n", close + 4)
+            close_end = len(masked) if close_end == -1 else close_end
+            masked = "\n" * masked[:close_end].count("\n") + masked[close_end:]
+    return GENERATED_BLOCK_ANY_RE.sub(lambda m: "\n" * m.group(0).count("\n"), masked)
+
+
+def _line_of(text: str, pos: int) -> int:
+    return text.count("\n", 0, pos) + 1
+
+
+def _paragraph_at(text: str, pos: int) -> str:
+    start = text.rfind("\n\n", 0, pos)
+    end = text.find("\n\n", pos)
+    return text[(start + 2 if start != -1 else 0):(end if end != -1 else len(text))].strip()
+
+
 def voice_hygiene_issues(path: Path | str, text: str, category: str) -> list[tuple[str, str]]:
-    """Return warning-mode voice/hygiene findings as (rule, message) tuples."""
+    """Return voice/hygiene findings as (rule, detail) tuples, one per match.
+
+    Details start with ``L<line>:`` where a line is known. Frontmatter
+    ``voice_lint_skip: [rule, ...]`` suppresses whole rules for a page.
+    """
     issues: list[tuple[str, str]] = []
     fm, body = _strip_frontmatter_and_generated(text)
     role_match = re.search(r"^page_role:\s*(\S+)", fm, re.MULTILINE)
     page_role = role_match.group(1).strip() if role_match else ""
+    skip = set(extract_frontmatter_list(text, "voice_lint_skip"))
+    masked = _mask_frontmatter_and_generated(text)
 
     lead_paras = _prose_paragraphs(body, lead_only=True)
     if category in ("entities", "data"):
@@ -909,28 +948,31 @@ def voice_hygiene_issues(path: Path | str, text: str, category: str) -> list[tup
         if dup_found:
             issues.append(("duplicate-lead", "opening summary paragraph is duplicated"))
 
-    if category in ("entities", "concepts", "syntheses", "claims", "interventions") and page_role != "meta":
-        lead = "\n\n".join(lead_paras[:2])
-        m = FOURTH_WALL_LEAD_RE.search(lead)
-        if m:
-            issues.append(("fourth-wall-lead", f"opening paragraphs contain '{m.group(0)}'"))
+    lead_two = [p.strip() for p in lead_paras[:2]]
+    if category in VOICE_FOURTH_WALL_CATEGORIES and page_role != "meta":
+        for para in lead_two:
+            for m in FOURTH_WALL_LEAD_RE.finditer(para):
+                pos = masked.find(para)
+                line = f"L{_line_of(masked, pos)}: " if pos != -1 else ""
+                issues.append(("fourth-wall-lead", f"{line}opening paragraphs contain '{m.group(0)}'"))
+        for m in FOURTH_WALL_BODY_RE.finditer(masked):
+            if _paragraph_at(masked, m.start()) in lead_two:
+                continue
+            issues.append(("fourth-wall-body", f"L{_line_of(masked, m.start())}: body prose contains '{m.group(0)}'"))
 
-    m_leak = INTERNAL_LEAK_RE.search(body)
-    if m_leak:
-        issues.append(("internal-leak", f"prose contains internal phrase '{m_leak.group(0)}'"))
-    m_gen_h = GENERATED_HEADING_RE.search(body)
-    if m_gen_h:
-        issues.append(("internal-leak", f"heading contains '(generated)': {m_gen_h.group(0).strip()}"))
-    if category != "data":
-        m_csv = RAW_CSV_PATH_RE.search(body)
-        if m_csv:
-            issues.append(("internal-leak", f"prose cites repo CSV path '{m_csv.group(0)}'"))
+    for m in INTERNAL_LEAK_RE.finditer(masked):
+        issues.append(("internal-leak", f"L{_line_of(masked, m.start())}: prose contains internal phrase '{m.group(0)}'"))
+    for m in GENERATED_HEADING_RE.finditer(masked):
+        issues.append(("internal-leak", f"L{_line_of(masked, m.start())}: heading contains '(generated)': {m.group(0).strip()}"))
+    if category not in VOICE_CSV_EXEMPT_CATEGORIES:
+        for m in RAW_CSV_PATH_RE.finditer(masked):
+            issues.append(("internal-leak", f"L{_line_of(masked, m.start())}: prose cites repo CSV path '{m.group(0)}'"))
 
     if category == "entities":
-        for m_h in LEGACY_META_H2_RE.finditer(body):
-            issues.append(("legacy-meta-heading", f"legacy meta heading '## {m_h.group(1)}'"))
+        for m_h in LEGACY_META_H2_RE.finditer(masked):
+            issues.append(("legacy-meta-heading", f"L{_line_of(masked, m_h.start())}: legacy meta heading '## {m_h.group(1)}'"))
 
-    return issues
+    return [(rule, detail) for rule, detail in issues if rule not in skip]
 
 
 def validate_voice_hygiene() -> dict[tuple[str, str], int]:

@@ -63,6 +63,8 @@ data/project_specs.csv
 
 **Retired slugs:** when two pages are merged, delete the duplicate page and add `"old-slug": "canonical-slug"` to `wiki/explorer/shared/hydropower-slug-aliases.json` (for example `sanima-mai` → `mai`).
 
+**Voice hygiene:** `scripts/validate_repo.py` lints for fourth-wall prose (`this page`, `the wiki holds no…`), internal leaks (`Sprint N`, `our arithmetic`, raw `data/*.csv` paths outside `data/`/`sources/` pages) and legacy map headings. Suppress a rule on one page with frontmatter `voice_lint_skip: [rule]` and give the reason in the PR. `scripts/voice_tracker.py --sync` keeps `docs/operations/voice-pass-tracker.csv` in step with the findings. `scripts/claim_diff.py` lists numbers, dates and links a rewrite added and hedges it removed; run it on every rewritten page. Plan and status: `docs/operations/two-plane-voice-plan-2026-12.md`.
+
 **Schema:** `wiki/specs-schema.json` (JSON Schema with controlled enums). **Vocabulary:** `wiki/explorer/shared/vocabulary.json`. **Validation:** `scripts/validate_repo.py` checks CSV column structure and orphaned slugs.
 
 **Generator types in wiki frontmatter:**

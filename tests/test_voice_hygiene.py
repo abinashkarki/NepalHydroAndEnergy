@@ -94,5 +94,96 @@ Backed by data/project_specs.csv.
         self.assertEqual(validate_repo.voice_hygiene_issues("data-specs.md", text, "data"), [])
 
 
+    def test_reports_every_match_with_line_numbers(self):
+        text = """---
+title: Demo
+type: entity
+---
+
+# Demo
+
+## Summary
+
+Demo is a 10 MW plant on the river.
+
+## Limitations & Controversies
+
+Cost per MW is NPR 150 million (our arithmetic). Tariff per unit is NPR 6 (our arithmetic).
+"""
+        leaks = [d for r, d in validate_repo.voice_hygiene_issues("demo.md", text, "entities") if r == "internal-leak"]
+        self.assertEqual(len(leaks), 2)
+        self.assertTrue(all(d.startswith("L14:") for d in leaks))
+
+    def test_flags_body_level_fourth_wall(self):
+        text = """---
+title: Demo
+type: entity
+---
+
+# Demo
+
+## Summary
+
+Demo is a 10 MW plant on the river.
+
+## Limitations & Controversies
+
+The wiki holds no generation figure for the plant.
+"""
+        rules = [r for r, _ in validate_repo.voice_hygiene_issues("demo.md", text, "entities")]
+        self.assertEqual(rules, ["fourth-wall-body"])
+
+    def test_body_rule_ignores_generated_blocks(self):
+        text = """---
+title: Demo
+type: entity
+---
+
+# Demo
+
+## Summary
+
+Demo is a 10 MW plant on the river.
+
+<!-- generated:status:start -->
+The wiki has a registry record. See data/project_specs.csv.
+<!-- generated:status:end -->
+"""
+        self.assertEqual(validate_repo.voice_hygiene_issues("demo.md", text, "entities"), [])
+
+    def test_voice_lint_skip_suppresses_rule(self):
+        text = """---
+title: Demo
+type: entity
+voice_lint_skip: [fourth-wall-body]
+---
+
+# Demo
+
+## Summary
+
+Demo is a 10 MW plant on the river.
+
+## Limitations & Controversies
+
+The wiki holds no generation figure for the plant.
+"""
+        self.assertEqual(validate_repo.voice_hygiene_issues("demo.md", text, "entities"), [])
+
+    def test_source_page_allows_csv_path(self):
+        text = """---
+title: DoED Registry
+type: source
+---
+
+# DoED Registry
+
+## Summary
+
+Extracted to data/processed/tables/doed_hydropower_registry.csv.
+"""
+        self.assertEqual(validate_repo.voice_hygiene_issues("doed-hydropower-registry.md", text, "sources"), [])
+
+
 if __name__ == "__main__":
     unittest.main()
