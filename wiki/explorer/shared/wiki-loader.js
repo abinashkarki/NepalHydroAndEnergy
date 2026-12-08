@@ -503,6 +503,16 @@ function renderCallouts(html) {
   );
 }
 
+function renderWikiMarkdown(body, markdownParser, idx, spatialSlugs) {
+  // A labelled wikilink's pipe is not a table separator. Marked removes
+  // this escape while splitting GFM cells, before we resolve wikilinks.
+  const prepared = markdownParser ? body.replace(/^[ \t]*\|[^\r\n]*/gm, (row) =>
+    row.replace(/(\[\[[^\]|\r\n\\]+)\|([^\]\r\n]+\]\])/g, "$1\\|$2")
+  ) : body;
+  const rawHtml = markdownParser ? markdownParser.parse(prepared) : '<pre>' + body + '</pre>';
+  return renderCallouts(rewriteWikilinks(sanitizeHTML(rawHtml), idx, spatialSlugs));
+}
+
 async function renderPage(slug, opts = {}) {
   // opts.spatialSlugs Set, opts.bindings, opts.showFrontmatter
   const [idx] = await Promise.all([buildPageIndex(), loadBacklinks(), loadClaimGovernance()]);
@@ -512,9 +522,7 @@ async function renderPage(slug, opts = {}) {
   }
   const { frontmatter, body } = splitFrontmatter(raw);
   const images = parseImagesFromFrontmatter(frontmatter);
-  const rawHtml = window.marked ? marked.parse(body) : `<pre>${body}</pre>`;
-  const html = sanitizeHTML(rawHtml);
-  const linked = renderCallouts(rewriteWikilinks(html, idx, opts.spatialSlugs));
+  const linked = renderWikiMarkdown(body, window.marked, idx, opts.spatialSlugs);
   const fm = opts.showFrontmatter ? `<pre class="frontmatter show">${frontmatter}</pre>` : "";
   // Superseded-by banner — points readers to the richer page.
   const supMatch = body.match(/<!--\s*superseded-by:\s*(\S+)\s*-->/);
@@ -552,6 +560,6 @@ async function renderPage(slug, opts = {}) {
 }
 
 window.NepalExplorer = window.NepalExplorer || {};
-Object.assign(window.NepalExplorer, { buildPageIndex, fetchPageMarkdown, renderPage, splitFrontmatter, rewriteWikilinks, renderCallouts, parseImagesFromFrontmatter, frontmatterScalar, frontmatterList, publicMaturity, readerCategoryLabel, renderPageStatus, renderPlantChips, renderSourceProvenance, renderClaimGovernance, decorateHeadingsAndBuildToc, loadBacklinks, loadClaimGovernance, wikiPageHref, wikiPageLinkAttrs });
+Object.assign(window.NepalExplorer, { buildPageIndex, fetchPageMarkdown, renderPage, renderWikiMarkdown, splitFrontmatter, rewriteWikilinks, renderCallouts, parseImagesFromFrontmatter, frontmatterScalar, frontmatterList, publicMaturity, readerCategoryLabel, renderPageStatus, renderPlantChips, renderSourceProvenance, renderClaimGovernance, decorateHeadingsAndBuildToc, loadBacklinks, loadClaimGovernance, wikiPageHref, wikiPageLinkAttrs });
 window.NepalExplorer._wikiLoaderLoaded = true;
 })();

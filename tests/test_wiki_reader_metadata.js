@@ -12,6 +12,7 @@ const window = {};
 vm.runInNewContext(source, { window, console, Date, encodeURIComponent });
 
 const {
+  renderWikiMarkdown,
   frontmatterScalar,
   frontmatterList,
   publicMaturity,
@@ -21,6 +22,22 @@ const {
   renderSourceProvenance,
   renderClaimGovernance,
 } = window.NepalExplorer;
+
+const marked = require("../wiki/explorer/shared/marked.min.js");
+const riverIndex = {
+  allSlugs: ["trishuli-cascade", "gandaki-basin"],
+  slugToTitle: {"gandaki-basin": "Gandaki Basin"},
+};
+const river = renderWikiMarkdown([
+  "| Parameter | Value | Notes |",
+  "| --- | --- | --- |",
+  "| River | [[trishuli-cascade|Trishuli]] tributary, [[gandaki-basin]] | Kept in third cell |",
+  "",
+  "Outside table: [[trishuli-cascade|Trishuli]].",
+].join("\n"), marked, riverIndex);
+assert.match(river, /<td>River<\/td>\s*<td><a [^>]+>Trishuli<\/a> tributary, <a [^>]+>Gandaki Basin<\/a><\/td>\s*<td>Kept in third cell<\/td>/);
+assert.match(river, /<p>Outside table: <a [^>]+>Trishuli<\/a>\.<\/p>/);
+assert.doesNotMatch(river, /\[\[trishuli-cascade|&lt;\/t[dr]&gt;/);
 
 const sourceFrontmatter = `
 title: "Grid source: annual report"
