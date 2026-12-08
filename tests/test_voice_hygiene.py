@@ -185,5 +185,30 @@ Extracted to data/processed/tables/doed_hydropower_registry.csv.
         self.assertEqual(validate_repo.voice_hygiene_issues("doed-hydropower-registry.md", text, "sources"), [])
 
 
+    def test_validate_voice_hygiene_fails_on_findings(self):
+        import tempfile, io, contextlib
+        with tempfile.TemporaryDirectory() as tmp:
+            pages = Path(tmp)
+            (pages / "entities").mkdir()
+            (pages / "entities" / "demo.md").write_text(
+                "---\ntitle: Demo\ntype: entity\n---\n\n# Demo\n\n## Summary\n\nDemo is a plant.\n\n"
+                "## Limitations & Controversies\n\nThe wiki holds no generation figure.\n",
+                encoding="utf-8",
+            )
+            original = validate_repo.WIKI_PAGES
+            validate_repo.WIKI_PAGES = pages
+            try:
+                with contextlib.redirect_stderr(io.StringIO()):
+                    with self.assertRaises(SystemExit):
+                        validate_repo.validate_voice_hygiene()
+                (pages / "entities" / "demo.md").write_text(
+                    "---\ntitle: Demo\ntype: entity\n---\n\n# Demo\n\n## Summary\n\nDemo is a plant.\n",
+                    encoding="utf-8",
+                )
+                self.assertEqual(validate_repo.validate_voice_hygiene(), {})
+            finally:
+                validate_repo.WIKI_PAGES = original
+
+
 if __name__ == "__main__":
     unittest.main()

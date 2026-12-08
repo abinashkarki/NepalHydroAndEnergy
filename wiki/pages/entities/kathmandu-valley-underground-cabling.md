@@ -3,8 +3,8 @@ title: Kathmandu Valley Underground Cabling
 type: entity
 category: distribution-modernization
 created: 2026-04-20
-updated: 2026-05-13
-sources: [nea-transmission-annual-book-2077]
+updated: 2026-12-08
+sources: [nea-transmission-annual-book-2077, spotlightnepal-kathmandu-valley-underground-2026-10]
 tags: [distribution, kathmandu, underground-cabling, grid-modernization]
 images:
   - src: kathmandu-valley-underground-cabling/nea2077-p002-img00.png
@@ -23,34 +23,40 @@ page_quality: record
 
 # Kathmandu Valley Underground Cabling
 
-NEA's Kathmandu Valley underground-distribution program as it appeared in the
-FY 2019/20 annual book: a public-facing modernization project aimed at moving
-parts of the capital's medium- and low-voltage network underground while
-expanding associated urban distribution capacity.
-
 ## Summary
 
-**Kathmandu Valley Underground Cabling is NEA's urban distribution-modernization programme for parts of the capital's medium- and low-voltage network.** The page records the programme as presented in the FY 2019/20 annual book, including ceremonial and cable-laying evidence.
+**Kathmandu Valley Underground Cabling is an ADB-assisted NEA programme that replaces overhead high-tension (HT) and low-tension (LT) distribution lines with buried cable, delivered as separate packages for the valley, Pokhara and Bharatpur.** NEA reported in October 2026 that the three main Kathmandu Valley packages were 94% to 97% complete, with the Lalitpur-Bhaktapur package at 61% and the Pokhara-Bharatpur package at 83%. The total cost is estimated at NPR 25-30 billion, and work started nearly six years earlier and was delayed partly by COVID-19 ([[spotlightnepal-kathmandu-valley-underground-2026-10]]).
 
-> [!cite] nea-transmission-annual-book-2077
-> The annual book shows the program both as a ceremonial milestone on the
-> opening pages and again in the project-management chapter, where cable-laying
-> works in Chabahil are presented as part of the Kathmandu Valley distribution
-> enhancement package.
+The programme was already visible in NEA's FY 2019/20 annual book, which shows an inauguration of underground cabling in the valley and cable-laying at Chabahil as part of the Kathmandu Valley distribution enhancement package ([[nea-transmission-annual-book-2077]]).
 
-## Why It Matters
+## Progress by package
 
-- It is one of the clearest examples of NEA trying to modernize the urban grid,
-  not just add generation or long-distance transmission.
-- It links directly to [[nea]]'s distribution-reliability mandate and to the
-  broader network-upgrade frame captured in [[nepal-transmission-landscape-2025]].
+| Package | Reported progress | HT cable laid (km) | LT cable laid (km) |
+|---|---|---|---|
+| Central and Northern (Maharajgunj) | 94% | 246 | 360 |
+| Eastern and Southern (Ratnapark-Baneshwar) | 97% | 288 | 367 |
+| Western | 95% | 296 | 252 |
+| Lalitpur-Bhaktapur | 61% | 182 | 110 |
+| Pokhara-Bharatpur | 83% | 238 (Bharatpur 132, Pokhara 106) | 83 (Bharatpur 26, Pokhara 57) |
 
-## Limitations & Controversies
+Figures are an NEA statement as reported in October 2026; the article does not give totals across packages.
 
-The current page is based on annual-book evidence of the programme and does not provide a full package-by-package implementation record. Coverage area, completion status, outage impact, cost, contractor performance, and current operational benefits need newer distribution-project records before detailed evaluation.
+## Significance
 
-## See also
+- The programme targets the capital's distribution network rather than generation or long-distance transmission.
+- It sits within [[nea]]'s distribution-reliability mandate and the broader network-upgrade picture in [[nepal-transmission-landscape-2025]].
+
+## Route Confidence & Limitations
+
+Cable routes are not published and the programme is not mapped. The October 2026 report does not state voltage levels, so which cables are 33 kV, 11 kV or low-voltage is not documented in the sources cited. The percentages are NEA's reported progress; the article does not say whether they are measured by cable length, cost or milestones. Outage impact, contractor performance and operational benefits are not covered by the sources cited, and the programme's cost is an estimate rather than an audited figure.
+
+## Related
 
 - [[nea]]
 - [[nepal-transmission-landscape-2025]]
 - [[data-domestic-demand]]
+
+## Sources
+
+- [[spotlightnepal-kathmandu-valley-underground-2026-10]]
+- [[nea-transmission-annual-book-2077]]

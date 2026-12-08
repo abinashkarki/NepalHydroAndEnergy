@@ -14,7 +14,7 @@ page_quality: brief
 
 ## Summary
 
-**Middle Tamor is a 73 MW run-of-river plant on the Tamor river in Taplejung, owned by the listed Sanima Middle Tamor Hydropower Ltd (NEPSE: TAMOR), that began commercial operation on 5 May 2024 under a contingency evacuation plan, about 2.7 years after NEA's required date of September 2021.** Its 220 kV evacuation line was not finished when the plant was: NEA says the first circuit of the Basantapur-Dhungesanghu line was strung by April 2024 and the Dhungesanghu substation was commissioned on 6 July 2025, and CARE Ratings Nepal still flags evacuation risk in March 2026. The wiki holds no generation figure for the plant, so how much energy was lost to the constraint is not known. Earlier text on this page described the plant as under construction and "stranded"; that came from a mid-2020 ministry snapshot and has been corrected.
+**Middle Tamor is a 73 MW run-of-river plant on the Tamor river in Taplejung, owned by the listed Sanima Middle Tamor Hydropower Ltd (NEPSE: TAMOR), that began commercial operation on 5 May 2024 under a contingency evacuation plan, about 2.7 years after NEA's required date of September 2021.** Its 220 kV evacuation line was not finished when the plant was: NEA says the first circuit of the Basantapur-Dhungesanghu line was strung by April 2024 and the Dhungesanghu substation was commissioned on 6 July 2025, and CARE Ratings Nepal still flags evacuation risk in March 2026. No generation figure for the plant is in the cited sources, so how much energy was lost to the constraint is not known. A mid-2020 ministry snapshot that described the plant as under construction and "stranded" is out of date.
 
 <!-- generated:specs:start -->
 
@@ -104,11 +104,11 @@ page_quality: brief
 | Evacuation | Basantapur–Dhungesanghu 220 kV line (127 towers, first circuit strung by April 2024) |
 | Substation | Dhungesanghu substation commissioned July 6, 2025 |
 
-> [!warning] **Capacity and date notes.** The specifications table above shows 73 MW, from the NEA operating-IPP annex, the NEA licence table, `data/project_specs.csv` and the DoED record; the 54 MW figure is the older Naxa map snapshot, listed in its own row and kept on the map by the capacity-authority decision (`data/capacity_authority_decisions.csv`, dual-value). The date 2073.09.26 BS is in the PPA-date column of NEA's FY 2025/26 operating-IPP annex (commercial operation 2081.01.23 BS), so it is the PPA date; the hand table's earlier 'Generation licence' label was wrong and has been corrected. This page has no sourced generation-licence date.
+> [!warning] **Capacity and date notes.** The specifications table above shows 73 MW, from the NEA operating-IPP annex, the NEA licence table, the project registry and the DoED record; the 54 MW figure is the older Naxa map snapshot, listed in its own row and kept on the map by the capacity-authority decision (dual-value, per the capacity-authority decision in [[data-open-data-catalog]]). The date 2073.09.26 BS is in the PPA-date column of NEA's FY 2025/26 operating-IPP annex (commercial operation 2081.01.23 BS), so it is the PPA date; it is not a generation-licence date. No sourced generation-licence date is available.
 
 ### Design and financing
 
-The specs record a 73.71 m3/s design discharge, 132 m gross head, a 3.367 km headrace tunnel, a 10.5 m concrete gravity weir, four 18.25 MW Francis units and a semi-surface powerhouse (from the company's April 2024 construction completion report). Contracted energy is 429 GWh a year (67.15% load factor), of which only 64.9 GWh (15.1%) is dry-season. Debt is 76% of capital from an eight-bank consortium led by NIBL; the NEA licence table gives a loan of NPR 7.3 billion. Paid-up capital is NPR 3,332.5 million as of 1 December 2026 (secondary source, MeroLagani). The PPA is dated 2073-09-26 BS (about January 2017). The cost per MW is not in the wiki.
+The specs record a 73.71 m3/s design discharge, 132 m gross head, a 3.367 km headrace tunnel, a 10.5 m concrete gravity weir, four 18.25 MW Francis units and a semi-surface powerhouse (from the company's April 2024 construction completion report). Contracted energy is 429 GWh a year (67.15% load factor), of which only 64.9 GWh (15.1%) is dry-season. Debt is 76% of capital from an eight-bank consortium led by NIBL; the NEA licence table gives a loan of NPR 7.3 billion. Paid-up capital is NPR 3,332.5 million as of 1 December 2026 (secondary source, MeroLagani). The PPA is dated 2073-09-26 BS (about January 2017). The cost per MW is not in the cited sources.
 
 ## Sanima Group and the Tamor basin
 
@@ -143,7 +143,7 @@ _Events last verified 2026-11-25._
 
 The slip from required to actual operation is 2.7 years (derived in the COD history). NEA's KC3 narrative blames remote access, severe earthworks and forest clearance for the line's own delays, so the plant and the line were both late and the sources do not say which delayed the other. What they do show is that the plant was commissioned while its evacuation was provisional.
 
-**Is the plant fully evacuated now?** The sources disagree or are silent. NEA's FY 2024/25 report says the first circuit evacuated 73 MW at 220 kV by April 2024. The same NEA reports describe the Dhungesanghu substation as 132/33 kV (two 15 MVA banks) with its 220 kV GIS expansion still at tender stage in April 2026. CARE still flags evacuation risk and a contingency plan in March 2026. The wiki cannot say at what voltage or through which circuit the plant is connected today, and the grid-connection table has no row for it.
+**Is the plant fully evacuated now?** The sources disagree or are silent. NEA's FY 2024/25 report says the first circuit evacuated 73 MW at 220 kV by April 2024. The same NEA reports describe the Dhungesanghu substation as 132/33 kV (two 15 MVA banks) with its 220 kV GIS expansion still at tender stage in April 2026. CARE still flags evacuation risk and a contingency plan in March 2026. The cited sources do not state at what voltage or through which circuit the plant is connected today.
 
 **Why the earlier page said "stranded".** The word came from a Ministry of Energy, Water Resources and Irrigation statistic dated 31 Asadh 2077 (mid-July 2020), republished in Urja Khabar in January 2026 ([[urja-khabar-generation-audit]]). In 2020 the plant was under construction and the substation not built. The label described the project's pipeline state six years ago, not its current operation.
 
@@ -158,20 +158,32 @@ The slip from required to actual operation is 2.7 years (derived in the COD hist
 
 <!-- generated:blockers:end -->
 
+<!-- generated:hazards:start -->
+
+### Hazard exposure
+
+| Date | Hazard | Impact | Confidence | Source |
+|---|---|---|---|---|
+| 2024-09-27 (BS 2081-06-11) | Flood | Listed among projects with partial or complete damage after the late-September 2024 rains (NEA spokesperson, via NewBusiness Age). | medium | [NewBusiness Age, 'Incessant rainfall causes damage to powerhouses and transmission lines of hydropower projects' (29 Sep 2024), citing NEA spokesperson Chandan Kumar Ghosh](https://newbusinessage.com/article/incessant-rainfall-causes-damage-to-powerhouses-and-transmission-lines-of-hydropower-projects) |
+
+_Sources: the 2026 flood impact register and the infrastructure hazard register._
+
+<!-- generated:hazards:end -->
+
 ## Significance
 
-Middle Tamor is the wiki's clearest case where the plant was built before its evacuation was complete and entered service on a stop-gap. Private developers commit capital and construction on schedule while the state transmission backbone, financed under a separate programme (here an Indian EXIM Bank line of credit), runs behind; the plant's lenders did not underwrite the substation. See [[buildability]] and [[stranded-generation]]. The risk is also a single-corridor one: a 127-tower line across landslide-prone terrain is the only outlet.
+Middle Tamor is a clear case where the plant was built before its evacuation was complete and entered service on a stop-gap. Private developers commit capital and construction on schedule while the state transmission backbone, financed under a separate programme (here an Indian EXIM Bank line of credit), runs behind; the plant's lenders did not underwrite the substation. See [[buildability]] and [[stranded-generation]]. The risk is also a single-corridor one: a 127-tower line across landslide-prone terrain is the only outlet.
 
-It is also a test case for the listed-company layer. TAMOR is a listed company with a measurable COD slip against NEA's date, but the wiki has no IPO projection and no delivered-energy figure, so a promised-versus-delivered check cannot be run ([[listed-hydropower-promised-vs-delivered]]).
+It is also a test case for the listed-company layer. TAMOR is a listed company with a measurable COD slip against NEA's date, but no IPO projection and no delivered-energy figure, so a promised-versus-delivered check cannot be run ([[listed-hydropower-promised-vs-delivered]]).
 
 ## Limitations & Controversies
 
 - **No generation data.** The effect of the contingency evacuation on delivered energy is unknown; the plant's contract is 429 GWh a year.
 - **Evacuation status unresolved.** NEA's text on line and substation commissioning, NEA's description of the substation as 132/33 kV, and CARE's continuing flag are not reconciled.
 - **Stale registry fields.** The 54 MW legacy map capacity is superseded by 73 MW (NEA, DoED, project specs); the hand specs table's status row was out of date and has been corrected.
-- **Date labels.** 2073.09.26 BS is the PPA date in NEA's annex; this page earlier called it the licence date and has been corrected.
+- **Date labels.** 2073.09.26 BS is the PPA date in NEA's annex. It is not the licence date.
 - **Mid-2020 distress snapshot.** The ministry statistic that named the plant as stranded is six years old and covers a pre-commissioning state.
-- **CARE rating value not recorded.** The March 2026 release is cited for evacuation risk, but the rating itself is not in the wiki's ratings table.
+- **CARE rating value not recorded.** The March 2026 release is cited for evacuation risk, but the rating itself is not given in the cited sources.
 
 ## Related
 

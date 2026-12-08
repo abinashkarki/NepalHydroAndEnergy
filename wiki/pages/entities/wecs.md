@@ -2,7 +2,7 @@
 title: Water and Energy Commission Secretariat (WECS)
 type: entity
 created: 2026-04-14
-updated: 2026-05-13
+updated: 2026-12-08
 sources: [wecs-river-basin-plan-2024, wecs-hydropower-potential-2019, wecs-energy-synopsis-2024]
 tags: [organization, planning, government, data]
 generator: manual
@@ -13,7 +13,7 @@ page_quality: record
 
 ## Summary
 
-WECS is Nepal's government planning body for water and energy, and its basin plans, hydropower-potential assessments, and energy balances are core sources for this wiki.
+WECS is Nepal's government planning body for water and energy, and its basin plans, hydropower-potential assessments, and energy balances are core sources for Nepal's energy analysis.
 
 Nepal's government planning body for water and energy. Produces the authoritative basin plans, potential assessments, and energy balances that form the data backbone of this research.
 
@@ -29,7 +29,7 @@ WECS handles theoretical planning while [[nea]] handles operational execution. T
 
 ## Limitations & Controversies
 
-This page is an institutional orientation page, not a full governance history of WECS; it does not independently assess mandate changes, staffing, budget authority, publication delays, or how WECS recommendations are implemented by operating agencies.
+This is an institutional orientation, not a full governance history of WECS; no cited source assesses mandate changes, staffing, budget authority, publication delays, or how WECS recommendations are implemented by operating agencies.
 
 ## Related
 

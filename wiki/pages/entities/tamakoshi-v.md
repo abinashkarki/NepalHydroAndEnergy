@@ -224,7 +224,7 @@ _Events last verified 2026-11-25._
 
 ## Limitations & Controversies
 
-The page reconciles multiple public capacity figures but still depends on source snapshots for progress, RCOD, corridor loading, and cascade-operation risk; it does not replace updated project-company disclosures, lender reporting, or dispatch data.
+Multiple public capacity figures are reconciled here, but progress, RCOD, corridor loading, and cascade-operation risk still rest on source snapshots rather than updated project-company disclosures, lender reporting, or dispatch data.
 
 ## Related
 

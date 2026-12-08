@@ -2,7 +2,7 @@
 title: Hydro-Geopolitics
 type: concept
 created: 2026-04-14
-updated: 2026-04-14
+updated: 2026-12-08
 sources: [wb-ganges-strategic-basin-assessment, india-cbte-2018, national-water-plan-nepal]
 tags: [geopolitics, transboundary, treaties, india, nepal, water, power]
 page_quality: brief
@@ -28,7 +28,7 @@ Nepal's rivers don't stop at the border. What Nepal builds upstream affects irri
 
 ## Downstream scale: why Nepal's choices ripple
 
-Nepal-origin rivers contribute a **large share** of **Ganges annual discharge** (commonly cited **~40–45%**) and an even larger share of **dry-season flow** (**~70–80%** in Farakka-style accounting used in basin assessments). Those percentages imply **hundreds of millions of people** and **many million hectares** of irrigated command indirectly **indexed** to Nepal-influenced regimes. Illustrative orders of magnitude appear repeatedly in basin literature: **Koshi** irrigation on the order of **500–600 thousand hectares** in Bihar; **Gandak** systems on the order of **1.5–2 million hectares** across Bihar/UP; **Karnali/Ghaghara** complexes affecting roughly **2–3 million hectares** in UP. The exact numbers shift with dataset and boundary definition; the **strategic fact** is **extreme downstream dependence** on upstream timing and quality of flows—developed analytically in [[ganges-contribution]].
+Nepal-origin rivers contribute a **large share** of **Ganges annual discharge** (commonly cited as ~40–45%; a ratio derived from FAO AQUASTAT flows is about 40%, though it mixes gauge bases) and an even larger share of **dry-season flow**: the World Bank's basin assessment puts Nepal's contribution at about **70% of low flows** ([[wb-ganges-strategic-basin-assessment]], [[fao-aquastat-gbm-basin-2011]], [[data-river-geography-facts]]). Those percentages imply **hundreds of millions of people** and **many million hectares** of irrigated command indirectly **indexed** to Nepal-influenced regimes. Illustrative orders of magnitude appear repeatedly in basin literature: **Koshi** irrigation on the order of **500–600 thousand hectares** in Bihar; **Gandak** systems on the order of **1.5–2 million hectares** across Bihar/UP; **Karnali/Ghaghara** complexes affecting roughly **2–3 million hectares** in UP. The exact numbers shift with dataset and boundary definition; the **strategic fact** is **extreme downstream dependence** on upstream timing and quality of flows—developed analytically in [[ganges-contribution]].
 
 ## Treaties, asymmetry, and unfinished business
 

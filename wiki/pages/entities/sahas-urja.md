@@ -13,7 +13,7 @@ page_quality: analysis
 
 ## Summary
 
-**Sahas Urja is an 86 MW run-of-river plant on the Solu Khola in Solukhumbu that generated about 89% of its contracted 520.2 GWh in FY 2081/82 (2024/25), up from about 87% the year before, and was upgraded by ICRA Nepal to issuer rating BBB in April 2026.** It is the wiki's main example of a private plant on the standard NPR 4.80/8.40 per kWh tariff that is financially sound, with net profit of NPR 1.36 billion in FY 2082/83 (unaudited). The evidence also shows two limits to the "success story": the plant cost roughly NPR 172-175 million per MW against NPR 137.9 million per MW in its prospectus, and it has delivered below its contracted energy in both years for which a figure exists. Its profit growth in the latest year came from lower finance costs and a modest revenue rise, not from higher output.
+**Sahas Urja is an 86 MW run-of-river plant on the Solu Khola in Solukhumbu that generated about 89% of its contracted 520.2 GWh in FY 2081/82 (2024/25), up from about 87% the year before, and was upgraded by ICRA Nepal to issuer rating BBB in April 2026.** It is an example of a private plant on the standard NPR 4.80/8.40 per kWh tariff that is financially sound, with net profit of NPR 1.36 billion in FY 2082/83 (unaudited). The evidence also shows two limits to the "success story": the plant cost roughly NPR 172-175 million per MW against NPR 137.9 million per MW in its prospectus, and it has delivered below its contracted energy in both years for which a figure exists. Its profit growth in the latest year came from lower finance costs and a modest revenue rise, not from higher output.
 
 ### Promoters and institutional connections
 
@@ -96,9 +96,9 @@ Source: Sahas Urja Progress Report W010; ICRA Nepal.
 
 ### Delivery against contract
 
-No annual generation series for Sahas Urja is in the wiki's generation table. The evidence is ICRA Nepal's April 2026 surveillance note, which reports net generation of about 89% of contract energy in FY 2025 (FY 2081/82) from about 87% in FY 2024 (FY 2080/81), and about 101% of contract energy for the first seven months of FY 2026 (as recorded in the wiki's company-performance table; the ICRA PDF itself is not on disk). Against the 520.2 GWh contract, 87% and 89% correspond to roughly 453 GWh and 463 GWh (our arithmetic). The 101% figure covers only part of a year, so it should not be read as a full-year result against a year-round contract.
+NEA's per-plant generation table carries no annual series for Sahas Urja. The evidence is ICRA Nepal's April 2026 surveillance note, which reports net generation of about 89% of contract energy in FY 2025 (FY 2081/82) from about 87% in FY 2024 (FY 2080/81), and about 101% of contract energy for the first seven months of FY 2026 (as recorded in the NEPSE company-performance data; the ICRA PDF itself was not available). Against the 520.2 GWh contract, 87% and 89% correspond to roughly 453 GWh and 463 GWh (derived from the 520.2 GWh contract). The 101% figure covers only part of a year, so it should not be read as a full-year result against a year-round contract.
 
-The 69.05% plant load factor in the specifications is design energy over installed capacity, not an operating result. Delivered energy at 87-89% of contract would give a load factor of about 61-62% (our arithmetic).
+The 69.05% plant load factor in the specifications is design energy over installed capacity, not an operating result. Delivered energy at 87-89% of contract would give a load factor of about 61-62% (derived from the 87-89% delivery ratios).
 
 ### Financial performance
 
@@ -110,7 +110,7 @@ The 69.05% plant load factor in the specifications is design energy over install
 | Interest coverage | 2.15 | 3.43 |
 | Finance costs | not in sources | NPR 577.60 m |
 
-Source: [[sahas-urja-disclosures]] (Q4 FY 2082/83 report and its FY 2081/82 comparative column); debt includes bridge-gap loans of NPR 1,490.86 m and NPR 1,200.00 m respectively. Revenue rose 7.4% and net profit rose 52% between the two years (our arithmetic); debt fell 5.7%. Because revenue grew far less than profit, the gain came mostly from lower financing cost and lower leverage, not from selling more energy.
+Source: [[sahas-urja-disclosures]] (Q4 FY 2082/83 report and its FY 2081/82 comparative column); debt includes bridge-gap loans of NPR 1,490.86 m and NPR 1,200.00 m respectively. Revenue rose 7.4% and net profit rose 52% between the two years (derived from the reported figures); debt fell 5.7%. Because revenue grew far less than profit, the gain came mostly from lower financing cost and lower leverage, not from selling more energy.
 
 The earlier research compilation ([[sahas-urja-benchmark-icra-2026]]) reports the following for a year it labels FY 2080/81 (FY 2023/24):
 
@@ -137,7 +137,7 @@ The PPA was signed on 25 February 2015 (2071.11.13 BS). NEA's FY 2019/20 listing
 
 ### What the IPO promised
 
-Sahas Urja's 2021 IPO sold 10.5 million shares at NPR 100 (NPR 1,050 million, 30% of the NPR 3,500 million issued capital), with 3.5 million shares reserved for Solukhumbu residents. The prospectus put project cost at NPR 137.907 million per MW, with a normal payback of 8.02 years and discounted payback of 10.13 years (SEBON record dated 20 September 2021, [[sebon-hydropower-offering-records]]). The reported final cost of NPR 172-175 million per MW is 25-27% above that figure (our arithmetic). No projected annual energy or COD is recorded for the IPO, so delivery against the prospectus can be compared only on cost. The wider cohort comparison is in [[listed-hydropower-promised-vs-delivered]].
+Sahas Urja's 2021 IPO sold 10.5 million shares at NPR 100 (NPR 1,050 million, 30% of the NPR 3,500 million issued capital), with 3.5 million shares reserved for Solukhumbu residents. The prospectus put project cost at NPR 137.907 million per MW, with a normal payback of 8.02 years and discounted payback of 10.13 years (SEBON record dated 20 September 2021, [[sebon-hydropower-offering-records]]). The reported final cost of NPR 172-175 million per MW is 25-27% above that figure (derived from the prospectus and reported final costs). No projected annual energy or COD is recorded for the IPO, so delivery against the prospectus can be compared only on cost. The wider cohort comparison is in [[listed-hydropower-promised-vs-delivered]].
 
 ## Blockers & Risks
 
@@ -146,7 +146,7 @@ Sahas Urja's 2021 IPO sold 10.5 million shares at NPR 100 (NPR 1,050 million, 30
 | Interest-rate and refinancing exposure | Debt NPR 10.06 billion at end FY 2082/83, including a NPR 1.2 billion bridge-gap loan; interest coverage 3.43 | Company filing, unaudited |
 | Under-delivery against contract energy | About 87-89% of contract in FY 2080/81 and 2081/82 | ICRA, medium confidence |
 | Group exposure to a larger project | NPR 4.57 billion paid-up capital and a controlling stake in the 341 MW Budhi Gandaki project (NPR 52.5 billion consortium loan) | Company disclosures; project risk is outside this plant |
-| Evacuation | The wiki records no connection point for the plant; the Solu corridor 132 kV line is in [[solu-tingla-mirchaiya-132]] | No stated source |
+| Evacuation | No connection point is recorded for the plant; the Solu corridor 132 kV line is in [[solu-tingla-mirchaiya-132]] | No stated source |
 
 ## Significance
 
@@ -168,7 +168,7 @@ See [[ppa-pricing]] for the full rate comparison table and [[nea-triple-authorit
 
 **Aggressive Q41 design.** The Q41 design parameter accepts higher dry-season underutilization risk than the DoED Q45 mandate. This is a calculated bet that only works at scale; smaller projects with the same design would face worse dry-season revenue shortfalls.
 
-**Conflicting fiscal-year labels.** The benchmark compilation and the earlier version of this page gave revenue of NPR 2.648 billion and net profit of NPR 902.33 million for FY 2080/81 (FY 2023/24). The company's own Q4 FY 2082/83 report gives FY 2081/82 comparatives of NPR 2,648.17 million revenue and NPR 895.13 million profit. The revenue figures match to the rupee and the profit figures differ by 0.8%, so the compilation's year label is probably one year early, or its profit figure is pre-audit. The company filing controls. The "114.66% profit growth" and the interest-expense fall from NPR 1.165 billion to NPR 805.9 million belong to whichever year is correct.
+**Conflicting fiscal-year labels.** The benchmark compilation gave revenue of NPR 2.648 billion and net profit of NPR 902.33 million for FY 2080/81 (FY 2023/24). The company's own Q4 FY 2082/83 report gives FY 2081/82 comparatives of NPR 2,648.17 million revenue and NPR 895.13 million profit. The revenue figures match to the rupee and the profit figures differ by 0.8%, so the compilation's year label is probably one year early, or its profit figure is pre-audit. The company filing controls. The "114.66% profit growth" and the interest-expense fall from NPR 1.165 billion to NPR 805.9 million belong to whichever year is correct.
 
 **"On-time" commissioning.** The compilation says the plant kept all eight escalations by commissioning on time. NEA's earlier required date was about September 2020, 2.4 years before actual commissioning, so either the date was extended or the escalation claim needs a primary source (the PPA text).
 

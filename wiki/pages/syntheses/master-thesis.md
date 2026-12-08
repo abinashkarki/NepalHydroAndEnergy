@@ -2,7 +2,7 @@
 title: Master Thesis
 type: synthesis
 created: 2026-04-14
-updated: 2026-11-04
+updated: 2026-12-08
 reviewed: 2026-11-04
 review_due: 2027-02-04
 as_of: 2026-10-07
@@ -17,7 +17,7 @@ page_quality: flagship
 
 # Master Thesis
 
-> **Editorial synthesis — TransparentGov assessment.** This page makes an argument from the linked evidence. It is not the neutral system baseline. Read [[state-of-the-system]] first for dated facts, official targets and unresolved data gaps.
+> **Editorial synthesis — TransparentGov assessment.** This is an argument from the linked evidence. It is not the neutral system baseline. Read [[state-of-the-system]] first for dated facts, official targets and unresolved data gaps.
 
 **Nepal is not short of hydropower. It is short of electricity it can count on when the rivers are low, delivered where it is needed, under institutions that reward that service.** Every year the system swings from surplus to deficit and back. The fleet, the grid, the contracts and the regulator were built for the surplus half of that cycle. The next phase of Nepal's electricity strategy should be judged by how much dependable dry-season power reaches users, not by how many megawatts are added.
 
@@ -161,7 +161,7 @@ Each job needs a named controller and an honest confidence level. The 2082 reser
 
 ## Reading paths
 
-- **Five minutes:** this page → [[seasonal-mismatch]] → [[firm-power]].
+- **Five minutes:** this thesis → [[seasonal-mismatch]] → [[firm-power]].
 - **The evidence:** [[state-of-the-system]] → [[nea-annual-report-fy2025-26]] → [[data-fleet-composition]].
 - **The options:** [[bottleneck-hierarchy]] → [[twenty-year-strategy]] → [[decision-dossiers]].
 - **The film:** [[film-nepal-has-hydropower]] maps the documentary's claims to this evidence.
@@ -182,4 +182,4 @@ Each job needs a named controller and an honest confidence level. The 2082 reser
 |---|---|
 | 2026-11-04 | Rewritten as a full argument on FY 2025/26 evidence, with two exhibits, claim confidence levels and conditions for revision |
 | 2026-07-19 | Converted to an explicitly editorial synthesis for the V1 release |
-| 2026-04-14 | Created as the index of the wiki's core argument |
+| 2026-04-14 | Created as the index of the core argument |

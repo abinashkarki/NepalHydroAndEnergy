@@ -14,7 +14,7 @@ page_quality: record
 
 ## Summary
 
-**Nilgiri Khola-II (the "Nilgiri Khola-2 Cascade") is a 71 MW high-head run-of-river plant on the Nilgiri river in Myagdi that began commercial operation on 6 April 2024, and ICRA Nepal's August 2025 review says reduced river discharge has weakened its generation.** It is the larger of two plants of Nilgirikhola Hydropower Company: the 38 MW Nilgiri Khola (N1) followed on 5 August 2024. ICRA reports that the high-head N2 plant is the more affected by low flow and that the company is exposed to monthly short-supply penalties. The wiki has no generation figure, tariff text or cost for the plant, so the size of the shortfall is not known; this page records what the single rating source says and what it leaves out.
+**Nilgiri Khola-II (the "Nilgiri Khola-2 Cascade") is a 71 MW high-head run-of-river plant on the Nilgiri river in Myagdi that began commercial operation on 6 April 2024, and ICRA Nepal's August 2025 review says reduced river discharge has weakened its generation.** It is the larger of two plants of Nilgirikhola Hydropower Company: the 38 MW Nilgiri Khola (N1) followed on 5 August 2024. ICRA reports that the high-head N2 plant is the more affected by low flow and that the company is exposed to monthly short-supply penalties. No generation figure, tariff text or cost for the plant is in the cited sources, so the size of the shortfall is not known; the only source is a single rating review.
 
 <!-- generated:specs:start -->
 
@@ -68,7 +68,7 @@ _Events last verified 2026-11-25._
 
 ### Schedule and design
 
-The PPA is dated 2074-03-05 BS (about 19 June 2017) and commercial operation came on 2080-12-24 BS (6 April 2024), about 6.8 years later ([[nea-annual-report-fy2025-26]] annex). NEA's annex gives no required commercial operation date for this plant in the FY 2019/20 list, so no slip against a regulator target can be stated. The specs record a gross head of 802 m, a design discharge of about 10.53 m3/s at Q40, a PPA of NPR 4.80 wet and 8.40 dry per kWh and a company-level debt-to-equity ratio of about 80:20 across both plants, all from the ICRA August 2025 review. The PPA rate is assumed from NEA's standard posted-rate schedule, with low confidence, since the PPA text is not in the wiki.
+The PPA is dated 2074-03-05 BS (about 19 June 2017) and commercial operation came on 2080-12-24 BS (6 April 2024), about 6.8 years later ([[nea-annual-report-fy2025-26]] annex). NEA's annex gives no required commercial operation date for this plant in the FY 2019/20 list, so no slip against a regulator target can be stated. The specs record a gross head of 802 m, a design discharge of about 10.53 m3/s at Q40, a PPA of NPR 4.80 wet and 8.40 dry per kWh and a company-level debt-to-equity ratio of about 80:20 across both plants, all from the ICRA August 2025 review. The PPA rate is assumed from NEA's standard posted-rate schedule, with low confidence, since the PPA text is not among the cited sources.
 
 
 <!-- generated:blockers:start -->
@@ -89,7 +89,7 @@ The plant is one of the Gandaki-basin additions of 2024 and, with N1, brings the
 
 ## Limitations & Controversies
 
-- **Single source.** The performance claim rests on one ICRA review (August 2025). The PDF is not in the repository and no rating value, generation figure or penalty amount is recorded in the wiki's ratings table.
+- **Single source.** The performance claim rests on one ICRA review (August 2025). No rating value, generation figure or penalty amount from it is given in the cited sources.
 - **No generation data.** The shortfall against contract energy cannot be quantified and the plant is not graded as analysis for that reason.
 - **Rate assumed.** The tariff is assumed from the standard posted-rate schedule (confidence low).
 - **Naming and location.** NEA's annex calls the plant "Nilgiri Khola-2 Cascade" in Myagdi and lists the 38 MW plant also in Myagdi, and the DoED register gives the location of both as Narchyang (Myagdi). The older Naxa map snapshot placed N1 in Mustang; that was wrong and [[nilgiri-khola]] now says Myagdi.

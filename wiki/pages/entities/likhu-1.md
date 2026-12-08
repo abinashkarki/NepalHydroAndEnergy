@@ -107,7 +107,7 @@ _Connection points last checked 2026-12-02. Only connections stated in a cited s
 | CARE Nepal rating | CARE-NP BB+ (March 2025, upgraded from BB) |
 | Evacuation | New Khimti substation → Khimti–Dhalkebar 220 kV |
 
-> [!note] **Table correction (2 Dec 2026).** An earlier version of this table carried Likhu-2's design discharge (26.4 m³/s), headrace tunnel (6.57 km), weir and Francis turbines. Those rows were removed; the project specs (`data/project_specs.csv`) hold no discharge, tunnel or weir figure for Likhu-1, and the values above are the specs record (gross head, units and turbine from the power-technology.com Likhu 1 profile; contracted energy from CARE Ratings Nepal).
+> [!note] **Specs source.** The project specs record ([[data-open-data-catalog]]) holds no discharge, tunnel or weir figure for Likhu-1; the values above are from it (gross head, units and turbine from the power-technology.com Likhu 1 profile; contracted energy from CARE Ratings Nepal).
 
 > [!note] **Registry status resolved (24 Nov 2026).** The DoED operating-plants register (snapshot 2 July 2026) lists this plant as operating (record 145). Older registry fields that carried it as under construction are retired.
 
@@ -121,7 +121,7 @@ The compilation reports a final cost of NPR 15,604 million, up from the original
 
 ### Transmission dependency
 
-All four cascade plants evacuate through local 132 kV lines to the Likhu A switchyard and then about 30 km to NEA's New Khimti substation, which feeds the Khimti-Dhalkebar 220 kV line ([[likhu-cascade-research-compilation]]). NEA's FY 2025/26 report ([[nea-annual-report-fy2025-26]]) gives three pieces of evidence. (1) Its substation appendix (PDF p.221) lists four 220/132 kV units at New Khimti, three of 66.67 MVA and one of 100 MVA, about 300 MVA in all, with no increase in FY 2082/83. (2) The Transmission Directorate narrative (PDF p.43, printed p.32) says the 45 km New Khimti-Lamosangu line was reconductored with HTLS conductor, "completed and operational since December 2023", and that the existing 220/132 kV, 100 MVA transformer is being upgraded to a 200 MVA auto-transformer; "as of July 2026" works are "in an advanced stage", with transformer manufacturing progressing and core/coil inspection nearing completion. (3) The transformer plan table (PDF p.223) lists a 200 MVA bank (single-phase, 3 x 66.67 MVA) at New Khimti for 2026/27. NEA therefore does not say that a 200 MVA transformer was charged in late 2023; the only late-2023 item it names is the HTLS reconductoring of the Lamosangu line. The research compilation's late-2023 date may be a conflation of the two, but the wiki cannot confirm that, and the 300 MVA in the appendix does not date any increase. The year the capacity relevant to the Likhu plants rose is not established here.
+All four cascade plants evacuate through local 132 kV lines to the Likhu A switchyard and then about 30 km to NEA's New Khimti substation, which feeds the Khimti-Dhalkebar 220 kV line ([[likhu-cascade-research-compilation]]). NEA's FY 2025/26 report ([[nea-annual-report-fy2025-26]]) gives three pieces of evidence. (1) Its substation appendix (PDF p.221) lists four 220/132 kV units at New Khimti, three of 66.67 MVA and one of 100 MVA, about 300 MVA in all, with no increase in FY 2082/83. (2) The Transmission Directorate narrative (PDF p.43, printed p.32) says the 45 km New Khimti-Lamosangu line was reconductored with HTLS conductor, "completed and operational since December 2023", and that the existing 220/132 kV, 100 MVA transformer is being upgraded to a 200 MVA auto-transformer; "as of July 2026" works are "in an advanced stage", with transformer manufacturing progressing and core/coil inspection nearing completion. (3) The transformer plan table (PDF p.223) lists a 200 MVA bank (single-phase, 3 x 66.67 MVA) at New Khimti for 2026/27. NEA therefore does not say that a 200 MVA transformer was charged in late 2023; the only late-2023 item it names is the HTLS reconductoring of the Lamosangu line. The research compilation's late-2023 date may be a conflation of the two, but the cited sources cannot confirm that, and the 300 MVA in the appendix does not date any increase. The year the capacity relevant to the Likhu plants rose is not established here.
 
 <!-- generated:timeline:start -->
 
@@ -146,9 +146,9 @@ The only performance evidence is two CARE Ratings Nepal data points, both as rep
 | FY 2023/24 (1 April to mid-July 2024) | Plant load factor 35.68% | 109 operating days, commissioning and stabilisation |
 | H1 FY 2024/25 (mid-July 2024 to mid-January 2025) | About 90.95% of contracted energy, NPR 1,060 million operating income | First six months of the next year |
 
-Three cautions apply. First, the two figures use different yardsticks: a plant load factor against installed capacity, and a share of contracted energy. A 35.68% load factor on 77 MW is about 60 GWh a year at that rate, against a 355.52 GWh contract (52.71% load factor), so the early figure is roughly 68% of the contracted rate rather than a catastrophe, but the CARE wording is ambiguous and the compilation reads it as underperformance caused by the grid. Second, the second figure covers a wet-season half-year; it says nothing about the dry months, when contracted energy is priced highest. Third, the page's earlier claim that "operating income reached NPR 1,060 million in FY 2024/25" referred to the first half only.
+Three cautions apply. First, the two figures use different yardsticks: a plant load factor against installed capacity, and a share of contracted energy. A 35.68% load factor on 77 MW is about 60 GWh a year at that rate, against a 355.52 GWh contract (52.71% load factor), so the early figure is roughly 68% of the contracted rate rather than a catastrophe, but the CARE wording is ambiguous and the compilation reads it as underperformance caused by the grid. Second, the second figure covers a wet-season half-year; it says nothing about the dry months, when contracted energy is priced highest. Third, the "operating income reached NPR 1,060 million in FY 2024/25" figure referred to the first half only.
 
-CARE attributes the low first-period figure to stabilisation after start-up and to problems with NEA's New Khimti transformer, as it did for Likhu-2. It gives no split between the two, so the share lost to the grid cannot be measured from public data. The upgrade to BB+ in March 2025 followed the improved first half. No full-year FY 2024/25 or FY 2025/26 generation for Likhu-1 is in the wiki, and NEA's annual reports do not break out IPP generation by plant ([[data-plant-annual-generation]]).
+CARE attributes the low first-period figure to stabilisation after start-up and to problems with NEA's New Khimti transformer, as it did for Likhu-2. It gives no split between the two, so the share lost to the grid cannot be measured from public data. The upgrade to BB+ in March 2025 followed the improved first half. No full-year FY 2024/25 or FY 2025/26 generation for Likhu-1 is published in the cited sources, and NEA's annual reports do not break out IPP generation by plant ([[data-plant-annual-generation]]).
 
 **Offtake structure.** About 80% of contracted energy is take-or-pay and about 20% take-and-pay, the latter tied to 25.6 MW added in June 2022. The compilation also describes the take-or-pay share as "80% of capacity (51.4 MW)"; 51.4 MW is 67% of 77 MW, so the 80% is an energy share, not a capacity share. NEA can curtail take-and-pay energy when the monsoon surplus saturates exports. Likhu-1's 20% exposure is lower than Likhu-2's 25% ([[likhu-2]]).
 
@@ -163,17 +163,29 @@ CARE attributes the low first-period figure to stabilisation after start-up and 
 
 <!-- generated:blockers:end -->
 
+<!-- generated:hazards:start -->
+
+### Hazard exposure
+
+| Date | Hazard | Impact | Confidence | Source |
+|---|---|---|---|---|
+| 2024-09-27 (BS 2081-06-11) | Flood | Listed among projects with partial or complete damage after the late-September 2024 rains (NEA spokesperson, via NewBusiness Age). | medium | [NewBusiness Age, 'Incessant rainfall causes damage to powerhouses and transmission lines of hydropower projects' (29 Sep 2024), citing NEA spokesperson Chandan Kumar Ghosh](https://newbusinessage.com/article/incessant-rainfall-causes-damage-to-powerhouses-and-transmission-lines-of-hydropower-projects) |
+
+_Sources: the 2026 flood impact register and the infrastructure hazard register._
+
+<!-- generated:hazards:end -->
+
 ## Significance
 
 Likhu-1 is the biggest single contributor to the four-plant Likhu cascade and the clearest case of a plant whose first-year result depended on a grid node it did not control. The Likhu plants entered service between 2021 and 2024 into a single shared evacuation path; whatever the exact transformer history, the evidence in the sources is that early operation was constrained and that performance improved once the node was relieved. That makes Likhu-1 a test of [[stranded-generation]] and of the argument in [[buildability]] that generation and transmission must be planned together.
 
 It also illustrates the leverage typical of Nepal's private run-of-river plants: 80% debt at floating bank rates, a PPA tariff fixed in the 2010s, and a rating (BB+) two notches below investment grade. The rating upgrade shows lenders responding to operating evidence, not to the PPA alone.
 
-The cascade also adds a hydrological coupling that no PPA prices. Tailwater from an upstream plant sets the inflow for the next one, so an emergency shutdown upstream cuts downstream discharge ([[likhu-cascade-research-compilation]]). The wiki has no incident record showing this occurred.
+The cascade also adds a hydrological coupling that no PPA prices. Tailwater from an upstream plant sets the inflow for the next one, so an emergency shutdown upstream cuts downstream discharge ([[likhu-cascade-research-compilation]]). No cited source records an incident showing this occurred.
 
 ## Limitations & Controversies
 
-- **One source chain.** Almost every figure traces to CARE Ratings Nepal press releases summarised in one research compilation, which says it was not independently verified. The CARE PDFs are not in the repository.
+- **One source chain.** Almost every figure traces to CARE Ratings Nepal press releases summarised in one research compilation, which says it was not independently verified. The CARE PDFs were not available for checking.
 - **Unequal yardsticks.** The FY 2023/24 load factor and the FY 2024/25 first-half contracted-energy share are not directly comparable.
 - **Cause not apportioned.** The loss in the first 109 days is attributed jointly to stabilisation and the NEA transformer; no document splits them.
 - **Transformer timeline conflicts.** See the transmission dependency section: the compilation, NEA's capacity table and NEA's project narrative differ on when New Khimti's capacity rose.

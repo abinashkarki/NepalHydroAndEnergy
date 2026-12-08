@@ -109,7 +109,7 @@ _Sources: the 2026 flood impact register and the infrastructure hazard register.
 
 ## Limitations & Controversies
 
-The page resolves the 3A/3B distinction and PPA context, but does not verify the latest construction percentage, COD, cost escalation, or hydrological coordination with adjacent Trishuli cascade assets.
+Public evidence resolves the 3A/3B distinction and PPA context; no cited source verifies the latest construction percentage, COD, cost escalation, or hydrological coordination with adjacent Trishuli cascade assets.
 
 ## Related
 

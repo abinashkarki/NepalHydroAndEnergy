@@ -2,7 +2,7 @@
 title: Karnali Solar Energy Project
 type: entity
 created: 2026-04-23
-updated: 2026-05-13
+updated: 2026-12-08
 sources: [nea-annual-report-fy2024-25, aepc-renewable-framework]
 tags: [solar, karnali, off-grid, BESS, nea, aepc, remote]
 generator: manual
@@ -15,7 +15,7 @@ A programme line referenced in the **NEA Annual Report FY 2024/25** (Distributio
 
 ## Summary
 
-**The Karnali Solar Energy Project is an off-grid solar plus BESS programme line referenced in NEA FY 2024/25.** The page tracks it as an emerging NEA/AEPC-style remote-energy delivery template for grid-absent Karnali districts.
+**The Karnali Solar Energy Project is an off-grid solar plus BESS programme line referenced in NEA FY 2024/25.** It is an emerging NEA/AEPC-style remote-energy delivery template for grid-absent Karnali districts.
 
 ## What the project is
 

@@ -89,13 +89,13 @@ These are the JICA/NEA 2014 salient features (Table 10.2.1.1-3): dam height 107 
 
 ### Cost estimates
 
-One estimate exists: **USD 476.5 million** at 2014 prices for 111.5 MW (about USD 4.27 million per MW, the highest per MW of the nine), a unit generation cost of 17.1 US cents per kWh, an EIRR of 7.6% and no FIRR given ([[jica-storage-master-plan-vol2]]; `data/project_cost_revisions.csv`). The IPSDP uses these figures to explain its abandonment. No later estimate exists.
+One estimate exists: **USD 476.5 million** at 2014 prices for 111.5 MW (about USD 4.27 million per MW, the highest per MW of the nine), a unit generation cost of 17.1 US cents per kWh, an EIRR of 7.6% and no FIRR given ([[jica-storage-master-plan-vol2]]; [[data-open-data-catalog]]). The IPSDP uses these figures to explain its abandonment. No later estimate exists.
 
 ## Blockers & Risks
 
 - **Economics.** The 17.1 cents per kWh unit cost compares with 6.9 to 11.5 cents for the other eight sites, and the 7.6% EIRR is the lowest of the ten.
 - **No sponsor or licence.** The registry holds only a government study record.
-- **Inconsistent description.** The wiki places the site in the Koshi basin; the IPSDP's storage table lists the river as the Bagmati, and the registry places the licence envelope in Makawanpur and Sindhuli districts. The page has not resolved which basin is right.
+- **Inconsistent description.** The site is placed in the Koshi basin here; the IPSDP's storage table lists the river as the Bagmati, and the registry places the licence envelope in Makawanpur and Sindhuli districts. No cited source resolves which basin is right.
 
 ## Significance
 
@@ -112,13 +112,13 @@ Among the nine JICA sites scored on the same basis ([[storage-shortlist-compared
 | Households displaced | 92 | 1st (lowest) |
 | Reservoir area | 4.6 km2 | 2nd smallest |
 
-The page's earlier framing was that small storage sites can carry strong seasonal value, and the shares support it: a third of its energy arrives in the dry season, and the plant holds nearly 1.5 MCM per MW. The problem is volume: the 94.1 GWh of dry-season energy is the smallest of the nine, so each dry GWh carries the capital cost of a 107 m dam. That, not the dry share, drives the cost per dry GWh toward the bottom of the list and the unit cost to the highest.
+Small storage sites can carry strong seasonal value, and the shares support it: a third of its energy arrives in the dry season, and the plant holds nearly 1.5 MCM per MW. The problem is volume: the 94.1 GWh of dry-season energy is the smallest of the nine, so each dry GWh carries the capital cost of a 107 m dam. That, not the dry share, drives the cost per dry GWh toward the bottom of the list and the unit cost to the highest.
 
 ### What would change the decision
 
-1. **Economics.** The IPSDP's reason for abandonment is the 7.6% EIRR. A cheaper dam layout, a higher valuation for winter energy or capacity, or a cost reassessment that closes part of the gap to the 10.9 to 15.6% EIRR range of its peers would reopen it. The repo has no such reassessment.
+1. **Economics.** The IPSDP's reason for abandonment is the 7.6% EIRR. A cheaper dam layout, a higher valuation for winter energy or capacity, or a cost reassessment that closes part of the gap to the 10.9 to 15.6% EIRR range of its peers would reopen it. No such reassessment is published.
 2. **Tariff design for winter firm energy.** The economics are computed against a flat energy price (12 NPR per kWh in the table). If Nepal's tariffs paid a premium for dry-season firm energy (see [[ppa-pricing]] and [[erc-eca-storage-ppa-discussion-paper-2025]] for the current debate), a plant with a 33.7% dry share would benefit more than most.
-3. **Proximity to load.** The registry coordinates place it in Makawanpur and Sindhuli; the JICA table gives a 62 km transmission line and a 22 km access road. If the site is close to the central grid, evacuation cost is lower than at remote western sites. The repo has no evacuation study.
+3. **Proximity to load.** The registry coordinates place it in Makawanpur and Sindhuli; the JICA table gives a 62 km transmission line and a 22 km access road. If the site is close to the central grid, evacuation cost is lower than at remote western sites. No evacuation study is published.
 4. **Resettlement.** At 92 households it is the easiest site socially. This does not change the economics but would keep it viable as a small-footprint reserve option.
 
 ## Limitations & Controversies
@@ -126,7 +126,7 @@ The page's earlier framing was that small storage sites can carry strong seasona
 - **Old design basis.** The 2014 figures rest on a 2002 study.
 - **Three capacities and two river names** (see above).
 - **No later cost.** The abandonment decision rests on the 2014 estimate alone.
-- **Map marker.** The marker uses a Kokhajor Khola river anchor, not a dam axis or reservoir boundary.
+- **Map location.** The mapped point uses a Kokhajor Khola river anchor, not a dam axis or reservoir boundary.
 
 ## Related
 

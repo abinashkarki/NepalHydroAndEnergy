@@ -110,6 +110,23 @@ Other plants owned by this company:
 
 <!-- generated:performance:end -->
 
+<!-- generated:hazards:start -->
+
+## Blockers & Risks
+
+### Hazard exposure
+
+| Date | Hazard | Impact | Confidence | Source |
+|---|---|---|---|---|
+| 2024-07-06 (BS 2081-03-22) | Flood | Listed among plants 'completely shut down' during the early-July 2024 flooding (640 MW shut in total). | medium | [Spotlight Nepal, 'Power Plants With 640 MW Generation Capacity Completely Shut Down Due To Flooding' (6 Jul 2024)](https://www.spotlightnepal.com/2024/07/06/power-plants-640-mw-generation-capacity-completely-shut-down-due-flooding/) |
+| 2016-07-15 (BS 2073-03-31) | Flood | Flooded Bhotekoshi River damaged the plant and it shut down; before the shutdown it was generating 7 MW from two of its three turbines. NEA's Sunkoshi Centre expected restart within about a week (12 Aug 2016); by 30 Aug 2016 it had restarted at 3.5-3.7 MW from one turbine with two turbines under maintenance. | medium | [Kathmandu Post / RSS, 'Sunkoshi power centre to generate electricity soon' (12 Aug 2016); Himalayan Times, 'Sunkoshi hydel resumes power generation' (30 Aug 2016)](https://kathmandupost.com/national/2016/08/12/sunkoshi-power-centre-to-generate-electricity-soon) |
+| 2015-04-25 (BS 2072-01-12) | Earthquake | PDNA lists NEA's 10 MW Sunkoshi among affected plants and states that all NEA plants were operating except Sunkoshi, whose infrastructure was reported seriously damaged. Circle of Blue (5 May 2015) reports 'serious damage for the second year in a row'. | high | [Government of Nepal / National Planning Commission, Nepal Earthquake 2015 Post Disaster Needs Assessment, Vol. B Sector Reports, Energy chapter, Table 3 'List of Affected Hydropower Plants in Operation' (printed p. 219)](https://documents1.worldbank.org/curated/en/546211467998818313/pdf/97501-WP-PUBLIC-Box391481B-nepal-post-disaster-needs-assessment-report-PUBLIC.pdf) |
+| 2014-08-02 (BS 2071-04-17) | Landslide | Jure landslide swept away two gates of the powerhouse headworks at Jure; transmission halted temporarily. The five Sindhupalchok plants hit (Bhotekoshi, Sunkoshi, Sanima Sunkoshi, Chaku, Bhairabkunda) were put at a combined 66.5 MW shortfall by NEA. | medium | [Kathmandu Post, 'Landslide hits five hydropower projects' (3 Aug 2014)](https://kathmandupost.com/money/2014/08/03/landslide-hits-five-hydropower-projects) |
+
+_Sources: the 2026 flood impact register and the infrastructure hazard register._
+
+<!-- generated:hazards:end -->
+
 ## Significance
 
 FY 2082/83 generation was 64.23 GWh, 91.8 percent of the 70 GWh design figure; the p.187 fleet table prints a different design value (62.7 GWh), so the design figure is not stored as a spec. Distinct from the [[sun-koshi-no-3]] storage candidate downstream and from the small private Sunkoshi Small plant; the `-nea` suffix keeps the slug separate.

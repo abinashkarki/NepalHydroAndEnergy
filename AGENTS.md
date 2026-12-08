@@ -42,6 +42,8 @@ data/project_specs.csv
 | `data/plant_grid_connections.csv` | Evacuation substation/line; only `basis=stated` rows render |
 | `data/project_events.csv`, `data/project_blockers.csv` | Dated events and active blockers |
 | `data/project_milestones.csv`, `data/project_cost_revisions.csv` | Licence/PPA/financial-close/COD ladder; dated cost estimates |
+| `data/river_geography_facts.csv` | Sourced facts on the rivers from Nepal to the Bay of Bengal (confluences, catchments, flows, sediment, barrages, treaties) → `data-river-geography-facts` and the 7 downstream river concept pages |
+| `data/grid_route_confidence.csv` | How well public sources fix each transmission line's route or substation location (grade, basis, geometry source) → `data-grid-route-confidence` and `## Route Confidence & Limitations` on grid pages |
 | `data/storage_comparison.csv` | Storage shortlist comparison (`scripts/build_storage_comparison.py` → `storage-shortlist-compared`) |
 | `data/flood_2026_08_impact_register.csv`, `data/glof_dangerous_lakes.csv` | Hazard exposure (`project_slug`; GLOF links are river-network-derived, `make glof-exposure`) |
 | `data/listed_hydro_companies.csv`, `data/nepse_hydro_performance.csv`, `data/ipo_promises.csv`, `data/hydro_credit_ratings.csv` | NEPSE-listed companies, financials (`confidence_tier`: audited > regulator > unaudited-quarterly > rating-rationale > secondary), IPO promises, ratings (`scripts/build_promised_vs_delivered.py` → `listed-hydropower-promised-vs-delivered`) |

@@ -5,17 +5,18 @@ created: 2026-04-20
 updated: 2026-12-08
 generator: specs-refresh
 page_quality: analysis
-sources: [jica-ipsdp-main-report-vol2, moewri-ipsdp-exec-summary-2025]
+sources: [jica-ipsdp-main-report-vol2, moewri-ipsdp-exec-summary-2025, jica-storage-master-plan-vol2, doed-hydropower-registry]
 tags: [project, storage, watchlist, karnali, priority]
 images: []
 ---
 
 # Nalsyau Gad
 
-Nalsyau Gad is a 410 MW storage candidate in the Karnali basin and the best dry-energy
-performer in the JICA promising-storage set used by this wiki. It is pinned in both
-[[data-layer-storage-shortlist]] and [[data-layer-priority-watchlist]] because it
-contributes the kind of dry-season energy Nepal's run-of-river-heavy system is missing.
+## Summary
+
+**Nalsyau Gad is a 410 MW storage hydropower candidate on the Nalsyau Gad, a tributary of the Karnali in the [[karnali-basin]], at survey / study stage with no developer designated.** The JICA/NEA storage master plan gives it the highest dry-season energy of any project in its promising-storage set, 581.8 GWh or 41.4% of annual design energy of 1,406.1 GWh ([[jica-storage-master-plan-vol2]], [[jica-ipsdp-main-report-vol2]]).
+
+The IPSDP milestone ladder groups Nalsyau Gad STO in the 2031-2035 project window, a planning sequence rather than a construction contract ([[moewri-ipsdp-exec-summary-2025]]).
 
 <!-- generated:specs:start -->
 
@@ -68,6 +69,59 @@ contributes the kind of dry-season energy Nepal's run-of-river-heavy system is m
 
 <!-- generated:specs:end -->
 
+## Performance / Timeline
+
+Nalsyau Gad is a **planning / promising-storage candidate**, not a confirmed near-term build.
+
+- **2022-12-02 (BS 2079-08-16):** generation-licence application recorded; the DoED snapshot of 2026-07-02 records no generation licence ([[doed-hydropower-registry]]).
+- **Original COD target 2028/29:** a planning assumption from the 2014 master plan, per the IPSDP base case ([[jica-ipsdp-main-report-vol2]]).
+- **COD 2032:** the MoEWRI executive summary shows 2032 for a 417 MW variant of the project, a slip of about three years from the original target (derived) ([[moewri-ipsdp-exec-summary-2025]]).
+
+## Blockers & Risks
+
+Steps that would have to occur before construction:
+
+- **Feasibility study update.** The JICA IPSDP provides screening-level data; a bankable feasibility study is the next technical gate.
+- **Developer assignment.** No developer is designated, unlike Dudhkoshi (NEA) or Tanahu (NEA). VUCL (Vidhyut Utpadan Company Limited) is a plausible candidate given its mandate for Karnali-basin storage ([[mugu-karnali-storage]], [[phukot-karnali]]).
+- **Environmental and social screening.** The catchment requires baseline data on resettlement footprint, downstream water-use impacts, and biodiversity.
+- **Financing structure.** Whether this follows the NEA/AIIB sovereign model (Dudhkoshi), the VUCL/PPP model (Mugu Karnali), or a new structure.
+- **Transmission evacuation.** Routing from the upper Karnali catchment into the western hill grid and ultimately to the 400 kV backbone; see [[nepal-transmission-landscape-2025]].
+
+### Transmission & Grid Integration
+
+Nalsyau Gad's location in the upper Karnali catchment presents a transmission challenge.
+The western Karnali region has limited 220 kV connectivity; the nearest 400 kV
+infrastructure is the proposed Karnali corridor. A 410 MW storage plant in this
+location would require:
+- A dedicated 220 kV transmission line from the powerhouse to the nearest substation
+- Integration with the planned Karnali basin transmission backbone (linked to
+  [[upper-karnali]] and [[mugu-karnali-storage]] evacuation plans)
+- Possibly a collector substation serving multiple Karnali storage projects (Nalsyau
+  Gad, Lower Badigad, and Madi are all in the same general catchment)
+
+The transmission constraint is not a deal-breaker — 410 MW is within the range of
+standard 220 kV double-circuit capacity — but it adds a material cost component that
+the JICA screening-level cost estimates may not fully capture. Transmission costs for
+western hill storage are consistently higher per km than eastern corridor equivalents.
+
+### Geological & Site Character
+
+The Nalsyau Gad site is in the upper reaches of the Nalsyau Gad river — a Karnali
+tributary draining the southern flank of the Saipal Himal range in far-western Nepal.
+The JICA screening identifies the site as having suitable dam-axis topography for a
+storage reservoir with ~420 MCM total capacity, suggesting a relatively wide valley
+section upstream of a constriction — the classic storage-dam site geometry.
+
+Key geological considerations include:
+- **Himalayan foothill geology** — sedimentary and metamorphic rock formations typical
+  of the Lesser Himalayan zone, with potential for weak interbedded shales
+- **Seismic zone 4+** — within the active Himalayan deformation front
+- **Sediment load** — the Nalsyau Gad drains steep terrain; sediment management in
+  the reservoir design will be critical for maintaining active storage volume over the
+  project life. See [[sediment-as-design-constraint]]
+- **GLOF exposure** — lower than the Dudh Koshi or Arun basins, but the upper Karnali
+  has glacially-fed tributaries that require assessment
+
 ## Significance
 
 Nalsyau Gad's value is not just its 410 MW nameplate. The JICA/NEA storage-screening
@@ -78,7 +132,7 @@ only adding wet-season energy.
 
 ### Shortlist Context: How Nalsyau Gad Compares
 
-Among the JICA promising-storage candidates in the wiki, Nalsyau Gad occupies a unique
+Among the JICA promising-storage candidates, Nalsyau Gad occupies a unique
 position — highest dry-energy share by a significant margin:
 
 | Project | MW | Annual (GWh) | Dry (GWh) | Dry Share | Effective Storage (MCM) |
@@ -100,8 +154,7 @@ seasonal-storage projects with much larger reservoirs. [[kulekhani-cascade]] ach
 concentration with less than one-tenth the reservoir volume of Budhigandaki and at a
 capacity point that is commercially viable for domestic financing.
 
-This is why it appears in the **priority watchlist** despite being survey-stage. A
-project can be strategically important before it is construction-ready if it changes
+A project can be strategically important before it is construction-ready if it changes
 the dry-season balance, especially in a system where [[kulekhani-cascade]] is still
 the only operating seasonal-storage anchor and [[tanahu-hydropower]] is the only large
 storage project in active construction.
@@ -121,54 +174,6 @@ shortlist: 6 of the 9 candidates (Nalsyau Gad, Lower Badigad, Naumure, Madi,
 Andhi Khola, Chera-1) are Karnali-basin projects. The basin's flow regime is
 intrinsically more storage-friendly.
 
-## Status And Timing
-
-Nalsyau Gad should be read as a **planning / promising-storage candidate**, not a
-confirmed near-term build. The IPSDP milestone ladder groups **Nalsyau Gad STO** in the
-**2031-2035** project window. That is a planning sequence, not a construction contract.
-
-Near-term milestones that would need to occur:
-- **Feasibility study update** — the JICA IPSDP provides screening-level data; a bankable feasibility study is the next technical gate
-- **Developer assignment** — currently no developer is designated (unlike Dudhkoshi/NEA or Tanahu/NEA). VUCL (Vidhyut Utpadan Company Limited) is the most likely candidate given its mandate for Karnali-basin storage ([[mugu-karnali-storage]], [[phukot-karnali]])
-- **Environmental and social screening** — the Nalsyau Gad catchment requires baseline data on resettlement footprint, downstream water-use impacts, and biodiversity
-- **Financing structure** — whether this follows the NEA/AIIB sovereign model (Dudhkoshi), the VUCL/PPP model (Mugu Karnali), or a new structure
-- **Transmission evacuation** — routing from the upper Karnali catchment into the western hill grid and ultimately to the 400 kV backbone. See [[nepal-transmission-landscape-2025]]
-
-## Transmission & Grid Integration
-
-Nalsyau Gad's location in the upper Karnali catchment presents a transmission challenge.
-The western Karnali region has limited 220 kV connectivity; the nearest 400 kV
-infrastructure is the proposed Karnali corridor. A 410 MW storage plant in this
-location would require:
-- A dedicated 220 kV transmission line from the powerhouse to the nearest substation
-- Integration with the planned Karnali basin transmission backbone (linked to
-  [[upper-karnali]] and [[mugu-karnali-storage]] evacuation plans)
-- Possibly a collector substation serving multiple Karnali storage projects (Nalsyau
-  Gad, Lower Badigad, and Madi are all in the same general catchment)
-
-The transmission constraint is not a deal-breaker — 410 MW is within the range of
-standard 220 kV double-circuit capacity — but it adds a material cost component that
-the JICA screening-level cost estimates may not fully capture. Transmission costs for
-western hill storage are consistently higher per km than eastern corridor equivalents.
-
-## Geological & Site Character
-
-The Nalsyau Gad site is in the upper reaches of the Nalsyau Gad river — a Karnali
-tributary draining the southern flank of the Saipal Himal range in far-western Nepal.
-The JICA screening identifies the site as having suitable dam-axis topography for a
-storage reservoir with ~420 MCM total capacity, suggesting a relatively wide valley
-section upstream of a constriction — the classic storage-dam site geometry.
-
-Key geological considerations include:
-- **Himalayan foothill geology** — sedimentary and metamorphic rock formations typical
-  of the Lesser Himalayan zone, with potential for weak interbedded shales
-- **Seismic zone 4+** — within the active Himalayan deformation front
-- **Sediment load** — the Nalsyau Gad drains steep terrain; sediment management in
-  the reservoir design will be critical for maintaining active storage volume over the
-  project life. See [[sediment-as-design-constraint]]
-- **GLOF exposure** — lower than the Dudh Koshi or Arun basins, but the upper Karnali
-  has glacially-fed tributaries that require assessment
-
 ## Limitations & Controversies
 
 - **Survey-stage data only.** The JICA IPSDP figures are screening-level, not bankable.
@@ -185,16 +190,6 @@ Key geological considerations include:
 - **Downstream water-use impacts.** The Nalsyau Gad feeds the Karnali main stem; flow
   alteration could affect downstream ecosystems and, potentially, cross-border flows
   into India's Ghaghara system. See [[hydro-geopolitics]].
-
-## Map Interpretation
-
-The map marker is a river-aligned project reference derived from the registry/project
-point. It is suitable for basin-level and corridor-level comparison, but it should not
-be treated as a final dam-axis coordinate.
-
-## Registry note
-
-- JICA/NEA storage master plan volume 2
 
 ## Related
 

@@ -2,7 +2,7 @@
 title: Mugu Karnali Storage HEP
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 generator: specs-refresh
 page_quality: analysis
 sources: [vucl-mugu-karnali-project, mugu-karnali-feasibility-2025]
@@ -89,7 +89,7 @@ financing close.
 VUCL publishes a base-2024 project cost described as "46,000 Crore"
 and a 75:25 debt/equity assumption. The currency and cost basis must be
 verified from the feasibility report before conversion into USD or
-cost-per-MW comparisons, so the wiki does not publish a converted total.
+cost-per-MW comparisons, so no converted total is given; the basis is not settled in the cited sources.
 
 ### Schedule
 VUCL describes a ten-year implementation duration. The current source

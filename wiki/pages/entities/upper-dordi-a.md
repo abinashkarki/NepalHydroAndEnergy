@@ -79,6 +79,20 @@ page_quality: record
 
 <!-- generated:owner:end -->
 
+<!-- generated:hazards:start -->
+
+## Blockers & Risks
+
+### Hazard exposure
+
+| Date | Hazard | Impact | Confidence | Source |
+|---|---|---|---|---|
+| 2021-06-15 (BS 2078-03-01) | Flood | Dam area damaged by the June 2021 flood after an earlier 24 July 2019 Dordi flood damaged the structure; six workers died and four were missing (as reported). Cost rose from Rs 3.96 billion to Rs 6.65 billion and commercial generation began 3 December 2022, 34 months late. | medium | [Republica, 'Lack of flood preparedness inflicts severe damage on hydropower projects' (27 Jan 2024)](https://myrepublica.nagariknetwork.com/news/lack-of-flood-preparedness-inflicts-severe-damage-on-hydropower-projects) |
+
+_Sources: the 2026 flood impact register and the infrastructure hazard register._
+
+<!-- generated:hazards:end -->
+
 ## Notes
 
 > [!note] This is a registry-backed project record. Capacity, location,

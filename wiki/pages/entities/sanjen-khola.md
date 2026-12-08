@@ -14,17 +14,17 @@ page_quality: brief
 
 ## Summary
 
-**Sanjen Khola is a 78 MW run-of-river plant on the Sanjen river in Rasuwa that began commercial operation on 2081-10-29 BS (about 11 February 2025) and is owned by Salasungi Power Limited, a different company from the Chilime-group Sanjen Jalavidhyut.** It is the largest of three plants on the Sanjen river and has been operating for less than two years. NEA's annexes give its PPA date (2072-12-02 BS, about March 2016) and commercial operation date, but the wiki holds no generation, cost, tariff or financing figure for it, and no source states how it evacuates power. The 2026 flood register lists it as "exposed, no damage statement" as of 30 August 2026. The page is improved but not rated analysis: there is no performance or schedule-slip evidence to analyse.
+**Sanjen Khola is a 78 MW run-of-river plant on the Sanjen river in Rasuwa that began commercial operation on 2081-10-29 BS (about 11 February 2025) and is owned by Salasungi Power Limited, a different company from the Chilime-group Sanjen Jalavidhyut.** It is the largest of three plants on the Sanjen river and has been operating for less than two years. NEA's annexes give its PPA date (2072-12-02 BS, about March 2016) and commercial operation date, but no generation, cost, tariff or financing figure is in the cited sources, and none states how it evacuates power. The 2026 flood register lists it as "exposed, no damage statement" as of 30 August 2026. There is no performance or schedule-slip evidence to analyse.
 
 ### Three plants on one river
 
-NEA's operating-IPP annex lists three plants on the Sanjen river in Rasuwa: Upper Sanjen (14.8 MW, Sanjen Hydropower, commercial operation 2080.06.21 BS), Sanjen (42.5 MW, Sanjen Hydropower, 2081.09.01 BS, 16 December 2024) and Sanjen Khola (78 MW, Salasungi Power, 2081.10.29 BS) ([[nea-annual-report-fy2025-26]]). Together that is 135.3 MW. The first two belong to the Chilime-group subsidiary Sanjen Jalavidhyut Company (NEPSE: SJCL), financed with EPF debt; Sanjen Khola is a separate developer. Earlier text on this page described the Sanjen valley as hosting "two closely-related projects" under the Chilime subsidiary network and called Sanjen Khola the "upper Sanjen" development. Neither description matches NEA's annex: "Sanjen (Upper)" is the 14.8 MW SJCL plant. The 2026 flood register also labels the 78 MW plant "Sanjen Khola (Upper)"; that label is unverified.
+NEA's operating-IPP annex lists three plants on the Sanjen river in Rasuwa: Upper Sanjen (14.8 MW, Sanjen Hydropower, commercial operation 2080.06.21 BS), Sanjen (42.5 MW, Sanjen Hydropower, 2081.09.01 BS, 16 December 2024) and Sanjen Khola (78 MW, Salasungi Power, 2081.10.29 BS) ([[nea-annual-report-fy2025-26]]). Together that is 135.3 MW. The first two belong to the Chilime-group subsidiary Sanjen Jalavidhyut Company (NEPSE: SJCL), financed with EPF debt; Sanjen Khola is a separate developer. Describing the valley as hosting "two closely-related projects" under the Chilime subsidiary network, or calling Sanjen Khola the "upper Sanjen" development, does not match NEA's annex: "Sanjen (Upper)" is the 14.8 MW SJCL plant. The 2026 flood register also labels the 78 MW plant "Sanjen Khola (Upper)"; that label is unverified.
 
-Three plants drawing on one catchment raises a hydrology question the sources do not answer: whether each can reach its contracted energy when upstream plants divert flow, and what the cumulative environmental effect is. No source in the wiki quantifies either.
+Three plants drawing on one catchment raises a hydrology question the sources do not answer: whether each can reach its contracted energy when upstream plants divert flow, and what the cumulative environmental effect is. No cited source quantifies either.
 
 ### Evacuation
 
-NEA states that the Sanjen plant (42.5 MW) sends power by a 132 kV line to Chilime Hub and on through the Chilime-Trishuli 220 kV line ([[sanjen]], [[chilime-trishuli-220kv-transmission-line]]). No source states the connection for Sanjen Khola, so its grid block is empty. The Rasuwa generation corridor is a shared constraint, but the wiki has no loading or curtailment figure for it.
+NEA states that the Sanjen plant (42.5 MW) sends power by a 132 kV line to Chilime Hub and on through the Chilime-Trishuli 220 kV line ([[sanjen]], [[chilime-trishuli-220kv-transmission-line]]). No source states the connection for Sanjen Khola, so its grid block is empty. The Rasuwa generation corridor is a shared constraint, but no loading or curtailment figure for it is in the cited sources.
 
 <!-- generated:specs:start -->
 
@@ -58,7 +58,7 @@ NEA states that the Sanjen plant (42.5 MW) sends power by a 132 kV line to Chili
 | Commercial operation | 2081-10-29 BS (about 11 February 2025) | [[nea-annual-report-fy2025-26]] annex; DoED register record 160 |
 | Flood exposure noted | 30 August 2026 | [[kathmandupost-bhotekoshi-flood-hydropower-damage-2026]] |
 
-About nine years passed between the PPA and commercial operation. The project is not in NEA's FY 2019/20 list of under-construction IPP projects used for required commercial operation dates, so the wiki has no required date and cannot state a slip. No generation figure exists for FY 2081/82 or FY 2082/83.
+About nine years passed between the PPA and commercial operation. The project is not in NEA's FY 2019/20 list of under-construction IPP projects used for required commercial operation dates, so no required date is on record and a slip cannot be stated. No generation figure exists for FY 2081/82 or FY 2082/83.
 
 <!-- generated:hazards:start -->
 
@@ -80,8 +80,8 @@ At 78 MW, Sanjen Khola is nearly twice the size of the Chilime-group Sanjen plan
 
 ## Limitations & Controversies
 
-- **No performance, cost or tariff data.** The PPA rate is not in the sources on disk.
-- **Developer identity.** NEA writes "Salasungi Power Limited"; the specs row writes "Sala Sungi P Ltd". Both are taken to be the same company; no profile of it is in the wiki.
+- **No performance, cost or tariff data.** The PPA rate is not in the cited sources.
+- **Developer identity.** NEA writes "Salasungi Power Limited"; the specs row writes "Sala Sungi P Ltd". Both are taken to be the same company; no profile of it is in the cited sources.
 - **Naming overlap.** Three plants share the Sanjen name; several sources and earlier page text blur them.
 - **Flood status unverified.** "Exposed, no damage statement" is a gap in reporting, not evidence of no damage.
 - **Not a listed company.** No NEPSE ticker or offering record is linked to this plant.

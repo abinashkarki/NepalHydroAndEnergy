@@ -2,11 +2,11 @@
 title: Storage Shortlist Compared
 type: synthesis
 created: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-08
 as_of: 2026-12-01
 sources: [jica-storage-master-plan-vol2, jica-ipsdp-main-report-vol2, moewri-ipsdp-exec-summary-2025, nea-annual-report-fy2025-26, aiib-dudhkoshi-project-2026, doed-hydropower-registry]
 tags: [storage, comparison, dry-season, decision-framing, ipsdp]
-excerpt: Seventeen storage plants and candidates compared on dry-season energy, effective storage, cost and resettlement, with the gaps that stop a clean ranking.
+excerpt: Eighteen storage plants and candidates compared on dry-season energy, effective storage, cost and resettlement, with the gaps that stop a clean ranking.
 caveat: Inputs come from studies of different vintage and design; cost columns are not price-aligned and several plants have no sourced dry-season, cost or resettlement figure.
 maturity: working-page
 page_quality: brief
@@ -16,7 +16,7 @@ page_quality: brief
 
 ## Summary
 
-Nepal's problem is dry-season energy, not nameplate. This page puts the seventeen storage plants in the project specs on one table so the trade-offs are visible: how much dry-season energy a plant adds, how much water it holds per MW, what it costs per dry GWh, and how many households it displaces. It is a working comparison, not a ranking. The inputs differ in age and design, and the table says where they cannot be compared.
+Nepal's problem is dry-season energy, not nameplate. Eighteen storage plants and candidates are compared on one table so the trade-offs are visible: how much dry-season energy a plant adds, how much water it holds per MW, what it costs per dry GWh, and how many households it displaces. It is a working comparison, not a ranking. The inputs differ in age and design, and the table says where they cannot be compared.
 
 ## Comparison table
 
@@ -45,7 +45,7 @@ Sorted by dry-season energy (plants with no sourced dry figure last). `(c)` mark
 | [[tanahu-hydropower]] | 140 | 502.58 | n/a | n/a | 166.82 | 1.19 | 597.38 | n/a | n/a | n/a | Under construction | Under construction, about 78% physical progress |
 | [[west-seti]] | 750 | 2876 | n/a | n/a | 843.0 | 1.12 | n/a | n/a | n/a | n/a | GoN project: IPSDP Table 2.4-3 commissioning 2033, 2,876 GWh | Survey licence (NHPC, 800 MW record, 2079-07-03 to 2083-07-02) |
 
-18 storage plants from [[hydropower-system]] specs. Full source locators, notes and verification dates are in `data/storage_comparison.csv`.
+18 storage plants from [[hydropower-system]] specs. Full source locators, notes and verification dates are in [[data-storage-comparison]].
 
 <!-- generated:storage-comparison:end -->
 
@@ -53,7 +53,7 @@ Sorted by dry-season energy (plants with no sourced dry figure last). `(c)` mark
 
 - **Dry share separates the candidates more than size does.** Among the JICA promising projects, [[nalsyau-gad]] returns about 41% of its energy in the dry season, against about 18% at [[sun-koshi-no-3]] despite the latter holding more water. High head and a regulating reservoir convert stored water into dry-season output; a low-head reservoir on a large river does not.
 - **Effective storage per MW is a different question from dry energy.** [[naumure-w-rapti]] holds the most water per MW in the JICA set (about 2.4 MCM per MW), but its dry share is about 27%. Water per MW says how much seasonal carry-over a plant has, not how much of it is monetised as winter energy.
-- **Cost per dry GWh favours Nalsyau Gad and Dudhkoshi.** On the figures shown, [[nalsyau-gad]] (about USD 1.7 m per dry GWh at 2014 prices) and [[dudhkoshi-storage]] (about USD 1.9 m at the NEA 2026 estimate) are far below the other candidates, which sit between about USD 3 m and USD 5.5 m. The two are not on the same price basis, and the Dudhkoshi cost has risen from about USD 2.2 billion to USD 2.465 billion in the sources held (see `data/project_cost_revisions.csv`).
+- **Cost per dry GWh favours Nalsyau Gad and Dudhkoshi.** On the figures shown, [[nalsyau-gad]] (about USD 1.7 m per dry GWh at 2014 prices) and [[dudhkoshi-storage]] (about USD 1.9 m at the NEA 2026 estimate) are far below the other candidates, which sit between about USD 3 m and USD 5.5 m. The two are not on the same price basis, and the Dudhkoshi cost has risen from about USD 2.2 billion to USD 2.465 billion in the sources held ([[dudhkoshi-nea-proposal-2024]], [[nea-annual-report-fy2024-25]], [[nea-annual-report-fy2025-26]]).
 - **Resettlement splits the JICA set.** [[sun-koshi-no-3]] and [[lower-badigad]] displace around 1,600 households each in the JICA desk estimates, against 92 at [[kokhajor-1]] and 263 at [[nalsyau-gad]]. [[dudhkoshi-storage]]'s AIIB figure of about 290 displaced households (about 3,300 affected) is a different measure from the JICA household counts.
 - **Readiness changes the practical order.** The JICA 2018 data-collection survey scored progress and risk separately: Nalsyau Gad, Dudhkoshi and Andhi Khola rated A for progress and B for risk, while Madi, Lower Badigad, Chera-1, Kokhajor-1 and Lower Jhimruk rated C on both ([[jica-ipsdp-main-report-vol2]], Table 4.1-4). [[tanahu-hydropower]] is the only reservoir under construction.
 
@@ -63,7 +63,7 @@ Sorted by dry-season energy (plants with no sourced dry figure last). `(c)` mark
 - **Cost columns are not price-aligned.** No inflation, currency or interest-during-construction adjustment is applied. Several plants have no sourced cost: [[mugu-karnali-storage]] (VUCL states 46,000 crore without a currency), [[west-seti]] and [[pancheshwar]]. [[karnali-chisapani]]'s USD 4,890 million is the 1989 feasibility estimate at 1988 prices and its 20,842 GWh is the 1989 peaking design, so neither is comparable with the 2014 or 2025-26 rows.
 - **Missing dry-season energy.** [[tanahu-hydropower]], [[budhigandaki]], [[pancheshwar]], [[west-seti]], [[karnali-chisapani]] and [[kulekhani-cascade]] have no sourced dry-season figure, so they cannot enter the dry-share or cost-per-dry-GWh columns.
 - **Resettlement and reservoir area** come from JICA desk estimates for ten sites and from AIIB for Dudhkoshi only. Budhigandaki's reservoir area and household figures on its entity page have no source locator and are not used.
-- **Downstream regulation benefit is not quantified.** The repo's downstream layers describe India and Bangladesh basin systems, not Nepali cascade plants, so no plant-to-plant regulation is stated (logged in the data-gaps table).
+- **Downstream regulation benefit is not quantified.** No public source quantifies the downstream regulation benefit; available downstream material describes India and Bangladesh basin systems, not Nepali cascade plants, so no plant-to-plant regulation is stated (logged in the data-gaps table).
 - **Candidates are not independent.** [[lower-jhimruk]] sits inside the Naumure reservoir area, and IPSDP moved [[chera-1]] to its cancelled list and described [[kokhajor-1]] as abandoned for low economics. They are kept in the table for completeness.
 - **Computed columns** (dry share, MCM per MW, cost per dry GWh) are derived only from the sourced inputs in the same row.
 

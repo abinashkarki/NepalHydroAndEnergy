@@ -33,7 +33,7 @@ Naumure is a government-reserved site. The DoED registry (snapshot 2026-07-02) l
 | 2024 | IPSDP Annex 6 lists a 220 MW design (694.33 MCM effective storage, 169 m dam) with the remark "Ready for Construction" | [[jica-ipsdp-main-report-vol2]] Table 6.4-1 No.6 |
 | 2036-2040 | IPSDP milestone ladder window for Naumure STO | [[moewri-ipsdp-exec-summary-2025]] |
 
-The IPSDP remark "Ready for Construction" does not fit the other evidence: JICA's 2018 grades, the lack of any licence, and a ladder window that starts about five years after the MP2014 high-case date of 2030/31. The page treats it as a label in a planning table, not as evidence of readiness.
+The IPSDP remark "Ready for Construction" does not fit the other evidence: JICA's 2018 grades, the lack of any licence, and a ladder window that starts about five years after the MP2014 high-case date of 2030/31. It is a label in a planning table, not evidence of readiness.
 
 <!-- generated:specs:start -->
 
@@ -94,7 +94,7 @@ The specifications are the JICA/NEA 2014 salient features for a 245 MW scheme (T
 
 ### Cost estimates
 
-One estimate exists: **USD 954.5 million** at 2014 prices for 245 MW (about USD 3.9 million per MW), with a unit generation cost of 8.2 US cents per kWh, an EIRR of 15.2% and an FIRR of 25.3% ([[jica-storage-master-plan-vol2]]; `data/project_cost_revisions.csv`). No later estimate exists for the 220 MW or 281 MW designs, so the series has a single 2014 point on a design that Annex 6 no longer uses.
+One estimate exists: **USD 954.5 million** at 2014 prices for 245 MW (about USD 3.9 million per MW), with a unit generation cost of 8.2 US cents per kWh, an EIRR of 15.2% and an FIRR of 25.3% ([[jica-storage-master-plan-vol2]]). No later estimate exists for the 220 MW or 281 MW designs, so the series has a single 2014 point on a design that Annex 6 no longer uses.
 
 ## Blockers & Risks
 
@@ -120,7 +120,7 @@ Among the nine JICA sites scored on the same basis ([[storage-shortlist-compared
 
 The ranking is explained by its size: a 1,021 MCM reservoir on a 3,430 km2 catchment gives a very large carry-over for a mid-sized plant. A low head (162.6 m gross) limits what each cubic metre earns, which is why the dry share is only about a quarter even though storage per MW is the highest. Cost per dry GWh is second best, but the cost figure is 2014 and from a 1990 study, and the project has the largest forest and farmland loss of the ten sites.
 
-Naumure is also a water project. The irrigation master plan (IMP2019) pairs a Naumure dam (169 m), a 13 m regulation dam and a hydropower station of about 100 MW with 23 km of transfer tunnels to irrigate about 40,849 ha in Kapilbastu; the IPSDP notes that the WECS basin plan should consider the Madi-Dang and Naumure integrated projects together ([[jica-ipsdp-main-report-vol2]] Tables 4.1-5 and the text of section 4.1.3). The wiki's reading, not a sourced finding, is that downstream use on the Rapti, which flows to India's Ghaghara, makes the scheme politically sensitive as well as technically complex ([[downstream-river-geopolitics]]).
+Naumure is also a water project. The irrigation master plan (IMP2019) pairs a Naumure dam (169 m), a 13 m regulation dam and a hydropower station of about 100 MW with 23 km of transfer tunnels to irrigate about 40,849 ha in Kapilbastu; the IPSDP notes that the WECS basin plan should consider the Madi-Dang and Naumure integrated projects together ([[jica-ipsdp-main-report-vol2]] Tables 4.1-5 and the text of section 4.1.3). A reading that is not a sourced finding is that downstream use on the Rapti, which flows to India's Ghaghara, makes the scheme politically sensitive as well as technically complex ([[downstream-river-geopolitics]]).
 
 ### What would change the decision
 
@@ -135,7 +135,7 @@ Naumure is also a water project. The irrigation master plan (IMP2019) pairs a Na
 - **Old design basis.** The 2014 figures rest on a 1990 pre-feasibility study; reservoir area, resettlement and cost are desk estimates.
 - **Three capacities.** See above; no energy or cost figure for the 220 MW and 281 MW designs.
 - **Status label conflict.** IPSDP's "Ready for Construction" remark conflicts with every other status indicator.
-- **Map marker.** The marker is a Rapti anchor near Dang, not a dam axis or reservoir boundary.
+- **Map marker.** The map marker is a Rapti anchor near Dang, not a dam axis or reservoir boundary.
 
 ## Related
 

@@ -72,6 +72,20 @@ _Connection points last checked 2026-12-02. Only connections stated in a cited s
 
 <!-- generated:grid:end -->
 
+<!-- generated:hazards:start -->
+
+## Blockers & Risks
+
+### Hazard exposure
+
+| Date | Hazard | Impact | Confidence | Source |
+|---|---|---|---|---|
+| 2024-09-27 (BS 2081-06-11) | Flood | Listed among projects with partial or complete damage after the late-September 2024 rains (NEA spokesperson, via NewBusiness Age). | medium | [NewBusiness Age, 'Incessant rainfall causes damage to powerhouses and transmission lines of hydropower projects' (29 Sep 2024), citing NEA spokesperson Chandan Kumar Ghosh](https://newbusinessage.com/article/incessant-rainfall-causes-damage-to-powerhouses-and-transmission-lines-of-hydropower-projects) |
+
+_Sources: the 2026 flood impact register and the infrastructure hazard register._
+
+<!-- generated:hazards:end -->
+
 ## Notes
 
 > [!note] This is a registry-backed project record. Capacity, location,

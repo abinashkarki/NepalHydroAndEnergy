@@ -17,8 +17,6 @@ page_quality: analysis
 
 ## Specifications
 
-The table below is generated from `data/solar_project_specs.csv`.
-
 <!-- generated:specs:start -->
 
 ### Registry Specifications
@@ -95,7 +93,7 @@ The table below is generated from `data/solar_project_specs.csv`.
 | 25 Sep 2018 | PPA signed with NEA | [[nea-annual-report-fy2025-26]] (Appendix, solar IPP table, printed pp. 181-182) |
 | 31 Oct 2020 | Commercial operation | [[nea-annual-report-fy2025-26]] (Appendix, solar IPP table, printed pp. 181-182) |
 
-PPA to commercial operation took about 25 months. No generation series exists for Butwal Solar in the repo, so there is no performance table.
+PPA to commercial operation took about 25 months. No generation series is published for Butwal Solar in the cited sources, so there is no performance table.
 
 ## Significance
 
@@ -105,15 +103,15 @@ Butwal Solar is one of three plants from the first IPP round that reached COD (t
 2. **Terai grid-adjacency is the default archetype.** All three surviving first-round plants were in Terai districts, supporting the siting logic later encoded in the [[nea-960mw-solar-tender]].
 3. **First-round tariffs are above today's tender prices.** The 960 MW tender awarded NPR 4.99 to 5.54 per kWh (capacity-weighted about 5.43; [[nea-solar-loi-2024]]), against a first-round band of about 7.30 to 8.40 ([[solar-lcoe-crossover]]). The first-round PPAs are locked in.
 
-**Hydro-solar complementarity.** Run-of-river hydro, which dominates Nepal's fleet, produces least in the dry winter months when this plant's daytime output is strongest, so a Terai solar plant helps the dry-season daytime gap described in [[seasonal-mismatch]] and [[solar-hydro-complementarity]]. That help is limited: solar output ends at sunset, before the winter evening demand peak, and the repo holds no plant-level generation series, so the plant's actual dry-season contribution has not been measured here.
+**Hydro-solar complementarity.** Run-of-river hydro, which dominates Nepal's fleet, produces least in the dry winter months when this plant's daytime output is strongest, so a Terai solar plant helps the dry-season daytime gap described in [[seasonal-mismatch]] and [[solar-hydro-complementarity]]. That help is limited: solar output ends at sunset, before the winter evening demand peak, and no plant-level generation series is published, so the plant's actual dry-season contribution has not been measured.
 
 ## Limitations & Controversies
 
-**Registry conflicts.** The solar registry puts the site in resource zone B1, while the earlier version of this page said B2 (Western Terai); the registry value is the one in the generated table. The registry names the owner "Ridi Power Company Ltd." while NEA's list names "Ridi Hydropower Development Co. Ltd."; the two are presumed to be the same company but the sources used here do not say so.
+**Registry conflicts.** The solar registry puts the site in resource zone B1, the value in the generated table. The registry names the owner "Ridi Power Company Ltd." while NEA's list names "Ridi Hydropower Development Co. Ltd."; the two are presumed to be the same company but the sources used here do not say so.
 
 **Round dating.** Wiki tariff pages describe a "2016-17 first round" with three plants reaching COD in 2019-20 ([[solar-lcoe-crossover]]). NEA's FY 2025/26 appendix shows PPAs in 2017 and 2018 and commercial operation in 2018, 2020 and 2021 for the three plants; the appendix dates are used here.
 
-**Unverified rows.** Interconnection, elevation and expected generation come from the earlier version of this page; the generation figure is a planning estimate. The registry gives no capacity basis, so "8.5 MWp" should not be read as a confirmed DC rating.
+**Unverified rows.** Interconnection, elevation and expected generation are not confirmed by the registry; the generation figure is a planning estimate. The registry gives no capacity basis, so "8.5 MWp" should not be read as a confirmed DC rating.
 
 **What is missing.** Plant-level generation, availability, land and interconnection details, and the actual PPA tariff.
 

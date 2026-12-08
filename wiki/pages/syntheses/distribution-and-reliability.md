@@ -2,7 +2,7 @@
 title: Distribution and Reliability
 type: synthesis
 created: 2026-07-19
-updated: 2026-11-04
+updated: 2026-12-08
 reviewed: 2026-11-04
 review_due: 2027-02-04
 as_of: 2026-07-16
@@ -37,7 +37,7 @@ NEA's provincial-office reporting shows distribution losses ranging from 6.51% i
 
 The NEA observations come from [[nea-annual-report-fy2024-25]]. The enterprise evidence is reported in [[wb-country-economic-memo-2025]]. These sources are complementary, but they cannot be combined into a single reliability score.
 
-## What this wiki can and cannot say
+## What the evidence can and cannot say
 
 The evidence supports three bounded statements:
 
@@ -45,7 +45,7 @@ The evidence supports three bounded statements:
 - Aggregate losses have fallen substantially over time but remain geographically uneven.
 - Service-quality problems persist for firms, although current national interruption metrics are not publicly consolidated.
 
-This wiki does not convert access into reliability or estimate missing interruption durations. It also does not infer that differences between office-level loss rates are caused by terrain, customer mix, theft or network condition without feeder evidence.
+The cited sources do not convert access into reliability or estimate missing interruption durations. Nor do they support inferring that differences between office-level loss rates are caused by terrain, customer mix, theft or network condition without feeder evidence.
 
 ## Official direction
 

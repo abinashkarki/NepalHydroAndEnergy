@@ -2,7 +2,7 @@
 title: Investment Board Nepal (IBN)
 type: entity
 created: 2026-11-24
-updated: 2026-11-24
+updated: 2026-12-08
 sources: [nepal-energy-institution-websites-2026]
 tags: [institution, investment, ibn, government]
 generator: manual
@@ -28,7 +28,7 @@ The **Investment Board (लगानी बोर्ड)**, administered by the 
 
 ## Role in Nepal's Energy System
 
-IBN handles investment facilitation for large projects. Its pages do not list an energy-project portfolio. The overlap with licensing is visible on the [[doed]] website, which publishes separate Investment Board project lists: proposal stage, survey licences, generation-licence applications and generation licences. Those lists are the most direct public record of which electricity projects fall under the Investment Board track. They are not yet extracted in this wiki.
+IBN handles investment facilitation for large projects. Its pages do not list an energy-project portfolio. The overlap with licensing is visible on the [[doed]] website, which publishes separate Investment Board project lists: proposal stage, survey licences, generation-licence applications and generation licences. Those lists are the most direct public record of which electricity projects fall under the Investment Board track. The cited sources do not extract their contents.
 
 ## Key Datasets & Disclosures
 

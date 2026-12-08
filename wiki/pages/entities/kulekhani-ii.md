@@ -29,7 +29,7 @@ page_quality: brief
 
 ## Summary
 
-**Kulekhani II is the 32 MW middle plant in Nepal's only operating reservoir-fed hydropower cascade.** The page tracks its dependence on Kulekhani I releases, supplementary inflows, FY 2081/82 performance, and aging-infrastructure role.
+**Kulekhani II is the 32 MW middle plant in Nepal's only operating reservoir-fed hydropower cascade.** It depends on Kulekhani I releases, supplementary inflows, and its performance in FY 2081/82 and aging-infrastructure role are the main points of record.
 
 <!-- generated:specs:start -->
 
@@ -204,7 +204,7 @@ to the dry-season grid. There is no redundancy. See [[storage-deficit]].
 
 ## Limitations & Controversies
 
-Kulekhani II's performance cannot be evaluated independently of Kulekhani I reservoir operation. The page relies on NEA annual-report operating data and does not separately verify plant-level outage history, remaining equipment life, Rapti/Mandu supplementary-flow reliability, or rehabilitation needs.
+Kulekhani II's performance cannot be evaluated independently of Kulekhani I reservoir operation. The evidence is NEA annual-report operating data; no cited source verifies plant-level outage history, remaining equipment life, Rapti/Mandu supplementary-flow reliability, or rehabilitation needs.
 
 ## Related
 

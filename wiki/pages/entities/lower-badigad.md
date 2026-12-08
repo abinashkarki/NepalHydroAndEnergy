@@ -96,7 +96,7 @@ These are the JICA/NEA 2014 salient features (Table 10.2.1.1-3, printed p.10-92)
 
 ### Cost estimates
 
-One estimate exists: **USD 1,209.8 million** at 2014 prices for 380.3 MW (about USD 3.18 million per MW), with a unit generation cost of 8.9 US cents per kWh, an EIRR of 13.2% and an FIRR of 19.8% ([[jica-storage-master-plan-vol2]]; `data/project_cost_revisions.csv`). No later estimate exists in the sources. NEA's 284 MW scheme has no published cost, so the series has one point and it describes a larger design than the one NEA now rates first.
+One estimate exists: **USD 1,209.8 million** at 2014 prices for 380.3 MW (about USD 3.18 million per MW), with a unit generation cost of 8.9 US cents per kWh, an EIRR of 13.2% and an FIRR of 19.8% ([[jica-storage-master-plan-vol2]]; [[data-open-data-catalog]]). No later estimate exists in the sources. NEA's 284 MW scheme has no published cost, so the series has one point and it describes a larger design than the one NEA now rates first.
 
 ## Blockers & Risks
 
@@ -119,7 +119,7 @@ Among the nine sites scored on the 2014 JICA basis ([[storage-shortlist-compared
 | Households displaced | 1,606 | 9th (highest) |
 | Reservoir area | 13.7 km2 | 7th |
 
-It is a strong volume plant: only [[nalsyau-gad]] adds more dry-season energy. It is a middling efficiency plant: a 26% dry share is close to [[madi]] and [[naumure-w-rapti]], and well below Nalsyau Gad's 41.4%. Its cost per dry GWh is third best because it is large, not because it is efficient. The reservoir is on a tributary that joins the Kali Gandaki, so regulated releases would reach plants downstream on the Kali Gandaki and Narayani system; the repo does not quantify that benefit ([[storage-deficit]]).
+It is a strong volume plant: only [[nalsyau-gad]] adds more dry-season energy. It is a middling efficiency plant: a 26% dry share is close to [[madi]] and [[naumure-w-rapti]], and well below Nalsyau Gad's 41.4%. Its cost per dry GWh is third best because it is large, not because it is efficient. The reservoir is on a tributary that joins the Kali Gandaki, so regulated releases would reach plants downstream on the Kali Gandaki and Narayani system; that benefit is not quantified in the cited sources ([[storage-deficit]]).
 
 NEA's 2023/24 ranking is a useful second opinion: working from 15 storage candidates in its own screening, NEA put Lower Badigad first and a Kali Gandaki storage scheme in Parbat second. This is evidence of interest, not of readiness, since the ranking stage does not test cost or resettlement.
 
@@ -135,8 +135,8 @@ NEA's 2023/24 ranking is a useful second opinion: working from 15 storage candid
 - **Old design basis.** The 2014 figures rest on a 2002 NEA study; resettlement, reservoir area and cost are desk estimates, not safeguard documents.
 - **Three capacities and no consistent energy figure.** See above.
 - **Overlap with private licences is not mapped.** Several licensed small hydro schemes sit on the Badigad.
-- **Map marker.** The marker is a river-aligned reference, not a dam axis or reservoir boundary.
-- **Cascade benefit is not quantified.** The repo's data-gap register lists downstream regulation benefits as missing.
+- **Map location.** The mapped point is a river-aligned reference, not a dam axis or reservoir boundary.
+- **Cascade benefit is not quantified.** Downstream regulation benefits are listed as missing in [[data-electricity-system-evidence-gaps]].
 
 ## Related
 

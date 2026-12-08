@@ -2,7 +2,7 @@
 title: Seasonal Mismatch
 type: concept
 created: 2026-04-14
-updated: 2026-11-04
+updated: 2026-12-08
 reviewed: 2026-11-04
 review_due: 2027-02-04
 as_of: 2026-07-16
@@ -108,7 +108,7 @@ The surplus side has costs too. NEA names minimising generation curtailment as a
 - [[seasonal-arbitrage-trap]] — the price consequence of selling surplus and buying shortfall
 - [[solar-role-in-winter-deficit]] — how a daylight resource changes the dry-season arithmetic
 - [[data-trade-time-series]] — multi-year monthly trade
-- [[master-thesis]] — the wiki's full argument
+- [[master-thesis]] — the full argument
 - [[film-nepal-has-hydropower]] — the documentary built around this mismatch
 
 ## Update history

@@ -23,7 +23,7 @@ page_quality: brief
 
 ## Summary
 
-**Kulekhani III is the 14 MW tail-end plant in Nepal's only operating reservoir-fed cascade.** The page tracks its role as the downstream efficiency link that depends on Kulekhani I and II dispatch as well as Khani Khola natural flow.
+**Kulekhani III is the 14 MW tail-end plant in Nepal's only operating reservoir-fed cascade.** It is the downstream efficiency link and depends on Kulekhani I and II dispatch as well as Khani Khola natural flow.
 
 <!-- generated:specs:start -->
 
@@ -189,7 +189,7 @@ stage — and that Nepal has built exactly one such system.
 
 ## Limitations & Controversies
 
-Kulekhani III's output is second-order dependent on upstream reservoir and cascade dispatch, so target achievement should not be read as standalone hydrological strength. The page does not independently verify unit availability, rehabilitation needs, Khani Khola contribution, or future performance under lower reservoir-fill years.
+Kulekhani III's output is second-order dependent on upstream reservoir and cascade dispatch, so target achievement should not be read as standalone hydrological strength. The cited sources do not independently verify unit availability, rehabilitation needs, Khani Khola contribution, or future performance under lower reservoir-fill years.
 
 ## Related
 

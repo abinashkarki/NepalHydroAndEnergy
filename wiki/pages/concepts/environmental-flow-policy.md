@@ -2,7 +2,7 @@
 title: Environmental Flow Policy
 type: concept
 created: 2026-04-22
-updated: 2026-05-12
+updated: 2026-12-08
 sources: [moewri-ipsdp-exec-summary-2025]
 tags: [environment, e-flow, protected-areas, policy, hydropower, ipsdp]
 page_quality: analysis
@@ -43,13 +43,13 @@ hydropower potential categories are not simply a matter of head and discharge.
 Protected-area law, river-ecology constraints, and mitigation hierarchy all cut
 directly into what is realistically developable.
 
-That makes this page a direct bridge between [[buildability]],
+That makes environmental flow policy a direct bridge between [[buildability]],
 [[hydropower-potential-categories]], and [[glof-risk]]: those concepts are all
 about why paper potential collapses when real-world constraints are applied.
 
 ## Confidence boundary
 
-This page is limited to the policy and mitigation language stated in the IPSDP
+The coverage here is limited to the policy and mitigation language stated in the IPSDP
 executive summary. It does **not** attempt to summarize Nepal's whole EIA or
 hydropower-permitting regime beyond what that table states.
 
@@ -57,7 +57,7 @@ hydropower-permitting regime beyond what that table states.
 
 - **Environmental flow is not only an environmental side issue.** It changes buildable energy, project design, and licensing risk.
 - **Protected-area restrictions are not captured by MW potential alone.** A technically attractive site can still be constrained by law and mitigation requirements.
-- **This page is not a full legal guide.** It summarizes the IPSDP signal, not the entire permitting regime.
+- **This is not a full legal guide.** It summarizes the IPSDP signal, not the entire permitting regime.
 
 ## Related
 

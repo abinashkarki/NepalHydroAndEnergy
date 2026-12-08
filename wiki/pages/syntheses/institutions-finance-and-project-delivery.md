@@ -2,7 +2,7 @@
 title: Institutions, Finance and Project Delivery
 type: synthesis
 created: 2026-07-19
-updated: 2026-07-19
+updated: 2026-12-08
 reviewed: 2026-11-04
 review_due: 2027-02-04
 as_of: 2026-07-19
@@ -20,7 +20,7 @@ page_quality: brief
 
 Nepal's electricity system is shaped by ministries, the Department of Electricity Development, Nepal Electricity Authority, the Electricity Regulatory Commission, project companies, lenders, investors, local governments and affected communities. A project must pass through several different evidence stages: concept, licence, studies, safeguards, offtake, financing, construction, grid connection, commissioning and operation.
 
-This wiki does not treat one stage as proof of the next. A licence is not financial close; a letter of intent is not construction; a reported progress percentage is not synchronised commissioning; installed capacity is not reliable delivery.
+One stage is not proof of the next. A licence is not financial close; a letter of intent is not construction; a reported progress percentage is not synchronised commissioning; installed capacity is not reliable delivery.
 
 ## Finance and risk allocation
 

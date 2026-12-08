@@ -14,7 +14,7 @@ page_quality: brief
 
 ## Summary
 
-**Tamor Storage is an NEA storage candidate on the Tamor River whose only licence expired in July 2017, whose capacity is recorded as 200 MW in the registry and 762 MW in JICA's 2018 survey, and for which the repo holds no energy, cost or resettlement figure.** The MoEWRI milestone ladder places it in the 2026-2030 window; nothing in the sources held shows the survey licence was renewed or a feasibility study completed since. It cannot be ranked against the other storage candidates, so the page records the evidence and the open questions.
+**Tamor Storage is an NEA storage candidate on the Tamor River whose only licence expired in July 2017, whose capacity is recorded as 200 MW in the registry and 762 MW in JICA's 2018 survey, and for which no energy, cost or resettlement figure is in the cited sources.** The MoEWRI milestone ladder places it in the 2026-2030 window; nothing in the sources held shows the survey licence was renewed or a feasibility study completed since. It cannot be ranked against the other storage candidates, so the evidence and open questions are set out below.
 
 ### Where the project stands
 
@@ -72,7 +72,7 @@ There is no cost estimate and no original-versus-current COD for this project. T
 
 Storage hydropower is the missing piece in Nepal's generation mix: run-of-river plants produce in the monsoon and fall away in the dry season. See [[storage-deficit]] and [[seasonal-mismatch]]. A reservoir on the Tamor would give firm, schedulable capacity to the eastern grid at the evening peak, which is worth more than the same MW of run-of-river output ([[firm-power]], [[solar-hydro-complementarity]]).
 
-The irrigation master plan (IMP2019) gives the Tamor a second role. The Tamor–Morang (Chisang) diversion would send water through a 31 km tunnel to irrigate about 45,000 ha, or about 114,000 ha with a storage dam; the Tamor 3 reservoir just upstream of the diversion intake is described as providing 732 MW ([[jica-ipsdp-main-report-vol2]] Table 4.1-5). Whether that reservoir is the same project as this page is not stated in the sources. If it is, irrigation could share the cost; if not, the Tamor basin has two competing storage ideas.
+The irrigation master plan (IMP2019) gives the Tamor a second role. The Tamor–Morang (Chisang) diversion would send water through a 31 km tunnel to irrigate about 45,000 ha, or about 114,000 ha with a storage dam; the Tamor 3 reservoir just upstream of the diversion intake is described as providing 732 MW ([[jica-ipsdp-main-report-vol2]] Table 4.1-5). Whether that reservoir is the same project as the one described here is not stated in the sources. If it is, irrigation could share the cost; if not, the Tamor basin has two competing storage ideas.
 
 ### What would change the decision
 
@@ -80,9 +80,9 @@ There is no basis for a decision yet. Three things would create one: a current l
 
 ## Limitations & Controversies
 
-- **Capacity conflict.** 200 MW (registry, Annex 6) versus 762 MW (JICA 2018) versus 732 MW (IMP2019, Tamor 3). The wiki carries 200 MW.
+- **Capacity conflict.** 200 MW (registry, Annex 6) versus 762 MW (JICA 2018) versus 732 MW (IMP2019, Tamor 3). The registry's 200 MW is used in the specifications.
 - **Expired licence shown as active.** The registry lists licence 666 as active although its validity date passed in 2017.
-- **No energy, cost, resettlement or sponsor beyond NEA.** The page does not confirm a final dam design, reservoir boundary, financing, tariff treatment or construction timeline.
+- **No energy, cost, resettlement or sponsor beyond NEA.** The cited sources do not confirm a final dam design, reservoir boundary, financing, tariff treatment or construction timeline.
 
 <!-- generated:owner:start -->
 

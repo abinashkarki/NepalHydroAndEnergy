@@ -16,7 +16,7 @@ Ankhu Khola Jalvidhyut Company Limited (AKJCL) is a 42.9 MW run-of-river hydropo
 
 ## Summary
 
-**Ankhu Khola is a 42.9 MW under-construction run-of-river hydropower project used here as a capital-market case study.** The page focuses on the project's rights-share issuance and debt-repayment pattern alongside its registry specifications.
+**Ankhu Khola is a 42.9 MW under-construction run-of-river hydropower project used here as a capital-market case study.** The case centres on the project's rights-share issuance and debt-repayment pattern alongside its registry specifications.
 
 ## The Bailout Pattern
 
@@ -67,7 +67,7 @@ The pattern is consistent: pre-COD or immediately post-COD IPOs, followed by rig
 
 ## Limitations & Controversies
 
-The page is strongest on the rights-share and debt-repayment pattern documented in [[sector-financial-analysis-triple-authority-2026]]. It does not independently verify construction progress, hydrology, final project cost, COD timing, or the downstream cascade investment beyond the existing source set.
+Public evidence is strongest on the rights-share and debt-repayment pattern documented in [[sector-financial-analysis-triple-authority-2026]]. No cited source verifies construction progress, hydrology, final project cost, COD timing, or the downstream cascade investment beyond the existing source set.
 
 - [[sector-financial-analysis-triple-authority-2026]]
 - [[ipo-hydropower-bailout]]

@@ -105,6 +105,18 @@ _Events last verified 2026-11-25._
 
 <!-- generated:blockers:end -->
 
+<!-- generated:hazards:start -->
+
+### Hazard exposure
+
+| Date | Hazard | Impact | Confidence | Source |
+|---|---|---|---|---|
+| 2023-06-17 (BS 2080-03-02) | Flood | IPPAN estimate of about Rs 500 million loss for the 25 MW Kabeli B-1 in the June 2023 eastern floods. (damage NPR 500 m) | medium | [Republica, '30 hydropower projects of 463 MW sustain damage worth Rs 8.5 billion in last week's floods' (24 Jun 2023)](https://myrepublica.nagariknetwork.com/news/30-hydropower-projects-of-463-mw-sustain-damage-worth-rs-8-5-billion-in-last-week-s-floods) |
+
+_Sources: the 2026 flood impact register and the infrastructure hazard register._
+
+<!-- generated:hazards:end -->
+
 ## Notes
 
 > [!note] This is a registry-backed project record. Capacity, location,

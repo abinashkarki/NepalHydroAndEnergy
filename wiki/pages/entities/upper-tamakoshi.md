@@ -2,7 +2,7 @@
 title: Upper Tamakoshi
 type: entity
 created: 2026-04-14
-updated: 2026-12-02
+updated: 2026-12-08
 reviewed: 2026-11-04
 review_due: 2027-02-04
 as_of: 2026-07-10
@@ -160,7 +160,7 @@ _Connection points last checked 2026-12-02. Only connections stated in a cited s
 | Blocker | Prevents | Current handling |
 |---|---|---|
 | Financial recovery and insurance/debt reconciliation remain filing-dependent | A stable forward financial assessment | Update from company and rating disclosures, not secondary summaries |
-| Rolwaling diversion schedule, cost and incremental energy lack a current milestone record in the wiki | Reliable expansion forecast | Keep the milestone explicitly unverified until a primary update is ingested |
+| Rolwaling diversion schedule, cost and incremental energy lack a current milestone record in the cited sources | Reliable expansion forecast | Keep the milestone explicitly unverified until a primary update is ingested |
 
 > [!warning] **Evidence boundary.** The detailed generation and financial
 > sections below were assembled from audited accounts, rating material and
@@ -177,6 +177,7 @@ _Connection points last checked 2026-12-02. Only connections stated in a cited s
 |---|---|---|---|---|
 | 2026-11-25 (BS 2083-08-09) | GLOF lake upstream (downstream on the river network; derived, HydroRIVERS) | ICIMOD-listed potentially dangerous lake Tsho Rolpa (Koshi/Tama Koshi, rank I); indicative river-network proximity, not a flood-routing result | high | [[icimod-glacial-lake-inventory-2020]] |
 | 2024-09-27 (BS 2081-06-11) | Flood | Desander ponds, box culverts and surface control rooms damaged and a 220 kV evacuation tower destroyed; generation suspended for 88 days. Physical damage NPR 1.79 billion plus NPR 1.43 billion business-interruption loss. (outage 88 days; damage NPR 1790 m) | medium | [ShareSansar (30 Sep 2024) lists the plant among damaged projects; figures from wiki source ukhl-financials-generation-fy2079-82 (UKHL financials compilation)](https://www.sharesansar.com/index.php/newsdetail/floods-and-landslides-damage-20-hydropower-plants-disrupt-power-supply-in-nepal-2024-09-30) |
+| 2024-07-06 (BS 2081-03-22) | Flood | Completely shut down in the early-July 2024 flooding with the gates opened; small landslides on the access road; expected to resume the same evening. | medium | [Spotlight Nepal, 'Power Plants With 640 MW Generation Capacity Completely Shut Down Due To Flooding' (6 Jul 2024)](https://www.spotlightnepal.com/2024/07/06/power-plants-640-mw-generation-capacity-completely-shut-down-due-flooding/) |
 
 _Sources: the 2026 flood impact register and the infrastructure hazard register. Glacial-lake links are derived by tracing the river network downstream of each ICIMOD-listed lake (HydroRIVERS, 150 km) and are indicative only._
 
@@ -197,9 +198,8 @@ problem, not an engineering one.
 
 Source: UKHLL audited accounts; NEA Annual Report FY 2081/82; ICRA Nepal credit assessments; FY 2082/83 from [[nea-annual-report-fy2025-26]] (UTKHPL section, printed p.101; design energy 2,281 GWh at printed p.100). The same report gives 2,058.37 GWh for FY 2080/81 and 1,527.77 GWh for FY 2081/82; both differ from the figures above by under 0.1%.
 
-> [!important] **Previous generation estimate corrected.**
-> Earlier versions of this page estimated FY 2079/80 generation at ~1,340 GWh (~59%
-> of contracted), back-calculated from revenue. The correct figure from actual dispatch
+> [!important] **Generation estimate corrected.**
+> A revenue-based back-calculation (~1,340 GWh, ~59% of contracted) understates FY 2079/80 generation. The figure from actual dispatch
 > data is 1,945.83 GWh (85.3%) — substantially higher. The financial distress argument
 > is correspondingly *stronger*, not weaker: the plant hit 90% of contracted energy in
 > FY 2080/81 and still posted a net loss. This is not a generation problem; it is a
@@ -339,7 +339,7 @@ depends on the debt restructuring terms that accompany any resolution.
 
 - **Structural default at near-peak generation.** UKHLL was downgraded to ICRA **D (Default)** in FY 2081/82 despite achieving 90.2% of contracted energy in FY 2080/81. The crisis is a tariff-debt mismatch, not an engineering failure. See [[nea-triple-authority]] and [[ppa-pricing]] for the structural analysis.
 - **September 2024 flood damage.** 88-day forced shutdown, NPR 1.79 billion physical damage, NPR 1.43 billion business interruption. Insurance claim of NPR 2.0 billion remains unsettled as of May 2026 due to transmission-exclusion clauses. See Financial Performance section above for full detail.
-- **Rolwaling delivery status unverified.** The latest company filing in the wiki reports capital work in progress but no package milestone, stop/restart date or commissioning schedule.
+- **Rolwaling delivery status unverified.** The latest cited company filing reports capital work in progress but no package milestone, stop/restart date or commissioning schedule.
 - **Cascading systemic risk.** Default forces domestic banks (EPF, CIT, commercial banks) to reclassify loans as NPAs; hardens hydropower insurance market; signals to foreign investors that current risk-allocation framework may be uninvestable for mega-projects.
 
 ## Structural implication

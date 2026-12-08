@@ -58,6 +58,20 @@ page_quality: record
 
 <!-- generated:owner:end -->
 
+<!-- generated:hazards:start -->
+
+## Blockers & Risks
+
+### Hazard exposure
+
+| Date | Hazard | Impact | Confidence | Source |
+|---|---|---|---|---|
+| 2015-04-25 (BS 2072-01-12) | Earthquake | PDNA records Upper Chaku (22 MW, under construction) as severely damaged; Kathmandu Post (14 Jun 2015) reports transmission lines, powerhouse and tunnel 'totally damaged' and repairs hindered by landslide risk (executive chairman Umesh Kasaju). | medium | [Government of Nepal / National Planning Commission, Nepal Earthquake 2015 PDNA, Vol. B Sector Reports, Energy chapter, 'Hydropower Plants under construction' paragraph (printed p. 219)](https://documents1.worldbank.org/curated/en/546211467998818313/pdf/97501-WP-PUBLIC-Box391481B-nepal-post-disaster-needs-assessment-report-PUBLIC.pdf) |
+
+_Sources: the 2026 flood impact register and the infrastructure hazard register._
+
+<!-- generated:hazards:end -->
+
 ## Notes
 
 > [!note] This is a registry-backed project record. Capacity, location,

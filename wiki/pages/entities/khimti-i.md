@@ -19,7 +19,7 @@ page_quality: analysis
 
 ## Summary
 
-**Khimti-I is Nepal's first large private hydropower plant (60 MW, Himal Power Limited), in service since 11 July 2000 under a 20-year build-own-operate-transfer PPA dated 15 January 1996, and its owners report about 9,000 GWh generated over 25 years, an average near 360 GWh a year or about 103% of its 350 GWh contract energy.** It is the only plant in the wiki whose tariff was set in US dollars with US inflation indexing and no seasonal split. The PPA's 20-year term ended on 11 July 2020, and in September 2025 Butwal Power Company bought out the Norwegian shareholders. The generation evidence comes from the company and a Statkraft press release, not from annual figures, and the plant's commercial terms after 2020 are not stated in any source in the wiki.
+**Khimti-I is Nepal's first large private hydropower plant (60 MW, Himal Power Limited), in service since 11 July 2000 under a 20-year build-own-operate-transfer PPA dated 15 January 1996, and its owners report about 9,000 GWh generated over 25 years, an average near 360 GWh a year or about 103% of its 350 GWh contract energy.** It is the only plant among those profiled here whose tariff was set in US dollars with US inflation indexing and no seasonal split. The PPA's 20-year term ended on 11 July 2020, and in September 2025 Butwal Power Company bought out the Norwegian shareholders. The generation evidence comes from the company and a Statkraft press release, not from annual figures, and the plant's commercial terms after 2020 are not stated in the cited sources.
 
 <!-- generated:specs:start -->
 
@@ -123,7 +123,7 @@ The specs record a 684 m gross head, a 7.885 km headrace tunnel, a 1,000 m incli
 
 ### The PPA that broke the template
 
-Khimti-I was built under a PPA signed before Nepal had a standard PPA regime or the Electricity Regulation Commission, and before the NPR 4.80/8.40 wet/dry tariff structure that now governs private plants. The terms differ from every later PPA in the wiki:
+Khimti-I was built under a PPA signed before Nepal had a standard PPA regime or the Electricity Regulation Commission, and before the NPR 4.80/8.40 wet/dry tariff structure that now governs private plants. The terms differ from the later standard-regime PPAs:
 
 | Parameter | Khimti-I (1996 PPA) | Standard IPP PPA (post-2010) |
 |---|---|---|
@@ -138,7 +138,7 @@ The USD denomination was the critical difference. As the rupee weakened against 
 
 ### Ownership history
 
-HPL was founded in 1993 by Butwal Power Company with Norwegian partners. Until September 2025 the holdings were roughly BPC 17%, Statkraft 57% and Eviny 26%. Statkraft and Eviny sold all their shares to BPC, which the company's and Statkraft's releases describe as bringing BPC to 100% ([[khimti-i-project-research]]; ShareSansar, 26 September 2025). Earlier text on this page called BPC "state-adjacent"; no source in the wiki says who owns BPC, so that description is removed.
+HPL was founded in 1993 by Butwal Power Company with Norwegian partners. Until September 2025 the holdings were roughly BPC 17%, Statkraft 57% and Eviny 26%. Statkraft and Eviny sold all their shares to BPC, which the company's and Statkraft's releases describe as bringing BPC to 100% ([[khimti-i-project-research]]; ShareSansar, 26 September 2025). The cited sources do not say who owns BPC.
 
 <!-- generated:timeline:start -->
 
@@ -156,7 +156,7 @@ _Events last verified 2026-11-25._
 
 ### Generation: about 103% of contract over 25 years
 
-The company reports a contracted energy of about 350 GWh a year. Statkraft's 2025 sale announcement gives total generation of about 9,000 GWh over 2000-2025, which is about 360 GWh a year, or about 103% of contract (our arithmetic: 9,000 divided by 25 years).
+The company reports a contracted energy of about 350 GWh a year. Statkraft's 2025 sale announcement gives total generation of about 9,000 GWh over 2000-2025, which is about 360 GWh a year, or about 103% of contract (derived: 9,000 GWh divided by 25 years).
 
 | Metric | Value |
 |---|---|
@@ -165,15 +165,15 @@ The company reports a contracted energy of about 350 GWh a year. Statkraft's 202
 | Average annual actual | ~360 GWh/yr |
 | Average share of contract | ~103% |
 
-Source: HPL project data (design energy) and a Statkraft press release (total), via [[khimti-i-project-research]]. The research note adds that the 350 GWh is typically stated per calendar year while Nepal's fiscal year runs mid-July to mid-July, so the match is approximate. No annual series is in the wiki and NEA's reports do not break out Khimti's output ([[data-plant-annual-generation]]).
+Source: HPL project data (design energy) and a Statkraft press release (total), via [[khimti-i-project-research]]. The research note adds that the 350 GWh is typically stated per calendar year while Nepal's fiscal year runs mid-July to mid-July, so the match is approximate. No annual series is in the cited sources and NEA's reports do not break out Khimti's output ([[data-plant-annual-generation]]).
 
-This is the best long-run record among private plants in the wiki, but it is a 25-year average from a secondary release, so it cannot show whether any single year fell short. It also does not by itself prove the design hydrology was accurate: a flat-rate take-or-pay PPA pays the plant a capacity charge for contracted availability, so delivered energy and revenue are less tightly linked than under an energy-only tariff ([[q-design-discharge]]).
+This is a long-run record, but it is a 25-year average from a secondary release, so it cannot show whether any single year fell short. It also does not by itself prove the design hydrology was accurate: a flat-rate take-or-pay PPA pays the plant a capacity charge for contracted availability, so delivered energy and revenue are less tightly linked than under an energy-only tariff ([[q-design-discharge]]).
 
-**Revenue after the PPA term.** The research compilation notes that BPC's filings cited by a CARE Ratings release allude to HPL revenue of about NPR 1.31 billion in FY 2077/78, a year that began after the PPA's 11 July 2020 expiry. Against about 360 GWh that would imply an average near NPR 3.6 per kWh (our arithmetic, assuming the year's output was near the long-run average). That is well below the standard NPR 4.80 wet rate and far below a US$0.059 tariff at 2020 exchange rates. The figure is not from HPL's own accounts and the year's output is unknown, so it is an indication that post-2020 pricing may be much lower, not a finding.
+**Revenue after the PPA term.** The research compilation notes that BPC's filings cited by a CARE Ratings release allude to HPL revenue of about NPR 1.31 billion in FY 2077/78, a year that began after the PPA's 11 July 2020 expiry. Against about 360 GWh that would imply an average near NPR 3.6 per kWh (derived, assuming the year's output was near the long-run average). That is well below the standard NPR 4.80 wet rate and far below a US$0.059 tariff at 2020 exchange rates. The figure is not from HPL's own accounts and the year's output is unknown, so it is an indication that post-2020 pricing may be much lower, not a finding.
 
 ### Khimti-Dhalkebar line and corridor consequences
 
-The research compilation describes the World Bank-financed Khimti-Dhalkebar 220 kV double-circuit line (Kirnetar to Dhalkebar, about 75 km, 2016) as built to carry Khimti's 60 MW and Bhote Koshi's 36 MW. NEA's transmission appendix lists the plant's own link as the single-circuit 132 kV Lamosangu-Khimti line (46 km), as in the grid block above. The two descriptions are of different parts of the network; the wiki does not say which carries the plant's output at what share.
+The research compilation describes the World Bank-financed Khimti-Dhalkebar 220 kV double-circuit line (Kirnetar to Dhalkebar, about 75 km, 2016) as built to carry Khimti's 60 MW and Bhote Koshi's 36 MW. NEA's transmission appendix lists the plant's own link as the single-circuit 132 kV Lamosangu-Khimti line (46 km), as in the grid block above. The two descriptions are of different parts of the network; no cited source says which carries the plant's output at what share.
 
 
 ## Blockers & Risks
@@ -182,13 +182,25 @@ The research compilation describes the World Bank-financed Khimti-Dhalkebar 220 
 |---|---|
 | Unclear post-2020 commercial terms | PPA term ended 11 July 2020; the current tariff, whether a successor PPA exists, and what the NEA equity transfer became are not in any source ([[khimti-i-project-research]]) |
 | Shared evacuation node | New Khimti serves Upper Tamakoshi, the four Likhu plants (see [[likhu-cascade]] for capacity bases) and Madhya Bhotekoshi; NEA describes the Khimti-Barhabise-Lapsiphedi 400 kV project as built to evacuate them ([[nea-annual-report-fy2025-26]]) and the date of the New Khimti transformer capacity increase is not established: NEA FY 2025/26 shows about 300 MVA installed and the 100 to 200 MVA upgrade still in progress in July 2026 ([[likhu-1]]) |
-| Ageing plant | In service since 2000; no overhaul or rehabilitation record in the wiki. The sediment-handling design (stone trap, gravel trap, multi-chamber desanders) is praised as best practice in [[sediment-as-design-constraint]] |
+| Ageing plant | In service since 2000; no overhaul or rehabilitation record in the cited sources. The sediment-handling design (stone trap, gravel trap, multi-chamber desanders) is praised as best practice in [[sediment-as-design-constraint]] |
+
+<!-- generated:hazards:start -->
+
+### Hazard exposure
+
+| Date | Hazard | Impact | Confidence | Source |
+|---|---|---|---|---|
+| 2024-09-27 (BS 2081-06-11) | Flood | Listed among projects with partial or complete damage after the late-September 2024 rains (NEA spokesperson, via NewBusiness Age). | medium | [NewBusiness Age, 'Incessant rainfall causes damage to powerhouses and transmission lines of hydropower projects' (29 Sep 2024), citing NEA spokesperson Chandan Kumar Ghosh](https://newbusinessage.com/article/incessant-rainfall-causes-damage-to-powerhouses-and-transmission-lines-of-hydropower-projects) |
+
+_Sources: the 2026 flood impact register and the infrastructure hazard register._
+
+<!-- generated:hazards:end -->
 
 ## Significance
 
-Khimti-I is the origin point of Nepal's private hydropower sector. Later PPAs, including their take-or-pay clauses and penalty formulas, were written after its 1996 agreement and the political argument around it. Critics said the USD-denominated take-or-pay structure was too favourable to foreign developers; supporters said it was the only way to attract capital to a country with no IPP record. The plant's reported delivery over 25 years supports the second view on reliability. The wiki has no figure for total payments to HPL, so it cannot test the first view on cost to NEA.
+Khimti-I is the origin point of Nepal's private hydropower sector. Later PPAs, including their take-or-pay clauses and penalty formulas, were written after its 1996 agreement and the political argument around it. Critics said the USD-denominated take-or-pay structure was too favourable to foreign developers; supporters said it was the only way to attract capital to a country with no IPP record. The plant's reported delivery over 25 years supports the second view on reliability. No cited source gives a figure for total payments to HPL, so the first view on cost to NEA cannot be tested.
 
-The post-Khimti standard PPA removed USD denomination and the flat demand charge in favour of NPR rates with a wet/dry split and a short escalation window. Whether that over-corrected is an argument the wiki makes elsewhere ([[ppa-pricing]]); this plant is the contrast case. The plant is also the benchmark for sediment handling, with the multi-stage settling design described in [[sediment-as-design-constraint]].
+The post-Khimti standard PPA removed USD denomination and the flat demand charge in favour of NPR rates with a wet/dry split and a short escalation window. Whether that over-corrected is an argument taken up in [[ppa-pricing]]; this plant is the contrast case. The plant is also the benchmark for sediment handling, with the multi-stage settling design described in [[sediment-as-design-constraint]].
 
 ## Limitations & Controversies
 

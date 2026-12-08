@@ -15,11 +15,9 @@ Small demonstration-scale IPP solar plant developed by **Surya Power Company Pvt
 
 ## Summary
 
-**Bishnu Priya is a roughly 1 MWp operating IPP solar plant in Nawalparasi.** The page tracks it as an early Phase I proof-of-concept for Nepal's grid-tied commercial IPP solar programme.
+**Bishnu Priya is a roughly 1 MWp operating IPP solar plant in Nawalparasi.** It is an early Phase I proof-of-concept for Nepal's grid-tied commercial IPP solar programme.
 
 ## Specifications
-
-The table below is generated from `data/solar_project_specs.csv`.
 
 <!-- generated:specs:start -->
 
@@ -103,9 +101,9 @@ Bishnu Priya's <1 MWp scale limits its current significance operationally — it
 
 ## Limitations & Controversies
 
-**Capacity conflict.** The DoED solar registry (and so the generated table) lists 1 MW, NEA's FY 2025/26 appendix lists 960 kW (0.96 MW), and the earlier version of this page said about 0.96 MWp. The NEA figure and the old page agree; the registry value looks rounded. The page title keeps "~1 MWp". Neither source states whether its figure is AC or DC.
+**Capacity conflict.** The DoED solar registry (and so the generated table) lists 1 MW, NEA's FY 2025/26 appendix lists 960 kW (0.96 MW), so the registry value looks rounded against NEA's 0.96 MW (about 0.96 MWp). The name uses the rounded "~1 MWp". Neither source states whether its figure is AC or DC.
 
-The page is strongest on programme-timeline context and NEA inventory presence. Detailed plant-level performance, exact COD documentation, land records, PPA terms, and operational availability are not independently built out here.
+Public evidence is strongest on programme-timeline context and NEA inventory presence. Detailed plant-level performance, exact COD documentation, land records, PPA terms, and operational availability are not documented in the cited sources.
 
 ## Related
 

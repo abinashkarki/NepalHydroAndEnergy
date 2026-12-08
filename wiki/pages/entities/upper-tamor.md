@@ -93,7 +93,7 @@ _Sources: the 2026 flood impact register and the infrastructure hazard register.
 
 ## Limitations & Controversies
 
-The page frames Upper Tamor's scale, basin position, and financing challenge, but does not verify current construction progress, final COD, project cost, dry-season energy share, or transmission evacuation readiness.
+Public evidence covers Upper Tamor's scale, basin position, and financing challenge; no cited source verifies current construction progress, final COD, project cost, dry-season energy share, or transmission evacuation readiness.
 
 ## Related
 

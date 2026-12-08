@@ -2,7 +2,7 @@
 title: Storage and System Flexibility
 type: synthesis
 created: 2026-07-19
-updated: 2026-11-04
+updated: 2026-12-08
 reviewed: 2026-11-04
 review_due: 2027-02-04
 as_of: 2025-07-15
@@ -38,7 +38,7 @@ Other flexibility sources include peaking run-of-river operation, cross-border i
 | [[wb-water-sector-diagnostic]] | A national water-sector storage requirement of 29.86 km³, about 85 MCM of active dam storage, and JICA planning estimates of 1,993–3,154 MW of storage hydropower by 2032 | Water-sector requirement is not an electricity-only target; JICA figures are study outputs, not projects under construction |
 | [[national-water-plan-nepal]] | Historical runoff and transboundary water-planning context | A 2005 planning baseline, not current storage-operation evidence |
 
-Capacity, energy, stored volume and response speed are separate quantities. This wiki does not convert one into another without a source-backed duration, operating rule or state-of-charge series.
+Capacity, energy, stored volume and response speed are separate quantities. None converts into another without a source-backed duration, operating rule or state-of-charge series.
 
 ## Solar changes the daily problem
 
@@ -53,7 +53,7 @@ Solar can reduce dry-season daytime scarcity but increases the importance of eve
 - Plant-level dispatch, congestion and curtailment.
 - Reservoir or battery state of charge.
 
-Until those exist, this wiki does not infer a national flexibility margin from installed MW.
+Until those exist, a national flexibility margin cannot be inferred a national flexibility margin from installed MW.
 
 ## Related
 

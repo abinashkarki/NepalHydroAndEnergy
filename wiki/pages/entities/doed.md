@@ -2,7 +2,7 @@
 title: Department of Electricity Development (DoED)
 type: entity
 created: 2026-11-24
-updated: 2026-11-24
+updated: 2026-12-08
 sources: [nepal-energy-institution-websites-2026, doed-licensing-directive-2075, doed-solar-power-plants-table]
 tags: [institution, licensing, doed, government, data]
 generator: manual
@@ -38,7 +38,7 @@ Licensing rules such as the Q45 design-discharge requirement come from DoED's [[
 - Cancelled-licence lists, Investment Board project lists and the government project bank
 - A licence-performance dashboard and an online licence-application system
 
-The wiki's processed DoED hydropower registry (`data/processed/tables/doed_hydropower_registry.csv`) is built from these lists. It also feeds the promoter ranking in [[data-major-developers]].
+The processed DoED hydropower registry is built from these lists. It also feeds the promoter ranking in [[data-major-developers]].
 
 ## Limitations & Controversies
 

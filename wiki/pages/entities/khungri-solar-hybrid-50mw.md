@@ -17,7 +17,7 @@ page_quality: record
 
 ## Specifications
 
-The table below is generated from `data/solar_project_specs.csv`; it carries every field that was in the earlier hand-written table (capacity, district, substation, bidder, developer type, tariff, stage and location precision).
+The registry table below carries capacity, district, substation, bidder, developer type, tariff, procurement stage and location precision, as recorded in [[nea-solar-loi-2024]] and summarised in [[data-solar-fleet-inventory]].
 
 <!-- generated:specs:start -->
 

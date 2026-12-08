@@ -2,7 +2,7 @@
 title: Nepal's Contribution to the Ganges
 type: concept
 created: 2026-04-14
-updated: 2026-04-15
+updated: 2026-12-08
 sources: [wb-ganges-strategic-basin-assessment, national-water-plan-nepal, wb-water-sector-diagnostic]
 tags: [ganges, transboundary, hydrology, nepal, india, bangladesh, leverage]
 page_quality: brief
@@ -12,7 +12,7 @@ page_quality: brief
 
 ## Summary
 
-Nepal occupies about 13% of the Ganges basin area yet contributes roughly 40–45% of mean annual flow and 70–80% of dry-season flow. This hydrological asymmetry — small footprint, large leverage on timing — is the physical basis for Nepal's upstream role in South Asian water security.
+Nepal occupies 12–14% of the Ganges basin area yet contributes about 70% of the river's low flows (World Bank) and, by commonly cited estimates, roughly 40–45% of mean annual flow. This hydrological asymmetry — small footprint, large leverage on timing — is the physical basis for Nepal's upstream role in South Asian water security.
 
 ## Simple Explanation
 
@@ -24,7 +24,7 @@ Nepal is a small country in a huge river basin. But the rivers that start in Nep
 - **"High contribution means Nepal has unlimited bargaining power."** Contribution creates leverage, but leverage without institutional capacity and enforceable agreements does not translate into durable benefit.
 - **"The 40%/70% figures are exact and current."** They are historical estimates from the 2005 National Water Plan that predate recent climate shifts; the directional conclusion is robust but the exact percentages should be treated cautiously.
 
-Nepal occupies only about **13%** of the **Ganges basin area**, yet contributes roughly **40–45%** of **mean annual flow** and on the order of **70–80%** of **dry-season flow** measured at **Farakka**-style accounting points in strategic basin literature. This **hydrological asymmetry**—small footprint, large leverage on timing—is the physical basis for Nepal’s **upstream role** in South Asian water security.
+Nepal occupies only **12–14%** of the **Ganges basin area** (World Bank and FAO AQUASTAT figures), yet the World Bank's strategic basin assessment puts its contribution at about **70% of low flows**. The often-quoted **40–45%** share of **mean annual flow** is not stated in that assessment; a ratio derived from AQUASTAT (210.2 km³/yr from Nepal into India against 525.02 km³/yr from the Ganges basin into Bangladesh) gives about 40%, but the two figures are measured at different points ([[wb-ganges-strategic-basin-assessment]], [[fao-aquastat-gbm-basin-2011]], [[data-river-geography-facts]]). This **hydrological asymmetry**—small footprint, large leverage on timing—is the physical basis for Nepal’s **upstream role** in South Asian water security.
 
 ## Underused abundance
 

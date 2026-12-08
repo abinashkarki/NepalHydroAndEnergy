@@ -193,7 +193,7 @@ _Sources: the 2026 flood impact register and the infrastructure hazard register.
 
 ## Limitations & Controversies
 
-The page draws together developer, rating, PPA, and registry context, but public progress disclosures are limited; current construction percentage, revised COD, contractor status, and updated financing position remain unverified here.
+Public evidence covers developer, rating, PPA, and registry context; public progress disclosures are limited, and current construction percentage, revised COD, contractor status, and updated financing position are not documented in the cited sources.
 
 ## Related
 

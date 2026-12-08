@@ -2,7 +2,7 @@
 title: Demand and Electrification
 type: synthesis
 created: 2026-07-19
-updated: 2026-11-04
+updated: 2026-12-08
 reviewed: 2026-11-04
 review_due: 2027-02-04
 as_of: 2026-07-16
@@ -26,7 +26,7 @@ Per-capita electricity use reached **496 kWh** in FY 2025/26, from 465 kWh a yea
 
 Grid coverage measures network reach. Sales measure metered use. Reliable service measures continuity and quality. Productive electrification asks whether electricity displaces other fuels or enables economic activity. None is a substitute for the others.
 
-Electric cooking illustrates the distinction. The national **0.5% household baseline is from 2021**; a 2025 World Bank report corroborates only that the share remained below one percent, not a new exact annual value. This wiki does not present an unsourced demand-conversion scenario as observed demand. See [[wb-household-electric-cooking-nepal-2025]].
+Electric cooking illustrates the distinction. The national **0.5% household baseline is from 2021**; a 2025 World Bank report corroborates only that the share remained below one percent, not a new exact annual value. Nothing here presents an unsourced demand-conversion scenario as observed demand. See [[wb-household-electric-cooking-nepal-2025]].
 
 ## Electricity within the wider energy system
 

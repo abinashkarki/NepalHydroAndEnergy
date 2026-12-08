@@ -89,7 +89,7 @@ The specifications are the JICA/NEA 2014 salient features for the 199.8 MW desig
 
 ### Cost estimates
 
-One estimate exists: **USD 637.3 million** at 2014 prices for 199.8 MW (about USD 3.19 million per MW), with a unit generation cost of 10.3 US cents per kWh, an EIRR of 12.3% and an FIRR of 16.8% ([[jica-storage-master-plan-vol2]]; `data/project_cost_revisions.csv`). There is no estimate for the 156 MW scheme, so the cost cannot be tracked across the redesign.
+One estimate exists: **USD 637.3 million** at 2014 prices for 199.8 MW (about USD 3.19 million per MW), with a unit generation cost of 10.3 US cents per kWh, an EIRR of 12.3% and an FIRR of 16.8% ([[jica-storage-master-plan-vol2]]). There is no estimate for the 156 MW scheme, so the cost cannot be tracked across the redesign.
 
 ## Blockers & Risks
 
@@ -126,7 +126,7 @@ Madi sits in the middle on volume and near the top on dry share. A 280.8 m gross
 - **Old design basis.** The 2014 figures rest on a 2002 study and do not describe the 156 MW scheme.
 - **Cancelled-licence dates are not published,** so the length of the earlier licence cannot be checked.
 - **Target conflict.** MoEWRI's 2028 COD target and its 2026-2030 ladder window conflict with the licence status.
-- **Map marker.** The marker is a river anchor, not a dam axis or reservoir boundary.
+- **Map location.** The mapped point is a river anchor, not a dam axis or reservoir boundary.
 
 ## Related
 

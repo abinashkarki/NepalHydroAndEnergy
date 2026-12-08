@@ -2,7 +2,7 @@
 title: Nepal's Hydropower System
 type: synthesis
 created: 2026-07-19
-updated: 2026-11-04
+updated: 2026-12-08
 reviewed: 2026-11-04
 review_due: 2027-02-04
 as_of: 2026-07-16
@@ -29,7 +29,7 @@ Four different questions are often collapsed into a single MW figure:
 3. **Firm capacity:** what planners can depend on during a defined scarcity period.
 4. **Project potential:** a screened or unscreened resource estimate, not built infrastructure.
 
-The wiki therefore links project MW to status evidence and treats [[firm-power]] and [[claim-mw-not-equal-value]] as separate concepts.
+Project MW is therefore linked to status evidence, while [[firm-power]] and [[claim-mw-not-equal-value]] are treated as separate concepts.
 
 ## The river calendar
 

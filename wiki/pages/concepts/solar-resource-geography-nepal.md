@@ -2,7 +2,7 @@
 title: Solar Resource Geography of Nepal
 type: concept
 created: 2026-04-23
-updated: 2026-05-12
+updated: 2026-12-08
 sources: [wb-esmap-solar-resource-assessment, global-solar-atlas-nepal, aepc-renewable-framework]
 tags: [solar, GHI, DNI, resource, geography, terai, himalaya, mustang, elevation]
 page_quality: analysis
@@ -18,7 +18,7 @@ Three sentences to lead with, because they invert most people's priors:
 2. **Nepal is in the global top quartile for solar resource, not the middle.** Country-weighted Global Horizontal Irradiance (GHI) is **~4.7–5.0 kWh/m²/day**, comparable to northern India and southern Spain. The trans-Himalayan rain-shadow districts (Mustang, Dolpa, Humla, upper Manang) reach **6.0–6.5 kWh/m²/day** — among the best GHI anywhere on Earth outside the Atacama and Tibetan Plateau.
 3. **The resource variation across Nepal is driven by altitude, aspect, and monsoon cloud cover — not latitude.** Kathmandu Valley is the *worst* solar region in the country, because of a combination of monsoon cloud cover, mid-hill fog, aerosol pollution, and topographic shading. Terai is middling. Mustang is world-class.
 
-This page maps that variation and draws the siting consequences.
+The sections below map that variation and draw the siting consequences.
 
 ## Simple Explanation
 

@@ -3,7 +3,7 @@ title: Uttarganga Storage Hydropower Project
 type: entity
 created: 2026-04-20
 updated: 2026-12-08
-sources: [nea-transmission-annual-book-2077, moewri-ipsdp-exec-summary-2025]
+sources: [nea-transmission-annual-book-2077, moewri-ipsdp-exec-summary-2025, doed-hydropower-registry]
 tags: [project, top-capacity, survey, baglung]
 generator: manual
 page_quality: brief
@@ -13,7 +13,7 @@ page_quality: brief
 
 ## Summary
 
-**Uttarganga is an 828 MW survey-stage storage hydropower project in Baglung district promoted by the Nepal Electricity Authority (NEA), and one of the largest proposed reservoir projects in Nepal.**
+**Uttarganga is an 828 MW survey-stage storage hydropower project on the Uttar Ganga in Baglung district, Gandaki Pradesh, promoted by the Nepal Electricity Authority (NEA), and one of the largest proposed reservoir projects in Nepal.** The DoED registry records a generation-licence application ([[doed-hydropower-registry]]). The IPSDP milestone ladder groups Uttarganga STO in the 2031-2035 project window ([[moewri-ipsdp-exec-summary-2025]]), and NEA's annual book carries official visuals of the project site and proposed reservoir area ([[nea-transmission-annual-book-2077]]). No physical construction is documented in the cited sources.
 
 <!-- generated:specs:start -->
 
@@ -31,33 +31,19 @@ page_quality: brief
 
 <!-- generated:specs:end -->
 
+## Performance / Timeline
+
+Uttarganga is at survey / study stage. The IPSDP milestone ladder places Uttarganga STO in the 2031-2035 project window, a planning-window anchor rather than a construction schedule ([[moewri-ipsdp-exec-summary-2025]], [[data-ipsdp-milestone-ladder-2022-2040]]).
+
 ## Significance
 
-Uttarganga matters because it combines two properties that rarely overlap in Nepal's project stack: very large capacity and storage. Most top-10 capacity markers are survey-stage run-of-river or peaking run-of-river concepts. Uttarganga is a direct part of the [[storage-deficit]] question.
+Uttarganga matters because it combines two properties that rarely overlap in Nepal's project stack: very large capacity and storage. Most top-10 capacity projects are survey-stage run-of-river or peaking run-of-river concepts. Uttarganga is a direct part of the [[storage-deficit]] question.
 
-Its location in Gandaki Province also makes it a counterweight to the Karnali-heavy top-10 list. If it advanced, it would strengthen the western-central storage portfolio rather than adding another remote Karnali mainstem marker.
-
-## Status And Timing
-
-The current map layer treats Uttarganga as survey / study stage. NEA annual-book material provides official visual references for the project site and proposed reservoir area, but the wiki evidence set does not confirm physical construction.
-
-The IPSDP milestone ladder groups **Uttarganga STO** in the **2031-2035** project window. That is the best planning-window anchor currently in the wiki.
-
-## Map Interpretation
-
-The marker is a river-aligned project reference derived from the registry point. Use it for strategic comparison, not for final dam-axis or reservoir-boundary analysis.
+Its location in Gandaki Province also makes it a counterweight to the Karnali-heavy top-10 list. If it advanced, it would strengthen the western-central storage portfolio rather than adding another remote Karnali mainstem project.
 
 ## Limitations & Controversies
 
-The page documents Uttarganga as a storage candidate with official visual references, but does not establish final dam design, reservoir boundary, resettlement footprint, financing, tariff structure, construction start, or current environmental-approval status.
-
-## Registry note
-
-- Naxa / DoED-linked public hydropower project dataset
-
-## Public Visual Availability
-
-The official annual-book record described in [[nea-transmission-annual-book-2077]] includes project-site and proposed-reservoir visuals. Those project-specific visual assets are not bundled with this public wiki release, so this page does not reproduce them.
+Final dam design, reservoir boundary, resettlement footprint, financing, tariff structure, construction start, and environmental-approval status are not established in the cited sources. NEA's annual book includes project-site and proposed-reservoir visuals ([[nea-transmission-annual-book-2077]]); these project-specific images are not reproduced here.
 
 ## Related
 
@@ -68,6 +54,7 @@ The official annual-book record described in [[nea-transmission-annual-book-2077
 
 ## Sources
 
+- [[doed-hydropower-registry]]
 - [[nea-transmission-annual-book-2077]]
 - [[moewri-ipsdp-exec-summary-2025]]
 

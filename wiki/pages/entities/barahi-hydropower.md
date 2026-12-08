@@ -21,7 +21,7 @@ maturity: working-page
 
 This slug is retained because legacy research identified Barahi Hydropower as a possible project-level case concerning availability-declaration deductions. The current source set does not contain the underlying audited financial statement, the applicable PPA, an ERC decision or a court record.
 
-The page must not be cited as an audited demonstration of the [[nea-triple-authority]] conflict.
+Barahi cannot be cited as an audited demonstration of the [[nea-triple-authority]] conflict.
 
 <!-- generated:owner:start -->
 
@@ -55,7 +55,7 @@ Until those records are available, no amount, legal conclusion or institutional 
 
 ## Limitations & Controversies
 
-The absence of a primary record in this corpus does not establish that the reported dispute did not occur. It means the wiki cannot presently identify the exact entity, reproduce the accounting treatment, test the contractual interpretation or report an outcome. If the underlying company and filing cannot be located, this page should remain a research lead rather than a project dossier.
+The absence of a primary record in this corpus does not establish that the reported dispute did not occur. It means the cited sources do not identify the exact entity, reproduce the accounting treatment, test the contractual interpretation or report an outcome. If the underlying company and filing cannot be located, this remains a research lead rather than a project dossier.
 
 ## Related
 

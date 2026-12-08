@@ -2,7 +2,7 @@
 title: IPO Hydropower Bailout
 type: concept
 created: 2026-05-02
-updated: 2026-07-13
+updated: 2026-12-08
 sources: [sebon-hydropower-offering-records, chilime-annual-report-fy2078-79]
 tags: [IPO, rights-shares, NEPSE, SEBON, retail-investors, debt, bailout, capital-markets]
 page_quality: brief
@@ -12,9 +12,9 @@ page_quality: brief
 
 ## Summary
 
-How Initial Public Offerings (IPOs) and rights share issuances can shift hydropower-project financing risk onto retail investors — and what the public record can, and cannot, demonstrate about that pattern in Nepal.
+In Nepal, Initial Public Offerings (IPOs) and rights share issuances can shift hydropower-project financing risk onto retail investors, but the public record can demonstrate only part of that pattern.
 
-**This page is under research.** The current evidence establishes a set of official offering records, not a verified sector-wide "bailout" inventory. SEBON's scans and Nepali-language PDFs make extraction laborious, but they are a research task rather than a basis for treating the evidence as unavailable.
+**The question is under research.** The current evidence establishes a set of official offering records, not a verified sector-wide "bailout" inventory. SEBON's scans and Nepali-language PDFs make extraction laborious, but they are a research task rather than a basis for treating the evidence as unavailable.
 
 ## Simple Explanation
 
@@ -32,7 +32,7 @@ SEBON has official records for a partial cohort of hydropower IPOs and rights-sh
 | Terhathum Power | Approved prospectus and issuer Q3 FY 2082/83 statement | Issuer says the 1:1 issue completed and proceeds repaid long-term bank debt; paid-up capital doubled to NPR 800 million and long-term borrowings fell by NPR 540.032 million | The statement is unaudited; the debt reduction exceeds the offer amount and cannot all be attributed to rights cash |
 | Rasuwagadhi | Local-offering record | A SEBON prospectus record exists | A comparable IPO amount, a rights issue, and a use-of-proceeds finding |
 
-The earlier five-row inventory has been retired. It referred to six companies while listing five, did not provide row-level primary documents, and treated pipeline values as completed-rights-issue amounts in several cases. [[sebon-hydropower-offering-records]] preserves the official regulatory trail now available in the wiki. Ankhu Khola is now the first issuer in this cohort with a primary prospectus-level proceeds allocation: one-third of the planned NPR 1.20 billion was earmarked for partial bank-loan repayment and two-thirds for investment in a second project. That is evidence of a mixed expansion-and-balance-sheet transaction, not proof that the whole issue was a debt bailout.
+A five-row inventory of hydropower bailout cases circulated earlier but cannot be relied on: it referred to six companies while listing five, gave no row-level primary documents, and treated pipeline values as completed-rights-issue amounts in several cases. [[sebon-hydropower-offering-records]] preserves the official regulatory trail now available. Ankhu Khola is now the first issuer in this cohort with a primary prospectus-level proceeds allocation: one-third of the planned NPR 1.20 billion was earmarked for partial bank-loan repayment and two-thirds for investment in a second project. That is evidence of a mixed expansion-and-balance-sheet transaction, not proof that the whole issue was a debt bailout.
 
 Claims about NEPSE suspensions, insider trading, promoter sales or debt-repayment outcomes are not retained here until an official NEPSE notice, issuer filing or audited statement is linked.
 
@@ -77,7 +77,7 @@ The remaining bounded gaps are:
 statement; trace Ankhu Khola-2 investment through the issuer's investment
 notes; capture audited FY 2082/83 statements for People's Power and
 Terhathum; then expand beyond this selected cohort using a declared
-sampling rule. Only after that audit can the page quantify a
+sampling rule. Only after that audit can the pattern be quantified a
 debt-retirement or "bailout" pattern.
 
 ## Common Misunderstandings

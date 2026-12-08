@@ -2,7 +2,7 @@
 title: Alternative Energy Promotion Centre (AEPC)
 type: entity
 created: 2026-04-23
-updated: 2026-05-13
+updated: 2026-12-08
 sources: [aepc-renewable-framework, eib-rural-solar-phase2]
 tags: [aepc, institution, renewable, solar, SHS, mini-grid, off-grid]
 generator: manual
@@ -60,7 +60,7 @@ Three reasons AEPC is usually missed in Nepal energy analysis:
 
 ## The AEPC strategic expansion thesis
 
-The wiki argues that AEPC, not NEA, is the natural home for three emerging solar programmes:
+AEPC, not NEA, is the natural home for three emerging solar programmes:
 
 ### 1. Agrivoltaic programme administration
 

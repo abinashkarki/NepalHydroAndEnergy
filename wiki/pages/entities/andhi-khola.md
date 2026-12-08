@@ -26,7 +26,7 @@ images:
 
 # Andhi Khola
 
-This page tracks the **180 MW Andhi Khola storage candidate** from the JICA/MP2014 screening set, not the separate **9.4 MW operating plant** on the same river (Butwal Power Company, Syangja). The shared river name had been collapsing two different project objects into one page; this version keeps them distinct.
+The **180 MW Andhi Khola storage candidate** from the JICA/MP2014 screening set is distinct from the separate **9.4 MW operating plant** on the same river (Butwal Power Company, Syangja); the shared river name must not merge the two.
 
 ## Summary
 
@@ -45,7 +45,7 @@ NEA is the developer. The DoED registry (snapshot 2026-07-02) shows generation-l
 | 2020-07-01 | NEA generation-licence application 9000 lodged | [[doed-hydropower-registry]] |
 | 2024 | MoEWRI priority list: Adhikhola Storage HEP, 180 MW, COD target 2038 | [[moewri-ipsdp-exec-summary-2025]] |
 
-The slip from the 2029/30 base-case date to the 2038 priority-list target is 8 years (derived in `data/project_milestones.csv`; the match to the priority list is by name and capacity). The page cannot say what, if anything, NEA decided between 2020 and 2026: the application is the last recorded regulatory step.
+The slip from the 2029/30 base-case date to the 2038 priority-list target is 8 years (derived from the milestone dates above; the match to the priority list is by name and capacity). The cited sources do not say what, if anything, NEA decided between 2020 and 2026: the application is the last recorded regulatory step.
 
 ## Specifications
 
@@ -72,7 +72,7 @@ The figures are the JICA/NEA 2014 salient features (Table 10.2.1.1-3): dam heigh
 
 ### Cost estimates
 
-One estimate exists: **USD 665.8 million** at 2014 prices for 180 MW (about USD 3.70 million per MW), with a unit generation cost of 10.3 US cents per kWh, an EIRR of 13.0% and an FIRR of 19.1% ([[jica-storage-master-plan-vol2]]; `data/project_cost_revisions.csv`). NEA's FY 2022/23 to FY 2025/26 reports give no cost update, even though a feasibility update by NEA was in progress in 2018. The cost series has one point.
+One estimate exists: **USD 665.8 million** at 2014 prices for 180 MW (about USD 3.70 million per MW), with a unit generation cost of 10.3 US cents per kWh, an EIRR of 13.0% and an FIRR of 19.1% ([[jica-storage-master-plan-vol2]]). NEA's FY 2022/23 to FY 2025/26 reports give no cost update, even though a feasibility update by NEA was in progress in 2018. The cost series has one point.
 
 ## Blockers & Risks
 

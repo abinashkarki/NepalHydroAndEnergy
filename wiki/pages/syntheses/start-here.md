@@ -2,6 +2,7 @@
 title: Nepal Energy Wiki
 category: syntheses
 type: synthesis
+page_role: meta
 created: 2026-04-14
 updated: 2026-11-25
 reviewed: 2026-11-25

@@ -59,6 +59,21 @@ page_quality: record
 
 <!-- generated:owner:end -->
 
+<!-- generated:hazards:start -->
+
+## Blockers & Risks
+
+### Hazard exposure
+
+| Date | Hazard | Impact | Confidence | Source |
+|---|---|---|---|---|
+| 2024-07-06 (BS 2081-03-22) | Flood | Listed among plants completely shut down in the early-July 2024 flooding. | medium | [Spotlight Nepal, 'Power Plants With 640 MW Generation Capacity Completely Shut Down Due To Flooding' (6 Jul 2024)](https://www.spotlightnepal.com/2024/07/06/power-plants-640-mw-generation-capacity-completely-shut-down-due-flooding/) |
+| 2015-04-25 (BS 2072-01-12) | Earthquake | PDNA lists Lower Modi (20 MW, under construction) among IPP projects 'reported to be severely damaged'. | medium | [Government of Nepal / National Planning Commission, Nepal Earthquake 2015 PDNA, Vol. B Sector Reports, Energy chapter, 'Hydropower Plants under construction' paragraph (printed p. 219)](https://documents1.worldbank.org/curated/en/546211467998818313/pdf/97501-WP-PUBLIC-Box391481B-nepal-post-disaster-needs-assessment-report-PUBLIC.pdf) |
+
+_Sources: the 2026 flood impact register and the infrastructure hazard register._
+
+<!-- generated:hazards:end -->
+
 ## Notes
 
 > [!note] This is a registry-backed project record. Capacity, location,

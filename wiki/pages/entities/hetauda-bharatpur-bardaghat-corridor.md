@@ -3,8 +3,8 @@ title: Hetauda–Bharatpur–Bardaghat 220 kV Corridor
 type: entity
 category: transmission-corridor
 created: 2026-04-20
-updated: 2026-05-11
-sources: [nepal-transmission-landscape-2025, nea-annual-report-fy2024-25, nea-transmission-annual-book-2077]
+updated: 2026-12-08
+sources: [nepal-transmission-landscape-2025, nea-annual-report-fy2024-25, nea-annual-report-fy2025-26, nea-transmission-annual-book-2077, world-bank-bharatpur-bardaghat-drs-2023, rpgcl-nepal-transmission-network-map-2021]
 tags: [transmission, 220kv, east-west, central-nepal]
 generator: manual
 page_quality: record
@@ -14,52 +14,34 @@ page_quality: record
 
 ## Summary
 
-The 220 kV east–west spine across central Nepal, running through the
-**Hetauda → Bharatpur → Bardaghat** load corridor. This is the line
-that carried Nepal's grid before the 400 kV era — and still carries
-the majority of Terai distribution load.
+**The Hetauda–Bharatpur–Bardaghat corridor is an NEA-owned double-circuit transmission line, built for 220 kV, that runs east to west across central Nepal from Hetauda (Makwanpur) through Bharatpur (Chitwan) to Bardaghat (Nawalparasi), in two sections of about 73 km and 74 km.** The project began in 2008 with World Bank financing; the Bank withdrew in 2021 and the Government of Nepal and NEA completed it. The Hetauda–Bharatpur section was charged at 132 kV on 10 July 2023, and Bharatpur–Bardaghat was completed in August 2023 and likewise charged at 132 kV, because the 220 kV substations were unfinished (Kathmandu Post, 11 July and 17 August 2023). A right-of-way dispute at Dumkibas was settled in 2023 through the World Bank's dispute resolution process ([[world-bank-bharatpur-bardaghat-drs-2023]]).
+
+NEA's FY 2025/26 inventory lists both sections as existing double-circuit lines: New Bharatpur–New Hetauda at 143.4 circuit-km (71.7 route-km) and Bharatpur–Bardaghat at 148 circuit-km (74 route-km), together 145.7 route-km ([[nea-annual-report-fy2025-26]], Appendix 8, PDF p.209). The inventory does not say whether the lines now run at 220 kV. The 21 km New Butwal–Bardaghat 220 kV line, which the Bharatpur–Bardaghat section was waiting on, was commissioned on 12 December 2024 ([[nea-annual-report-fy2024-25]], PDF p.69).
 
 ## Key Facts
 
 | Parameter | Value |
 |-----------|-------|
-| Voltage | 220 kV (double circuit) |
-| Status | Operational |
-| Length basis | 146.5 route-km / 293.0 circuit-km |
+| Design voltage | 220 kV (double circuit) |
+| Status | Operating; charged at 132 kV in July/August 2023; 220 kV operation not confirmed |
+| Length | 145.7 route-km / 291.4 circuit-km (NEA FY 2025/26); about 147 km in 2023 press reports (73 + 74 km) |
 | Owner | [[nea]] |
 | Terminals | Hetauda (Makwanpur) · Bharatpur (Chitwan) · Bardaghat (Nawalparasi) |
-| Corridor ID | `hetauda_bharatpur_bardaghat_220` |
-
-## Map Interpretation
-
-The connected transmission layer now represents this corridor as two source-controlled features: Hetauda-New Bharatpur and New Bharatpur-Bardaghat. This replaced the older over-selected RPGCL extraction, which mixed adjacent 220 kV fragments into the HBB corridor.
-
-Current validation result: 2 features, 0 inferred connectors, 0 remaining endpoint gaps, and 143.365 km traced length against a 146.5 route-km basis.
-
-Public decision: **default-visible, caveated**.
+| History | Begun 2008 with World Bank support; Bank withdrew 2021; completed by GoN/NEA |
 
 ## Significance
 
-- **Load-centre spine.** Serves the Bharatpur–Hetauda–Butwal urban belt,
-  Nepal's second-largest consumption cluster after the Kathmandu Valley.
-- **Redundancy for 400 kV.** During HDDI outages this corridor provides
-  a lower-voltage fallback for east–west flow, at reduced capacity.
-- **Tie-in for western generation.** Connects Marsyangdi-basin and
-  Kali Gandaki-basin output to the central grid before the
-  [[mca-central-400]] fully commissions.
+- **Central east–west spine.** It joins the Hetauda, Bharatpur and Bardaghat nodes of the central grid.
+- **Meets the 400 kV backbone at New Hetauda.** The 400 kV [[hetauda-dhalkebar-inaruwa-backbone]] starts at New Hetauda, where this corridor ends in the east.
+- **Link to western generation.** The New Butwal–Bardaghat 220 kV line connects it to [[dana-kushma-butwal-corridor]] and, in future, to [[mca-central-400]].
 
-## Limitations & Controversies
+## Route Confidence & Limitations
 
-- **Legacy capacity.** 220 kV thermal limits constrain the amount of
-  surplus generation the corridor can absorb; during monsoon peak,
-  IPPs in the west are partly curtailed despite availability.
-- **Substation bottlenecks.** Bharatpur's bus configuration has been
-  flagged as a weak link in NEA's 2024 reliability review.
-- **Geometry precision remains caveated.** The public route is now coherent
-  and source-bounded, but the Bharatpur-Bardaghat portion is still a
-  corridor-level SIA trace rather than a tower-by-tower alignment.
+Route confidence differs by section. For Hetauda–New Bharatpur, the mapped line follows the vector route drawn on RPGCL's November 2021 network map ([[rpgcl-nepal-transmission-network-map-2021]]): endpoints are exact and the path approximate. The 69.56 km traced is 2.1% below NEA's 71.7 route-km. For New Bharatpur–Bardaghat, the drawn line is a 6-vertex polyline through named municipalities, 73.8 km against NEA's 74 km. It cites an NEA social impact assessment that is no longer retrievable, so only the endpoints and general direction can be relied on. Neither section has a published tower-by-tower alignment.
 
-## See also
+Length figures differ by source: 145.7 route-km in NEA's FY 2025/26 inventory (half of 291.4 circuit-km, derived), about 147 km in press reports. Substation capacity, bus configuration and any outage record for the corridor are not in the cited sources.
+
+## Related
 
 - [[mca-central-400]] — the 400 kV reinforcement
 - [[dana-kushma-butwal-corridor]] — the 220 kV it links with in the west

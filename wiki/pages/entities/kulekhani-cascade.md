@@ -145,7 +145,7 @@ Other plants owned by this company:
 
 Kulekhani was built with World Bank financing in the late 1970s as part of Nepal's first generation of utility-scale hydropower. At the time, Nepal had fewer than 100 MW of installed capacity, nearly all run-of-river. The choice to build a storage reservoir 50 km from Kathmandu — rather than another RoR plant on a larger river — reflected a specific calculation: the capital city needed reliable dry-season power, and proximity to load mattered more than scale.
 
-The project was completed on time and on budget, and has operated continuously for over 40 years. But the model was never replicated. Every subsequent NEA project — [[kali-gandaki-a]] (144 MW, 2002), [[upper-tamakoshi]] (456 MW, 2021) — chose the RoR engineering model. The reasons are instructive: storage dams require larger upfront capital, longer construction timelines, resettlement programs, and environmental approvals that RoR diversion schemes avoid. In a system where NEA's capital budget was always constrained and political cycles are short, the RoR model won every time after Kulekhani.
+The project was completed on time and on budget, and has operated for over 40 years, with a documented halt after the 1993 Kulekhani floods (see Hazard exposure). But the model was never replicated. Every subsequent NEA project — [[kali-gandaki-a]] (144 MW, 2002), [[upper-tamakoshi]] (456 MW, 2021) — chose the RoR engineering model. The reasons are instructive: storage dams require larger upfront capital, longer construction timelines, resettlement programs, and environmental approvals that RoR diversion schemes avoid. In a system where NEA's capital budget was always constrained and political cycles are short, the RoR model won every time after Kulekhani.
 
 The result: 106 MW of storage in 1982, 106 MW of storage in 2026. Four decades of hydropower expansion added ~3,300 MW of RoR capacity with zero additional reservoir storage. Kulekhani is not simply an exception to Nepal's RoR-heavy pattern; it is the exception that **became** the rule, a data point that could have become the first of many and instead became the only one.
 
@@ -153,7 +153,7 @@ The result: 106 MW of storage in 1982, 106 MW of storage in 2026. Four decades o
 
 The [[storage-deficit]] page describes the arithmetic: Nepal's ~3,400+ MW of installed hydro is over 95% run-of-river, generating ~70–80% of annual energy in the four monsoon months. Kulekhani — 106 MW, ~3% of installed capacity — is the only plant that can time-shift water across seasons.
 
-This ratio (106:3,400) is the number behind every argument in this wiki about [[seasonal-mismatch]] and [[firm-power]]. It means that in the driest months (February–April), when national demand peaks and river flows bottom, the entire storage-dependent portion of the grid is 106 MW. Everything else depends on whatever the rivers are carrying that day.
+This ratio (106:3,400) is the number behind every argument about [[seasonal-mismatch]] and [[firm-power]]. It means that in the driest months (February–April), when national demand peaks and river flows bottom, the entire storage-dependent portion of the grid is 106 MW. Everything else depends on whatever the rivers are carrying that day.
 
 The pipeline projects that would change this ratio — [[tanahu-hydropower]] (140 MW), [[dudhkoshi-storage]] (635 MW), [[budhigandaki]] (1,200 MW) — would bring the storage-to-RoR ratio from 1:32 to roughly 1:3 if all are completed. But Kulekhani has been carrying this burden alone since 1982.
 
@@ -163,11 +163,25 @@ As Nepal's oldest operating reservoir, Kulekhani is also the best data point for
 
 If this assumption holds, Kulekhani I's active storage has declined from ~85 MCM at commissioning to approximately 50–60 MCM today — a loss of roughly one-third of its original regulation capacity. This is not a crisis (the reservoir still functions), but it is a warning for every planned storage project with a 50–100 year design life: Himalayan sediment loads make "dead storage" a dynamic quantity, not a design-time constant.
 
+<!-- generated:hazards:start -->
+
+## Blockers & Risks
+
+### Hazard exposure
+
+| Date | Hazard | Impact | Confidence | Source |
+|---|---|---|---|---|
+| 1993 | Flood | Flooding in 1993 (up to 80 mm per hour, 540 mm in 24 hours) blocked the access road and isolated the site; the penstock line, head pond and power-station generator were seriously damaged and power generation had to be halted. Access road restored in one month; it took 104 working days to restart generation. Annual generation fell to 112.3 GWh in 1993 against 160.2 GWh in 1994 and 189.6 GWh in the 1995 completion year. | high | [JBIC / JICA, Ex-post evaluation: Nepal, Kulekhani Disaster Prevention Project (Mar 2002; field survey Aug 2001), sections 2.2.1-2.2.2 and Table 1 (NEA data)](https://www.jica.go.jp/english/our_work/evaluation/oda_loan/post/2002/pdf/113_full.pdf) |
+
+_Sources: the 2026 flood impact register and the infrastructure hazard register._
+
+<!-- generated:hazards:end -->
+
 ## Significance
 
 Kulekhani is the outlier in Nepal's generation fleet. It is the only facility in Nepal that can shift water from wet to dry season for power generation. Everything else is [[run-of-river-hydropower]]. The fact that 106 MW of storage represents Nepal's entire reservoir base — against 3,400+ MW of total hydro — encapsulates the [[storage-deficit]].
 
-Kulekhani is also evidence that storage can operate in Nepal. A 40-year operating history with World Bank financing, on-time construction, and continuous dry-season service shows that the model has a domestic precedent. The question is not whether Nepal has built storage — it already did. The question is why it stopped.
+Kulekhani is also evidence that storage can operate in Nepal. A 40-year operating history with World Bank financing, on-time construction, and decades of dry-season service shows that the model has a domestic precedent. The question is not whether Nepal has built storage — it already did. The question is why it stopped.
 
 ## Limitations & Controversies
 

@@ -12,7 +12,7 @@ page_quality: brief
 
 # Sanjen
 
-> [!note] **Status update (24 Nov 2026):** the DoED operating-plants register (snapshot 2 July 2026) lists this plant as operating (record no. 55, commercial operation 2081-09-01 BS, about AD 2024). Wording on this page that described the project as under construction has been updated. Source: [[doed-hydropower-registry]].
+> [!note] **Status update (24 Nov 2026):** the DoED operating-plants register (snapshot 2 July 2026) lists this plant as operating (record no. 55, commercial operation 2081-09-01 BS, about AD 2024). Source: [[doed-hydropower-registry]].
 
 ## Summary
 
@@ -97,7 +97,7 @@ _Sources: the 2026 flood impact register and the infrastructure hazard register.
 
 ## Limitations & Controversies
 
-The page describes Sanjen from subsidiary, PPA, and registry context, but does not independently confirm latest COD, current physical progress, cost escalation, or realized operating performance.
+Public evidence describes Sanjen from subsidiary, PPA, and registry context; no cited source confirms latest COD, current physical progress, cost escalation, or realized operating performance.
 
 ## Related
 

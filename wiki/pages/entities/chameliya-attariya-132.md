@@ -3,8 +3,8 @@ title: Chameliya-Syaule-Attariya 132 kV Line
 type: entity
 category: transmission-corridor
 created: 2026-04-25
-updated: 2026-05-13
-sources: [nepal-transmission-landscape-2025, nea-annual-report-fy2024-25]
+updated: 2026-12-08
+sources: [nepal-transmission-landscape-2025, nea-annual-report-fy2024-25, nea-annual-report-fy2025-26, nea-transmission-annual-book-2077, rpgcl-nepal-transmission-network-map-2021]
 tags: [transmission, 132kv, sudurpaschim, chameliya]
 generator: manual
 page_quality: record
@@ -12,34 +12,31 @@ page_quality: record
 
 # Chameliya-Syaule-Attariya 132 kV Line
 
-The operational far-west north-south 132 kV line connecting the Chameliya hydropower area through Syaule into the Attariya grid node.
-
 ## Summary
 
-**The Chameliya-Syaule-Attariya 132 kV line is an operational far-west transmission corridor connecting the Chameliya hydropower area to Attariya.** The page tracks its status, route-length basis, and role as a domestic evacuation branch rather than a cross-border interconnection.
+**The Chameliya-Syaule-Attariya line is an operating 131 route-km, double-circuit 132 kV transmission line owned by NEA that carries power from the Chameliya hydropower area through Syaule to the Attariya grid node in far-western Nepal.** NEA's FY 2025/26 report says it evacuates 172 MW from nine plants ([[nea-annual-report-fy2025-26]], PDF p.50). The line was built on double-circuit towers; the second circuit was a Government of Nepal-funded addition (estimated US$4.5 million, initiated in FY 2074/75) that [[nea-transmission-annual-book-2077]] (PDF p.54) records as 124.5 km strung by July 2020. Spotlight Nepal reported the second circuit energised in July 2023. NEA's FY 2024/25 and FY 2025/26 line inventories list the line as double-circuit, 262 circuit-km ([[nea-annual-report-fy2024-25]], [[nea-annual-report-fy2025-26]] Appendix 8, PDF p.207).
+
+It is a domestic evacuation branch into the far-west hydropower zone, not a cross-border link and not a continuation of the Butwal-Kohalpur-Lamki-Attariya-Mahendranagar chain described at [[western-132-backbone]].
 
 ## Key Facts
 
 | Parameter | Value |
 |-----------|-------|
 | Voltage | 132 kV |
-| Status | Operational |
-| Length basis | 131.0 route-km / 262.0 circuit-km |
-| Source geometry | RPGCL 2021 official geospatial vector map |
-| Status/length basis | NEA FY 2024/25 existing high-voltage line inventory |
-| Corridor ID | `chameliya_attariya_132` |
+| Status | Operating |
+| Circuits | Double circuit (second circuit energised July 2023, per Spotlight Nepal) |
+| Length | 131 route-km / 262 circuit-km |
+| Owner | [[nea]] |
+| Second-circuit funding | Government of Nepal, estimated US$4.5 million |
+| Evacuated capacity | 172 MW from nine plants (NEA FY 2025/26, PDF p.50) |
 
-## Map Interpretation
+## Route Confidence & Limitations
 
-This is modeled separately from the west-east Terai 132 kV backbone because it is a branch into the far-west hydropower zone, not a continuation of the Butwal-Kohalpur-Lamki-Attariya-Mahendranagar chain.
+Public sources fix the endpoints well and the path approximately. The mapped line follows the vector route drawn for this line on the Nepal Power Transmission Network Map published by RPGCL in November 2021 ([[rpgcl-nepal-transmission-network-map-2021]]). That map is a cartographic schematic, so it gives no tower positions or surveyed angle points. The 129.65 km traced from it is 1.0% below NEA's 131 route-km, which is as close as the public sources allow. The map is dated before the second circuit was energised, so it shows the route but not the circuit count. No environmental or alignment study for the line was located.
 
-Current validation result: 1 feature, 0 inferred connectors, 0 remaining endpoint gaps, and 129.506 km traced length against a 131.0 route-km basis. Public decision: default-visible, caveated.
+The older FY 2019/20 NEA book lists the line as a single 131 km circuit, before the second circuit was added. This is domestic 132 kV evacuation and should not be confused with the planned [[chameliya-jauljibi-interconnection]], which is a separate future cross-border link.
 
-## Limitations & Controversies
-
-This is domestic 132 kV evacuation context. It should not be confused with the planned [[chameliya-jauljibi-interconnection]], which is a separate future cross-border link.
-
-## See also
+## Related
 
 - [[western-132-backbone]]
 - [[chameliya-jauljibi-interconnection]]

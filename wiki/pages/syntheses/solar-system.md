@@ -2,7 +2,7 @@
 title: Solar in Nepal's Electricity System
 type: synthesis
 created: 2026-07-19
-updated: 2026-11-04
+updated: 2026-12-08
 reviewed: 2026-11-04
 review_due: 2027-02-04
 as_of: 2026-01-09
@@ -18,17 +18,17 @@ page_quality: brief
 
 ## Verified baseline
 
-NEA reported **141.940 MW of installed solar** in FY2024/25 and **154.940 MW** in FY 2025/26 ([[nea-annual-report-fy2025-26]], PDF p.185); NEA also signed 49 solar PPAs totalling 675 MW during FY 2025/26 (PDF p.14). The wiki's DoED-derived solar registry contains 25 records marked operating, totalling **141.74 MW** as of the source-table update. The small difference reflects source and compilation boundaries and should not be silently reconciled.
+NEA reported **141.940 MW of installed solar** in FY2024/25 and **154.940 MW** in FY 2025/26 ([[nea-annual-report-fy2025-26]], PDF p.185); NEA also signed 49 solar PPAs totalling 675 MW during FY 2025/26 (PDF p.14). The DoED-derived solar registry contains 25 records marked operating, totalling **141.74 MW** as of the source-table update. The small difference reflects source and compilation boundaries and should not be silently reconciled.
 
 ## Award records are not operating projects
 
-The separate NEA solar procurement dataset contains 63 letter-of-intent award records totalling **960 MW**. Awarded tariffs range from **NPR 4.99 to 5.54/kWh**, with a capacity-weighted average of about **NPR 5.43/kWh**. These records establish an award event and its stated price. They do not by themselves establish PPA execution, financing, construction, final tariff or operation. This wiki therefore labels the cohort **award-only / delivery status unknown**, rather than calling all 960 MW a current construction pipeline. See [[nea-solar-loi-2024]].
+The separate NEA solar procurement dataset contains 63 letter-of-intent award records totalling **960 MW**. Awarded tariffs range from **NPR 4.99 to 5.54/kWh**, with a capacity-weighted average of about **NPR 5.43/kWh**. These records establish an award event and its stated price. They do not by themselves establish PPA execution, financing, construction, final tariff or operation. The cohort is therefore labelled **award-only / delivery status unknown**, rather than calling all 960 MW a current construction pipeline. See [[nea-solar-loi-2024]].
 
 ## System role
 
 Solar's dry-season daytime profile can complement weak winter hydropower. It cannot by itself supply the evening peak, replace seasonal water storage or bypass grid constraints. Its system value depends on siting, connection capacity, storage or flexible demand, and verified delivery.
 
-The World Bank ESMAP source record reviewed for this wiki describes a 2015–2019 measurement programme with 14 solar stations and 10-minute and hourly observations. That evidence supports spatial and seasonal resource analysis, not a claim that a particular parcel is developable or that a project will achieve modelled output. See [[wb-esmap-solar-resource-assessment]] and [[solar-resource-geography-nepal]].
+The World Bank ESMAP source record reviewed here describes a 2015–2019 measurement programme with 14 solar stations and 10-minute and hourly observations. That evidence supports spatial and seasonal resource analysis, not a claim that a particular parcel is developable or that a project will achieve modelled output. See [[wb-esmap-solar-resource-assessment]] and [[solar-resource-geography-nepal]].
 
 ## Current data model
 
@@ -46,7 +46,7 @@ Coverage is scored separately for lifecycle evidence, output, geography and prov
 
 ## Evidence trail
 
-| Evidence class | Count / capacity | Status this wiki can support | What remains unverified |
+| Evidence class | Count / capacity | Status the evidence can support | What remains unverified |
 |---|---:|---|---|
 | NEA annual installed-capacity snapshot | 141.940 MW | Installed solar in FY2024/25 | Plant-level annual and seasonal output |
 | DoED operating registry | 25 records / 141.74 MW | Operating, grid-connected registry records as of 9 January 2026 | Parcel boundaries, output and a fixed registry update cycle |

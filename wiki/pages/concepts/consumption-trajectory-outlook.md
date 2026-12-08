@@ -2,7 +2,7 @@
 title: Consumption Trajectory Outlook
 type: concept
 created: 2026-04-30
-updated: 2026-05-12
+updated: 2026-12-08
 sources: [nea-annual-report-fy2024-25, wecs-energy-synopsis-2024, wb-country-economic-memo-2025]
 tags: [consumption, trajectory, outlook, import-displacement, strategy, nepal]
 page_quality: analysis
@@ -12,9 +12,9 @@ page_quality: analysis
 
 ## Summary
 
-What Nepal's electricity consumption growth trajectory implies for the country's energy strategy — the import-displacement opportunity, the growth risks, and the metric that determines whether the hydro build-out succeeds or fails on its own terms.
+Nepal's electricity consumption has grown ~55% in four years (from ~7,277 GWh to 11,288 GWh), yet electricity is still only **7.23% of total final energy** and **0.5% of households cook with it**, so the growth runway is measured in decades, not years. That trajectory sets the import-displacement opportunity, the growth risks, and the metric that determines whether the hydro build-out succeeds or fails on its own terms.
 
-This page synthesizes [[data-domestic-demand]], [[data-industrial-electricity-consumers]], [[data-agricultural-energy-consumption]], and [[data-consumption-geographic-distribution]] into a forward view. The companion supply-side analysis is [[twenty-year-strategy]].
+The forward view draws on [[data-domestic-demand]], [[data-industrial-electricity-consumers]], [[data-agricultural-energy-consumption]], and [[data-consumption-geographic-distribution]]. The companion supply-side analysis is [[twenty-year-strategy]].
 
 ## Simple Explanation
 
@@ -159,4 +159,4 @@ The nightmare scenario is the "Supply-led" one: large monsoon surplus with weak 
 - [[domestic-led-hydro-strategy]] — why domestic load matters more than exports
 - [[twenty-year-strategy]] — the supply-side counterpart
 - [[seasonal-arbitrage-trap]] — what happens if demand lags supply
-- [[unresolved-questions]] — data gaps this page inherits
+- [[unresolved-questions]] — data gaps this outlook inherits

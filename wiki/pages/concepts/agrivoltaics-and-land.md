@@ -2,7 +2,7 @@
 title: Agrivoltaics and Land
 type: concept
 created: 2026-04-23
-updated: 2026-04-23
+updated: 2026-12-08
 sources: [aepc-renewable-framework, wb-country-economic-memo-2025]
 tags: [solar, agrivoltaics, land, terai, agriculture, dual-use, policy]
 page_quality: analysis
@@ -26,7 +26,7 @@ Building 5 GW of solar needs ~12,500 hectares of flat, grid-adjacent land. Nepal
 
 Module costs have collapsed, grid costs are middling, LCOE is already below small hydro ([[solar-lcoe-crossover]]). The binding constraint on the next 5–10 GW of Nepal solar is neither technology nor money. **It is land.** Specifically, it is the politics of converting Terai agricultural land into ground-mounted solar at the scale the grid can absorb.
 
-This page argues that **agrivoltaics is not a "nice to have" framing for Nepal; it is the only politically survivable at-scale configuration for Terai utility solar**, and explains why.
+The case here is that **agrivoltaics is not a "nice to have" framing for Nepal; it is the only politically survivable at-scale configuration for Terai utility solar**, and explains why.
 
 ## The land arithmetic
 
@@ -97,4 +97,4 @@ Absent these four conditions, Terai utility solar hits the land wall at roughly 
 - [[solar-lcoe-crossover]] — why the capex multiplier is absorbable
 - [[rooftop-minigrid-offgrid]] — the complementary non-ground-mount story
 - [[nea-960mw-solar-tender]] — the first portfolio-scale test
-- [[claim-solar-political-coalition-is-rural]] — the tracked claim this page operationalises
+- [[claim-solar-political-coalition-is-rural]] — the tracked claim that agrivoltaics operationalises

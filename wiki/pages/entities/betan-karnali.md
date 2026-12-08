@@ -2,11 +2,11 @@
 title: Betan Karnali HP
 type: entity
 created: 2026-04-20
-updated: 2026-12-02
+updated: 2026-12-08
 sources: [moewri-ipsdp-exec-summary-2025, doed-hydropower-registry, nea-annual-report-fy2025-26]
 tags: [project, watchlist, top-capacity, generation, karnali, achham, semi-reservoir]
 images: []
-generator: manual
+generator: specs-refresh
 page_quality: analysis
 ---
 
@@ -14,7 +14,9 @@ page_quality: analysis
 
 ## Summary
 
-**Betan Karnali is a large Karnali-basin semi-reservoir hydropower project with competing 688 MW registry and 439 MW current-development references.** Historically carried in the DoED survey registry as a 688 MW project, it has advanced in recent public reporting and NEA records as a 439 MW semi-reservoir project promoted by Betan Karnali Sanchayakarta Hydropower Company Ltd., sitting directly downstream of [[upper-karnali]].
+**Betan Karnali is a 439 MW semi-reservoir hydropower project on the Karnali River in Achham district, Sudurpashchim Pradesh, promoted by Betan Karnali Sanchayakarta Hydropower Company Ltd..** The DoED register lists a 439 MW generation licence issued on 2025-06-29 (BS 2082-03-15); an older 688 MW survey-stage figure persists in legacy map data ([[doed-hydropower-registry]]). It sits directly downstream of [[upper-karnali]] in the [[karnali-basin]]. NEA's FY 2025/26 annual report lists the project at 439 MW ([[nea-annual-report-fy2025-26]], [[doed-hydropower-registry]]).
+
+Public reporting in July 2025 said Nepal's energy ministry granted a generation licence for the 439 MW project, with the company aiming to start construction immediately and finish within five years ([Fiscal Nepal, July 2025](https://www.fiscalnepal.com/2025/07/13/21301/)). The Rising Nepal reported in November 2025 that the Investment Board Nepal approved investment for the project and formed a negotiation committee for the Project Development Agreement ([The Rising Nepal, November 2025](https://risingnepaldaily.com/news/71448)). Physical construction progress is not independently confirmed.
 
 <!-- generated:specs:start -->
 
@@ -22,13 +24,26 @@ page_quality: analysis
 
 | Parameter | Value |
 |-----------|-------|
-| Capacity | 688 MW |
-| Status | Survey / study |
-| Registry licence | Survey |
+| Capacity | 439 MW |
+| Legacy map capacity | 688 MW (Naxa registry snapshot, retained on the map; superseded here by the curated project-specs value; current DoED record 439 MW) |
+| Status | Pre-construction |
+| Registry licence | Survey (legacy map snapshot) |
 | River | Karnali ([[karnali-basin]]) |
 | District | Achham |
 | Province | Sudurpashchim Pradesh |
 | Promoter | Betan Karnali Sanchayakarta Hydropower Company Ltd |
+
+### Output
+
+| Parameter | Value |
+|-----------|-------|
+| Type | Semi-reservoir |
+
+### Governance
+
+| Parameter | Value |
+|-----------|-------|
+| Developer | Betan Karnali Sanchayakarta Hydropower Company Ltd |
 
 <!-- generated:specs:end -->
 
@@ -40,42 +55,31 @@ page_quality: analysis
 
 <!-- generated:owner:end -->
 
+## Performance / Timeline
+
+| Question | Current read |
+|----------|--------------|
+| Registry capacity | 439 MW generation licence in the DoED register (issued 2082-03-15 BS); 688 MW is an older survey-stage figure in legacy map data. |
+| Current reported development case | 439 MW semi-reservoir project, with an estimated cost of about NPR 93-93.4 billion. |
+| Licence / approval status | Generation licence reported in July 2025; IBN investment approval reported in November 2025. |
+| Construction start | "Immediate construction" is an announced aim; physical construction is not confirmed. |
+| Completion outlook | Five-year completion target in public reporting; the IPSDP milestone ladder groups Betan Karnali in the 2036-2040 project window ([[moewri-ipsdp-exec-summary-2025]], [[data-ipsdp-milestone-ladder-2022-2040]]). |
+
+## Blockers & Risks
+
+Betan's institutional-investor model is attractive because it is domestic and long-tenor, but the project still has to close financing, sign or complete Project Development Agreement arrangements, award construction packages, and coordinate with assumptions for upstream [[upper-karnali]]. Until those steps are visible, the five-year completion target is a developer and government objective rather than a bankable commercial-operation forecast.
+
 ## Significance
 
-Betan Karnali is one of the clearest examples of why the wiki separates registry capacity from strategic value. The map's top-10 layer uses the older 688 MW registry record because that is the source field used to rank the display set. Current public project reporting, however, describes a **439 MW semi-reservoir** scheme with an estimated cost around NPR 93-93.4 billion.
+Betan Karnali shows why registry capacity and strategic value can diverge. An older survey-stage record put the scheme at 688 MW; the DoED generation licence and current project reporting describe a **439 MW semi-reservoir** scheme with an estimated cost around NPR 93-93.4 billion.
 
-That revised scale still matters. A 439 MW semi-reservoir plant with peaking value is more useful to Nepal's dry-season and evening-balancing problem than a simple wet-season-heavy capacity addition. It also matters institutionally: reporting on the 2025 licence and investment approval frames the ownership/finance structure around the Employees Provident Fund, NEA, Electricity Generation Company Ltd., EPF depositors, civil servants, local communities, and the public.
-
-## Status And Timing
-
-This page should be read as a current project record, not only as a survey-stage registry entry. Public reporting in July 2025 said Nepal's energy ministry granted a generation licence for the **439 MW** Betan Karnali project and that the company aimed to start construction immediately and complete within five years. The Rising Nepal then reported in November 2025 that the Investment Board Nepal approved investment for the **439 MW** Betan Karnali Semi-Reservoir Hydropower Project and formed a negotiation committee for the Project Development Agreement.
-
-The wiki still preserves the 688 MW generated spec because the map layer is derived from the DoED-linked registry snapshot. The analytical status is:
-
-| Question | Current Read |
-|----------|--------------|
-| Registry / map capacity | 688 MW survey-stage record. |
-| Current reported development case | 439 MW semi-reservoir project. |
-| Licence / approval status | Generation licence reported in July 2025; IBN investment approval reported in November 2025. |
-| Construction start | "Immediate construction" is an announced aim, not yet treated here as confirmed physical construction. |
-| Completion outlook | Five-year completion target in public reporting; IPSDP groups Betan Karnali in the 2036-2040 project window. |
-
-## Map Interpretation
-
-The watchlist marker uses a document-backed powerhouse-village vicinity at Tatalighat, snapped to the named Karnali reach. That makes it more useful than a raw registry point for strategic reading, but the marker is still an approximate project anchor. It should not be used as a final dam or powerhouse survey coordinate.
+The revised scale still matters. A 439 MW semi-reservoir plant with peaking value is more useful to Nepal's dry-season and evening-balancing problem than a simple wet-season-heavy capacity addition. Reporting on the 2025 licence and investment approval frames the ownership and finance structure around the Employees Provident Fund, NEA, Electricity Generation Company Ltd., EPF depositors, civil servants, local communities, and the public.
 
 ## Limitations & Controversies
 
-The first open question is the **688 MW versus 439 MW** basis. The map ranking follows the older registry value; the project-development story now appears to have moved to the smaller semi-reservoir configuration. Any downstream analysis should state which number it is using.
+Older compilations and map data still carry the **688 MW** survey-stage figure, while the DoED generation licence is for **439 MW**; analyses citing the larger number are using the superseded configuration.
 
-The second question is finance and sequencing. Betan's institutional-investor model is attractive because it is domestic and long-tenor, but the project still has to close financing, sign/complete PDA arrangements, award construction packages, and coordinate with upstream [[upper-karnali]] assumptions. Until those steps are visible, the five-year completion target should be read as a developer/government objective rather than a bankable COD forecast.
-
-## Registry note
-
-- BKSHCL EOI document and current project registry
-- Naxa / DoED-linked public hydropower project dataset
-- Current reporting: [Fiscal Nepal on generation licence, July 2025](https://www.fiscalnepal.com/2025/07/13/21301/)
-- Current reporting: [The Rising Nepal on IBN investment approval, November 2025](https://risingnepaldaily.com/news/71448)
+The project's location is documented only approximately: the powerhouse-village vicinity at Tatalighat on the Karnali is a document-backed reference, not a surveyed dam or powerhouse coordinate.
 
 ## Related
 
@@ -84,9 +88,22 @@ The second question is finance and sequencing. Betan's institutional-investor mo
 - [[buildability]]
 - [[upper-karnali]]
 - [[data-ipsdp-milestone-ladder-2022-2040]]
-- [[data-layer-priority-watchlist]]
 - [[data-layer-top-10-capacity-projects]]
 
 ## Sources
 
 - [[moewri-ipsdp-exec-summary-2025]]
+- [[doed-hydropower-registry]]
+- [[nea-annual-report-fy2025-26]]
+
+<!-- generated:status:start -->
+
+<details class="wiki-provenance">
+<summary>Verification &amp; Registry Record — Pre-construction · Hydro · pipeline</summary>
+
+- **Project record:** DoED generation-licence table (snapshot 2026-07-02); NEA Annual Report FY 2025/26, p. 124; as of 2026-11-24
+- **DoED registry:** Generation licence; table updated 2026-07-02; exact name match (high confidence). Curated project specs and DoED registry differ on status; curated value is shown
+
+</details>
+
+<!-- generated:status:end -->

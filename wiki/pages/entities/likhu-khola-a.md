@@ -14,7 +14,7 @@ page_quality: brief
 
 ## Summary
 
-**Likhu Khola A is a 29.04 MW (NEA annex; the DoED register and project specs list 51 MW) operating run-of-river hydropower project on the Likhu Khola in Solukhumbu district.** It is the smallest plant in the Likhu Cascade and the first MV Dugar–Mogha Energy project to commission, in February 2022. The page tracks it as a cascade-financial benchmark with a two-tier PPA structure, using the current CARE Nepal credit-rating source set.
+**Likhu Khola A is a 29.04 MW (NEA annex; the DoED register and project specs list 51 MW) operating run-of-river hydropower project on the Likhu Khola in Solukhumbu district.** It is the smallest plant in the Likhu Cascade and the first MV Dugar–Mogha Energy project to commission, in February 2022. It serves as the cascade's financial benchmark, with a two-tier PPA structure documented in CARE Nepal credit ratings.
 
 29.04 MW · operating · on the Likhu Khola · in Solukhumbu district. The **smallest plant in the Likhu Cascade** (the four plants total 235.4 MW on the DoED capacities in the project specs, 210.9 MW on NEA's annex capacities) and the first MV Dugar project to commission.
 
@@ -184,6 +184,20 @@ vulnerabilities:
   the entire cascade. The research compilation reports a late-2023 upgrade to 300 MVA that resolved the immediate
   crisis (NEA FY 2025/26 does not confirm that date; see [[likhu-1]]), but a single substation failure returns all four plants to
   stranded-generation status. See [[buildability]] and [[stranded-generation]].
+
+<!-- generated:hazards:start -->
+
+## Blockers & Risks
+
+### Hazard exposure
+
+| Date | Hazard | Impact | Confidence | Source |
+|---|---|---|---|---|
+| 2024-09-27 (BS 2081-06-11) | Flood | Listed among projects with partial or complete damage after the late-September 2024 rains (NEA spokesperson, via NewBusiness Age). | medium | [NewBusiness Age, 'Incessant rainfall causes damage to powerhouses and transmission lines of hydropower projects' (29 Sep 2024), citing NEA spokesperson Chandan Kumar Ghosh](https://newbusinessage.com/article/incessant-rainfall-causes-damage-to-powerhouses-and-transmission-lines-of-hydropower-projects) |
+
+_Sources: the 2026 flood impact register and the infrastructure hazard register._
+
+<!-- generated:hazards:end -->
 
 ## Limitations & Controversies
 

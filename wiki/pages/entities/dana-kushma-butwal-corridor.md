@@ -3,8 +3,8 @@ title: Dana–Kushma–New Butwal 220 kV Corridor
 type: entity
 category: transmission-corridor
 created: 2026-04-20
-updated: 2026-05-11
-sources: [nepal-transmission-landscape-2025, nea-annual-report-fy2024-25, nea-transmission-annual-book-2077]
+updated: 2026-12-08
+sources: [nepal-transmission-landscape-2025, nea-annual-report-fy2024-25, nea-annual-report-fy2025-26, nea-transmission-annual-book-2077, rpgcl-nepal-transmission-network-map-2021, mca-nepal-transmission-construction-reports-2025-26]
 tags: [transmission, 220kv, kali-gandaki-basin, west-central, ipp]
 images:
   - src: dana-kushma-butwal-corridor/nea2077-p131-img01.png
@@ -35,52 +35,36 @@ page_quality: record
 
 ## Summary
 
-The west-central hydropower evacuation corridor — running from the
-upper **Kali Gandaki** valley (Dana, Kushma, Parbat) down to **New Butwal**.
-Built to pick up the cluster of IPPs in the Modi and Kaligandaki
-tributaries and tie them into the growing western grid.
+**The Dana–Kushma–New Butwal corridor is an operating, NEA-owned 220 kV double-circuit line of about 127.8 route-km that runs from Dana in Myagdi through Kushma in Parbat down the Kali Gandaki valley to the New Butwal substation in Rupandehi.** NEA's FY 2025/26 inventory lists Dana–Kushma at 79.6 circuit-km (39.8 route-km) and Kushma–New Butwal at 176 circuit-km (88 route-km), a total of 255.6 circuit-km ([[nea-annual-report-fy2025-26]], Appendix 8, PDF pp.208–209). It collects hydropower from the upper Kali Gandaki valley and ties it into the western 220 kV grid.
+
+NEA's FY 2024/25 report records the New Butwal 220/132 kV substation (100 MVA) as finished in November 2021 and fully operational in October 2023, after the Kushma–New Butwal 220 kV line was completed. It also records the 21 km New Butwal–Bardaghat 220 kV line, built by POWERCHINA SEPCO1, as commissioned on 12 December 2024 ([[nea-annual-report-fy2024-25]], PDF p.69). The financier of the corridor is not named in the NEA tables cited here.
 
 ## Key Facts
 
 | Parameter | Value |
 |-----------|-------|
-| Voltage | 220 kV |
-| Status | Operational |
-| Length basis | 127.57 route-km / 255.6 circuit-km |
+| Voltage | 220 kV double circuit |
+| Status | Operating |
+| Length | 127.8 route-km / 255.6 circuit-km (Dana–Kushma 39.8 km; Kushma–New Butwal 88 km) |
 | Owner | [[nea]] |
 | Terminals | Dana (Myagdi) · Kushma (Parbat) · New Butwal (Rupandehi) |
-| Commissioned | Dana-Kushma and Kushma-New Butwal sections now operational; New Butwal fully operational since October 2023 |
-| Corridor ID | `dana_kushma_butwal_220` |
-
-## Map Interpretation
-
-The major transmission network now represents this corridor as two source-backed 220 kV double-circuit features: Dana-Kushma and Kushma-New Butwal. The geometry comes from RPGCL official vector linework, while the length/status basis comes from NEA transmission and annual reports.
-
-Current validation result: 2 features, 0 inferred connectors, 0 remaining endpoint gaps, and 128.027 km traced length against a 127.57 route-km basis. Public decision: default-visible, operational, high confidence.
+| New Butwal substation | 220/132 kV, 100 MVA; fully operational October 2023 |
+| Onward link | New Butwal–Bardaghat, 21 km, 220 kV, commissioned 12 December 2024 |
 
 ## Significance
 
-- **Unlocks a trapped basin.** Before this corridor, the Modi / upper
-  Kali Gandaki IPP cluster had to evacuate through congested 132 kV
-  toward Pokhara. Dana–Kushma–New Butwal gave the basin its own exit.
-- **Pre-positions for 400 kV.** Terminates at New Butwal, the same
-  substation that will host the [[mca-central-400]] terminus and the
-  [[gorakhpur-butwal-interconnection]].
-- **Significance for [[kali-gandaki-a]]'s downstream cascade.** The
-  corridor accommodates future cascade additions in the basin.
+- **Western 220 kV tie.** The corridor joins the upper Kali Gandaki valley to the 220 kV network at New Butwal, from where the New Butwal–Bardaghat line continues east.
+- **A 400 kV hub.** New Butwal is also one of the three substations (with Ratmate and New Damauli) in the MCA-funded 400 kV project ([[mca-nepal-transmission-construction-reports-2025-26]], [[mca-central-400]]) and the Nepal terminal for [[gorakhpur-butwal-interconnection]].
 
-## Limitations & Controversies
+## Route Confidence & Limitations
 
-- **Terrain risk.** Myagdi-Parbat segment climbs steep, landslide-prone
-  terrain; 2023 monsoon damage required emergency tower reinforcement.
-- **Still 220 kV.** As the [[gandaki-basin]] pipeline grows, 220 kV may
-  again become the bottleneck; the [[mca-central-400]] and
-  [[gorakhpur-butwal-interconnection]] make New Butwal the reinforcement
-  point to watch.
+Public sources fix the endpoints and the general route; they do not publish tower positions. The mapped Dana–Kushma and Kushma–New Butwal lines follow the vector routes drawn on RPGCL's November 2021 national network map ([[rpgcl-nepal-transmission-network-map-2021]]), which is a cartographic schematic rather than a surveyed alignment. The traced lengths (38.97 km and 89.29 km, together 128.26 km) agree with NEA's 39.8 km and 88 km within about 2% on each section and 0.4% in total (derived). No environmental or alignment study for the corridor was located.
 
-## See also
+The 127.8 route-km total is the sum of NEA's FY 2025/26 route-km figures (each derived as half the circuit-km). No outage or damage record for the corridor is in the cited sources.
+
+## Related
 
 - [[kali-gandaki-a]] — the basin anchor
-- [[mca-central-400]] — the 400 kV it links to
-- [[gorakhpur-butwal-interconnection]] — the cross-border at New Butwal
-- [[data-layer-transmission-connected-traced-network]] — the public layer where this corridor now appears
+- [[mca-central-400]] — the 400 kV project that also lands at New Butwal
+- [[gorakhpur-butwal-interconnection]] — the cross-border link at New Butwal
+- [[data-layer-transmission-connected-traced-network]] — the public layer where this corridor appears
