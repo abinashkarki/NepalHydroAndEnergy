@@ -2600,3 +2600,10 @@ OK: 378 wiki pages, caches valid, map manifest valid, tracked hygiene clean
   - `madhya-bhotekoshi` entity prose still says "under construction"; `project_specs.csv` and NEA FY2025/26 (PDF p.117) record COD 6 Oct 2025. Needs a normal writing session.
   - NEPSE cohort is 2 companies vs. the 15–20 target; private listed IPPs need audited annual reports (unaudited aggregator quarterlies were rejected).
   - Production deploys only `wiki/` and `data/processed/maps/`, so `../../../data/*.csv` download links on wiki pages (catalog and older data pages) resolve only in the repo, not on transparentgov.ai.
+
+## 2026-12-09 — Overnight audit: Q-design discharge correction
+
+- **Session type:** bounded evidence correction; concept page `q-design-discharge`.
+- **Change:** Corrected the direction of flow exceedance and removed a false 45% annual load-factor ceiling. Added the USACE energy-estimation reference. No Nepal licensing or policy claims were changed.
+- **Validation:** `make validate`, generated static-site check, rendered HTML assertion for both corrections, and `git diff --check` passed. Lexical metadata rebuilt; optional vector rebuild runs separately.
+- **Flags:** Nepal-specific regulatory wording was not reverified in this correction.
