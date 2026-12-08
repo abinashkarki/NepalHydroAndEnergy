@@ -19,7 +19,7 @@
   <script src="shared/leaflet-init.js?v=design-2"></script>
   <script src="shared/source-used-by.js?v=public-launch-13"></script>
   <script src="shared/wiki-loader.js?v=design-1"></script>
-  <script src="shared/wiki-search.js?v=public-launch-15"></script>
+  <script src="shared/wiki-search.js?v=public-launch-16"></script>
   <script src="shared/wiki-vector-search.js?v=public-launch-12"></script>
   <script src="shared/data-explorer.js?v=design-3" defer></script>
   <style>
@@ -3993,8 +3993,9 @@
         html += searchToolsHtml(results);
         html += `<div class="results">`;
         if (!visible.length) html += `<div class="results-empty">No results match these filters. Choose All or turn off a filter.</div>`;
-        for (const [group, label] of groups) {
-          const groupResults = visible.filter((result) => resultGroup(result) === group);
+        const displayGroup = (result) => result.reason === "query alias" ? "best-match" : resultGroup(result);
+        for (const [group, label] of [["best-match", "Best match"], ...groups]) {
+          const groupResults = visible.filter((result) => displayGroup(result) === group);
           if (!groupResults.length) continue;
           html += `<div class="result-group-title">${label}</div>`;
           for (const r of groupResults) {

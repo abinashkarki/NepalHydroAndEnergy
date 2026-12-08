@@ -5,6 +5,12 @@ if (window.NepalExplorer && window.NepalExplorer._staticSearchLoaded) return;
 const STOPWORDS = new Set("a an the and or but if else for of in on at to from by with as is are was were be been being have has had do does did not no nor so very can could should would may might must will shall this that these those it its i you he she they we us them his her him their our your my me one two three some any all most more less than then also too here there when where why how which what who whom whose into onto over under between within across about against amongst per via while during after before since until also although still yet only just even ever never really often always sometimes maybe perhaps because however therefore thus hence such each both either neither many few several other another same different new old high low big small large great good bad first second next last own out up down off above below near far inside outside through throughout off through s t d m re ve ll".split(/\s+/));
 const TOKEN_RE = /[a-z0-9][a-z0-9\-_/]+/g;
 const TOKEN_SPLIT_RE = /[-_/]+/g;
+// Exact household-bill phrases in the languages used to search for the schedule.
+const WIKI_QUERY_ALIASES = new Map([
+  ["electricity bill rate", "data-erc-retail-tariffs"],
+  ["bijuliko bill dar", "data-erc-retail-tariffs"],
+  ["बिजुलीको बिल दर", "data-erc-retail-tariffs"],
+]);
 const SOURCE_INTENT_TERMS = new Set(["annual", "data", "feasibility", "fy", "guideline", "guidelines", "proposal", "record", "report", "source", "status", "study", "summary", "table"]);
 const SOURCE_SEEK_TERMS = new Set(["citation", "citations", "document", "documents", "evidence", "reference", "references", "report", "reports", "source", "sources"]);
 const PROJECT_TERMS = new Set(["plant", "plants", "project", "projects", "scheme", "schemes"]);
@@ -88,9 +94,13 @@ class StaticSearchIndex {
 
   seek(query, opts = {}) {
     const limit = opts.limit ?? 30;
+    const aliasQuery = String(query || "").normalize("NFC").toLowerCase().trim()
+      .replace(/[!?.।॥]+$/u, "").trimEnd().replace(/\s+/gu, " ");
+    const aliasSlug = WIKI_QUERY_ALIASES.get(aliasQuery);
+    const aliasDocId = aliasSlug ? this.pages.findIndex((page) => page.s === aliasSlug) : -1;
     const queryTerms = tokenize(query);
     const terms = this.expandTerms(query, queryTerms);
-    if (!terms.length) return [];
+    if (!terms.length && aliasDocId === -1) return [];
     const scores = new Map();
     const reasons = new Map();
 
@@ -120,9 +130,16 @@ class StaticSearchIndex {
     }
     this.applyTitleBoost(query, queryTerms, scores, reasons);
 
-    return Array.from(scores.entries())
-      .sort((a, b) => b[1] - a[1])
-      .slice(0, limit)
+    const ranked = Array.from(scores.entries()).sort((a, b) => b[1] - a[1]);
+    if (aliasDocId !== -1) {
+      const aliasScore = (ranked[0]?.[1] ?? 0) + 1;
+      const previousRank = ranked.findIndex(([docId]) => docId === aliasDocId);
+      if (previousRank !== -1) ranked.splice(previousRank, 1);
+      ranked.unshift([aliasDocId, aliasScore]);
+      reasons.set(aliasDocId, "query alias");
+    }
+
+    return ranked.slice(0, limit)
       .map(([docId, score]) => this.resultForPage(this.pages[docId], score, reasons.get(docId) || "match"));
   }
 

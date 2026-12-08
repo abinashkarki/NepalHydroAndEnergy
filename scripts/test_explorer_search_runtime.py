@@ -99,6 +99,12 @@ NODE_PROBE = textwrap.dedent(
       conflictingStatuses: snapshot("stalled and operating hydropower projects"),
       dudhkoshiAlias: snapshot("Dudh Koshi storage"),
       solarDrySeason: snapshot("What role can solar play in the dry season?"),
+      householdTariffs: [
+        "electricity bill rate", "bijuliko bill dar", "बिजुलीको बिल दर",
+        "  Electricity  Bill Rate? ", "बिजुलीको बिल दर।",
+      ].map((query) => search.seek(query).map(({ slug, reason }) => ({ slug, reason }))),
+      tariffControls: ["hydro PPA tariff", "retail electricity tariff", "electricity bill rate PPA"]
+        .map((query) => search.seek(query).map(({ slug, reason }) => ({ slug, reason }))),
     };
 
     process.stdout.write(JSON.stringify(output));
@@ -192,6 +198,22 @@ class ExplorerSearchRuntimeTests(unittest.TestCase):
         self.assertEqual(alias["lexical"][0]["slug"], "dudhkoshi-storage")
         self.assertEqual(alias["structured"][0]["factId"], "storage:dudhkoshi-storage")
         self.assertEqual(alias["structured"][0]["slug"], "dudhkoshi-storage")
+
+    def test_household_bill_aliases_find_the_retail_tariff_schedule(self) -> None:
+        slug = "data-erc-retail-tariffs"
+        for matches in self.results["householdTariffs"]:
+            self.assertEqual(matches[0], {"slug": slug, "reason": "query alias"})
+            self.assertEqual(sum(match["slug"] == slug for match in matches), 1)
+        self.assertGreater(len(self.results["householdTariffs"][0]), 1)
+        self.assertGreater(len(self.results["householdTariffs"][1]), 1)
+
+    def test_tariff_aliases_do_not_override_other_queries(self) -> None:
+        purchase, retail, mixed = self.results["tariffControls"]
+        self.assertEqual(purchase[0]["slug"], "claim-solar-cheaper-than-small-hydro")
+        self.assertEqual(retail[0]["slug"], "data-erc-retail-tariffs")
+        for matches in (purchase, retail, mixed):
+            self.assertTrue(matches)
+            self.assertTrue(all(match["reason"] != "query alias" for match in matches))
 
     def test_dry_season_solar_question_stays_editorial(self) -> None:
         result = self.results["solarDrySeason"]
