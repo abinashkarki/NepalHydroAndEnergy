@@ -1693,7 +1693,7 @@
         "last_updated": "2026-11-24",
         "monitoring_state": "registry-only",
         "slug": "betan-karnali",
-        "status": "unknown",
+        "status": "pre-construction",
         "title": "Betan Karnali HP",
         "wiki_url": "/wiki/explorer/?page=betan-karnali"
       },
@@ -6903,19 +6903,19 @@
   "inputs": [
     {
       "path": "wiki/explorer/shared/wiki-page-meta.json",
-      "sha256": "8fea7f300c3e3bfdbf92e4d0a1c85dc6b20b95744c445a48122fa3cece07e3ae"
+      "sha256": "4098e25fe5045bd16ad3b6f154b777ce418265b0a596055eb0c1de7cdcc39425"
     },
     {
       "path": "wiki/explorer/shared/wiki-backlinks.json",
-      "sha256": "5949773474f32f2fd998d2edea57e70cf5c62a4b862e34bab8bcd74066b2c4d9"
+      "sha256": "8c6ef4be0785bef4620640a56f174064b215a152cb0d1e7ff9a60564f18b77e4"
     },
     {
       "path": "wiki/explorer/shared/wiki-fact-index.json",
-      "sha256": "5627ab7badd3d4a97a48ee45079f5eae8456c07ff36ab2b34658cbc56bab1198"
+      "sha256": "05fe747751fa7751b990d419c9d8df8af276ddf13abb8d6848e145cf78576190"
     },
     {
       "path": "data/project_specs.csv",
-      "sha256": "018c8d9a0e5cdcb286eb01b5d1aad94a8acf63a01163b9b623899c7861c68236"
+      "sha256": "02a55cabc48d328953a97e2dfc488df92722d374598a172e02bf5d6f0e352c01"
     },
     {
       "path": "data/project_events.csv",
@@ -6927,7 +6927,7 @@
     },
     {
       "path": "data/corridor_specs.csv",
-      "sha256": "96f4b6f19bb43ecb8e5bc39cf124132ee569fe7a4442c2f09d9107a9b0f18fa8"
+      "sha256": "7107b0857b121996b20cc9c6bc15150405041be8e2a06d6ce69dc537e5afabaa"
     },
     {
       "path": "data/processed/tables/doed_project_status_overlay_summary.json",
@@ -7424,19 +7424,19 @@
         "capacity_mw": null,
         "corridor_segments": [
           {
-            "confidence": "high",
+            "confidence": "medium",
             "contractor": null,
             "corridor_name": "Chameliya-Syaule-Attariya 132 kV Line",
             "country": "Nepal",
-            "dependency": null,
-            "financing": null,
+            "dependency": "Second circuit on the existing double-circuit towers energised July 2023 per Spotlight Nepal; evacuates 172 MW from nine plants (NEA FY25/26 PDF p.50)",
+            "financing": "Government of Nepal (second circuit, USD 4.5M estimate; initiated FY 2074/75)",
             "length_km": "131",
             "owner": "Nepal Electricity Authority",
             "segment_id": "ca-chameliya-attariya",
             "segment_name": "Chameliya-Syaule-Attaria",
             "slug": "chameliya-attariya-132",
-            "source_title": "NEA Annual Report FY 2025/26, Appendix 8 Existing High Voltage Transmission Lines, item 'Chameliya- Syaule- Attaria', printed p.197 (PDF p.207); length_km = 262 circuit-km / 2 (double circuit)",
-            "source_url": "https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf",
+            "source_title": "NEA Transmission Annual Book 2077, project 12, PDF p.54",
+            "source_url": "https://neasite.dryicesolutions.net/uploads/shares/annual_report/Annual_book_2077.pdf",
             "status": "operating",
             "status_as_of": "2026-07-16",
             "voltage_kv": "132"
@@ -7444,7 +7444,7 @@
         ],
         "events": [],
         "evidence_urls": [
-          "https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf"
+          "https://neasite.dryicesolutions.net/uploads/shares/annual_report/Annual_book_2077.pdf"
         ],
         "last_verified": "2026-07-16",
         "latest_event": null,
@@ -7464,19 +7464,19 @@
         "capacity_mw": null,
         "corridor_segments": [
           {
-            "confidence": "medium",
+            "confidence": "high",
             "contractor": null,
             "corridor_name": "Chameliya-Jauljibi 220 kV Cross-Border Interconnection",
-            "country": "Nepal-India",
-            "dependency": "NEA plans 'commencing' the line (NEA FY2025/26 printed p.7)",
-            "financing": null,
+            "country": "Nepal",
+            "dependency": "DPR approved at 13th Nepal-India JSC, Pokhara, 15 Jul 2026; completion target December 2028 (Nov 2025 target was Dec 2027)",
+            "financing": "NEA builds Nepal section; POWERGRID builds India section (12th JSC, 11 Feb 2025)",
             "length_km": "32",
             "owner": "Nepal Electricity Authority",
             "segment_id": "cj-chameliya-jauljibi",
             "segment_name": "Chameliya-Jauljibi (NEA planned-line entry)",
             "slug": "chameliya-jauljibi-interconnection",
-            "source_title": "NEA Annual Report FY 2025/26, Appendix 8 Planned and Proposed High Voltage Transmission Lines, item 'Chameliya-Jauljibi', printed p.202 (PDF p.212); length_km = 64 circuit-km / 2 (double circuit); status per outlook text printed p.7 (PDF p.17); table does not state whether length is Nepal portion only",
-            "source_url": "https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf",
+            "source_title": "Kathmandu Post 15 Jul 2026; NEA Annual Report FY 2025/26 PDF p.50 (~32 km 220 kV DC from a new 220/132 kV Chameliya substation; NEA-NEA Engineering Co. DPR contract 12 Jun 2025)",
+            "source_url": "https://kathmandupost.com/money/2026/07/15/nepal-to-export-550mw-more-electricity-to-india-under-new-agreement",
             "status": "pre-construction",
             "status_as_of": "2026-07-16",
             "voltage_kv": "220"
@@ -7484,7 +7484,7 @@
         ],
         "events": [],
         "evidence_urls": [
-          "https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf"
+          "https://kathmandupost.com/money/2026/07/15/nepal-to-export-550mw-more-electricity-to-india-under-new-agreement"
         ],
         "last_verified": "2026-07-16",
         "latest_event": null,
@@ -7505,18 +7505,18 @@
         "corridor_segments": [
           {
             "confidence": "high",
-            "contractor": null,
+            "contractor": "Pinggao Group (China)",
             "corridor_name": "Chilime-Trishuli 220 kV Transmission Line",
             "country": "Nepal",
             "dependency": null,
-            "financing": null,
-            "length_km": "36",
+            "financing": "KfW, EIB, EU and Government of Nepal",
+            "length_km": "28",
             "owner": "Nepal Electricity Authority",
             "segment_id": "ct-chilime-trishuli",
             "segment_name": "Chilime Hub-Trishuli 3B Hub",
             "slug": "chilime-trishuli-220kv-transmission-line",
-            "source_title": "NEA Annual Report FY 2025/26, Appendix 8 Existing High Voltage Transmission Lines, item 'Chilime-Trishuli', printed p.199 (PDF p.209); length_km = 72 circuit-km / 2 (double circuit)",
-            "source_url": "https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf",
+            "source_title": "NEA Annual Report FY 2024/25, Transmission Directorate Recently Completed Projects item 1, PDF p.31 (28 km: 20 km double-circuit + 8 km four-circuit, 76 towers, energised 6 Nov 2024; existing row length 36 = 72 circuit-km/2 is wrong because 8 km is four-circuit)",
+            "source_url": "https://nea.org.np/uploads/shares/publication/77022320.pdf",
             "status": "operating",
             "status_as_of": "2026-07-16",
             "voltage_kv": "220"
@@ -7524,7 +7524,7 @@
         ],
         "events": [],
         "evidence_urls": [
-          "https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf"
+          "https://nea.org.np/uploads/shares/publication/77022320.pdf"
         ],
         "last_verified": "2026-07-16",
         "latest_event": null,
@@ -7544,19 +7544,19 @@
         "capacity_mw": null,
         "corridor_segments": [
           {
-            "confidence": "high",
+            "confidence": "medium",
             "contractor": null,
             "corridor_name": "Damak-Godak-Phidim 132 kV Corridor",
             "country": "Nepal",
             "dependency": null,
-            "financing": null,
+            "financing": "World Bank, Government of Nepal and NEA (Kabeli Corridor, ~USD 31M total)",
             "length_km": "35",
             "owner": "Nepal Electricity Authority",
             "segment_id": "dgp-damak-godak",
             "segment_name": "Damak-Godak",
             "slug": "damak-godak-phidim-132kv",
-            "source_title": "NEA Annual Report FY 2025/26, Appendix 8 Existing High Voltage Transmission Lines, item 'Damak-Godak', printed p.197 (PDF p.207); length_km = 70 circuit-km / 2 (double circuit)",
-            "source_url": "https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf",
+            "source_title": "NEA Transmission Annual Book 2077, Kabeli Corridor 132 kV item, PDF p.46 (funding and cost); Kathmandu Post 3 Aug 2019 (first 35 km section in service ~2015; Soyak-Phidim May 2019)",
+            "source_url": "https://neasite.dryicesolutions.net/uploads/shares/annual_report/Annual_book_2077.pdf",
             "status": "operating",
             "status_as_of": "2026-07-16",
             "voltage_kv": "132"
@@ -7582,7 +7582,8 @@
         ],
         "events": [],
         "evidence_urls": [
-          "https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf"
+          "https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf",
+          "https://neasite.dryicesolutions.net/uploads/shares/annual_report/Annual_book_2077.pdf"
         ],
         "last_verified": "2026-07-16",
         "latest_event": null,
@@ -7749,18 +7750,18 @@
         "corridor_segments": [
           {
             "confidence": "high",
-            "contractor": null,
+            "contractor": "KEC International (KC3 line + substation); Nepal Hydro & Electric (KC4 second circuit and bays)",
             "corridor_name": "Dhungesanghu-Basantapur 220/132 kV Corridor",
             "country": "Nepal",
-            "dependency": "Dhungesanghu 220/132 kV transformation (7x66.67 MVA bank under construction, expected 2027/28)",
-            "financing": null,
+            "dependency": "Dhungesanghu substation is 132/33 kV (commissioned 6 Jul 2025); KC-6 220 kV GIS expansion tendered 2 Apr 2026",
+            "financing": "India EXIM Bank line of credit (USD 90M of USD 250M) with Government of Nepal and NEA",
             "length_km": "35",
             "owner": "Nepal Electricity Authority",
             "segment_id": "db-basantapur-dhungesanghu",
             "segment_name": "Basantapur-Dhungesanghu",
             "slug": "dhungesangu-basantapur-220-132kv",
-            "source_title": "NEA Annual Report FY 2025/26, Appendix 8 Existing High Voltage Transmission Lines, item 'Koshi Corridor (Basantapur-Dhungesanghu)', printed p.199 (PDF p.209); length_km = 70 circuit-km / 2 (double circuit)",
-            "source_url": "https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf",
+            "source_title": "NEA Annual Report FY 2024/25, Koshi Corridor item, PDF p.32: 35 km 220 kV line, 127 towers, line section commissioned 7 Jun 2025; NEA FY2025/26 PDF p.47 (KC-6)",
+            "source_url": "https://nea.org.np/uploads/shares/publication/77022320.pdf",
             "status": "operating",
             "status_as_of": "2026-07-16",
             "voltage_kv": "220"
@@ -7768,7 +7769,7 @@
         ],
         "events": [],
         "evidence_urls": [
-          "https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf"
+          "https://nea.org.np/uploads/shares/publication/77022320.pdf"
         ],
         "last_verified": "2026-07-16",
         "latest_event": null,
@@ -8024,17 +8025,17 @@
             "contractor": null,
             "corridor_name": "Gorakhpur-New Butwal 400 kV Interconnection",
             "country": "Nepal",
-            "dependency": "New Butwal substation and domestic evacuation corridor",
-            "financing": null,
-            "length_km": null,
+            "dependency": "Nepal-side 18 km double-circuit line construction completed 13 Sep 2026; New Butwal 400 kV substation not due until Dec 2027, so the link runs at 220 kV meanwhile; Nepal section expected Aug 2026 per JSC (KP 15 Jul 2026)",
+            "financing": "US MCC grant and Government of Nepal (MCA-Nepal)",
+            "length_km": "18",
             "owner": "Nepal Electricity Authority",
             "segment_id": "gb-nepal",
             "segment_name": "New Butwal-Nepal/India border",
             "slug": "gorakhpur-butwal-interconnection",
-            "source_title": "Embassy of India bilateral visit record",
-            "source_url": "https://indembkathmandu.gov.in/media-detail/43",
+            "source_title": "Kathmandu Post 13 Sep 2026; Kathmandu Post 15 Jul 2026",
+            "source_url": "https://kathmandupost.com/national/2026/09/13/18-km-cross-border-transmission-line-under-mcc-completed",
             "status": "under-construction",
-            "status_as_of": "2026-07-10",
+            "status_as_of": "2026-09-13",
             "voltage_kv": "400"
           },
           {
@@ -8211,21 +8212,21 @@
         "capacity_mw": null,
         "corridor_segments": [
           {
-            "confidence": "high",
+            "confidence": "medium",
             "contractor": null,
             "corridor_name": "Hetauda-Dhalkebar-Inaruwa 400 kV Backbone",
             "country": "Nepal",
-            "dependency": "Right-of-way resolution and remaining tower/stringing works",
-            "financing": "World Bank / ADB / KfW segment financing",
-            "length_km": null,
+            "dependency": "Construction reported complete; double-circuit line scheduled to enter operation from Tuesday 1 Dec 2026 (energisation not verified)",
+            "financing": "Government of Nepal, NEA and World Bank concessional financing to 31 Oct 2021; GoN/NEA thereafter",
+            "length_km": "134",
             "owner": "Nepal Electricity Authority",
             "segment_id": "hddi-hetauda-dhalkebar",
             "segment_name": "Hetauda-Dhalkebar",
             "slug": "hetauda-dhalkebar-inaruwa-backbone",
-            "source_title": "World Bank NIETTP Resettlement Action Plan",
-            "source_url": "https://documents1.worldbank.org/curated/en/138811629730936524/pdf/Nepal-India-Electricity-Transmission-and-Trade-Project-Resettlement-Action-Plan.pdf",
+            "source_title": "Spotlight Nepal, 1 Dec 2026 (about 134 km; ~NPR 30B; 18 towers had been obstructed: 16 Hatiya, 2 Thanabharyang). Existing row has blank length; World Bank VCDP (Dec 2016) gives 285.2 km for the full Hetauda-Dhalkebar-Duhabi route, so 285.2 - 153 (NEA Dhalkebar-Inaruwa) = ~132 km also fits",
+            "source_url": "https://www.spotlightnepal.com/2026/12/01/hetaudadhalkebar-400-kv-transmission-line-completed-infrastructure-ready-to-transmit-4000-mw-of-electricity-from-hetauda-to-inaruwa/",
             "status": "under-construction",
-            "status_as_of": "2026-07-10",
+            "status_as_of": "2026-12-01",
             "voltage_kv": "400"
           },
           {
@@ -8282,7 +8283,7 @@
           "https://nea.org.np/admin/assets/uploads/annual_publications/Annual_Report_2024_25.pdf",
           "https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf"
         ],
-        "last_verified": "2026-11-25",
+        "last_verified": "2026-12-01",
         "latest_event": {
           "confidence": "high",
           "description": "NEA states the decade-long issue in constructing the Hetauda-Dhalkebar 400 kV line has been resolved and works have resumed, with completion expected in a few months.",
@@ -8462,14 +8463,14 @@
             "contractor": null,
             "corridor_name": "Kabeli / Godak-Soyak-Amarpur 132 kV Corridor",
             "country": "Nepal",
-            "dependency": null,
-            "financing": null,
+            "dependency": "LILO of the second circuit of Damak-Phidim into Godak substation (NEA FY25/26 table lists 16 circuit-km = 8 km)",
+            "financing": "Government of Nepal and NEA",
             "length_km": "8",
             "owner": "Nepal Electricity Authority",
             "segment_id": "kab-godak-soyak",
             "segment_name": "Godak-Soyak",
             "slug": "kabeli-132",
-            "source_title": "NEA Annual Report FY 2025/26, Appendix 8 Under Construction High Voltage Transmission Lines, item 'Godak Soyak (TD, expected 2026/27)', printed p.200 (PDF p.210); length_km = 16 circuit-km / 2 (double circuit)",
+            "source_title": "NEA Annual Report FY 2025/26, project 10, PDF p.42 and Appendix PDF p.210",
             "source_url": "https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf",
             "status": "under-construction",
             "status_as_of": "2026-07-16",
@@ -8480,14 +8481,14 @@
             "contractor": null,
             "corridor_name": "Kabeli / Godak-Soyak-Amarpur 132 kV Corridor",
             "country": "Nepal",
-            "dependency": null,
-            "financing": null,
-            "length_km": "20",
+            "dependency": "Interconnects Kabeli and Koshi corridors; scope also includes 33/11 kV works at Dhungesanghu (NEA FY25/26 lists 40 circuit-km = 20 km; text says 19.2 km)",
+            "financing": "Government of Nepal and NEA",
+            "length_km": "19.2",
             "owner": "Nepal Electricity Authority",
             "segment_id": "kab-amarpur-dhungesanghu",
             "segment_name": "Kabeli (Amarpur)-Dhungesanghu",
             "slug": "kabeli-132",
-            "source_title": "NEA Annual Report FY 2025/26, Appendix 8 Under Construction High Voltage Transmission Lines, item 'Kabeli (Amarpur) Dhungesangu (TD, expected 2026/27)', printed p.200 (PDF p.210); length_km = 40 circuit-km / 2 (double circuit)",
+            "source_title": "NEA Annual Report FY 2025/26, project 6, PDF p.40",
             "source_url": "https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf",
             "status": "under-construction",
             "status_as_of": "2026-07-16",
@@ -8816,7 +8817,7 @@
             "segment_id": "ksd-kohalpur-surkhet",
             "segment_name": "Kohalpur-Surkhet",
             "slug": "kohalpur-surkhet-dailekh-132",
-            "source_title": "NEA Annual Report FY 2025/26, Appendix 8 Existing High Voltage Transmission Lines, item 'Kohalpur-Surkhet', printed p.198 (PDF p.208); length_km = 104 circuit-km / 2 (double circuit); charged and commissioned 1 Feb 2026 per project narrative printed p.28 (PDF p.38)",
+            "source_title": "NEA Annual Report FY 2025/26, Transmission Directorate project 5, PDF p.38 (52 km double-circuit charged and commissioned 1 Feb 2026); existing row status is correct, status_as_of should be 2026-02-01 for the commissioning date",
             "source_url": "https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf",
             "status": "operating",
             "status_as_of": "2026-07-16",
@@ -8827,14 +8828,14 @@
             "contractor": null,
             "corridor_name": "Kohalpur-Surkhet-Dailekh 132 kV Grid Reach",
             "country": "Nepal",
-            "dependency": "Dailekh 132/33/11 kV substation; 44 of 101 tower foundations done (July 2026)",
+            "dependency": "Completion expected April 2027; 44 of 101 tower foundations and 32 towers done (77.84% physical progress)",
             "financing": "Government of Nepal and NEA",
             "length_km": "32",
             "owner": "Nepal Electricity Authority",
             "segment_id": "ksd-surkhet-dailekh",
             "segment_name": "Surkhet-Dailekh",
             "slug": "kohalpur-surkhet-dailekh-132",
-            "source_title": "NEA Annual Report FY 2025/26, Appendix 8 Under Construction High Voltage Transmission Lines, item 'Surkhet-Dailekh (TD, expected 2026/27)', printed p.200 (PDF p.210); length_km = 64 circuit-km / 2 (double circuit); progress per project narrative printed p.28 (PDF p.38)",
+            "source_title": "NEA Annual Report FY 2025/26, Transmission Directorate project 5, PDF p.38",
             "source_url": "https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf",
             "status": "under-construction",
             "status_as_of": "2026-07-16",
@@ -9293,15 +9294,15 @@
             "contractor": null,
             "corridor_name": "Marsyangdi Corridor Manang-Khudi-Udipur 220 kV",
             "country": "Nepal",
-            "dependency": "Dharapani and Khudi substations (under construction)",
-            "financing": null,
+            "dependency": "Existing row length 28 km is NEA FY25/26 inventory rounding; RAP gives 29.623 km",
+            "financing": "Government of Nepal and European Investment Bank",
             "length_km": "28",
             "owner": "Nepal Electricity Authority",
             "segment_id": "mu-dharapani-khudi",
             "segment_name": "Dharapani-Khudi",
             "slug": "marsyangdi-upper-220",
-            "source_title": "NEA Annual Report FY 2025/26, Appendix 8 Under Construction High Voltage Transmission Lines, item 'Dharapani - Khudi TL (PMD, expected 2027/28)', printed p.201 (PDF p.211); length_km = 56 circuit-km / 2 (double circuit)",
-            "source_url": "https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf",
+            "source_title": "Resettlement Action Plan, Marsyangdi Corridor (Manang-Khudi-Udipur) 220 kV TL, Section 2.1.3, PDF p.38",
+            "source_url": "https://neasite.dryicesolutions.net/uploads/shares/publication/52182611.pdf",
             "status": "under-construction",
             "status_as_of": "2026-07-16",
             "voltage_kv": "220"
@@ -9311,15 +9312,15 @@
             "contractor": null,
             "corridor_name": "Marsyangdi Corridor Manang-Khudi-Udipur 220 kV",
             "country": "Nepal",
-            "dependency": "Khudi 220/132 kV substation (under construction)",
-            "financing": null,
+            "dependency": "Existing row length 18 km is NEA FY25/26 inventory rounding; RAP gives 15.627 km; Khudi-Udipur is part of the Manang-Khudi-Udipur RAP section",
+            "financing": "Government of Nepal and European Investment Bank",
             "length_km": "18",
             "owner": "Nepal Electricity Authority",
             "segment_id": "mu-khudi-udipur",
             "segment_name": "Khudi-Udipur",
             "slug": "marsyangdi-upper-220",
-            "source_title": "NEA Annual Report FY 2025/26, Appendix 8 Under Construction High Voltage Transmission Lines, item 'Khudi - Udipur TL (PMD, expected 2027/28)', printed p.201 (PDF p.211); length_km = 36 circuit-km / 2 (double circuit)",
-            "source_url": "https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf",
+            "source_title": "Resettlement Action Plan, Marsyangdi Corridor (Manang-Khudi-Udipur) 220 kV TL, Section 2.1.3, PDF p.38; EIB CIA Feb 2023 PDF p.16",
+            "source_url": "https://neasite.dryicesolutions.net/uploads/shares/publication/52182611.pdf",
             "status": "under-construction",
             "status_as_of": "2026-07-16",
             "voltage_kv": "220"
@@ -9327,7 +9328,7 @@
         ],
         "events": [],
         "evidence_urls": [
-          "https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf"
+          "https://neasite.dryicesolutions.net/uploads/shares/publication/52182611.pdf"
         ],
         "last_verified": "2026-07-16",
         "latest_event": null,
@@ -9548,15 +9549,15 @@
             "contractor": null,
             "corridor_name": "New Modi-Lekhnath 132 kV Transmission Line",
             "country": "Nepal",
-            "dependency": null,
-            "financing": null,
-            "length_km": "42",
+            "dependency": "Contracts awarded 21 Jun 2018 (line and substations)",
+            "financing": "India EXIM Bank and Government of Nepal; estimated cost USD 21.0M",
+            "length_km": "42.2",
             "owner": "Nepal Electricity Authority",
             "segment_id": "ml-new-modi-lekhnath",
             "segment_name": "New Modi-Lahachowk-Lekhnath",
             "slug": "modi-lekhnath-132kv",
-            "source_title": "NEA Annual Report FY 2025/26, Appendix 8 Existing High Voltage Transmission Lines, item 'New Modi -Lahachwok -Lekhnath', printed p.198 (PDF p.208); length_km = 84 circuit-km / 2 (double circuit)",
-            "source_url": "https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf",
+            "source_title": "NEA Transmission Annual Book 2077, project 6, PDF p.51 (42.2 km double circuit, Bear conductor; existing row has 42)",
+            "source_url": "https://neasite.dryicesolutions.net/uploads/shares/annual_report/Annual_book_2077.pdf",
             "status": "operating",
             "status_as_of": "2026-07-16",
             "voltage_kv": "132"
@@ -9564,7 +9565,7 @@
         ],
         "events": [],
         "evidence_urls": [
-          "https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf"
+          "https://neasite.dryicesolutions.net/uploads/shares/annual_report/Annual_book_2077.pdf"
         ],
         "last_verified": "2026-07-16",
         "latest_event": null,
@@ -10515,14 +10516,14 @@
             "corridor_name": "Solu Corridor Tingla-Mirchaiya 132 kV",
             "country": "Nepal",
             "dependency": null,
-            "financing": null,
+            "financing": "Government of Nepal and India EXIM Bank concessional loan; estimated cost USD 44M (FY2019/20)",
             "length_km": "90",
             "owner": "Nepal Electricity Authority",
             "segment_id": "solu-tingla-mirchaiya",
             "segment_name": "Tingla-Mirchaiya",
             "slug": "solu-tingla-mirchaiya-132",
-            "source_title": "NEA Annual Report FY 2025/26, Appendix 8 Existing High Voltage Transmission Lines, item 'Solu Corridor (Tingla-Mirchaiya)', printed p.198 (PDF p.208); length_km = 180 circuit-km / 2 (double circuit)",
-            "source_url": "https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf",
+            "source_title": "NEA Transmission Annual Book 2077, project 7, PDF p.52 (90 km double circuit, ACSR Cardinal, 302 towers); energisation 14 Feb 2022 per Spotlight Nepal",
+            "source_url": "https://neasite.dryicesolutions.net/uploads/shares/annual_report/Annual_book_2077.pdf",
             "status": "operating",
             "status_as_of": "2026-07-16",
             "voltage_kv": "132"
@@ -10530,7 +10531,7 @@
         ],
         "events": [],
         "evidence_urls": [
-          "https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf"
+          "https://neasite.dryicesolutions.net/uploads/shares/annual_report/Annual_book_2077.pdf"
         ],
         "last_verified": "2026-07-16",
         "latest_event": null,
@@ -12256,32 +12257,32 @@
       "generator_counts": {
         "auto-stub": 75,
         "figures": 1,
-        "manual": 89,
-        "none": 292,
-        "specs-refresh": 51
+        "manual": 88,
+        "none": 321,
+        "specs-refresh": 52
       },
       "quality_counts": {
         "analysis": 123,
-        "brief": 174,
+        "brief": 182,
         "flagship": 11,
-        "record": 200
+        "record": 221
       },
-      "source_pages": 122,
+      "source_pages": 149,
       "sources_missing_date": 22,
       "sources_missing_url": 15,
-      "sources_with_date": 100,
+      "sources_with_date": 127,
       "sources_with_last_checked": 0,
-      "sources_with_url": 107,
-      "sources_without_backlinks": 5,
+      "sources_with_url": 134,
+      "sources_without_backlinks": 8,
       "structured_facts": 1063,
-      "total_pages": 508,
+      "total_pages": 537,
       "type_counts": {
         "claim": 16,
         "concept": 46,
-        "data": 79,
+        "data": 81,
         "decision-dossier": 5,
         "entity": 215,
-        "source": 122,
+        "source": 149,
         "synthesis": 25
       }
     },
@@ -15017,6 +15018,20 @@
         "has_source_date": true,
         "has_url": true,
         "last_checked": null,
+        "slug": "andritz-hydronews-nepal",
+        "source_date": "2026-12-08",
+        "source_href": "https://www.andritz.com/hydro-en/about-andritz-hydro/locations/kathmandu-nepal/local-news-nepal",
+        "source_url": "https://www.andritz.com/hydro-en/about-andritz-hydro/locations/kathmandu-nepal/local-news-nepal",
+        "title": "ANDRITZ Hydro Local News Nepal (Hydronews Items)",
+        "updated": "2026-12-08",
+        "used_by_count": 0,
+        "wiki_url": "/wiki/explorer/?page=andritz-hydronews-nepal"
+      },
+      {
+        "has_last_checked": false,
+        "has_source_date": true,
+        "has_url": true,
+        "last_checked": null,
         "slug": "annapurna-express-karnali-chisapani-2023",
         "source_date": "2023-08-28",
         "source_href": "https://theannapurnaexpress.com/story/45586",
@@ -15059,6 +15074,20 @@
         "has_source_date": true,
         "has_url": true,
         "last_checked": null,
+        "slug": "banglapedia-ganges-padma-meghna",
+        "source_date": "undated",
+        "source_href": "https://en.banglapedia.org/index.php/Padma_River",
+        "source_url": "https://en.banglapedia.org/index.php/Padma_River",
+        "title": "Banglapedia entries on the Ganges, Padma, Meghna, Farakka, Delta and Bay of Bengal",
+        "updated": "2026-12-08",
+        "used_by_count": 3,
+        "wiki_url": "/wiki/explorer/?page=banglapedia-ganges-padma-meghna"
+      },
+      {
+        "has_last_checked": false,
+        "has_source_date": true,
+        "has_url": true,
+        "last_checked": null,
         "slug": "bgjcl-project-record-2026",
         "source_date": "2026-07-08",
         "source_href": "https://bgjcl.com/",
@@ -15067,6 +15096,34 @@
         "updated": "2026-07-10",
         "used_by_count": 1,
         "wiki_url": "/wiki/explorer/?page=bgjcl-project-record-2026"
+      },
+      {
+        "has_last_checked": false,
+        "has_source_date": true,
+        "has_url": true,
+        "last_checked": null,
+        "slug": "bihar-wrd-fmis-river-basins",
+        "source_date": "undated",
+        "source_href": "https://fmiscwrdbihar.gov.in/fmis/Riverbasin.html",
+        "source_url": "https://fmiscwrdbihar.gov.in/fmis/Riverbasin.html",
+        "title": "Bihar Water Resources Department - FMIS River Basin Pages",
+        "updated": "2026-12-08",
+        "used_by_count": 2,
+        "wiki_url": "/wiki/explorer/?page=bihar-wrd-fmis-river-basins"
+      },
+      {
+        "has_last_checked": false,
+        "has_source_date": true,
+        "has_url": true,
+        "last_checked": null,
+        "slug": "bshpc-valmikinagar-gandak-project",
+        "source_date": "undated",
+        "source_href": "https://www.bshpcltd.com/projects/Valmikinagar.html",
+        "source_url": "https://www.bshpcltd.com/projects/Valmikinagar.html",
+        "title": "BSHPC Eastern Gandak Canal HE Project, Valmikinagar (3 x 5 MW)",
+        "updated": "2026-12-08",
+        "used_by_count": 1,
+        "wiki_url": "/wiki/explorer/?page=bshpc-valmikinagar-gandak-project"
       },
       {
         "has_last_checked": false,
@@ -15084,6 +15141,20 @@
       },
       {
         "has_last_checked": false,
+        "has_source_date": true,
+        "has_url": true,
+        "last_checked": null,
+        "slug": "care-ratings-nepal-rationales",
+        "source_date": "2026-12-08",
+        "source_href": "https://www.careratingsnepal.com",
+        "source_url": "https://www.careratingsnepal.com",
+        "title": "CARE Ratings Nepal Rating Rationales (Hydropower Issuers)",
+        "updated": "2026-12-08",
+        "used_by_count": 0,
+        "wiki_url": "/wiki/explorer/?page=care-ratings-nepal-rationales"
+      },
+      {
+        "has_last_checked": false,
         "has_source_date": false,
         "has_url": false,
         "last_checked": null,
@@ -15093,7 +15164,7 @@
         "source_url": null,
         "title": "CARE Ratings Nepal — Sanima Mai Hydropower Credit Assessments",
         "updated": "2026-05-12",
-        "used_by_count": 2,
+        "used_by_count": 3,
         "wiki_url": "/wiki/explorer/?page=care-ratings-sanima-mai"
       },
       {
@@ -15163,7 +15234,7 @@
         "source_url": "https://doed.gov.np/pages/powerplantsmorethan1",
         "title": "DoED Hydropower Registry Tables (July 2026 Snapshot)",
         "updated": "2026-11-24",
-        "used_by_count": 77,
+        "used_by_count": 86,
         "wiki_url": "/wiki/explorer/?page=doed-hydropower-registry"
       },
       {
@@ -15205,8 +15276,50 @@
         "source_url": "http://www.nepalenergyforum.com/dudhkoshi-reservoir-project-gains-momentum-nea-submits-construction-proposal/",
         "title": "Dudhkoshi Storage — NEA Proposal & Feasibility Record",
         "updated": "2026-05-12",
-        "used_by_count": 1,
+        "used_by_count": 2,
         "wiki_url": "/wiki/explorer/?page=dudhkoshi-nea-proposal-2024"
+      },
+      {
+        "has_last_checked": false,
+        "has_source_date": true,
+        "has_url": true,
+        "last_checked": null,
+        "slug": "eeas-efficient-transmission-nepal",
+        "source_date": "2024-12-20",
+        "source_href": "https://www.eeas.europa.eu/delegations/nepal/efficient-transmission-electricity-renewable-energy-sources-nepal_en",
+        "source_url": "https://www.eeas.europa.eu/delegations/nepal/efficient-transmission-electricity-renewable-energy-sources-nepal_en",
+        "title": "Efficient Transmission of Electricity from Renewable Energy Sources in Nepal (EU Delegation to Nepal)",
+        "updated": "2026-12-08",
+        "used_by_count": 1,
+        "wiki_url": "/wiki/explorer/?page=eeas-efficient-transmission-nepal"
+      },
+      {
+        "has_last_checked": false,
+        "has_source_date": true,
+        "has_url": true,
+        "last_checked": null,
+        "slug": "eib-marsyangdi-corridor-cia-2023",
+        "source_date": "2023-02-01",
+        "source_href": "https://www.eib.org/attachments/registers/168770873.pdf",
+        "source_url": "https://www.eib.org/attachments/registers/168770873.pdf",
+        "title": "Cumulative Impact Assessment: Marsyangdi Corridor (Manang-Udipur and Udipur-New Bharatpur) 220 kV Transmission Line Project",
+        "updated": "2026-12-08",
+        "used_by_count": 2,
+        "wiki_url": "/wiki/explorer/?page=eib-marsyangdi-corridor-cia-2023"
+      },
+      {
+        "has_last_checked": false,
+        "has_source_date": true,
+        "has_url": true,
+        "last_checked": null,
+        "slug": "eib-nepal-power-system-expansion-project",
+        "source_date": "2015-04-20",
+        "source_href": "https://www.eib.org/en/projects/loans/all/20130599",
+        "source_url": "https://www.eib.org/en/projects/loans/all/20130599",
+        "title": "EIB project 20130599: Nepal Power System Expansion Project",
+        "updated": "2026-12-08",
+        "used_by_count": 1,
+        "wiki_url": "/wiki/explorer/?page=eib-nepal-power-system-expansion-project"
       },
       {
         "has_last_checked": false,
@@ -15297,6 +15410,62 @@
         "has_source_date": true,
         "has_url": true,
         "last_checked": null,
+        "slug": "fao-aquastat-gbm-basin-2011",
+        "source_date": "2011-01-01",
+        "source_href": "https://www.fao.org/3/CA2138EN/ca2138en.pdf",
+        "source_url": "https://www.fao.org/3/CA2138EN/ca2138en.pdf",
+        "title": "FAO AQUASTAT Transboundary River Basin Overview: Ganges-Brahmaputra-Meghna (2011)",
+        "updated": "2026-12-08",
+        "used_by_count": 7,
+        "wiki_url": "/wiki/explorer/?page=fao-aquastat-gbm-basin-2011"
+      },
+      {
+        "has_last_checked": false,
+        "has_source_date": true,
+        "has_url": true,
+        "last_checked": null,
+        "slug": "gandak-agreement-1959",
+        "source_date": "1959-12-04",
+        "source_href": "https://policy.asiapacificenergy.org/sites/default/files/Agreement-Nepal-and-India-Gandak-River-1959.pdf",
+        "source_url": "https://policy.asiapacificenergy.org/sites/default/files/Agreement-Nepal-and-India-Gandak-River-1959.pdf",
+        "title": "Gandak Agreement 1959 (India-Nepal)",
+        "updated": "2026-12-08",
+        "used_by_count": 1,
+        "wiki_url": "/wiki/explorer/?page=gandak-agreement-1959"
+      },
+      {
+        "has_last_checked": false,
+        "has_source_date": true,
+        "has_url": true,
+        "last_checked": null,
+        "slug": "ganges-water-treaty-1996",
+        "source_date": "1996-12-12",
+        "source_href": "https://mowr.nic.in/core/WebsiteUpload/2023/2023011877.pdf",
+        "source_url": "https://mowr.nic.in/core/WebsiteUpload/2023/2023011877.pdf",
+        "title": "Ganges Water Treaty 1996 (India-Bangladesh, Farakka)",
+        "updated": "2026-12-08",
+        "used_by_count": 4,
+        "wiki_url": "/wiki/explorer/?page=ganges-water-treaty-1996"
+      },
+      {
+        "has_last_checked": false,
+        "has_source_date": true,
+        "has_url": true,
+        "last_checked": null,
+        "slug": "global-energy-monitor-wiki",
+        "source_date": "2026-12-08",
+        "source_href": "https://www.gem.wiki/Category:Hydroelectric_power_plants_in_Nepal",
+        "source_url": "https://www.gem.wiki/Category:Hydroelectric_power_plants_in_Nepal",
+        "title": "Global Energy Monitor Wiki: Nepal Hydropower Plant Entries",
+        "updated": "2026-12-08",
+        "used_by_count": 0,
+        "wiki_url": "/wiki/explorer/?page=global-energy-monitor-wiki"
+      },
+      {
+        "has_last_checked": false,
+        "has_source_date": true,
+        "has_url": true,
+        "last_checked": null,
         "slug": "global-solar-atlas-nepal",
         "source_date": "2024-01-01",
         "source_href": "https://globalsolaratlas.info/map?c=28.13,84.18,7",
@@ -15381,6 +15550,20 @@
         "has_source_date": true,
         "has_url": true,
         "last_checked": null,
+        "slug": "icimod-koshi-sediment-management-brief-2021",
+        "source_date": "2021-12-02",
+        "source_href": "https://www.icimod.org/wp-content/uploads/2021/12/1200g_20211202_PB_SedimentManagementInTheKoshiBasin_AF.pdf",
+        "source_url": "https://www.icimod.org/wp-content/uploads/2021/12/1200g_20211202_PB_SedimentManagementInTheKoshiBasin_AF.pdf",
+        "title": "ICIMOD Policy Brief: Sediment Management in the Koshi Basin (2021)",
+        "updated": "2026-12-08",
+        "used_by_count": 1,
+        "wiki_url": "/wiki/explorer/?page=icimod-koshi-sediment-management-brief-2021"
+      },
+      {
+        "has_last_checked": false,
+        "has_source_date": true,
+        "has_url": true,
+        "last_checked": null,
         "slug": "icimod-koshi-sediment-threats",
         "source_date": "2018-01-01",
         "source_href": "https://lib.icimod.org/records/a6xby-zmk57",
@@ -15415,7 +15598,7 @@
         "source_url": "https://www.icranepal.com/releases/",
         "title": "ICRA Nepal and CARE Ratings Nepal Hydropower Rating Rationales (2015-2026)",
         "updated": "2026-12-01",
-        "used_by_count": 3,
+        "used_by_count": 4,
         "wiki_url": "/wiki/explorer/?page=icra-nepal-hydropower-ratings-2026"
       },
       {
@@ -15527,7 +15710,7 @@
         "source_url": "data/raw/lead1_sources/jica_storage_master_plan_vol_2.pdf",
         "title": "JICA/NEA Nationwide Master Plan Study on Storage-type Hydroelectric Power Development (Vol. 2)",
         "updated": "2026-12-01",
-        "used_by_count": 9,
+        "used_by_count": 10,
         "wiki_url": "/wiki/explorer/?page=jica-storage-master-plan-vol2"
       },
       {
@@ -15653,7 +15836,7 @@
         "source_url": "https://kathmandupost.com/national/2025/08/12/india-approves-purchase-of-additional-200-megawatts-of-electricity-from-nepal-boosting-exports-to-1-140-7-megawatts",
         "title": "Kathmandu Post — India approves purchase of additional 200 MW from Nepal (2025)",
         "updated": "2026-11-25",
-        "used_by_count": 1,
+        "used_by_count": 2,
         "wiki_url": "/wiki/explorer/?page=kathmandupost-india-approves-additional-200mw-2025"
       },
       {
@@ -15703,6 +15886,20 @@
         "has_source_date": true,
         "has_url": true,
         "last_checked": null,
+        "slug": "kathmandupost-nepal-india-jsc-pokhara-2026-07",
+        "source_date": "2026-07-15",
+        "source_href": "https://kathmandupost.com/money/2026/07/15/nepal-to-export-550mw-more-electricity-to-india-under-new-agreement",
+        "source_url": "https://kathmandupost.com/money/2026/07/15/nepal-to-export-550mw-more-electricity-to-india-under-new-agreement",
+        "title": "Nepal to export 550MW more electricity to India under new agreement (Kathmandu Post, 15 July 2026)",
+        "updated": "2026-12-08",
+        "used_by_count": 2,
+        "wiki_url": "/wiki/explorer/?page=kathmandupost-nepal-india-jsc-pokhara-2026-07"
+      },
+      {
+        "has_last_checked": false,
+        "has_source_date": true,
+        "has_url": true,
+        "last_checked": null,
         "slug": "kathmandupost-nvvn-200mw-five-year-deal-2023",
         "source_date": "2023-06-26",
         "source_href": "https://kathmandupost.com/money/2023/06/26/nepal-to-sell-200mw-under-5-year-deal",
@@ -15731,6 +15928,20 @@
         "has_source_date": true,
         "has_url": true,
         "last_checked": null,
+        "slug": "kosi-agreement-1954",
+        "source_date": "1954-04-25",
+        "source_href": "https://internationalwaterlaw.org/documents/regionaldocs/kosi-river1.html",
+        "source_url": "https://internationalwaterlaw.org/documents/regionaldocs/kosi-river1.html",
+        "title": "Kosi Agreement 1954 (India-Nepal)",
+        "updated": "2026-12-08",
+        "used_by_count": 1,
+        "wiki_url": "/wiki/explorer/?page=kosi-agreement-1954"
+      },
+      {
+        "has_last_checked": false,
+        "has_source_date": true,
+        "has_url": true,
+        "last_checked": null,
         "slug": "laganinews-ghising-karnali-chisapani-2025",
         "source_date": "2025-12-16",
         "source_href": "https://laganinews.com/en/2025/12/16/10800-mw-karnali-chisapani-hydropower-project-minister-ghising-2/",
@@ -15751,8 +15962,36 @@
         "source_url": "../../../data/raw/research/Likhu Hydropower Cascade Data Request - Google Docs.pdf",
         "title": "Likhu Cascade Research Compilation",
         "updated": "2026-05-11",
-        "used_by_count": 5,
+        "used_by_count": 6,
         "wiki_url": "/wiki/explorer/?page=likhu-cascade-research-compilation"
+      },
+      {
+        "has_last_checked": false,
+        "has_source_date": true,
+        "has_url": true,
+        "last_checked": null,
+        "slug": "mahakali-treaty-1996",
+        "source_date": "1996-02-12",
+        "source_href": "https://lpr.adb.org/sites/default/files/resource/1609/mahakali-treaty-1996.pdf",
+        "source_url": "https://lpr.adb.org/sites/default/files/resource/1609/mahakali-treaty-1996.pdf",
+        "title": "Mahakali Treaty 1996 (Nepal-India)",
+        "updated": "2026-12-08",
+        "used_by_count": 1,
+        "wiki_url": "/wiki/explorer/?page=mahakali-treaty-1996"
+      },
+      {
+        "has_last_checked": false,
+        "has_source_date": true,
+        "has_url": true,
+        "last_checked": null,
+        "slug": "mca-nepal-transmission-construction-reports-2025-26",
+        "source_date": "2026-09-13",
+        "source_href": "https://kathmandupost.com/national/2025/09/26/mca-nepal-awards-final-contract-for-transmission-line-project",
+        "source_url": "https://kathmandupost.com/national/2025/09/26/mca-nepal-awards-final-contract-for-transmission-line-project",
+        "title": "MCA-Nepal Electricity Transmission Project: Contract and Construction Reports, 2025-2026",
+        "updated": "2026-12-08",
+        "used_by_count": 2,
+        "wiki_url": "/wiki/explorer/?page=mca-nepal-transmission-construction-reports-2025-26"
       },
       {
         "has_last_checked": false,
@@ -15891,7 +16130,7 @@
         "source_url": "https://nea.org.np/uploads/shares/publication/77022320.pdf",
         "title": "NEA Annual Report FY 2024/25",
         "updated": "2026-05-21",
-        "used_by_count": 100,
+        "used_by_count": 108,
         "wiki_url": "/wiki/explorer/?page=nea-annual-report-fy2024-25"
       },
       {
@@ -15905,7 +16144,7 @@
         "source_url": "https://nea.org.np/uploads/shares/td_tender/A%20Year%20In%20Review%20Annual%20Report%202025_2026_compressed.pdf",
         "title": "NEA Annual Report FY 2025/26",
         "updated": "2026-11-04",
-        "used_by_count": 136,
+        "used_by_count": 163,
         "wiki_url": "/wiki/explorer/?page=nea-annual-report-fy2025-26"
       },
       {
@@ -15949,6 +16188,48 @@
         "updated": "2026-07-19",
         "used_by_count": 3,
         "wiki_url": "/wiki/explorer/?page=nea-hddi-construction-notices-july-2026"
+      },
+      {
+        "has_last_checked": false,
+        "has_source_date": true,
+        "has_url": true,
+        "last_checked": null,
+        "slug": "nea-kabeli-corridor-iee",
+        "source_date": "2011-12-01",
+        "source_href": "https://web.archive.org/web/20120216232653/http://www.nea.org.np/images/supportive_docs/Initial%20Environmental%20Examination%20_IEE_%20Study%20Vol-I%20of%20Kabeli%20Corridor%20TL%20Project.pdf",
+        "source_url": "https://web.archive.org/web/20120216232653/http://www.nea.org.np/images/supportive_docs/Initial%20Environmental%20Examination%20_IEE_%20Study%20Vol-I%20of%20Kabeli%20Corridor%20TL%20Project.pdf",
+        "title": "IEE Study of Kabeli Corridor 132 kV Transmission Line Project",
+        "updated": "2026-12-08",
+        "used_by_count": 2,
+        "wiki_url": "/wiki/explorer/?page=nea-kabeli-corridor-iee"
+      },
+      {
+        "has_last_checked": false,
+        "has_source_date": true,
+        "has_url": true,
+        "last_checked": null,
+        "slug": "nea-marsyangdi-corridor-rap-manang-udipur-2021",
+        "source_date": "2021-02-01",
+        "source_href": "https://neasite.dryicesolutions.net/uploads/shares/publication/52182611.pdf",
+        "source_url": "https://neasite.dryicesolutions.net/uploads/shares/publication/52182611.pdf",
+        "title": "Resettlement Action Plan: Marsyangdi Corridor (Manang-Khudi-Udipur) 220 kV Transmission Line",
+        "updated": "2026-12-08",
+        "used_by_count": 3,
+        "wiki_url": "/wiki/explorer/?page=nea-marsyangdi-corridor-rap-manang-udipur-2021"
+      },
+      {
+        "has_last_checked": false,
+        "has_source_date": true,
+        "has_url": true,
+        "last_checked": null,
+        "slug": "nea-marsyangdi-corridor-rap-udipur-bharatpur-2021",
+        "source_date": "2021-08-01",
+        "source_href": "https://neasite.dryicesolutions.net/uploads/shares/publication/17560727.pdf",
+        "source_url": "https://neasite.dryicesolutions.net/uploads/shares/publication/17560727.pdf",
+        "title": "Updated Resettlement Action Plan: Marsyangdi Corridor (Udipur-Markichowk-Bharatpur) 220 kV Transmission Line",
+        "updated": "2026-12-08",
+        "used_by_count": 2,
+        "wiki_url": "/wiki/explorer/?page=nea-marsyangdi-corridor-rap-udipur-bharatpur-2021"
       },
       {
         "has_last_checked": false,
@@ -16003,7 +16284,7 @@
         "source_url": "../../../data/raw/corridor_tracing/nea/nea_transmission_annual_book_2077.pdf",
         "title": "NEA Transmission Annual Book 2077",
         "updated": "2026-04-20",
-        "used_by_count": 20,
+        "used_by_count": 27,
         "wiki_url": "/wiki/explorer/?page=nea-transmission-annual-book-2077"
       },
       {
@@ -16059,7 +16340,7 @@
         "source_url": "https://neasite.dryicesolutions.net/uploads/shares/publication/77022320.pdf",
         "title": "Nepal Transmission System — 400 kV Landscape & Cross-Border Plan (2025)",
         "updated": "2026-04-20",
-        "used_by_count": 29,
+        "used_by_count": 35,
         "wiki_url": "/wiki/explorer/?page=nepal-transmission-landscape-2025"
       },
       {
@@ -16095,6 +16376,34 @@
         "has_source_date": true,
         "has_url": true,
         "last_checked": null,
+        "slug": "nhpc-tanakpur-power-station",
+        "source_date": "undated",
+        "source_href": "https://www.nhpcindia.com/welcome/project_detail/8/2",
+        "source_url": "https://www.nhpcindia.com/welcome/project_detail/8/2",
+        "title": "NHPC Tanakpur Power Station project page",
+        "updated": "2026-12-08",
+        "used_by_count": 1,
+        "wiki_url": "/wiki/explorer/?page=nhpc-tanakpur-power-station"
+      },
+      {
+        "has_last_checked": false,
+        "has_source_date": true,
+        "has_url": true,
+        "last_checked": null,
+        "slug": "nwr-map",
+        "source_date": "2026-12-08",
+        "source_href": "https://nwrmap.info",
+        "source_url": "https://nwrmap.info",
+        "title": "NWR Map (Nepal Water Resources Portal) Project Pages",
+        "updated": "2026-12-08",
+        "used_by_count": 1,
+        "wiki_url": "/wiki/explorer/?page=nwr-map"
+      },
+      {
+        "has_last_checked": false,
+        "has_source_date": true,
+        "has_url": true,
+        "last_checked": null,
         "slug": "pancheshwar-official-project-record",
         "source_date": "2026-07-10",
         "source_href": "https://www.jalshakti-dowr.gov.in/offerings/schemes-and-services/details/pancheshwar-multipurpose-project-wMwETNtQWa",
@@ -16103,6 +16412,20 @@
         "updated": "2026-07-10",
         "used_by_count": 1,
         "wiki_url": "/wiki/explorer/?page=pancheshwar-official-project-record"
+      },
+      {
+        "has_last_checked": false,
+        "has_source_date": true,
+        "has_url": true,
+        "last_checked": null,
+        "slug": "paszkowski-gbm-delta-geomorphic-change-2021",
+        "source_date": "2021-01-01",
+        "source_href": "https://ora.ox.ac.uk/objects/uuid:ed175d65-5f42-407e-989e-4ea456d4e30c/files/s3197xn086",
+        "source_url": "https://ora.ox.ac.uk/objects/uuid:ed175d65-5f42-407e-989e-4ea456d4e30c/files/s3197xn086",
+        "title": "Geomorphic change in the Ganges-Brahmaputra-Meghna delta (2021 review)",
+        "updated": "2026-12-08",
+        "used_by_count": 3,
+        "wiki_url": "/wiki/explorer/?page=paszkowski-gbm-delta-geomorphic-change-2021"
       },
       {
         "has_last_checked": false,
@@ -16129,7 +16452,7 @@
         "source_url": null,
         "title": "Investigative Report: PPA Data Retrieval from ICRA & CARE Ratings Nepal",
         "updated": "2026-05-10",
-        "used_by_count": 4,
+        "used_by_count": 5,
         "wiki_url": "/wiki/explorer/?page=ppa-data-retrieval-icra-care-2026"
       },
       {
@@ -16159,6 +16482,20 @@
         "updated": "2026-08-30",
         "used_by_count": 2,
         "wiki_url": "/wiki/explorer/?page=reuters-bhotekoshi-flood-climate-attribution-2026"
+      },
+      {
+        "has_last_checked": false,
+        "has_source_date": true,
+        "has_url": true,
+        "last_checked": null,
+        "slug": "rpgcl-nepal-transmission-network-map-2021",
+        "source_date": "2021-11-01",
+        "source_href": "https://www.rpgcl.com/storage/listies/November2021/nepal-tranmission-network-map-revised1.pdf",
+        "source_url": "https://www.rpgcl.com/storage/listies/November2021/nepal-tranmission-network-map-revised1.pdf",
+        "title": "RPGCL Nepal Power Transmission Network Map (Revised, November 2021)",
+        "updated": "2026-12-08",
+        "used_by_count": 7,
+        "wiki_url": "/wiki/explorer/?page=rpgcl-nepal-transmission-network-map-2021"
       },
       {
         "has_last_checked": false,
@@ -16305,13 +16642,41 @@
         "has_source_date": true,
         "has_url": true,
         "last_checked": null,
+        "slug": "spotlightnepal-hetauda-dhalkebar-completed-2026-12",
+        "source_date": "2026-12-01",
+        "source_href": "https://www.spotlightnepal.com/2026/12/01/hetaudadhalkebar-400-kv-transmission-line-completed-infrastructure-ready-to-transmit-4000-mw-of-electricity-from-hetauda-to-inaruwa/",
+        "source_url": "https://www.spotlightnepal.com/2026/12/01/hetaudadhalkebar-400-kv-transmission-line-completed-infrastructure-ready-to-transmit-4000-mw-of-electricity-from-hetauda-to-inaruwa/",
+        "title": "Hetauda-Dhalkebar 400 kV transmission line completed (Spotlight Nepal, 1 December 2026)",
+        "updated": "2026-12-08",
+        "used_by_count": 1,
+        "wiki_url": "/wiki/explorer/?page=spotlightnepal-hetauda-dhalkebar-completed-2026-12"
+      },
+      {
+        "has_last_checked": false,
+        "has_source_date": true,
+        "has_url": true,
+        "last_checked": null,
+        "slug": "spotlightnepal-kathmandu-valley-underground-2026-10",
+        "source_date": "2026-10-19",
+        "source_href": "https://www.spotlightnepal.com/2026/10/19/ninety-percent-work-underground-electricity-distribution-lines-completed-kathmandu-valley-nea/",
+        "source_url": "https://www.spotlightnepal.com/2026/10/19/ninety-percent-work-underground-electricity-distribution-lines-completed-kathmandu-valley-nea/",
+        "title": "Ninety Percent Work of underground electricity distribution lines Completed in the Kathmandu Valley: NEA (Spotlight Nepal, 19 October 2026)",
+        "updated": "2026-12-08",
+        "used_by_count": 1,
+        "wiki_url": "/wiki/explorer/?page=spotlightnepal-kathmandu-valley-underground-2026-10"
+      },
+      {
+        "has_last_checked": false,
+        "has_source_date": true,
+        "has_url": true,
+        "last_checked": null,
         "slug": "spotlightnepal-nea-594mw-iex-approval-2026",
         "source_date": "2026-11-19",
         "source_href": "https://www.spotlightnepal.com/2026/11/19/nea-secures-approval-india-sell-594-mw-electricity-projects/",
         "source_url": "https://www.spotlightnepal.com/2026/11/19/nea-secures-approval-india-sell-594-mw-electricity-projects/",
         "title": "Spotlight Nepal — NEA secures approval from India to sell 594 MW (2026)",
         "updated": "2026-11-25",
-        "used_by_count": 1,
+        "used_by_count": 2,
         "wiki_url": "/wiki/explorer/?page=spotlightnepal-nea-594mw-iex-approval-2026"
       },
       {
@@ -16493,7 +16858,7 @@
         "source_url": "https://documents.worldbank.org/curated/en/955751468000263739/pdf/103889-WP-Ganges-Strategic-Basin-Assessment-A-Discussion-of-Regional-Opportunities-and-Risks-PUBLIC.pdf",
         "title": "World Bank Ganges Strategic Basin Assessment",
         "updated": "2026-05-11",
-        "used_by_count": 4,
+        "used_by_count": 12,
         "wiki_url": "/wiki/explorer/?page=wb-ganges-strategic-basin-assessment"
       },
       {
@@ -16551,6 +16916,20 @@
         "updated": "2026-05-21",
         "used_by_count": 0,
         "wiki_url": "/wiki/explorer/?page=wb-niettp-load-shedding-gdp-cost"
+      },
+      {
+        "has_last_checked": false,
+        "has_source_date": true,
+        "has_url": true,
+        "last_checked": null,
+        "slug": "wb-nietttp-hdd-vcdp-2016",
+        "source_date": "2016-12-01",
+        "source_href": "https://documents1.worldbank.org/curated/en/522221483681808545/pdf/IPP476-v2-Box396344B-PUBLIC-disclosed-1-5-17.pdf",
+        "source_url": "https://documents1.worldbank.org/curated/en/522221483681808545/pdf/IPP476-v2-Box396344B-PUBLIC-disclosed-1-5-17.pdf",
+        "title": "Nepal India Electricity Transmission and Trade Project: Hetauda-Dhalkebar-Duhabi 400 kV Line, Vulnerable Community Development Plan",
+        "updated": "2026-12-08",
+        "used_by_count": 2,
+        "wiki_url": "/wiki/explorer/?page=wb-nietttp-hdd-vcdp-2016"
       },
       {
         "has_last_checked": false,
@@ -16619,7 +16998,7 @@
         "source_url": "https://giwmscdntwo.gov.np/media/pdf_upload/River%20Basin%20Plan_Final%20Main%20Report_Print%20version_corrected_20240924_vvcb7lm.pdf",
         "title": "WECS River Basin Plans and Hydropower Development Master Plan (2024)",
         "updated": "2026-05-11",
-        "used_by_count": 12,
+        "used_by_count": 15,
         "wiki_url": "/wiki/explorer/?page=wecs-river-basin-plan-2024"
       },
       {
@@ -16633,7 +17012,7 @@
         "source_url": "https://accountability.worldbank.org/en/news/2023/Nepal-first-DRS-outcome",
         "title": "World Bank Dispute Resolution Agreement — Bharatpur–Bardaghat, 2023",
         "updated": "2026-07-19",
-        "used_by_count": 1,
+        "used_by_count": 2,
         "wiki_url": "/wiki/explorer/?page=world-bank-bharatpur-bardaghat-drs-2023"
       },
       {
@@ -16647,7 +17026,7 @@
         "source_url": "https://documents1.worldbank.org/curated/en/138811629730936524/pdf/Nepal-India-Electricity-Transmission-and-Trade-Project-Resettlement-Action-Plan.pdf",
         "title": "World Bank NIETTP Hetauda–Dhalkebar–Inaruwa Resettlement Action Plan",
         "updated": "2026-07-10",
-        "used_by_count": 2,
+        "used_by_count": 4,
         "wiki_url": "/wiki/explorer/?page=world-bank-hddi-rap"
       }
     ]
