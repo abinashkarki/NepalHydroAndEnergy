@@ -1,5 +1,7 @@
 # Nepal Energy Wiki — a TransparentGov project
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=nepal-hydropower)
+
 Part of [TransparentGov](https://transparentgov.ai/), a citizen-led project to turn scattered public records into navigable, source-linked civic knowledge. The Nepal Energy Wiki is TransparentGov's first content vertical, covering Nepal's electricity system: hydropower seasonality, storage scarcity, transmission bottlenecks, India-facing trade, solar complementarity, and project-level technical records.
 
 Live site: [transparentgov.ai/wiki/explorer](https://transparentgov.ai/wiki/explorer/)
